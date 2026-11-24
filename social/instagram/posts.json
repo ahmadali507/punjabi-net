@@ -2749,6 +2749,140 @@
       "account": "punjabiidotnet",
       "media_id": "4037495992712522519_16922094236",
       "code": "DgIETa7sWsX"
+    },
+    {
+      "id": "036-farid-kammi-long",
+      "status": "posted",
+      "kind": "reel",
+      "style": "lyric",
+      "form": "long",
+      "title": "جِنہیں کمّیں ناہیں گُن",
+      "poem": "jnhin-kmin-nahin-gn",
+      "parts": [
+        {
+          "poem": "jnhin-kmin-nahin-gn"
+        }
+      ],
+      "track": {
+        "id": "1965241593776929",
+        "query": "Uth Farida Ujju Saaj"
+      },
+      "singer": "Bhai Gurcharan Singh",
+      "credit": {
+        "pa": "بابا فرید",
+        "en": "Baba Farid"
+      },
+      "kicker": {
+        "en": "A shalok of Baba Farid",
+        "pa": "جِنہیں کمّیں ناہیں گُن",
+        "src": "Gurbani kirtan · Salok Sheikh Farid"
+      },
+      "audio": "one continuous passage (harmonium intro, shalok 59 whole with the ragi's repeats), one slow crossfade into a harmonium interlude under the closing card",
+      "segments": [
+        {
+          "from": 274.0,
+          "to": 378.4
+        },
+        {
+          "from": 448.0,
+          "to": 476.0
+        }
+      ],
+      "xfade": 1.5,
+      "movements": [
+        {
+          "at": 274.0,
+          "pa": "جِنہیں کمّیں ناہیں گُن",
+          "en": "Shalok 59"
+        }
+      ],
+      "lines": {
+        "A1": {
+          "pa": "جِنہیں کمّیں ناہیں گُن",
+          "en": "The deeds that bring no virtue:"
+        },
+        "A2": {
+          "pa": "تے کمڑے وِسار",
+          "en": "let such petty deeds go,"
+        },
+        "A3": {
+          "pa": "مت شرمندہ تھیوَہیں",
+          "en": "lest you stand ashamed"
+        },
+        "A4": {
+          "pa": "سائیں دے دربار",
+          "en": "in the court of the Lord."
+        }
+      },
+      "screens": [
+        {
+          "at": 274.0,
+          "kind": "title",
+          "scene": "dawn"
+        },
+        {
+          "at": 298.3,
+          "kind": "line",
+          "line": "A1",
+          "scene": "letgo"
+        },
+        {
+          "at": 303.4,
+          "kind": "line",
+          "line": "A1",
+          "scene": "letgo"
+        },
+        {
+          "at": 312.6,
+          "kind": "line",
+          "line": "A1",
+          "scene": "letgo"
+        },
+        {
+          "at": 319.8,
+          "kind": "line",
+          "line": "A2",
+          "prev": "A1",
+          "scene": "letgo"
+        },
+        {
+          "at": 325.1,
+          "kind": "line",
+          "line": "A2",
+          "prev": "A1",
+          "scene": "letgo"
+        },
+        {
+          "at": 342.2,
+          "kind": "line",
+          "line": "A3",
+          "scene": "darbar"
+        },
+        {
+          "at": 348.7,
+          "kind": "line",
+          "line": "A4",
+          "prev": "A3",
+          "scene": "darbar"
+        },
+        {
+          "at": 360.0,
+          "kind": "line",
+          "line": "A4",
+          "prev": "A3",
+          "scene": "darbar"
+        },
+        {
+          "at": 378.4,
+          "kind": "end"
+        }
+      ],
+      "cover_at": 350.0,
+      "note": "Bhai Gurcharan Singh 'Uthh Farida Ujju Saaj' (IG 1965241593776929, 688 s), the recording of 035. Passage 1 274-378.4: harmonium intro (274-298, after 035's last sung line), then Farid shalok 59 (jnhin-kmin-nahin-gn) whole: line 1 x3 (the third with 'Farida'), line 2 x2, line 3, line 4 x2 with the long held 'darbar' ending 378.3; cut at the breath before the ragi returns to 'subah nivaaj guzaar' (shalok 71, posted in 035). Passage 2 448-476: harmonium interlude under the closing card (no Whisper words in small model). Text from src/content/poems.",
+      "posted_at": "2026-11-24T19:56:51+00:00",
+      "account": "punjabiidotnet",
+      "media_id": "4037689826885103749_16922094236",
+      "code": "DgIwYFEsfCF"
     }
   ]
 }
