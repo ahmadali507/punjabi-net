@@ -366,6 +366,24 @@ ${px(0.4, `${Array.from({ length: 8 }, (_, i) => { const y = 940 + i * 30, w = 5
 ${px(0.6, `<path d="M0 1240 V1180 H1080 V1240 Z" fill="${INK}"/><path d="M540 1182 L500 1240 L580 1240 Z" fill="#000" opacity=".5"/>
 <g fill="${INK}" transform="translate(540 1182) scale(.82)"><path d="M-16 0 L-13 -70 Q-24 -116 -16 -146 Q0 -152 16 -146 Q24 -116 13 -70 L16 0 Z"/><circle cx="0" cy="-158" r="17"/><path d="M-12 -132 L-22 -70 M12 -132 L22 -70" stroke="${INK}" stroke-width="9" stroke-linecap="round"/></g>`)}
 ${motes(60, 260, 820, 300, 1100, '#fff0c8', 2.4)}`,
+
+  // "if you are wise, write no black marks (against others)": a scribe at his low desk by lamplight at night,
+  // the reed pen laid down beside the inkpot, the page before him left clean, a lattice window with the moon
+  scribe: (u) => `<defs>${lin(`s${u}`, [[0, '#120c08'], [0.6, '#2a1c12'], [1, '#3a2616']])}${rad(`g${u}`, '#f6c870')}${rad(`lampglow${u}`, '#ffcf70')}${lin(`pg${u}`, [[0, '#fffbf0'], [1, '#efe4cc']])}${lin(`n${u}`, [[0, '#0c1430'], [1, '#2a3460']])}${rad(`m${u}`, '#f4ecd4', 0.8)}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/><circle cx="560" cy="880" r="520" fill="url(#g${u})" opacity=".55"/>`)}
+${px(0.15, `<g transform="translate(760 420)"><clipPath id="wc${u}"><path d="M-150 260 V-20 Q-150 -170 0 -200 Q150 -170 150 -20 V260 Z"/></clipPath><path d="M-150 260 V-20 Q-150 -170 0 -200 Q150 -170 150 -20 V260 Z" fill="url(#n${u})"/>${stars(14, 0, 0, '#fbeccb').replace(/cx="([\d.]+)" cy="([\d.]+)"/g, (m0, x, y) => `cx="${f(-120 + (+x / W) * 240)}" cy="${f(-150 + r() * 380)}"`)}<circle cx="50" cy="-70" r="80" fill="url(#m${u})"/><circle cx="50" cy="-70" r="30" fill="#f4ecd4"/>
+<g stroke="#2a1c12" stroke-width="7" fill="none" clip-path="url(#wc${u})">${Array.from({ length: 7 }, (_, i) => `<path d="M${-150 + i * 50} -200 L${-150 + i * 50 + 300} 260 M${150 - i * 50} -200 L${150 - i * 50 - 300} 260"/>`).join('')}</g>
+<path d="M-150 260 V-20 Q-150 -170 0 -200 Q150 -170 150 -20 V260" fill="none" stroke="${DEEP}" stroke-width="12"/></g>`)}
+${px(0.4, `<path d="M0 1240 V1000 H1080 V1240 Z" fill="#1c120c"/>
+<g transform="translate(560 1010)"><rect x="-260" y="-24" width="520" height="24" fill="#5a3420"/><rect x="-240" y="0" width="22" height="90" fill="#3a2214"/><rect x="218" y="0" width="22" height="90" fill="#3a2214"/>
+<path d="M-170 -24 L-150 -64 L150 -64 L170 -24 Z" fill="url(#pg${u})"/><path d="M0 -64 V-24" stroke="#d8c8a8" stroke-width="2"/>
+<g stroke="#c8b898" stroke-width="2" opacity=".55">${[-54, -44].map((y) => `<path d="M-130 ${y} h110 M20 ${y} h110"/>`).join('')}</g>
+<g transform="translate(210 -24)"><path d="M-18 0 Q-22 -30 -12 -40 H12 Q22 -30 18 0 Z" fill="#1a120c"/><ellipse cy="-40" rx="12" ry="4" fill="#0a0604"/></g>
+<path d="M150 -30 L240 -46" stroke="#c89a5a" stroke-width="5" stroke-linecap="round"/><path d="M236 -45 L250 -48" stroke="#2a1a10" stroke-width="5" stroke-linecap="round"/>
+${diya(-210, -24, 1, u)}</g>`)}
+${px(0.6, `<g fill="${INK}" transform="translate(300 1040) scale(1.35)"><path d="M-110 0 Q-120 -40 -70 -50 Q-60 -110 -30 -140 Q0 -160 30 -140 Q46 -120 40 -90 Q70 -70 110 -60 L118 -40 Q60 -40 40 -50 Q50 -20 110 -10 L110 0 Z"/><circle cx="6" cy="-170" r="24"/><path d="M-22 -176 Q4 -210 32 -176 Q4 -186 -22 -176 Z"/></g>
+<path d="M0 1240 V1150 Q540 1130 1080 1150 V1240 Z" fill="${INK}"/>`)}
+${motes(40, 200, 900, 600, 1100, '#ffe0a8', 2)}`,
 };
 
 export const SCENE_NAMES = Object.keys(SCENES);
