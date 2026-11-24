@@ -285,6 +285,57 @@ ${Array.from({ length: 10 }, (_, i) => `<path d="M${f(40 + r() * 1000)} ${f(960 
 ${px(0.6, `<g class="drift" style="--x:60px"><g fill="${INK}" transform="translate(420 1130) scale(1.25)"><path d="M-14 0 L-10 -60 Q-22 -110 -12 -140 Q0 -150 14 -140 Q24 -110 14 -60 L18 0 L8 0 L2 -50 L-4 0 Z"/><circle cy="-162" r="17"/><path d="M-16 -168 Q0 -192 16 -168 Q0 -176 -16 -168 Z"/><path d="M26 0 L40 -190" stroke="${INK}" stroke-width="6"/><path d="M14 -120 L36 -110" stroke="${INK}" stroke-width="8" stroke-linecap="round"/><path d="M-12 -136 Q-40 -150 -50 -110 Q-46 -84 -18 -96 Z"/></g></g>
 <path d="M0 1240 V1160 Q540 1140 1080 1170 V1240 Z" fill="${INK}"/>`)}
 ${flock(620, 520, 5, 0.9, '#1a1630')}${motes(30, 0, W, 850, 1150, '#ffe8c0', 2)}`,
+
+  // "Rise, Farid, make your ablutions": before dawn on a river bank, the morning star and a thin moon, a small
+  // domed khanqah with a lamp in its door, a man crouched at the water's edge washing, his brass lota beside him
+  dawn: (u) => `<defs>${lin(`s${u}`, [[0, '#070b1e'], [0.45, '#1c2448'], [0.7, '#5a4a6e'], [0.86, '#c07a6a'], [1, '#f0b880']])}${rad(`g${u}`, '#ffd6a0', 0.8)}${rad(`lampglow${u}`, '#ffcf70')}${rad(`ms${u}`, '#fff6dc', 0.9)}${lin(`w${u}`, [[0, '#c88a74'], [0.5, '#4a3a5a'], [1, '#141026']])}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/>${stars(140, 20, 760)}<circle cx="820" cy="300" r="70" fill="url(#ms${u})"/><circle class="tw" cx="820" cy="300" r="9" fill="#fffbe8" style="--d:3s;--k:0s"/>
+<path d="M232 236 a62 62 0 1 0 40 104 a50 50 0 1 1 -40 -104 Z" fill="#f4ecd4" opacity=".9"/><circle cx="540" cy="960" r="560" fill="url(#g${u})" opacity=".7"/>`)}
+${px(0.15, `${ridge(930, 50, '#3a3054', 181, 170, 0.9)}`)}
+${px(0.3, `<g fill="#1c1628" transform="translate(760 940)"><rect x="-120" y="-130" width="240" height="130"/><rect x="-136" y="-150" width="272" height="24"/>
+<path d="M-84 -150 Q-84 -270 0 -292 Q84 -270 84 -150 Z"/><rect x="-4" y="-336" width="8" height="48"/><path d="M-12 -336 Q0 -360 12 -336 Z"/>
+<rect x="-176" y="-240" width="22" height="240"/><path d="M-182 -238 Q-165 -290 -148 -238 Z"/><rect x="154" y="-240" width="22" height="240"/><path d="M148 -238 Q165 -290 182 -238 Z"/></g>
+<path d="M738 940 V872 Q760 846 782 872 V940 Z" fill="#f2bf68" opacity=".95"/>${diya(760, 934, 0.7, u)}`)}
+${px(0.45, `<path d="M0 1240 V990 Q260 960 540 976 Q820 992 1080 966 V1240 Z" fill="url(#w${u})"/>
+${Array.from({ length: 16 }, () => { const x = r() * W, y = 1000 + r() * 200, w = 40 + r() * 120; return `<path class="drift" style="--x:${f(20 + r() * 30)}px" d="M${f(x)} ${f(y)} h${f(w)}" stroke="#f6c89a" stroke-width="2" opacity="${f(0.15 + r() * 0.3)}"/>`; }).join('')}
+<path d="M540 976 L500 1240 L580 1240 Z" fill="#ffd8a8" opacity=".12"/>`)}
+${px(0.65, `<path d="M0 1240 V1020 Q120 1000 260 1010 Q330 1016 360 1050 L420 1240 Z" fill="${INK}"/>
+<g fill="${INK}" transform="translate(300 1012)"><path d="M-60 0 Q-66 -50 -40 -78 Q-14 -112 20 -110 Q44 -100 48 -70 L60 -40 Q90 -30 112 -8 L100 0 Z"/><circle cx="36" cy="-128" r="21"/><path d="M14 -136 Q36 -164 60 -136 Q36 -144 14 -136 Z"/>
+<path d="M44 -66 Q90 -40 120 -2" stroke="${INK}" stroke-width="14" fill="none" stroke-linecap="round"/></g>
+<g transform="translate(200 1004)"><path d="M-22 0 Q-30 -26 -16 -40 Q-22 -50 -8 -52 L8 -52 Q22 -50 16 -40 Q30 -26 22 0 Z" fill="${DEEP}"/><path d="M14 -36 Q34 -44 40 -60" stroke="${DEEP}" stroke-width="5" fill="none"/><path d="M-12 -30 Q0 -34 12 -30" stroke="${GOLD}" stroke-width="2" fill="none"/></g>
+${Array.from({ length: 5 }, (_, i) => `<circle class="mote" cx="${420 + i * 8}" cy="1012" r="${f(2 + r() * 2)}" fill="#ffe8c8" opacity=".6" style="--d:${f(2 + r() * 2)}s;--k:${f(i * 0.5)}s;--dx:${f(r() * 20 - 10)}px;--dy:-30px"/>`).join('')}`)}
+${flock(140, 560, 4, 0.7, '#0e1024')}${motes(30, 0, W, 900, 1180, '#ffe0b8', 1.8)}`,
+
+  // "the head that does not bow to the Lord": a worshipper bowed in sajda on a prayer mat in a lamp-lit arch, dawn behind
+  bowed: (u) => `<defs>${lin(`s${u}`, [[0, '#0a0c22'], [0.5, '#2a2a52'], [0.8, '#8a5a6a'], [1, '#e8a878']])}${rad(`g${u}`, '#ffd8a0', 0.85)}${rad(`lampglow${u}`, '#ffcf70')}${lin(`m${u}`, [[0, '#8a2a2a'], [1, '#5a1a20']], 1, 0)}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/>${stars(90, 20, 620)}<circle cx="540" cy="760" r="460" fill="url(#g${u})"/>${rays(540, 760, 30, '#ffe6b0', 0.04, 1500, 0.05)}<circle cx="540" cy="780" r="70" fill="#ffe4b4"/>`)}
+${px(0.25, `<path d="M0 0 H1080 V1240 H880 V700 Q880 330 540 250 Q200 330 200 700 V1240 H0 Z" fill="#120e1c"/>
+<path d="M200 700 Q200 330 540 250 Q880 330 880 700" fill="none" stroke="${DEEP}" stroke-width="10" opacity=".8"/>
+<path d="M236 700 Q236 366 540 290 Q844 366 844 700" fill="none" stroke="${GOLD}" stroke-width="3" opacity=".5"/>
+${[140, 940].map((x) => `<g transform="translate(${x} 560)">${diya(0, 0, 0.9, u)}</g>`).join('')}`)}
+${px(0.5, `<path d="M200 1240 V1000 H880 V1240 Z" fill="#1a1222"/><path d="M300 1080 L780 1080 L820 1150 L260 1150 Z" fill="url(#m${u})"/><path d="M320 1092 L760 1092 L792 1140 L288 1140 Z" fill="none" stroke="${GOLD}" stroke-width="3" opacity=".7"/>
+<path d="M500 1100 Q540 1086 580 1100" stroke="${GOLD}" stroke-width="3" fill="none" opacity=".7"/>
+<ellipse cx="540" cy="1112" rx="300" ry="26" fill="#ffd8a0" opacity=".12"/><g fill="#2a1c30" stroke="#f0c46a" stroke-width="2.5" stroke-opacity=".75" transform="translate(560 1112) scale(1.3)"><path d="M150 0 Q160 -50 120 -80 Q60 -120 -10 -96 Q-70 -76 -110 -40 Q-130 -20 -124 0 Z"/><circle cx="-140" cy="-14" r="24"/><path d="M-164 -20 Q-150 -44 -124 -30 Q-140 -24 -164 -20 Z"/>
+<path d="M-60 -60 Q-110 -30 -170 4" stroke="#2a1c30" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M150 0 H190 Q200 -6 196 -14 L150 -14" /></g>`)}
+${px(0.8, `<path d="M0 1240 V1180 H1080 V1240 Z" fill="${INK}"/>`)}
+${motes(40, 200, 880, 700, 1150, '#ffe0a8', 2)}`,
+
+  // "burn it under the pot in place of firewood": a clay handi on a mud chulha, flames and sparks, a heap of sticks
+  hearth: (u) => `<defs>${lin(`s${u}`, [[0, '#0a0606'], [0.6, '#1e0e0a'], [1, '#3a1a10']])}${rad(`g${u}`, '#ff8a30', 0.95)}${lin(`p${u}`, [[0, '#b0603a'], [1, '#5a2a18']], 1, 0)}${lin(`fl${u}`, [[0, '#fff0a0'], [0.4, '#ffb030'], [1, '#d8401a', 0]])}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/><circle cx="540" cy="920" r="600" fill="url(#g${u})" opacity=".75"/>`)}
+${px(0.2, `<path d="M0 0 H1080 V1240 H0 Z" fill="none"/><g opacity=".5" fill="#2a140c"><rect x="60" y="300" width="200" height="700"/><rect x="820" y="260" width="200" height="740"/></g>
+${Array.from({ length: 6 }, (_, i) => `<path d="M${100 + i * 30} ${340 + i * 80} h120" stroke="#3a1e12" stroke-width="3" opacity=".6"/>`).join('')}`)}
+${px(0.45, `<path d="M0 1240 V1060 Q540 1030 1080 1060 V1240 Z" fill="#1a0c08"/>
+<path d="M330 1070 Q320 940 360 900 H720 Q760 940 750 1070 Z" fill="#4a2414"/><path d="M450 1070 Q450 990 540 980 Q630 990 630 1070 Z" fill="#120604"/>
+<g class="fl" style="--d:.7s;--k:0s;transform-origin:540px 1060px"><path d="M470 1066 Q480 990 520 960 Q510 1010 540 1030 Q546 960 580 920 Q590 990 610 1066 Z" fill="url(#fl${u})"/></g>
+<g class="fl" style="--d:.9s;--k:.3s;transform-origin:540px 1060px"><path d="M500 1066 Q510 1020 530 1000 Q540 1030 560 1010 Q570 1040 580 1066 Z" fill="#fff4c0" opacity=".85"/></g>
+<ellipse cx="540" cy="900" rx="190" ry="20" fill="#2a1208"/><path d="M380 900 Q360 760 440 700 Q500 668 540 668 Q580 668 640 700 Q720 760 700 900 Z" fill="url(#p${u})"/>
+<path d="M470 676 Q540 650 610 676 L604 640 Q540 624 476 640 Z" fill="#8a4626"/><path d="M400 800 Q540 830 680 800" stroke="#e0a060" stroke-width="4" fill="none" opacity=".5"/>
+<g fill="none" stroke="#d8d0c0" stroke-width="10" stroke-linecap="round" opacity=".18"><path class="mote" style="--d:6s;--k:0s;--dx:30px;--dy:-260px" d="M520 620 q-30 -60 10 -120"/><path class="mote" style="--d:7s;--k:2s;--dx:-30px;--dy:-260px" d="M560 620 q30 -60 -10 -120"/></g>`)}
+${px(0.7, `<g stroke="${INK}" stroke-linecap="round">${Array.from({ length: 9 }, (_, i) => `<path d="M${f(60 + i * 26 + r() * 10)} ${f(1150 - (i % 3) * 22)} L${f(250 + i * 18)} ${f(1120 - (i % 3) * 30 - r() * 20)}" stroke-width="${f(14 + r() * 8)}"/>`).join('')}
+${Array.from({ length: 7 }, (_, i) => `<path d="M${f(1020 - i * 24)} ${f(1150 - (i % 3) * 20)} L${f(830 - i * 14)} ${f(1124 - (i % 3) * 28)}" stroke-width="${f(14 + r() * 8)}"/>`).join('')}</g>
+<path d="M0 1240 V1160 Q540 1140 1080 1160 V1240 Z" fill="${INK}"/>`)}
+${motes(70, 420, 660, 880, 1080, '#ffb040', 3, 'mote')}${motes(30, 300, 780, 500, 900, '#ffd070', 2)}`,
 };
 
 export const SCENE_NAMES = Object.keys(SCENES);

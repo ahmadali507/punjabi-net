@@ -2567,6 +2567,188 @@
       "account": "punjabiidotnet",
       "media_id": "4036921126984668843_16922094236",
       "code": "DgGBmBgMNar"
+    },
+    {
+      "id": "035-farid-uth-long",
+      "status": "posted",
+      "kind": "reel",
+      "style": "lyric",
+      "form": "long",
+      "title": "اُٹھ فریدا وضو ساز",
+      "poem": "ath-frida-vzo-saz",
+      "parts": [
+        {
+          "poem": "ath-frida-vzo-saz"
+        },
+        {
+          "poem": "jo-sr-saiin-nh-noin"
+        }
+      ],
+      "track": {
+        "id": "1965241593776929",
+        "query": "Uth Farida Ujju Saaj"
+      },
+      "singer": "Bhai Gurcharan Singh",
+      "credit": {
+        "pa": "بابا فرید",
+        "en": "Baba Farid"
+      },
+      "kicker": {
+        "en": "Shaloks of Baba Farid",
+        "pa": "اُٹھ فریدا وضو ساز",
+        "src": "Gurbani kirtan · Salok Sheikh Farid"
+      },
+      "audio": "one long continuous passage of the kirtan (repeats kept): harmonium intro, shalok 72, shalok 71, harmonium outro",
+      "segments": [
+        {
+          "from": 116.0,
+          "to": 289.5
+        }
+      ],
+      "xfade": 1.5,
+      "movements": [
+        {
+          "at": 116.0,
+          "pa": "اُٹھ فریدا وضو ساز",
+          "en": "Shaloks 71–72"
+        }
+      ],
+      "lines": {
+        "A1": {
+          "pa": "اُٹھ فریدا وضو ساز",
+          "en": "Rise, Farid, make your ablutions"
+        },
+        "A2": {
+          "pa": "صبح نماز گُزار",
+          "en": "and offer the morning prayer."
+        },
+        "B1": {
+          "pa": "جو سِر سائیں نہ نِوے",
+          "en": "The head that does not bow to the Lord:"
+        },
+        "B2": {
+          "pa": "سو سِر کپ اُتار",
+          "en": "cut it off and cast it away."
+        },
+        "C1": {
+          "pa": "جو سِر سائیں نہ نِویں",
+          "en": "The head that does not bow to the Lord,"
+        },
+        "C2": {
+          "pa": "سو سِر کیجیئے کاءِ",
+          "en": "what is such a head good for?"
+        },
+        "C3": {
+          "pa": "کُنّے ہیٹھ جلائیے",
+          "en": "Burn it under the cooking pot"
+        },
+        "C4": {
+          "pa": "بالن سندے تھاںءِ",
+          "en": "in place of firewood."
+        }
+      },
+      "screens": [
+        {
+          "at": 116.0,
+          "kind": "title",
+          "scene": "dawn"
+        },
+        {
+          "at": 127.9,
+          "kind": "line",
+          "line": "C1",
+          "scene": "bowed"
+        },
+        {
+          "at": 146.8,
+          "kind": "line",
+          "line": "C2",
+          "prev": "C1",
+          "scene": "bowed"
+        },
+        {
+          "at": 167.2,
+          "kind": "line",
+          "line": "C3",
+          "scene": "hearth"
+        },
+        {
+          "at": 183.2,
+          "kind": "line",
+          "line": "C4",
+          "prev": "C3",
+          "scene": "hearth"
+        },
+        {
+          "at": 202.9,
+          "kind": "line",
+          "line": "A2",
+          "prev": "A1",
+          "scene": "dawn"
+        },
+        {
+          "at": 208.5,
+          "kind": "line",
+          "line": "A1",
+          "scene": "dawn"
+        },
+        {
+          "at": 215.4,
+          "kind": "line",
+          "line": "A2",
+          "prev": "A1",
+          "scene": "dawn"
+        },
+        {
+          "at": 221.3,
+          "kind": "line",
+          "line": "B1",
+          "scene": "bowed"
+        },
+        {
+          "at": 233.3,
+          "kind": "line",
+          "line": "B2",
+          "prev": "B1",
+          "scene": "bowed"
+        },
+        {
+          "at": 251.3,
+          "kind": "line",
+          "line": "A1",
+          "scene": "dawn"
+        },
+        {
+          "at": 256.9,
+          "kind": "line",
+          "line": "A2",
+          "prev": "A1",
+          "scene": "dawn"
+        },
+        {
+          "at": 263.6,
+          "kind": "line",
+          "line": "A1",
+          "scene": "dawn"
+        },
+        {
+          "at": 268.8,
+          "kind": "line",
+          "line": "A2",
+          "prev": "A1",
+          "scene": "dawn"
+        },
+        {
+          "at": 274.5,
+          "kind": "end"
+        }
+      ],
+      "cover_at": 170.0,
+      "note": "Bhai Gurcharan Singh 'Uthh Farida Ujju Saaj' (IG 1965241593776929, 688 s). One continuous passage 116-289.5 s: harmonium intro under the title, Farid shalok 72 whole (jo-sr-saiin-nh-noin), then shalok 71 whole (ath-frida-vzo-saz) as the ragi returns to it, closing card over the harmonium (273.4-289.5 instrumental). Text from src/content/poems; the ragi sings the Gurbani spellings 'ujju saaj', 'subah nivaaj' (same words as our wuzu saaz, namaz), kept as in our files. Track 0-100 s is shalok 71 alone (not used); 298+ are other shaloks.",
+      "posted_at": "2026-11-24T13:32:13+00:00",
+      "account": "punjabiidotnet",
+      "media_id": "4037495992712522519_16922094236",
+      "code": "DgIETa7sWsX"
     }
   ]
 }
