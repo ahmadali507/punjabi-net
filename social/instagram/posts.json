@@ -3301,6 +3301,418 @@
       "account": "punjabiidotnet",
       "media_id": "4038386772637618197_16922094236",
       "code": "DgLO1-Ys5AV"
+    },
+    {
+      "id": "039-bulleh-nachaya-long",
+      "status": "approved",
+      "kind": "reel",
+      "style": "lyric",
+      "form": "long",
+      "title": "تیرے عشق نچایا کر کے تھیّا تھیّا",
+      "poem": "tire-shq-nchaia-kr-ke-thia-thia",
+      "parts": [
+        {
+          "poem": "tire-shq-nchaia-kr-ke-thia-thia"
+        }
+      ],
+      "track": {
+        "id": "1342914367853589",
+        "query": "Tere Ishq Nachaya"
+      },
+      "singer": "Jaskarn Basra",
+      "credit": {
+        "pa": "بُلّھے شاہ",
+        "en": "Bulleh Shah"
+      },
+      "kicker": {
+        "en": "A kafi of Bulleh Shah",
+        "pa": "تیرے عشق نچایا",
+        "src": "Kafi · Bulleh Shah"
+      },
+      "audio": "two long passages: intro, verses 1 and 2 with refrains; one slow crossfade inside the instrumental break; verses 3 and 4 with refrains, closing card over the instrumental before verse 5",
+      "segments": [
+        {
+          "from": 12.0,
+          "to": 95.0
+        },
+        {
+          "from": 104.0,
+          "to": 196.8
+        }
+      ],
+      "xfade": 1.5,
+      "movements": [
+        {
+          "at": 12.0,
+          "pa": "تیرے عشق نچایا",
+          "en": "Kafi"
+        }
+      ],
+      "lines": {
+        "A1": {
+          "pa": "تیرے عشق نے ڈیرا، میرے اندر کیتا",
+          "en": "Your love has pitched its camp inside me."
+        },
+        "A2": {
+          "pa": "بھر کے زہر پیالہ، میں تاں آپے پیتا",
+          "en": "I filled the cup of poison and drank it myself."
+        },
+        "A3": {
+          "pa": "جھبدے بوہڑِیں وے طبیبا، نہیں تاں میں مر گیاں",
+          "en": "Come quickly, O physician, or I shall die.",
+          "file": "جھبدے بوہڑِیں وے طبیبا، نہیں تے میں مر گیاں"
+        },
+        "R": {
+          "pa": "تیرے عشق نچایا کر کے تھیّا تھیّا",
+          "en": "Your love has made me dance, thaiya thaiya."
+        },
+        "B1": {
+          "pa": "چھپ گیا وے سُورج، باہر رہ گئی آ لالی",
+          "en": "The sun has hidden; only its red glow is left."
+        },
+        "B2": {
+          "pa": "وے میں صدقے ہوواں، دیویں مُڑ جے وکھالی",
+          "en": "I would give my life if you showed yourself again."
+        },
+        "B3": {
+          "pa": "پیرا! میں بھل گئی آں، تیرے نال نہ گئی آ",
+          "en": "O my Pir, I erred: I did not go with you.",
+          "file": "پیرا! میں بھل گئی آں تیرے نال نہ گئی آ"
+        },
+        "C1": {
+          "pa": "ایس عشق دے کولوں، مینوں ہٹک نہ مائے",
+          "en": "Do not hold me back from this love, mother."
+        },
+        "C2": {
+          "pa": "لاہُو جاندڑے بیڑے، کیہڑا موڑ لیائے",
+          "en": "Boats gone downstream: who can turn them back?"
+        },
+        "C3": {
+          "pa": "میری عقل جو بُھلّی، نال مہانیاں دے گئی آ",
+          "en": "My reason strayed and went off with the boatmen."
+        },
+        "D1": {
+          "pa": "ایس عشقے دی جھنگی وچ مور بولیندا",
+          "en": "In the thicket of this love the peacock calls."
+        },
+        "D2": {
+          "pa": "سانوں قبلہ تے کعبہ، سوہنا یار دسِیندا",
+          "en": "The beautiful friend is our qibla and our Kaaba."
+        },
+        "D3": {
+          "pa": "سانوں گھائل کر کے، خبر نہ لئی آ",
+          "en": "He wounded us, then never asked after us.",
+          "file": "سانوں گھائل کر کے، پھیر خبر نہ لئی آ"
+        }
+      },
+      "screens": [
+        {
+          "at": 12.0,
+          "kind": "title",
+          "scene": "dervish"
+        },
+        {
+          "at": 21.1,
+          "kind": "line",
+          "line": "A1",
+          "scene": "poison"
+        },
+        {
+          "at": 28.5,
+          "kind": "line",
+          "line": "A2",
+          "prev": "A1",
+          "scene": "poison"
+        },
+        {
+          "at": 38.2,
+          "kind": "line",
+          "line": "A3",
+          "prev": "A2",
+          "scene": "poison"
+        },
+        {
+          "at": 53.2,
+          "kind": "line",
+          "line": "R",
+          "scene": "dervish"
+        },
+        {
+          "at": 63.9,
+          "kind": "line",
+          "line": "B1",
+          "scene": "dusk"
+        },
+        {
+          "at": 69.2,
+          "kind": "line",
+          "line": "B2",
+          "prev": "B1",
+          "scene": "dusk"
+        },
+        {
+          "at": 74.4,
+          "kind": "line",
+          "line": "B3",
+          "prev": "B2",
+          "scene": "dusk"
+        },
+        {
+          "at": 80.4,
+          "kind": "line",
+          "line": "R",
+          "scene": "dervish"
+        },
+        {
+          "at": 110.7,
+          "kind": "line",
+          "line": "C1",
+          "scene": "river"
+        },
+        {
+          "at": 116.5,
+          "kind": "line",
+          "line": "C2",
+          "prev": "C1",
+          "scene": "river"
+        },
+        {
+          "at": 121.5,
+          "kind": "line",
+          "line": "C3",
+          "prev": "C2",
+          "scene": "river"
+        },
+        {
+          "at": 127.4,
+          "kind": "line",
+          "line": "R",
+          "scene": "dervish"
+        },
+        {
+          "at": 159.3,
+          "kind": "line",
+          "line": "D1",
+          "scene": "peacock"
+        },
+        {
+          "at": 164.6,
+          "kind": "line",
+          "line": "D2",
+          "prev": "D1",
+          "scene": "peacock"
+        },
+        {
+          "at": 170.0,
+          "kind": "line",
+          "line": "D3",
+          "prev": "D2",
+          "scene": "peacock"
+        },
+        {
+          "at": 175.3,
+          "kind": "line",
+          "line": "R",
+          "scene": "dervish"
+        },
+        {
+          "at": 180.2,
+          "kind": "line",
+          "line": "R",
+          "scene": "dervish"
+        },
+        {
+          "at": 186.4,
+          "kind": "end"
+        }
+      ],
+      "cover_at": 166.0,
+      "note": "Jaskarn Basra 'Tere Ishq Nachaya (Baba Bulleh Shah)' (IG 1342914367853589, 246 s, no IG lyrics). Passage 1 12-95: instrumental intro, verse 1 (21.1), refrain x2, verse 2 (63.9), refrain x2, into the instrumental break. One 1.5 s crossfade inside that break. Passage 2 104-196.8: verse 3 (110.7), refrain, instrumental, verse 4 (159.3), refrain x2 ending 185.9, instrumental 186-196.8 under the closing card (stops before verse 5 at 197.5). Verse 5 (Bulleh Shah's signature verse) is left out to stay under 180 s with a closing instrumental. Text from src/content/poems. Sung variants (screen = audio): v1 line 3 'nahin taan' (file: te), v4 line 3 without 'pher' (Whisper ur on the track and on music.wav). Checks: Whisper on out/<id>/music.wav hears v1, refrain, v2, refrain, v3, refrain, v4, refrain in order, nothing under the closing card; frames from the mp4 checked. New scenes poison/dusk/river/peacock; refrain on dervish."
+    },
+    {
+      "id": "040-farid-bagula-long",
+      "status": "approved",
+      "kind": "reel",
+      "style": "lyric",
+      "form": "long",
+      "title": "دریاوے کنّے بگلا",
+      "poem": "driaoe-kne-bgla",
+      "parts": [
+        {
+          "poem": "driaoe-kne-bgla"
+        }
+      ],
+      "track": {
+        "id": "931372348240096",
+        "query": "Farida Daria Ve Kanne Bagula"
+      },
+      "singer": "Bhai Ravinder Singh (Nada Sahib)",
+      "credit": {
+        "pa": "بابا فرید",
+        "en": "Baba Farid"
+      },
+      "kicker": {
+        "en": "A shalok of Baba Farid",
+        "pa": "دریاوے کنّے بگلا",
+        "src": "Gurbani kirtan · Salok Sheikh Farid"
+      },
+      "audio": "one continuous passage: harmonium, Farid shalok 99 whole with the ragi's repeats, cut before he returns to the first line; one slow crossfade into the harmonium intro under the closing card",
+      "segments": [
+        {
+          "from": 44.0,
+          "to": 174.7
+        },
+        {
+          "from": 38.5,
+          "to": 50.5
+        }
+      ],
+      "xfade": 1.5,
+      "movements": [
+        {
+          "at": 44.0,
+          "pa": "دریاوے کنّے بگلا",
+          "en": "Shalok 99"
+        }
+      ],
+      "lines": {
+        "L1": {
+          "pa": "دریاوے کنّے بگلا",
+          "en": "A heron on the riverbank"
+        },
+        "L2": {
+          "pa": "بیٹھا کیل کرے",
+          "en": "sits at its play."
+        },
+        "L3": {
+          "pa": "کیل کریندے ہنجھ نُوں",
+          "en": "While the white bird plays,"
+        },
+        "L4": {
+          "pa": "اچنتے باز پئے",
+          "en": "hawks fall on it, unawares."
+        },
+        "L5": {
+          "pa": "باز پئے تِس رب دے",
+          "en": "When the hawks of God strike,"
+        },
+        "L6": {
+          "pa": "کیلاں وِسریاں",
+          "en": "all its play is forgotten."
+        },
+        "L7": {
+          "pa": "جو من چِت نہ چیتے سن",
+          "en": "What was never in mind or thought:"
+        },
+        "L8": {
+          "pa": "سو گالھیں رب کیاں",
+          "en": "such are the ways of God."
+        }
+      },
+      "screens": [
+        {
+          "at": 44.0,
+          "kind": "title",
+          "scene": "heron"
+        },
+        {
+          "at": 51.2,
+          "kind": "line",
+          "line": "L1",
+          "scene": "heron"
+        },
+        {
+          "at": 58.0,
+          "kind": "line",
+          "line": "L2",
+          "scene": "heron",
+          "prev": "L1"
+        },
+        {
+          "at": 65.4,
+          "kind": "line",
+          "line": "L1",
+          "scene": "heron"
+        },
+        {
+          "at": 73.0,
+          "kind": "line",
+          "line": "L2",
+          "scene": "heron",
+          "prev": "L1"
+        },
+        {
+          "at": 76.4,
+          "kind": "line",
+          "line": "L3",
+          "scene": "heron"
+        },
+        {
+          "at": 88.1,
+          "kind": "line",
+          "line": "L4",
+          "scene": "hawk",
+          "prev": "L3"
+        },
+        {
+          "at": 92.9,
+          "kind": "line",
+          "line": "L1",
+          "scene": "heron"
+        },
+        {
+          "at": 100.0,
+          "kind": "line",
+          "line": "L2",
+          "scene": "heron",
+          "prev": "L1"
+        },
+        {
+          "at": 104.6,
+          "kind": "line",
+          "line": "L1",
+          "scene": "heron"
+        },
+        {
+          "at": 113.2,
+          "kind": "line",
+          "line": "L2",
+          "scene": "heron",
+          "prev": "L1"
+        },
+        {
+          "at": 134.0,
+          "kind": "line",
+          "line": "L5",
+          "scene": "hawk"
+        },
+        {
+          "at": 146.4,
+          "kind": "line",
+          "line": "L6",
+          "scene": "hawk",
+          "prev": "L5"
+        },
+        {
+          "at": 154.4,
+          "kind": "line",
+          "line": "L7",
+          "scene": "within"
+        },
+        {
+          "at": 166.1,
+          "kind": "line",
+          "line": "L8",
+          "scene": "within",
+          "prev": "L7"
+        },
+        {
+          "at": 174.6,
+          "kind": "end"
+        }
+      ],
+      "cover_at": 140.0,
+      "note": "Bhai Ravinder Singh (Nada Sahib) 'Farida Daria Ve Kanne Bagula' (IG 931372348240096, 290 s, no IG lyrics). Before 38 s the ragi sings other Gurbani lines (not Farid); 38.5-50.5 is soft harmonium (Whisper hears nothing in ur/hi). Passage 44-174.7: harmonium, then Farid shalok 99 lines 1-2 (51.2, again 65.4), 3-4 (76.4-91.4), lines 1/2/1/2 again (93.1-115.4), harmonium 115-134 (Whisper hears nothing), 5-6 (134-149.5), 7-8 (154.4-174.6, line 8 sung twice); cut where he returns to line 1 at 174.6. Passage 2 38.5-50.5: the harmonium intro under the closing card. Sung 'Farida' before lines is the poet's name, not shown. Text from src/content/poems. Checks: Whisper on out/<id>/music.wav hears lines 1-2, 1-2, 3, 3, 4, 1, 2, 1, 2, then 5, 5-6, 7, 7-8 in order, nothing under the closing card; frames from the mp4 checked. New scenes heron/hawk; lines 7-8 on within."
     }
   ]
 }

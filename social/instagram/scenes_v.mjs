@@ -432,6 +432,88 @@ ${px(0.5, `${ridge(960, 30, '#1a1426', 91, 120)}<g fill="#120e1c">${[[0, 980, 22
 ${px(0.7, `<path d="M330 452 Q400 640 500 700 Q610 760 644 772" fill="none" stroke="#fff4dc" stroke-width="2.6" opacity=".85"/><path d="M0 1240 V1060 H1080 V1240 Z" fill="${INK}"/><rect x="560" y="1040" width="420" height="24" fill="${INK}"/>
 <g transform="translate(690 1040)" fill="${INK}"><path d="M-36 0 Q-46 -70 -26 -120 Q-30 -150 -10 -160 Q14 -164 26 -146 Q44 -110 40 -60 Q48 -20 40 0 Z"/><circle cx="6" cy="-182" r="22"/><path d="M-20 -190 Q6 -226 32 -190 Q6 -200 -20 -190 Z" fill="#f2ecdc"/><path d="M20 -130 L-46 -268" stroke="${INK}" stroke-width="10" stroke-linecap="round"/><circle cx="-50" cy="-272" r="14" fill="#5a3a2a"/></g>`)}
 ${flock(700, 380, 6, 0.9, '#1a1838')}${motes(30, 0, W, 700, 1100, '#ffe8c0', 2)}`,
+  // "Your love has camped inside me; I filled the cup of poison and drank it myself; come quickly, physician":
+  // a moonlit room, a woman seated by an arched window lifting a glowing cup, its vapour rising; a lamp at her side;
+  // through the doorway on the right the physician hurries along the lane with his lantern
+  poison: (u) => `<defs>${lin(`s${u}`, [[0, '#0a0a1a'], [0.6, '#1e1830'], [1, '#2e2030']])}${rad(`g${u}`, '#ffd890', 0.9)}${rad(`lampglow${u}`, '#ffcf70')}${rad(`m${u}`, '#f0ecd8', 0.7)}${rad(`c${u}`, '#a8f0b0', 0.9)}${lin(`n${u}`, [[0, '#0c1430'], [1, '#2a3460']])}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/>`)}
+${px(0.1, `<path d="M120 1000 V420 Q120 230 330 190 Q540 230 540 420 V1000 Z" fill="url(#n${u})"/>${stars(40, 220, 800)}<circle cx="300" cy="380" r="150" fill="url(#m${u})"/><circle cx="300" cy="380" r="46" fill="#eee8d2"/>
+<path d="M120 1000 V420 Q120 230 330 190 Q540 230 540 420 V1000" fill="none" stroke="#3a2a3a" stroke-width="26"/><path d="M330 196 V1000 M126 600 H534" stroke="#3a2a3a" stroke-width="10"/>
+<path d="M760 1000 V560 Q760 470 860 450 Q960 470 960 560 V1000 Z" fill="#1a2440"/><circle class="fl" cx="880" cy="900" r="60" fill="url(#lampglow${u})" style="--d:1.2s"/><g class="drift" style="--x:-40px">${person(880, 960, 0.6, '#0a0a16')}</g>`)}
+${px(0.35, `<path d="M0 1240 V1000 H1080 V1240 Z" fill="#160e16"/><rect y="990" width="${W}" height="12" fill="#2a1a24"/>${diya(620, 1000, 1.3, u)}`)}
+${px(0.55, `<g transform="translate(400 1060)" fill="${INK}"><path d="M-170 0 Q-180 -60 -120 -90 Q-90 -100 -70 -150 Q-60 -240 -20 -290 Q20 -320 50 -300 Q90 -260 90 -190 Q96 -120 140 -90 Q190 -60 180 0 Z"/>
+<circle cx="20" cy="-330" r="40"/><path d="M-30 -340 Q20 -400 70 -340 Q90 -260 110 -200 Q60 -280 20 -296 Q-20 -280 -30 -340 Z"/>
+<path d="M60 -220 Q110 -260 120 -320" stroke="${INK}" stroke-width="26" stroke-linecap="round" fill="none"/>
+<g transform="translate(124 -340)"><circle class="fl" r="70" fill="url(#c${u})" style="--d:2.2s"/><path d="M-22 -14 H22 L14 16 H-14 Z" fill="#6a9a6a"/><rect x="-4" y="16" width="8" height="12" fill="#6a9a6a"/></g>
+<circle class="fl" cx="30" cy="-200" r="70" fill="url(#g${u})" opacity=".5" style="--d:2.8s"/></g>`)}
+${motes(26, 480, 580, 560, 720, '#b8f0c0', 2.6)}${motes(24, 0, W, 900, 1150, '#ffe0a0', 1.4)}`,
+
+  // "The sun has hidden, only its red glow is left; I would give my life if you showed yourself again; O Pir, I forgot to
+  // go with you": dusk over the plain, a red band where the sun went down, a woman at the village edge looking down
+  // the empty road where a far figure has almost gone from sight
+  dusk: (u) => `<defs>${lin(`s${u}`, [[0, '#120e26'], [0.4, '#3a2448'], [0.66, '#8a3040'], [0.82, '#d2503a'], [1, '#f08a4a']])}${rad(`g${u}`, '#ff8a50', 0.9)}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/>${stars(70, 20, 520)}<circle cx="560" cy="930" r="520" fill="url(#g${u})" opacity=".75"/><rect y="890" width="${W}" height="40" fill="#ff9a5a" opacity=".35"/>`)}
+${px(0.15, `${ridge(930, 26, '#3a1a2e', 211, 140, 0.95)}<g class="drift" style="--x:-30px">${person(600, 936, 0.32, '#1a0c18')}</g>`)}
+${px(0.35, `<path d="M0 1240 V990 Q540 960 1080 990 V1240 Z" fill="#1e0e18"/><path d="M590 940 Q560 1000 470 1080 Q380 1160 300 1240 L620 1240 Q640 1150 630 1070 Q620 1000 606 940 Z" fill="#c06a5a" opacity=".35"/>
+<g fill="#140a12"><rect x="740" y="900" width="200" height="110"/><path d="M730 904 L840 850 L950 904 Z"/><rect x="60" y="930" width="150" height="80"/></g>${[[790, 940], [880, 950]].map(([x, y]) => `<rect class="fl" x="${x}" y="${y}" width="16" height="22" fill="#ffcf70" opacity=".75" style="--d:${f(2 + r())}s"/>`).join('')}`)}
+${px(0.6, `<path d="M0 1240 V1120 Q300 1100 540 1110 Q800 1120 1080 1100 V1240 Z" fill="${INK}"/>
+<g transform="translate(250 1116)" fill="${INK}"><path d="M-46 0 Q-40 -80 -30 -140 Q-36 -200 -10 -230 Q20 -240 34 -214 Q50 -170 36 -130 Q50 -60 46 0 Z"/><circle cx="12" cy="-256" r="24"/>
+<path d="M-12 -266 Q14 -300 40 -264 Q60 -180 80 -40 Q30 -150 20 -230 Z"/><path d="M30 -210 Q80 -230 96 -270" stroke="${INK}" stroke-width="12" stroke-linecap="round" fill="none"/></g>
+<path d="M880 1110 Q870 980 900 900" stroke="${INK}" stroke-width="18" fill="none"/><g fill="${INK}"><ellipse cx="880" cy="880" rx="110" ry="50"/><ellipse cx="960" cy="910" rx="80" ry="40"/></g>`)}
+${flock(380, 560, 7, 0.9, '#1a0c18')}${motes(30, 0, W, 860, 1100, '#ffb080', 1.8)}`,
+
+  // "Do not stop me from this love, mother; when the boats have gone downstream, who can turn them back? my reason went
+  // off with the boatmen": a wide river under a moon, boats with square sails drifting away downstream, a boatman poling
+  // each; on the near bank a girl reaching after them and her mother holding her arm
+  river: (u) => `<defs>${lin(`s${u}`, [[0, '#081022'], [0.5, '#1c2a4c'], [0.8, '#4a4a6a'], [1, '#8a6a78']])}${rad(`m${u}`, '#f0ecd8', 0.8)}${lin(`w${u}`, [[0, '#4a5a7a'], [1, '#141c30']])}${rad(`lampglow${u}`, '#ffcf70')}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/>${stars(120, 20, 700)}<circle cx="780" cy="300" r="200" fill="url(#m${u})"/><circle cx="780" cy="300" r="60" fill="#eee8d2"/>`)}
+${px(0.12, `${ridge(760, 24, '#20283e', 61, 160, 0.9)}<rect y="770" width="${W}" height="400" fill="url(#w${u})"/>
+<path d="M740 780 L820 780 L860 1160 L700 1160 Z" fill="#f0ecd8" opacity=".12"/>${Array.from({ length: 14 }, (_, i) => `<path class="shim" style="--k:${f(i * 0.3)}s" d="M${f(660 + r() * 220)} ${f(790 + i * 26)} h${f(30 + r() * 60)}" stroke="#f0ecd8" stroke-width="3" opacity=".4"/>`).join('')}`)}
+${px(0.3, `${[[300, 860, 0.7, 0], [600, 820, 0.45, 2]].map(([x, y, k, d]) => `<g class="drift" style="--x:${f(-90 * k)}px"><g class="bob" style="--d:${3 + d}s"><g transform="translate(${x} ${y}) scale(${k})" fill="#0c1020"><path d="M-160 0 Q-150 40 -100 46 H110 Q160 40 170 -6 Z"/><rect x="-6" y="-300" width="10" height="300"/><path d="M-120 -280 H110 L96 -60 H-108 Z" fill="#2a3048"/><path d="M-120 -280 H110 L96 -60 H-108 Z" fill="none" stroke="#5a6480" stroke-width="5"/>${person(120, 0, 0.6, '#0c1020')}<path d="M150 -90 L210 60" stroke="#0c1020" stroke-width="6"/>${diya(-130, -4, 0.7, u)}</g></g></g>`).join('')}`)}
+${px(0.6, `<path d="M0 1240 V1090 Q260 1060 480 1080 Q520 1120 540 1240 Z" fill="${INK}"/><path d="M0 1240 V1150 H1080 V1240 Z" fill="${INK}"/>
+<g transform="translate(220 1090)" fill="${INK}"><path d="M-40 0 Q-34 -80 -26 -130 Q-30 -190 -6 -216 Q20 -226 32 -200 Q46 -160 32 -120 Q44 -60 40 0 Z"/><circle cx="12" cy="-240" r="22"/><path d="M-10 -250 Q12 -280 36 -248 Q50 -170 64 -60 Q24 -150 18 -214 Z"/><path d="M28 -190 Q100 -200 160 -230" stroke="${INK}" stroke-width="12" stroke-linecap="round" fill="none"/></g>
+<g transform="translate(120 1090)" fill="${INK}"><path d="M-46 0 Q-44 -90 -32 -150 Q-38 -210 -10 -236 Q20 -246 34 -220 Q50 -170 36 -130 Q50 -60 46 0 Z"/><circle cx="10" cy="-260" r="24"/><path d="M-16 -270 Q10 -304 38 -268 Q54 -190 60 -80 Q20 -170 16 -236 Z"/><path d="M30 -200 Q70 -200 100 -180" stroke="${INK}" stroke-width="12" stroke-linecap="round" fill="none"/></g>`)}
+${motes(30, 0, W, 800, 1100, '#c8d0f0', 1.6)}`,
+
+  // "In the thicket of this love the peacock calls; to us the beautiful friend is our qibla and Kaaba": a dark grove
+  // under a dawn sky, a peacock on a low branch with its tail hanging in a long fall of eyes, and between the trunks
+  // far off a glowing figure the eye is drawn to
+  peacock: (u) => `<defs>${lin(`s${u}`, [[0, '#0a1424'], [0.5, '#1c3a4a'], [0.8, '#5a7a6a'], [1, '#c0a070']])}${rad(`g${u}`, '#fff0c0', 0.95)}${lin(`pt${u}`, [[0, '#1a6a6a'], [1, '#0c3a3a']], 0, 1)}${lin(`pb${u}`, [[0, '#2a7ab0'], [1, '#1a4a8a']], 1, 0)}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/>${stars(60, 20, 380)}<circle cx="560" cy="860" r="380" fill="url(#g${u})" opacity=".8"/>`)}
+${px(0.15, `<g transform="translate(560 900)"><circle class="fl" cy="-90" r="120" fill="url(#g${u})" style="--d:3s"/>${person(0, 0, 0.55, '#3a4a4a')}</g>${rays(560, 800, 28, '#fff0c0', 0.05, 900, 0.05)}`)}
+${px(0.35, `<g fill="#08140f">${[[80, 70], [300, 50], [820, 60], [1000, 80]].map(([x, w]) => `<path d="M${x - w / 2} 1240 Q${x - w / 4} 700 ${x - 10} 120 L${x + 10} 120 Q${x + w / 4} 700 ${x + w / 2} 1240 Z"/>`).join('')}
+${[[80, 300], [300, 200], [820, 260], [1000, 320], [180, 520], [920, 500]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="${f(150 + r() * 80)}" ry="${f(70 + r() * 40)}"/>`).join('')}</g>
+<path d="M120 640 Q240 610 400 640" stroke="#08140f" stroke-width="22" fill="none" stroke-linecap="round"/>`)}
+${px(0.5, `<g transform="translate(270 630)"><g class="sway" style="--d:6s;transform-origin:0 0">${Array.from({ length: 9 }, (_, i) => { const x = -60 + i * 15, y = 60 + i * 50; return `<path d="M${f(-10 + i * 4)} 0 Q${f(x)} ${f(y / 2)} ${f(x - 10)} ${f(y + 160)}" stroke="url(#pt${u})" stroke-width="${f(26 - i)}" fill="none" stroke-linecap="round"/><g transform="translate(${f(x - 10)} ${f(y + 160)})"><ellipse rx="14" ry="18" fill="#c0a040"/><ellipse rx="8" ry="11" fill="#2a6ab0"/><ellipse rx="4" ry="5" fill="#0a1a3a"/></g>`; }).join('')}</g>
+<path d="M-40 6 Q-60 -40 -20 -70 Q20 -86 50 -60 Q70 -40 60 0 Q20 20 -40 6 Z" fill="url(#pb${u})"/><path d="M30 -64 Q40 -110 30 -140 Q46 -160 60 -146 Q66 -120 52 -60 Z" fill="url(#pb${u})"/><circle cx="48" cy="-148" r="4" fill="#fff"/>
+<path d="M60 -146 L84 -140 L60 -136 Z" fill="#c0a040"/>${[-14, 0, 14].map((d) => `<path d="M48 -160 L${48 + d} -188" stroke="#2a7ab0" stroke-width="3"/><circle cx="${48 + d}" cy="-190" r="5" fill="#2a7ab0"/>`).join('')}</g>`)}
+${px(0.7, `<path d="M0 1240 V1110 Q540 1080 1080 1110 V1240 Z" fill="${INK}"/>${Array.from({ length: 30 }, () => { const x = r() * W; return `<path d="M${f(x)} 1120 Q${f(x + 10)} ${f(1050 - r() * 60)} ${f(x + 20 + r() * 20)} ${f(1000 - r() * 80)}" stroke="${INK}" stroke-width="6" fill="none"/>`; }).join('')}`)}
+${petals(14, '#e0c070')}${motes(30, 300, 820, 600, 1000, '#fff0c0', 2)}`,
+  // "A heron sits on the riverbank, at play": a calm river at golden evening, reeds on the near bank, a white heron
+  // standing in the shallows bending to its reflection, ripples spreading, small fish glinting
+  heron: (u) => `<defs>${lin(`s${u}`, [[0, '#1a2440'], [0.45, '#4a4a6a'], [0.75, '#c08a6a'], [1, '#f2c88a']])}${rad(`g${u}`, '#ffe0a0', 0.9)}${lin(`w${u}`, [[0, '#d0a07a'], [0.4, '#6a6078'], [1, '#1e2234']])}${lin(`hb${u}`, [[0, '#ffffff'], [1, '#d8d4c8']])}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/>${stars(40, 20, 300)}<circle cx="760" cy="820" r="420" fill="url(#g${u})" opacity=".8"/><circle cx="760" cy="800" r="70" fill="#ffe6b0" opacity=".9"/>`)}
+${px(0.12, `${ridge(820, 30, '#4a3a52', 33, 150, 0.85)}<rect y="830" width="${W}" height="420" fill="url(#w${u})"/>${Array.from({ length: 16 }, (_, i) => `<path class="shim" style="--k:${f(i * 0.3)}s" d="M${f(640 + r() * 240)} ${f(850 + i * 20)} h${f(30 + r() * 60)}" stroke="#ffe0b0" stroke-width="3" opacity=".45"/>`).join('')}`)}
+${px(0.4, `<g transform="translate(470 1010)"><ellipse cy="10" rx="150" ry="14" fill="none" stroke="#f0e0c0" stroke-width="3" opacity=".35"/><ellipse cy="10" rx="90" ry="8" fill="none" stroke="#f0e0c0" stroke-width="3" opacity=".5"/>
+<g opacity=".35" transform="scale(1 -1) translate(0 -20)"><path d="M-20 -150 Q-80 -170 -110 -140 Q-60 -110 -10 -100 Z" fill="#f0f0ea"/></g>
+<path d="M-6 0 L-10 -100 M10 0 L6 -100" stroke="#2a2420" stroke-width="5"/><path d="M-90 -140 Q-120 -170 -60 -190 Q20 -210 60 -170 Q70 -130 20 -110 Q-40 -100 -90 -140 Z" fill="url(#hb${u})"/><path d="M-100 -150 L-170 -140 L-104 -132 Z" fill="#e8e4da"/>
+<g class="sway" style="--d:5s;transform-origin:50px -170px"><path d="M50 -170 Q70 -230 40 -270 Q20 -300 50 -320" stroke="url(#hb${u})" stroke-width="20" fill="none" stroke-linecap="round"/><circle cx="56" cy="-326" r="18" fill="#fff"/><path d="M70 -330 L150 -300 L70 -318 Z" fill="#e0a040"/><circle cx="60" cy="-330" r="3" fill="${INK}"/><path d="M44 -338 Q20 -350 6 -340" stroke="#2a2420" stroke-width="4" fill="none"/></g></g>
+${[[250, 1060], [700, 1080], [860, 1050]].map(([x, y]) => `<path class="tw" style="--d:${f(1.5 + r())}s" d="M${x} ${y} q12 -6 24 0 q-12 6 -24 0 Z" fill="#ffe8b0"/>`).join('')}`)}
+${px(0.65, `<path d="M0 1240 V1130 Q540 1110 1080 1140 V1240 Z" fill="${INK}"/>${Array.from({ length: 40 }, () => { const x = r() * W; const h = 120 + r() * 220; return `<g class="sway" style="--d:${f(3 + r() * 3)}s;transform-origin:${f(x)}px 1140px"><path d="M${f(x)} 1140 Q${f(x + 8)} ${f(1140 - h / 2)} ${f(x + 4 + r() * 20)} ${f(1140 - h)}" stroke="${INK}" stroke-width="5" fill="none"/>${r() > 0.6 ? `<ellipse cx="${f(x + 10)}" cy="${f(1140 - h)}" rx="6" ry="20" fill="${INK}"/>` : ''}</g>`; }).join('')}`)}
+${flock(300, 420, 5, 0.8, '#2a2440')}${motes(26, 0, W, 860, 1100, '#ffe8c0', 1.6)}`,
+
+  // "Unawares the hawks fell on it; when God's hawks strike, all play is forgotten": a darkening sky, two hawks
+  // diving with wings swept back, the heron startled on the water, its wings flung open, spray rising
+  hawk: (u) => `<defs>${lin(`s${u}`, [[0, '#0c0e1e'], [0.4, '#2a2238'], [0.7, '#6a3a3a'], [1, '#b0603e']])}${rad(`g${u}`, '#ff9a60', 0.8)}${lin(`w${u}`, [[0, '#8a4a3a'], [1, '#14121e']])}${lin(`hb${u}`, [[0, '#ffffff'], [1, '#c8c4b8']])}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/>${stars(50, 20, 500)}<circle cx="300" cy="860" r="360" fill="url(#g${u})" opacity=".7"/>`)}
+${px(0.12, `${ridge(860, 34, '#2a1a26', 55, 150, 0.9)}<rect y="870" width="${W}" height="380" fill="url(#w${u})"/>`)}
+${px(0.3, `${[[330, 470, 1.3, 150], [800, 360, 0.95, -145]].map(([x, y, k, a]) => `<g class="bob" style="--d:2.4s"><g transform="translate(${x} ${y}) rotate(${a}) scale(${k})" fill="#0a0810"><path d="M0 -60 Q14 -20 12 30 Q8 60 0 80 Q-8 60 -12 30 Q-14 -20 0 -60 Z"/><path d="M8 -10 Q90 -60 150 -150 Q110 -40 14 20 Z"/><path d="M-8 -10 Q-90 -60 -150 -150 Q-110 -40 -14 20 Z"/><path d="M0 80 L-20 120 L20 120 Z"/><path d="M-6 -60 L0 -80 L6 -60 Z" fill="#c09040"/></g></g>`).join('')}
+${[[200, 260], [900, 200]].map(([x, y]) => `<path d="M${x} ${y} L${x + (x < 540 ? 70 : -70)} ${y + 200}" stroke="#ffd8b0" stroke-width="2" opacity=".25"/>`).join('')}`)}
+${px(0.45, `<g transform="translate(560 1020)"><path d="M-6 0 L-10 -80 M10 0 L6 -80" stroke="#1a1418" stroke-width="5"/><path d="M-70 -110 Q-40 -150 30 -150 Q70 -120 40 -90 Q-20 -80 -70 -110 Z" fill="url(#hb${u})"/>
+<path d="M-20 -130 Q-140 -260 -260 -250 Q-170 -200 -100 -110 Z" fill="url(#hb${u})"/><path d="M10 -130 Q120 -280 240 -290 Q170 -220 60 -110 Z" fill="url(#hb${u})"/><path d="M30 -150 Q50 -200 30 -240" stroke="url(#hb${u})" stroke-width="18" fill="none" stroke-linecap="round"/><circle cx="30" cy="-246" r="16" fill="#fff"/><path d="M42 -250 L110 -270 L44 -238 Z" fill="#e0a040"/>
+${motes(30, -160, 160, -60, 20, '#f0e8e0', 3)}<ellipse cy="6" rx="180" ry="16" fill="none" stroke="#f0d0b0" stroke-width="3" opacity=".4"/></g>`)}
+${px(0.65, `<path d="M0 1240 V1140 Q540 1120 1080 1150 V1240 Z" fill="${INK}"/>${Array.from({ length: 30 }, () => { const x = r() * W; const h = 100 + r() * 180; return `<path d="M${f(x)} 1150 Q${f(x + 8)} ${f(1150 - h / 2)} ${f(x + 4 + r() * 20)} ${f(1150 - h)}" stroke="${INK}" stroke-width="5" fill="none"/>`; }).join('')}`)}
+${petals(10, '#e0d8d0')}`,
 };
 
 export const SCENE_NAMES = Object.keys(SCENES);
