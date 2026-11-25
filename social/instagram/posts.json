@@ -2886,7 +2886,7 @@
     },
     {
       "id": "037-farid-akal-long",
-      "status": "approved",
+      "status": "posted",
       "kind": "reel",
       "style": "lyric",
       "form": "long",
@@ -3032,7 +3032,11 @@
         }
       ],
       "cover_at": 500.0,
-      "note": "Bhai Gurcharan Singh 'Uthh Farida Ujju Saaj' (IG 1965241593776929, 688 s), the recording of 035/036. Passage 1 452-549.3: harmonium interlude, then Farid shalok 6 (je-ton-aql-ltif) whole: line 1 x3 (the third with 'Farida'), line 2 x3, line 3 x2, line 4 x3, cut at the breath after 'dekh' (549.0) before the ragi returns to 'subah nivaaj guzaar' (shalok 71, posted in 035). Passage 2 276-296: harmonium (before shalok 59) under the closing card. Text from src/content/poems."
+      "note": "Bhai Gurcharan Singh 'Uthh Farida Ujju Saaj' (IG 1965241593776929, 688 s), the recording of 035/036. Passage 1 452-549.3: harmonium interlude, then Farid shalok 6 (je-ton-aql-ltif) whole: line 1 x3 (the third with 'Farida'), line 2 x3, line 3 x2, line 4 x3, cut at the breath after 'dekh' (549.0) before the ragi returns to 'subah nivaaj guzaar' (shalok 71, posted in 035). Passage 2 276-296: harmonium (before shalok 59) under the closing card. Text from src/content/poems.",
+      "posted_at": "2026-11-25T13:02:29+00:00",
+      "account": "punjabiidotnet",
+      "media_id": "4038205561910807160_16922094236",
+      "code": "DgKlpAvs0p4"
     }
   ]
 }
