@@ -3037,6 +3037,266 @@
       "account": "punjabiidotnet",
       "media_id": "4038205561910807160_16922094236",
       "code": "DgKlpAvs0p4"
+    },
+    {
+      "id": "038-bulleh-bukkal-long",
+      "status": "approved",
+      "kind": "reel",
+      "style": "lyric",
+      "form": "long",
+      "title": "میری بُکّل دے وچ چور",
+      "poem": "miri-bkl-de-vch-chor-ni",
+      "parts": [
+        {
+          "poem": "miri-bkl-de-vch-chor-ni"
+        }
+      ],
+      "track": {
+        "id": "999816652706492",
+        "query": "Meri Bukkal De Vich Chor Jaskarn Basra"
+      },
+      "singer": "Jaskarn Basra",
+      "credit": {
+        "pa": "بُلّھے شاہ",
+        "en": "Bulleh Shah"
+      },
+      "kicker": {
+        "en": "A kafi of Bulleh Shah",
+        "pa": "میری بُکّل دے وچ چور",
+        "src": "Kafi · Bulleh Shah"
+      },
+      "audio": "one continuous passage from the first note (refrain, verses 1, 3, 5, 7 with the singer's refrains), one slow crossfade into the instrumental before verse 7 under the closing card",
+      "segments": [
+        {
+          "from": 0.0,
+          "to": 156.0
+        },
+        {
+          "from": 125.5,
+          "to": 136.8
+        }
+      ],
+      "xfade": 1.5,
+      "movements": [
+        {
+          "at": 0.0,
+          "pa": "میری بُکّل دے وچ چور",
+          "en": "Kafi"
+        }
+      ],
+      "lines": {
+        "R": {
+          "pa": "میری بُکّل دے وچ چور نی، میری بُکّل دے وچ چور",
+          "en": "The thief is hiding in my shawl, the thief is in my shawl."
+        },
+        "B1": {
+          "pa": "سادھو کس نوں کُوک سناویں، میری بُکّل دے وچ چور",
+          "en": "O holy men, to whom shall I cry out? The thief is in my shawl."
+        },
+        "B2": {
+          "pa": "چوری چوری نِکل گیا، تے جگ وچ پے گیا شور",
+          "en": "He slipped away by stealth, and an uproar rose in the world."
+        },
+        "C1": {
+          "pa": "مسلمان سِویاں توں ڈردے، ہندُو ڈردے گور",
+          "en": "Muslims fear the cremation fire, Hindus fear the grave;"
+        },
+        "C2": {
+          "pa": "دوویں ایسے دے وچ مردے، ایہو دوہاں دی کھور",
+          "en": "both die in this same fear: such is the rancour of the two."
+        },
+        "D1": {
+          "pa": "کِتے رام داس کِتے فتح محمد، ایہو قدیمی شور",
+          "en": "Here Ram Das, there Fateh Muhammad: the age-old clamour."
+        },
+        "D2": {
+          "pa": "مِٹ گیا دوہاں دا جھگڑا، نِکل پیا کجھ ہور",
+          "en": "The quarrel of the two was wiped away, and something else came forth.",
+          "file": "مِٹ گیا دوہاں دا جھگڑا، نِکل پیا کوئی ہور"
+        },
+        "E1": {
+          "pa": "عرش منور بانگاں ملیاں، سنیاں تخت لاہور",
+          "en": "A call rang from the shining throne of heaven and was heard in Lahore;"
+        },
+        "E2": {
+          "pa": "شاہ عنایت کُنڈیاں پایاں، لُک چُھپ کِھچدا ڈور",
+          "en": "Shah Inayat cast his hooks; unseen, he pulls the string."
+        }
+      },
+      "screens": [
+        {
+          "at": 0.0,
+          "kind": "line",
+          "line": "R",
+          "scene": "shawl"
+        },
+        {
+          "at": 3.4,
+          "kind": "line",
+          "line": "R",
+          "scene": "shawl"
+        },
+        {
+          "at": 7.0,
+          "kind": "line",
+          "line": "R",
+          "scene": "shawl"
+        },
+        {
+          "at": 10.6,
+          "kind": "line",
+          "line": "R",
+          "scene": "shawl"
+        },
+        {
+          "at": 17.0,
+          "kind": "line",
+          "line": "R",
+          "scene": "shawl"
+        },
+        {
+          "at": 20.2,
+          "kind": "line",
+          "line": "B1",
+          "scene": "shawl"
+        },
+        {
+          "at": 28.6,
+          "kind": "line",
+          "line": "B2",
+          "scene": "shawl",
+          "prev": "B1"
+        },
+        {
+          "at": 35.0,
+          "kind": "line",
+          "line": "R",
+          "scene": "within"
+        },
+        {
+          "at": 38.6,
+          "kind": "line",
+          "line": "R",
+          "scene": "within"
+        },
+        {
+          "at": 42.0,
+          "kind": "line",
+          "line": "R",
+          "scene": "within"
+        },
+        {
+          "at": 62.0,
+          "kind": "line",
+          "line": "C1",
+          "scene": "pyre"
+        },
+        {
+          "at": 68.6,
+          "kind": "line",
+          "line": "C2",
+          "scene": "pyre",
+          "prev": "C1"
+        },
+        {
+          "at": 76.0,
+          "kind": "line",
+          "line": "R",
+          "scene": "shawl"
+        },
+        {
+          "at": 78.4,
+          "kind": "line",
+          "line": "R",
+          "scene": "shawl"
+        },
+        {
+          "at": 82.8,
+          "kind": "line",
+          "line": "R",
+          "scene": "shawl"
+        },
+        {
+          "at": 86.0,
+          "kind": "line",
+          "line": "R",
+          "scene": "shawl"
+        },
+        {
+          "at": 97.6,
+          "kind": "line",
+          "line": "D1",
+          "scene": "seekers"
+        },
+        {
+          "at": 103.8,
+          "kind": "line",
+          "line": "D2",
+          "scene": "seekers",
+          "prev": "D1"
+        },
+        {
+          "at": 111.5,
+          "kind": "line",
+          "line": "R",
+          "scene": "within"
+        },
+        {
+          "at": 113.5,
+          "kind": "line",
+          "line": "R",
+          "scene": "within"
+        },
+        {
+          "at": 116.3,
+          "kind": "line",
+          "line": "R",
+          "scene": "within"
+        },
+        {
+          "at": 118.8,
+          "kind": "line",
+          "line": "R",
+          "scene": "within"
+        },
+        {
+          "at": 122.4,
+          "kind": "line",
+          "line": "R",
+          "scene": "within"
+        },
+        {
+          "at": 137.0,
+          "kind": "line",
+          "line": "E1",
+          "scene": "kite"
+        },
+        {
+          "at": 145.0,
+          "kind": "line",
+          "line": "E2",
+          "scene": "kite",
+          "prev": "E1"
+        },
+        {
+          "at": 151.9,
+          "kind": "line",
+          "line": "R",
+          "scene": "shawl"
+        },
+        {
+          "at": 154.0,
+          "kind": "line",
+          "line": "R",
+          "scene": "shawl"
+        },
+        {
+          "at": 155.3,
+          "kind": "end"
+        }
+      ],
+      "cover_at": 146.0,
+      "note": "Jaskarn Basra 'Meri Bukkal De Vich Chor' (IG 999816652706492, 270 s). Passage 1 0-156: refrain from the first note, verse 1 (19.4), verse 3 (62), verse 5 (97.6), verse 7 (137) with the singer's refrains and the instrumental breaks, ending on the refrain at 155. Passage 2 125.5-136.8: the instrumental before verse 7 (Whisper hears nothing there) under the closing card. Later verses 9/11/13 skipped (the singer drops their second lines). Text from src/content/poems. Sung variant (owner's 025 rule, screen = audio): verse 5 line 2 'nikal pia kujh hor' (file: koi hor), heard the same in 4 Whisper passes (ur x3, pa). Verse 1 'saadhu' not clearly heard; file text kept. Checks: Whisper on out/<id>/music.wav hears refrain, v1, v3, v5 ('kujh hor' again), v7 in order, instrumental only after 157.6 s under the closing card; frames from the mp4 checked. New scenes shawl/pyre/kite."
     }
   ]
 }

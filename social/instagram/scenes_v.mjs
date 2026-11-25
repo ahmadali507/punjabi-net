@@ -384,6 +384,54 @@ ${diya(-210, -24, 1, u)}</g>`)}
 ${px(0.6, `<g fill="${INK}" transform="translate(300 1040) scale(1.35)"><path d="M-110 0 Q-120 -40 -70 -50 Q-60 -110 -30 -140 Q0 -160 30 -140 Q46 -120 40 -90 Q70 -70 110 -60 L118 -40 Q60 -40 40 -50 Q50 -20 110 -10 L110 0 Z"/><circle cx="6" cy="-170" r="24"/><path d="M-22 -176 Q4 -210 32 -176 Q4 -186 -22 -176 Z"/></g>
 <path d="M0 1240 V1150 Q540 1130 1080 1150 V1240 Z" fill="${INK}"/>`)}
 ${motes(40, 200, 900, 600, 1100, '#ffe0a8', 2)}`,
+  // "the thief is in my shawl": a man sitting alone on a rooftop at night, wrapped in a great shawl with a gold border;
+  // from a fold at his chest a warm light leaks out (the Beloved hidden in him), motes rising from it, the village asleep
+  shawl: (u) => `<defs>${lin(`s${u}`, [[0, '#060816'], [0.55, '#18183a'], [1, '#3a2a44']])}${rad(`g${u}`, '#ffd890', 0.95)}${rad(`m${u}`, '#f0ecd8', 0.7)}${lin(`sh${u}`, [[0, '#3a1e2a'], [1, '#1a0e16']])}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/>${stars(160, 20, 900)}<circle cx="250" cy="330" r="210" fill="url(#m${u})"/><circle cx="250" cy="330" r="58" fill="#eee8d2"/>`)}
+${px(0.2, `<g fill="#120f24">${[[40, 860, 160, 140], [200, 820, 150, 180], [360, 880, 120, 120], [720, 840, 170, 160], [900, 870, 180, 130]].map(([x, y, w, h]) => `<rect x="${x}" y="${y}" width="${w}" height="${h}"/>`).join('')}<path d="M760 842 Q760 770 805 756 Q850 770 850 842 Z"/><rect x="801" y="720" width="8" height="40"/></g>
+${[[90, 920], [260, 900], [950, 930]].map(([x, y]) => `<rect class="fl" x="${x}" y="${y}" width="16" height="22" fill="#ffcf70" opacity=".7" style="--d:${f(2 + r() * 2)}s"/>`).join('')}`)}
+${px(0.45, `<path d="M0 1240 V1000 H1080 V1240 Z" fill="#0c0a18"/><rect y="990" width="${W}" height="14" fill="#1e1a30"/>`)}
+${px(0.6, `<g transform="translate(560 1010)"><circle class="fl" cx="-10" cy="-250" r="260" fill="url(#g${u})" opacity=".55" style="--d:3.2s"/>
+<path d="M-230 0 Q-250 -120 -170 -200 Q-140 -330 -60 -390 Q0 -420 60 -392 Q140 -330 170 -200 Q250 -120 230 0 Z" fill="url(#sh${u})"/>
+<path d="M-230 0 Q-250 -120 -170 -200 Q-140 -330 -60 -390 Q0 -420 60 -392 Q140 -330 170 -200 Q250 -120 230 0" fill="none" stroke="${GOLD}" stroke-width="10" opacity=".85"/>
+<path d="M-222 -14 Q-238 -120 -162 -196 Q-132 -322 -56 -380" fill="none" stroke="${DEEP}" stroke-width="4" stroke-dasharray="3 10" opacity=".9"/>
+<path d="M-60 -390 Q-20 -300 40 -230 Q120 -150 150 -40" fill="none" stroke="${GOLD}" stroke-width="8" opacity=".8"/>
+<path d="M-74 -380 Q-86 -470 -40 -520 Q0 -548 40 -520 Q86 -470 74 -380 Q40 -404 0 -404 Q-40 -404 -74 -380 Z" fill="url(#sh${u})" stroke="${GOLD}" stroke-width="7"/><ellipse cy="-452" rx="34" ry="42" fill="#2a1a22"/><path d="M-34 -470 Q0 -500 34 -470" fill="none" stroke="#120a10" stroke-width="10"/>
+<path d="M-30 -270 Q10 -300 40 -230 Q0 -190 -30 -270 Z" fill="#ffe7b0"/><circle class="fl" cx="6" cy="-250" r="90" fill="url(#g${u})" style="--d:1.8s"/>
+${rays(6, -250, 24, '#ffe2a0', 0.07, 520, 0.05)}</g>`)}
+${motes(46, 470, 660, 640, 820, '#ffe8b0', 2.4)}${motes(30, 0, W, 900, 1150, '#c8b8e8', 1.4)}`,
+
+  // "Muslims fear the cremation fire, Hindus fear the grave": at dusk by the river a funeral pyre burns on the left,
+  // its smoke climbing; on the right a grave under a tree with a lamp at its head; two men between them, turned away
+  pyre: (u) => `<defs>${lin(`s${u}`, [[0, '#120a16'], [0.45, '#3a1e30'], [0.75, '#8a3e34'], [1, '#d88a52']])}${rad(`g${u}`, '#ff9a40', 0.9)}${rad(`lampglow${u}`, '#ffcf70')}${lin(`sm${u}`, [[0, '#8a7a7a', 0], [0.5, '#8a7a7a', 0.35], [1, '#5a4a4a', 0.55]])}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/>${stars(60, 20, 480)}<circle cx="700" cy="900" r="160" fill="#f2a060" opacity=".5"/>`)}
+${px(0.15, `${ridge(920, 50, '#4a2632', 77, 140, 0.9)}<rect y="930" width="${W}" height="80" fill="#6a3a34" opacity=".6"/>${Array.from({ length: 10 }, (_, i) => `<path class="shim" style="--k:${f(i * 0.4)}s" d="M${f(560 + r() * 280)} ${f(940 + i * 6)} h${f(30 + r() * 70)}" stroke="#ffc080" stroke-width="3" opacity=".45"/>`).join('')}`)}
+${px(0.35, `<path d="M0 1240 V1000 Q540 980 1080 1000 V1240 Z" fill="#1c0e12"/>
+<g transform="translate(250 1010)"><path class="drift" style="--x:60px" d="M-30 -120 Q-80 -260 -10 -380 Q60 -500 -20 -640 Q-60 -720 10 -820 L60 -820 Q0 -720 40 -640 Q120 -500 50 -380 Q-10 -260 30 -120 Z" fill="url(#sm${u})"/>
+<circle class="fl" cy="-90" r="200" fill="url(#g${u})" style="--d:1.4s"/>
+${Array.from({ length: 5 }, (_, i) => `<rect x="-120" y="${-20 - i * 18}" width="240" height="14" rx="4" fill="#3a1e12" transform="rotate(${i % 2 ? 4 : -4})"/>`).join('')}
+<path d="M-110 -100 Q-90 -170 -60 -130 Q-40 -230 -10 -150 Q10 -260 40 -150 Q70 -210 80 -130 Q100 -160 110 -100 Z" fill="#ff8a2a"/><path d="M-70 -100 Q-50 -150 -30 -120 Q-10 -190 10 -130 Q30 -180 50 -120 Q70 -140 74 -100 Z" fill="#ffd060"/>
+${motes(24, -120, 120, -260, -120, '#ffb050', 2.6)}</g>
+<g transform="translate(830 1010)"><path d="M120 0 Q110 -160 130 -300" stroke="#0e0608" stroke-width="22" fill="none"/><g fill="#0e0608"><ellipse cx="90" cy="-330" rx="130" ry="56"/><ellipse cx="190" cy="-300" rx="90" ry="44"/><ellipse cx="120" cy="-390" rx="90" ry="44"/></g>
+<path d="M-130 0 Q-120 -50 -20 -56 Q80 -50 90 0 Z" fill="#3a2420"/><path d="M-120 -40 L-120 -120 Q-104 -140 -88 -120 V-46 Z" fill="#5a4a46"/>${diya(-60, -54, 0.9, u)}</g>`)}
+${px(0.6, `<path d="M0 1240 V1140 Q540 1120 1080 1140 V1240 Z" fill="${INK}"/>
+<g transform="translate(470 1140) scale(-1 1)">${person(0, 0, 1.1)}</g><g transform="translate(610 1140)">${person(0, 0, 1.1)}</g>`)}
+${flock(520, 520, 5, 0.9, '#1a0c14')}${motes(30, 0, W, 820, 1120, '#ffc890', 2)}`,
+
+  // "the call from heaven's throne was heard in Lahore; Shah Inayat drew the string, hidden, pulling the thread":
+  // dawn over Lahore's domes and minarets, rings of the call spreading down from the sky, a kite riding high,
+  // its long string curving down to a rooftop where a robed figure holds the reel
+  kite: (u) => `<defs>${lin(`s${u}`, [[0, '#0e1430'], [0.4, '#2e3a6a'], [0.7, '#a06a7a'], [0.88, '#eaa870'], [1, '#f8d8a0']])}${rad(`g${u}`, '#ffe4b0', 0.9)}${lin(`k${u}`, [[0, '#f2c050'], [1, '#c0502e']], 1, 1)}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/>${stars(70, 20, 420)}<circle cx="540" cy="80" r="420" fill="url(#g${u})" opacity=".6"/>
+${Array.from({ length: 5 }, (_, i) => `<path class="tw" style="--d:${f(3 + i * 0.4)}s;--k:${f(i * 0.6)}s" d="M${f(540 - 160 - i * 120)} ${f(60 + i * 70)} Q540 ${f(170 + i * 110)} ${f(540 + 160 + i * 120)} ${f(60 + i * 70)}" fill="none" stroke="#fff0c8" stroke-width="3" opacity=".35"/>`).join('')}`)}
+${px(0.15, `<g class="bob" style="--d:4s"><g transform="translate(330 360) rotate(-12)"><path d="M0 -90 L70 0 L0 90 L-70 0 Z" fill="url(#k${u})"/><path d="M0 -90 V90 M-70 0 H70" stroke="#5a2a10" stroke-width="3"/><path d="M0 90 l-18 30 h36 Z" fill="#c0502e"/>
+</g></g>`)}
+${px(0.3, `<g fill="#2a2038"><path d="M260 900 V780 Q260 700 330 680 Q400 700 400 780 V900 Z"/><path d="M420 900 V740 Q420 620 540 590 Q660 620 660 740 V900 Z"/><path d="M680 900 V780 Q680 700 750 680 Q820 700 820 780 V900 Z"/><rect x="536" y="540" width="8" height="56"/><circle cx="540" cy="536" r="9"/><rect x="200" y="860" width="680" height="60"/>
+${[150, 930].map((x) => `<rect x="${x - 16}" y="600" width="32" height="320"/><rect x="${x - 26}" y="690" width="52" height="10"/><rect x="${x - 26}" y="790" width="52" height="10"/><path d="M${x - 22} 602 Q${x} 550 ${x + 22} 602 Z"/>`).join('')}</g>`)}
+${px(0.5, `${ridge(960, 30, '#1a1426', 91, 120)}<g fill="#120e1c">${[[0, 980, 220, 120], [230, 1000, 160, 100], [840, 990, 240, 110]].map(([x, y, w, h]) => `<rect x="${x}" y="${y}" width="${w}" height="${h}"/>`).join('')}</g>`)}
+${px(0.7, `<path d="M330 452 Q400 640 500 700 Q610 760 644 772" fill="none" stroke="#fff4dc" stroke-width="2.6" opacity=".85"/><path d="M0 1240 V1060 H1080 V1240 Z" fill="${INK}"/><rect x="560" y="1040" width="420" height="24" fill="${INK}"/>
+<g transform="translate(690 1040)" fill="${INK}"><path d="M-36 0 Q-46 -70 -26 -120 Q-30 -150 -10 -160 Q14 -164 26 -146 Q44 -110 40 -60 Q48 -20 40 0 Z"/><circle cx="6" cy="-182" r="22"/><path d="M-20 -190 Q6 -226 32 -190 Q6 -200 -20 -190 Z" fill="#f2ecdc"/><path d="M20 -130 L-46 -268" stroke="${INK}" stroke-width="10" stroke-linecap="round"/><circle cx="-50" cy="-272" r="14" fill="#5a3a2a"/></g>`)}
+${flock(700, 380, 6, 0.9, '#1a1838')}${motes(30, 0, W, 700, 1100, '#ffe8c0', 2)}`,
 };
 
 export const SCENE_NAMES = Object.keys(SCENES);
