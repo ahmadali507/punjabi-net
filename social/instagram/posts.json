@@ -3040,7 +3040,7 @@
     },
     {
       "id": "038-bulleh-bukkal-long",
-      "status": "approved",
+      "status": "posted",
       "kind": "reel",
       "style": "lyric",
       "form": "long",
@@ -3296,7 +3296,11 @@
         }
       ],
       "cover_at": 146.0,
-      "note": "Jaskarn Basra 'Meri Bukkal De Vich Chor' (IG 999816652706492, 270 s). Passage 1 0-156: refrain from the first note, verse 1 (19.4), verse 3 (62), verse 5 (97.6), verse 7 (137) with the singer's refrains and the instrumental breaks, ending on the refrain at 155. Passage 2 125.5-136.8: the instrumental before verse 7 (Whisper hears nothing there) under the closing card. Later verses 9/11/13 skipped (the singer drops their second lines). Text from src/content/poems. Sung variant (owner's 025 rule, screen = audio): verse 5 line 2 'nikal pia kujh hor' (file: koi hor), heard the same in 4 Whisper passes (ur x3, pa). Verse 1 'saadhu' not clearly heard; file text kept. Checks: Whisper on out/<id>/music.wav hears refrain, v1, v3, v5 ('kujh hor' again), v7 in order, instrumental only after 157.6 s under the closing card; frames from the mp4 checked. New scenes shawl/pyre/kite."
+      "note": "Jaskarn Basra 'Meri Bukkal De Vich Chor' (IG 999816652706492, 270 s). Passage 1 0-156: refrain from the first note, verse 1 (19.4), verse 3 (62), verse 5 (97.6), verse 7 (137) with the singer's refrains and the instrumental breaks, ending on the refrain at 155. Passage 2 125.5-136.8: the instrumental before verse 7 (Whisper hears nothing there) under the closing card. Later verses 9/11/13 skipped (the singer drops their second lines). Text from src/content/poems. Sung variant (owner's 025 rule, screen = audio): verse 5 line 2 'nikal pia kujh hor' (file: koi hor), heard the same in 4 Whisper passes (ur x3, pa). Verse 1 'saadhu' not clearly heard; file text kept. Checks: Whisper on out/<id>/music.wav hears refrain, v1, v3, v5 ('kujh hor' again), v7 in order, instrumental only after 157.6 s under the closing card; frames from the mp4 checked. New scenes shawl/pyre/kite.",
+      "posted_at": "2026-11-25T19:02:03+00:00",
+      "account": "punjabiidotnet",
+      "media_id": "4038386772637618197_16922094236",
+      "code": "DgLO1-Ys5AV"
     }
   ]
 }
