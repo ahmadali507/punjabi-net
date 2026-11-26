@@ -3304,7 +3304,7 @@
     },
     {
       "id": "039-bulleh-nachaya-long",
-      "status": "approved",
+      "status": "shelved",
       "kind": "reel",
       "style": "lyric",
       "form": "long",
@@ -3527,11 +3527,11 @@
         }
       ],
       "cover_at": 166.0,
-      "note": "Jaskarn Basra 'Tere Ishq Nachaya (Baba Bulleh Shah)' (IG 1342914367853589, 246 s, no IG lyrics). Passage 1 12-95: instrumental intro, verse 1 (21.1), refrain x2, verse 2 (63.9), refrain x2, into the instrumental break. One 1.5 s crossfade inside that break. Passage 2 104-196.8: verse 3 (110.7), refrain, instrumental, verse 4 (159.3), refrain x2 ending 185.9, instrumental 186-196.8 under the closing card (stops before verse 5 at 197.5). Verse 5 (Bulleh Shah's signature verse) is left out to stay under 180 s with a closing instrumental. Text from src/content/poems. Sung variants (screen = audio): v1 line 3 'nahin taan' (file: te), v4 line 3 without 'pher' (Whisper ur on the track and on music.wav). Checks: Whisper on out/<id>/music.wav hears v1, refrain, v2, refrain, v3, refrain, v4, refrain in order, nothing under the closing card; frames from the mp4 checked. New scenes poison/dusk/river/peacock; refrain on dervish."
+      "note": "Jaskarn Basra 'Tere Ishq Nachaya (Baba Bulleh Shah)' (IG 1342914367853589, 246 s, no IG lyrics). Passage 1 12-95: instrumental intro, verse 1 (21.1), refrain x2, verse 2 (63.9), refrain x2, into the instrumental break. One 1.5 s crossfade inside that break. Passage 2 104-196.8: verse 3 (110.7), refrain, instrumental, verse 4 (159.3), refrain x2 ending 185.9, instrumental 186-196.8 under the closing card (stops before verse 5 at 197.5). Verse 5 (Bulleh Shah's signature verse) is left out to stay under 180 s with a closing instrumental. Text from src/content/poems. Sung variants (screen = audio): v1 line 3 'nahin taan' (file: te), v4 line 3 without 'pher' (Whisper ur on the track and on music.wav). Checks: Whisper on out/<id>/music.wav hears v1, refrain, v2, refrain, v3, refrain, v4, refrain in order, nothing under the closing card; frames from the mp4 checked. New scenes poison/dusk/river/peacock; refrain on dervish. Shelved 2026-11-26 (owner: famous Pakistani singers only, no Indian/Sikh singers)."
     },
     {
       "id": "040-farid-bagula-long",
-      "status": "approved",
+      "status": "shelved",
       "kind": "reel",
       "style": "lyric",
       "form": "long",
@@ -3712,7 +3712,222 @@
         }
       ],
       "cover_at": 140.0,
-      "note": "Bhai Ravinder Singh (Nada Sahib) 'Farida Daria Ve Kanne Bagula' (IG 931372348240096, 290 s, no IG lyrics). Before 38 s the ragi sings other Gurbani lines (not Farid); 38.5-50.5 is soft harmonium (Whisper hears nothing in ur/hi). Passage 44-174.7: harmonium, then Farid shalok 99 lines 1-2 (51.2, again 65.4), 3-4 (76.4-91.4), lines 1/2/1/2 again (93.1-115.4), harmonium 115-134 (Whisper hears nothing), 5-6 (134-149.5), 7-8 (154.4-174.6, line 8 sung twice); cut where he returns to line 1 at 174.6. Passage 2 38.5-50.5: the harmonium intro under the closing card. Sung 'Farida' before lines is the poet's name, not shown. Text from src/content/poems. Checks: Whisper on out/<id>/music.wav hears lines 1-2, 1-2, 3, 3, 4, 1, 2, 1, 2, then 5, 5-6, 7, 7-8 in order, nothing under the closing card; frames from the mp4 checked. New scenes heron/hawk; lines 7-8 on within."
+      "note": "Bhai Ravinder Singh (Nada Sahib) 'Farida Daria Ve Kanne Bagula' (IG 931372348240096, 290 s, no IG lyrics). Before 38 s the ragi sings other Gurbani lines (not Farid); 38.5-50.5 is soft harmonium (Whisper hears nothing in ur/hi). Passage 44-174.7: harmonium, then Farid shalok 99 lines 1-2 (51.2, again 65.4), 3-4 (76.4-91.4), lines 1/2/1/2 again (93.1-115.4), harmonium 115-134 (Whisper hears nothing), 5-6 (134-149.5), 7-8 (154.4-174.6, line 8 sung twice); cut where he returns to line 1 at 174.6. Passage 2 38.5-50.5: the harmonium intro under the closing card. Sung 'Farida' before lines is the poet's name, not shown. Text from src/content/poems. Checks: Whisper on out/<id>/music.wav hears lines 1-2, 1-2, 3, 3, 4, 1, 2, 1, 2, then 5, 5-6, 7, 7-8 in order, nothing under the closing card; frames from the mp4 checked. New scenes heron/hawk; lines 7-8 on within. Shelved 2026-11-26 (owner: famous Pakistani singers only, no Indian/Sikh singers)."
+    },
+    {
+      "id": "041-nfak-ranjha-long",
+      "status": "approved",
+      "kind": "reel",
+      "style": "lyric",
+      "form": "long",
+      "title": "رانجھا رانجھا کردی نی میں",
+      "poem": "ranjha-ranjha-krdi-ni-min-ape-ranjha",
+      "parts": [
+        {
+          "poem": "ranjha-ranjha-krdi-ni-min-ape-ranjha"
+        }
+      ],
+      "track": {
+        "id": "723704447427563",
+        "query": "Nusrat Ranjha Ranjha"
+      },
+      "singer": "Nusrat Fateh Ali Khan",
+      "credit": {
+        "pa": "بُلّھے شاہ",
+        "en": "Bulleh Shah"
+      },
+      "kicker": {
+        "en": "A kafi of Bulleh Shah",
+        "pa": "رانجھا رانجھا کردی",
+        "src": "Qawwali · Bulleh Shah"
+      },
+      "audio": "one continuous passage: the end of the harmonium intro, Nusrat's alaap and the opening couplet with all his repeats and tans, cut at the breath before he moves to interpolated verses; one slow crossfade into the harmonium intro under the closing card",
+      "segments": [
+        {
+          "from": 42.0,
+          "to": 155.0
+        },
+        {
+          "from": 20.0,
+          "to": 36.0
+        }
+      ],
+      "xfade": 1.5,
+      "movements": [
+        {
+          "at": 42.0,
+          "pa": "رانجھا رانجھا کردی",
+          "en": "Kafi"
+        }
+      ],
+      "lines": {
+        "R1": {
+          "pa": "رانجھا رانجھا کردی نی میں، آپے رانجھا ہوئی",
+          "en": "Saying “Ranjha, Ranjha”, I have become Ranjha myself.",
+          "file": "رانجھا رانجھا کردی نی میں آپے رانجھا ہوئی"
+        },
+        "R2": {
+          "pa": "سدّو نی مینُوں دھیدو رانجھا، ہِیر نہ آکھو کوئی",
+          "en": "Call me Dheedo Ranjha now; let no one call me Heer."
+        }
+      },
+      "screens": [
+        {
+          "at": 42.0,
+          "kind": "title",
+          "scene": "heer"
+        },
+        {
+          "at": 58.2,
+          "kind": "line",
+          "line": "R1",
+          "scene": "heer"
+        },
+        {
+          "at": 99.8,
+          "kind": "line",
+          "line": "R1",
+          "scene": "within"
+        },
+        {
+          "at": 119.8,
+          "kind": "line",
+          "line": "R1",
+          "scene": "heer"
+        },
+        {
+          "at": 139.3,
+          "kind": "line",
+          "line": "R2",
+          "scene": "dheedo",
+          "prev": "R1"
+        },
+        {
+          "at": 153.6,
+          "kind": "end"
+        }
+      ],
+      "cover_at": 125.0,
+      "note": "Nusrat Fateh Ali Khan 'Ranjha Ranjha Kardi Ni Main' (IG 723704447427563, 1811 s, no IG lyrics). 0-49 harmonium (Whisper hears nothing), 42-57 alaap, 58.4 line 1 'Ranjha Ranjha kardi ni main / aape Ranjha hoi' with his repeats and 'Ranjha' tans to 133, line 2 'saddo ni mainu Dheedo Ranjha / Heer na aakho koi' twice 139.5-153; after 160 he moves to interpolated Persian/Urdu verses (not in our file), so the passage stops at 155. Closing card over the harmonium 20-36. Text from src/content/poems (comma added at the half-line). Checks: Whisper on out/<id>/music.wav hears the lines in order, nothing under the closing card; frames from the mp4 checked."
+    },
+    {
+      "id": "042-abida-andar-hu-long",
+      "status": "approved",
+      "kind": "reel",
+      "style": "lyric",
+      "form": "long",
+      "title": "اندر ہُو تے باہر ہُو",
+      "poem": "andr-ho-te-bahr-ho",
+      "parts": [
+        {
+          "poem": "andr-ho-te-bahr-ho"
+        },
+        {
+          "poem": "kafkia-hoia-bt-dor-gia"
+        }
+      ],
+      "track": {
+        "id": "348224745851214",
+        "query": "Abida Parveen Sultan Bahu"
+      },
+      "singer": "Abida Parveen",
+      "credit": {
+        "pa": "سلطان باہو",
+        "en": "Sultan Bahu"
+      },
+      "kicker": {
+        "en": "Abyat of Sultan Bahu",
+        "pa": "اندر ہُو تے باہر ہُو",
+        "src": "Kalam · Sultan Bahu"
+      },
+      "audio": "one continuous passage: the end of the instrumental intro, the refrain 'Andar hu te baahar hu', then Bahu's bait 'Kya hoya butt door gaya' whole with Abida's repeats, cut at the breath after its last line; one slow crossfade into the instrumental intro under the closing card",
+      "segments": [
+        {
+          "from": 24.0,
+          "to": 150.8
+        },
+        {
+          "from": 6.0,
+          "to": 20.0
+        }
+      ],
+      "xfade": 1.5,
+      "movements": [
+        {
+          "at": 24.0,
+          "pa": "اندر ہُو تے باہر ہُو",
+          "en": "Abyat"
+        }
+      ],
+      "lines": {
+        "A1": {
+          "pa": "اندر ہُو تے باہر ہُو، وت باہو کِتھ لبھیندا ہُو",
+          "en": "Hu within, Hu without: where else, Bahu, would you look for Him?",
+          "file": "اندر ہُو تے باہر ہُو وت باہو کِتھ لبھیندا ہُو"
+        },
+        "K1": {
+          "pa": "کیا ہویا بتّ دور گیا، دل ہرگز دور نہ تھیوے ہو",
+          "en": "What if the body went far away? The heart is never far.",
+          "file": "کاف-کیا ہویا بتّ دور گیا،\nدل ہرگز دور نہ تھیوے ہو ۔"
+        },
+        "K2": {
+          "pa": "سیاں کوہاں تے وسدا مرشد، مینوں وچ حضور دسیوے ہو",
+          "en": "My murshid lives a hundred kos away, yet I see him right before me."
+        },
+        "K3": {
+          "pa": "جیندے اندر عشقَ دی رتی، اوہ بن شرابوں کھیوے ہو",
+          "en": "Whoever holds a grain of love within is drunk without wine."
+        },
+        "K4": {
+          "pa": "نام فقیر تنھاں دا باہو، قبر جنہاں دی جیوے ہو",
+          "en": "Only they are called faqirs, Bahu, whose graves are alive."
+        }
+      },
+      "screens": [
+        {
+          "at": 24.0,
+          "kind": "title",
+          "scene": "within"
+        },
+        {
+          "at": 32.3,
+          "kind": "line",
+          "line": "A1",
+          "scene": "within"
+        },
+        {
+          "at": 86.0,
+          "kind": "line",
+          "line": "K1",
+          "scene": "eyes"
+        },
+        {
+          "at": 100.5,
+          "kind": "line",
+          "line": "K2",
+          "scene": "journey",
+          "prev": "K1"
+        },
+        {
+          "at": 118.7,
+          "kind": "line",
+          "line": "K3",
+          "scene": "dervish"
+        },
+        {
+          "at": 134.6,
+          "kind": "line",
+          "line": "K4",
+          "scene": "kasur",
+          "prev": "K3"
+        },
+        {
+          "at": 150.6,
+          "kind": "end"
+        }
+      ],
+      "cover_at": 110.0,
+      "note": "Abida Parveen 'Andar Hu Te Baahar Hu' (IG 348224745851214, 978 s, no IG lyrics). 0-31 instrumental (Whisper hears nothing). 32.5-73 the refrain 'andar hu te baahar hu / vat Bahu kith labhinda hu' with repeats; 86-150 Bahu's bait 'Kya hoya butt door gaya' (kafkia-hoia-bt-dor-gia) whole: 86 line 1 (x3), 100.7 line 2, 118.9 line 3 (sung 'jis de andar', file 'jinde andar', same word), 134.8 line 4 (x2), last word ends ~150.5; at 151 she starts an exclamation and the refrain again, so the passage stops at 150.8. Closing card over the instrumental intro 6-20. Later in the track: 'hu da daagh' (180-207) and the bait 'Aashiq hoven te ishq kamaaven' (222-297; Abida sings line 2 in a different wording from our file, so not used yet). Text from src/content/poems (siharfi letter prefix and line breaks dropped). Checks: Whisper on out/<id>/music.wav hears the lines in order, nothing under the closing card; frames from the mp4 checked."
     }
   ]
 }
