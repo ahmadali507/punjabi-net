@@ -3932,6 +3932,147 @@
       ],
       "cover_at": 110.0,
       "note": "Abida Parveen 'Andar Hu Te Baahar Hu' (IG 348224745851214, 978 s, no IG lyrics). 0-31 instrumental (Whisper hears nothing). 32.5-73 the refrain 'andar hu te baahar hu / vat Bahu kith labhinda hu' with repeats; 86-150 Bahu's bait 'Kya hoya butt door gaya' (kafkia-hoia-bt-dor-gia) whole: 86 line 1 (x3), 100.7 line 2, 118.9 line 3 (sung 'jis de andar', file 'jinde andar', same word), 134.8 line 4 (x2), last word ends ~150.5; at 151 she starts an exclamation and the refrain again, so the passage stops at 150.8. Closing card over the instrumental intro 6-20. Later in the track: 'hu da daagh' (180-207) and the bait 'Aashiq hoven te ishq kamaaven' (222-297; Abida sings line 2 in a different wording from our file, so not used yet). Text from src/content/poems (siharfi letter prefix and line breaks dropped). Checks: Whisper on out/<id>/music.wav hears the lines in order, nothing under the closing card; frames from the mp4 checked."
+    },
+    {
+      "id": "043-sain-aik-alif-long",
+      "status": "approved",
+      "kind": "reel",
+      "style": "lyric",
+      "form": "long",
+      "title": "پڑھ پڑھ عالم فاضل ہوئیوں",
+      "poem": "prh-prh-aalm-fazl-hoiion",
+      "parts": [
+        {
+          "poem": "prh-prh-aalm-fazl-hoiion"
+        },
+        {
+          "poem": "almon-bs-krin-ao-iar"
+        }
+      ],
+      "track": {
+        "id": "1499053084522015",
+        "query": "Aik Alif"
+      },
+      "singer": "Sain Zahoor & Noori",
+      "credit": {
+        "pa": "بُلّھے شاہ",
+        "en": "Bulleh Shah"
+      },
+      "kicker": {
+        "en": "Kalam of Baba Bulleh Shah",
+        "pa": "اکو الف تیرے درکار",
+        "src": "Coke Studio Season 2 · Aik Alif"
+      },
+      "audio": "one continuous passage: the opening, Sain Zahoor's dohra 'Parh parh alim fazil hoyon' whole (all four couplets), the instrumental bridge, the refrain 'Ilmon bas karin o yaar / ikko alif tere darkar' and the 'Allah Sain' chant, ending in the instrumental before Noori's Urdu verse; the closing card sits on that instrumental",
+      "segments": [
+        {
+          "from": 8.5,
+          "to": 176.3
+        }
+      ],
+      "xfade": 1.5,
+      "movements": [
+        {
+          "at": 8.5,
+          "pa": "پڑھ پڑھ عالم فاضل",
+          "en": "Dohra"
+        },
+        {
+          "at": 101.0,
+          "pa": "علموں بسّ کریں او یار",
+          "en": "Kafi"
+        }
+      ],
+      "spoken_label": "the singers chant",
+      "lines": {
+        "D1": {
+          "pa": "پڑھ پڑھ عالم فاضل ہوئیوں، کدے اپنے آپ نوں پڑھیائی نہیں",
+          "en": "You read and read till you became a learned scholar, but never once read your own self."
+        },
+        "D2": {
+          "pa": "جا جا وڑدا ایں مندر مسیتیں، کدے من اپنے وچ وڑیائی نہیں",
+          "en": "You keep rushing into temples and mosques, but never once entered your own heart."
+        },
+        "D3": {
+          "pa": "ایویں روز شیطان نال لڑنے، کدے نفس اپنے نال لڑیائی نہیں",
+          "en": "Every day you fight with Satan, but never once fought your own self."
+        },
+        "D4": {
+          "pa": "بلہے شاہ اسمانیں اُڈدیاں پھڑنے، جہڑا گھر بیٹھا اوہنوں پھڑیائی نہیں",
+          "en": "Bulleh Shah, you catch what flies in the sky, but never caught the One sitting at home."
+        },
+        "I1": {
+          "pa": "علموں بسّ کریں او یار",
+          "en": "Enough of book learning, my friend."
+        },
+        "I2": {
+          "pa": "اکو الف تیرے درکار",
+          "en": "One Alif, the One, is all you need.",
+          "file": "اکو علف تیرے درکار"
+        }
+      },
+      "screens": [
+        {
+          "at": 8.5,
+          "kind": "title",
+          "scene": "darbar"
+        },
+        {
+          "at": 32.6,
+          "kind": "line",
+          "line": "D1",
+          "scene": "qazi"
+        },
+        {
+          "at": 46.0,
+          "kind": "line",
+          "line": "D2",
+          "scene": "kasur"
+        },
+        {
+          "at": 65.4,
+          "kind": "line",
+          "line": "D3",
+          "scene": "ghazi"
+        },
+        {
+          "at": 78.4,
+          "kind": "line",
+          "line": "D4",
+          "scene": "kite"
+        },
+        {
+          "at": 104.8,
+          "kind": "line",
+          "line": "I1",
+          "scene": "scribe"
+        },
+        {
+          "at": 128.7,
+          "kind": "line",
+          "line": "I2",
+          "scene": "within",
+          "prev": "I1"
+        },
+        {
+          "at": 140.8,
+          "kind": "line",
+          "line": "I1",
+          "scene": "within"
+        },
+        {
+          "at": 150.5,
+          "kind": "spoken",
+          "en": "Allah, my Lord… Allah Sain.",
+          "scene": "dervish"
+        },
+        {
+          "at": 164.3,
+          "kind": "end"
+        }
+      ],
+      "cover_at": 50.0,
+      "note": "Coke Studio S2 'Aik Alif (Studio Recording)', Rohail Hyatt, Noori, Saieen Zahoor (IG 1499053084522015, 429 s, no IG lyrics). 9-30 opening and alaap; Sain Zahoor sings Bulleh's dohra 'Parh parh alim fazil hoyon' (prh-prh-aalm-fazl-hoiion) whole, each couplet once: 32.8 c1, 46.1 c2, 65.7 c3, 78.4 c4, last word ~92; 93-101 instrumental; 105-150 refrain 'Ilmon bas karin o yaar' and 'ikko alif tere darkar' (almon-bs-krin-ao-iar verse 1 half-line; file spells علف, shown as sung الف); 150-163 'Allah Sain' chant (shown as an English aside); 166-176 instrumental under the closing card; 177 on is Noori's Urdu verse (not in our files). Text from src/content/poems. Checks: Whisper (small) on out/<id>/music.wav hears the four couplets, refrain, 'ikko alif' and chant in order, nothing under the closing card; frames from the mp4 checked (167.8 s)."
     }
   ]
 }
