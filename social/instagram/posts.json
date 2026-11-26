@@ -3816,7 +3816,7 @@
     },
     {
       "id": "042-abida-andar-hu-long",
-      "status": "approved",
+      "status": "posted",
       "kind": "reel",
       "style": "lyric",
       "form": "long",
@@ -3931,7 +3931,11 @@
         }
       ],
       "cover_at": 110.0,
-      "note": "Abida Parveen 'Andar Hu Te Baahar Hu' (IG 348224745851214, 978 s, no IG lyrics). 0-31 instrumental (Whisper hears nothing). 32.5-73 the refrain 'andar hu te baahar hu / vat Bahu kith labhinda hu' with repeats; 86-150 Bahu's bait 'Kya hoya butt door gaya' (kafkia-hoia-bt-dor-gia) whole: 86 line 1 (x3), 100.7 line 2, 118.9 line 3 (sung 'jis de andar', file 'jinde andar', same word), 134.8 line 4 (x2), last word ends ~150.5; at 151 she starts an exclamation and the refrain again, so the passage stops at 150.8. Closing card over the instrumental intro 6-20. Later in the track: 'hu da daagh' (180-207) and the bait 'Aashiq hoven te ishq kamaaven' (222-297; Abida sings line 2 in a different wording from our file, so not used yet). Text from src/content/poems (siharfi letter prefix and line breaks dropped). Checks: Whisper on out/<id>/music.wav hears the lines in order, nothing under the closing card; frames from the mp4 checked."
+      "note": "Abida Parveen 'Andar Hu Te Baahar Hu' (IG 348224745851214, 978 s, no IG lyrics). 0-31 instrumental (Whisper hears nothing). 32.5-73 the refrain 'andar hu te baahar hu / vat Bahu kith labhinda hu' with repeats; 86-150 Bahu's bait 'Kya hoya butt door gaya' (kafkia-hoia-bt-dor-gia) whole: 86 line 1 (x3), 100.7 line 2, 118.9 line 3 (sung 'jis de andar', file 'jinde andar', same word), 134.8 line 4 (x2), last word ends ~150.5; at 151 she starts an exclamation and the refrain again, so the passage stops at 150.8. Closing card over the instrumental intro 6-20. Later in the track: 'hu da daagh' (180-207) and the bait 'Aashiq hoven te ishq kamaaven' (222-297; Abida sings line 2 in a different wording from our file, so not used yet). Text from src/content/poems (siharfi letter prefix and line breaks dropped). Checks: Whisper on out/<id>/music.wav hears the lines in order, nothing under the closing card; frames from the mp4 checked.",
+      "posted_at": "2026-11-26T19:01:20+00:00",
+      "account": "punjabiidotnet",
+      "media_id": "4039111448896723611_16922094236",
+      "code": "DgNznZvs9qb"
     },
     {
       "id": "043-sain-aik-alif-long",
