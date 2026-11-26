@@ -3716,7 +3716,7 @@
     },
     {
       "id": "041-nfak-ranjha-long",
-      "status": "approved",
+      "status": "posted",
       "kind": "reel",
       "style": "lyric",
       "form": "long",
@@ -3808,7 +3808,11 @@
         }
       ],
       "cover_at": 125.0,
-      "note": "Nusrat Fateh Ali Khan 'Ranjha Ranjha Kardi Ni Main' (IG 723704447427563, 1811 s, no IG lyrics). 0-49 harmonium (Whisper hears nothing), 42-57 alaap, 58.4 line 1 'Ranjha Ranjha kardi ni main / aape Ranjha hoi' with his repeats and 'Ranjha' tans to 133, line 2 'saddo ni mainu Dheedo Ranjha / Heer na aakho koi' twice 139.5-153; after 160 he moves to interpolated Persian/Urdu verses (not in our file), so the passage stops at 155. Closing card over the harmonium 20-36. Text from src/content/poems (comma added at the half-line). Checks: Whisper on out/<id>/music.wav hears the lines in order, nothing under the closing card; frames from the mp4 checked."
+      "note": "Nusrat Fateh Ali Khan 'Ranjha Ranjha Kardi Ni Main' (IG 723704447427563, 1811 s, no IG lyrics). 0-49 harmonium (Whisper hears nothing), 42-57 alaap, 58.4 line 1 'Ranjha Ranjha kardi ni main / aape Ranjha hoi' with his repeats and 'Ranjha' tans to 133, line 2 'saddo ni mainu Dheedo Ranjha / Heer na aakho koi' twice 139.5-153; after 160 he moves to interpolated Persian/Urdu verses (not in our file), so the passage stops at 155. Closing card over the harmonium 20-36. Text from src/content/poems (comma added at the half-line). Checks: Whisper on out/<id>/music.wav hears the lines in order, nothing under the closing card; frames from the mp4 checked.",
+      "posted_at": "2026-11-26T13:01:55+00:00",
+      "account": "punjabiidotnet",
+      "media_id": "4038930294088243563_16922094236",
+      "code": "DgNKbQLsZlr"
     },
     {
       "id": "042-abida-andar-hu-long",
