@@ -543,6 +543,38 @@ ${px(0.7, `<path d="M0 1240 V1150 Q540 1120 1080 1150 V1240 Z" fill="${INK}"/>
 <path d="M-40 -240 Q20 -270 50 -230 Q70 -150 60 -90 Q20 -120 -10 -110 Q-50 -150 -40 -240 Z" fill="url(#lo${u})"/><path d="M-40 -240 Q20 -270 50 -230" stroke="${GOLD}" stroke-width="4" fill="none" opacity=".7"/>
 <path d="M-70 10 L-90 -300 Q-92 -330 -70 -336 Q-50 -338 -52 -316" stroke="#6a4a2a" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M-36 -170 L-82 -190" stroke="${INK}" stroke-width="14" stroke-linecap="round"/></g>`)}
 ${petals(12, '#f0d8a0')}${motes(26, 0, W, 860, 1120, '#fff0c8', 1.6)}`,
+  // "Bulleh's sisters and sisters-in-law came to make him see sense": a lamp-lit courtyard at dusk; Bulleh sits apart on a
+  // charpai under a neem, his face turned to the far doorway where a gardener's shrine glows; three veiled women stand
+  // before him, one pointing, one with her hands spread in appeal, one turned to the others
+  sisters: (u) => `<defs>${lin(`s${u}`, [[0, '#141030'], [0.5, '#3e2a50'], [0.82, '#9a5a5e'], [1, '#e0986a']])}${rad(`g${u}`, '#ffd090', 0.9)}${rad(`lampglow${u}`, '#ffcf70')}${lin(`wl${u}`, [[0, '#6a4a3a'], [1, '#2a1a1a']])}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/>${stars(70, 20, 480)}<circle cx="840" cy="760" r="360" fill="url(#g${u})" opacity=".55"/>`)}
+${px(0.15, `<rect x="0" y="620" width="${W}" height="560" fill="url(#wl${u})"/><path d="M0 620 H1080 V600 H0 Z" fill="#2a1a1a"/>
+<path d="M760 1180 V780 Q840 700 920 780 V1180 Z" fill="#ffd690"/><circle cx="840" cy="900" r="240" fill="url(#g${u})" opacity=".9"/>
+<g fill="#c08a4a" opacity=".9"><path d="M800 900 V860 Q840 820 880 860 V900 Z"/><circle cx="840" cy="830" r="8"/></g>
+${[700, 980].map((x) => diya(x, 760, 1, u)).join('')}`)}
+${px(0.35, `<g transform="translate(250 1160)"><path d="M0 0 Q-10 -260 20 -520" stroke="#0e0a12" stroke-width="34" fill="none"/><g fill="#0e0a12"><ellipse cx="10" cy="-560" rx="230" ry="110"/><ellipse cx="-150" cy="-480" rx="130" ry="70"/><ellipse cx="170" cy="-490" rx="150" ry="70"/></g></g>
+${Array.from({ length: 14 }, () => `<ellipse class="petal" cx="${f(r() * 520)}" cy="${f(380 + r() * 200)}" rx="6" ry="3" fill="#a0b070" opacity=".6" style="--d:${f(8 + r() * 6)}s;--k:${f(r() * 10)}s;--dx:${f(r() * 120 - 60)}px;--dy:${f(600 + r() * 200)}px"/>`).join('')}`)}
+${px(0.55, `<path d="M0 1240 V1150 Q540 1130 1080 1150 V1240 Z" fill="${INK}"/>
+<g transform="translate(560 1150)" fill="${INK}"><path d="M-110 -70 H110 V-56 H-110 Z"/><path d="M-100 -56 V0 M100 -56 V0" stroke="${INK}" stroke-width="10"/>
+<path d="M-40 -70 Q-50 -120 -30 -170 Q-10 -190 14 -180 Q40 -150 34 -110 Q60 -100 70 -70 Z"/><circle cx="2" cy="-200" r="22"/><path d="M-22 -206 Q2 -236 26 -206 Q2 -214 -22 -206 Z"/>
+<path d="M30 -150 Q60 -130 80 -150" stroke="${INK}" stroke-width="10" fill="none" stroke-linecap="round"/>${Array.from({ length: 9 }, (_, i) => `<circle cx="${f(70 + Math.sin(i / 8 * 3) * 10)}" cy="${f(-150 + i * 8)}" r="3.5" fill="${GOLD}" opacity=".8"/>`).join('')}</g>
+${[[120, 1, 'point'], [230, 0.95, 'appeal'], [340, 1.02, 'turn']].map(([x, k, pose]) => `<g transform="translate(${x} 1152) scale(${k})" fill="${INK}"><path d="M-46 0 Q-40 -90 -30 -150 Q-38 -220 -10 -250 Q20 -262 36 -236 Q52 -190 40 -146 Q54 -70 48 0 Z"/><circle cx="8" cy="-276" r="24"/><path d="M-20 -282 Q8 -322 40 -282 Q62 -200 80 -40 Q30 -170 22 -250 Z"/>${pose === 'point' ? `<path d="M30 -200 L110 -214" stroke="${INK}" stroke-width="12" stroke-linecap="round"/>` : pose === 'appeal' ? `<path d="M26 -190 L78 -170 M-26 -190 L-70 -168" stroke="${INK}" stroke-width="12" stroke-linecap="round"/>` : `<path d="M-24 -196 L-70 -150" stroke="${INK}" stroke-width="12" stroke-linecap="round"/>`}</g>`).join('')}`)}
+${motes(26, 600, 1080, 700, 1150, '#ffe0a0', 2)}`,
+
+  // "If you long for gardens in bloom, become the Arain's servant": morning in Shah Inayat's garden; the gardener bends
+  // to the earth with his spade among beds of roses and marigolds, a Persian well-wheel turning behind, water running in
+  // the channel, a seeker kneeling at the bed's end with his hands open, petals drifting down in the low gold sun
+  garden: (u) => `<defs>${lin(`s${u}`, [[0, '#1e2c50'], [0.45, '#5a6a8a'], [0.75, '#d0a07a'], [1, '#f6d6a0']])}${rad(`g${u}`, '#fff0c0', 0.95)}${lin(`wt${u}`, [[0, '#d8e8f0'], [1, '#6a8aa8']])}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/>${stars(24, 20, 260)}<circle cx="300" cy="760" r="440" fill="url(#g${u})" opacity=".8"/><circle cx="300" cy="740" r="70" fill="#fff4d8"/>`)}
+${px(0.12, `${ridge(800, 24, '#5a6070', 171, 150, 0.8)}${[[880, 0.9], [120, 0.7]].map(([x, k]) => `<g transform="translate(${x} 820) scale(${k})" fill="#2e3440"><path d="M0 0 Q-6 -120 8 -220" stroke="#2e3440" stroke-width="20" fill="none"/><ellipse cy="-250" rx="130" ry="70"/><ellipse cx="-70" cy="-200" rx="80" ry="44"/><ellipse cx="80" cy="-205" rx="90" ry="46"/></g>`).join('')}
+<g transform="translate(820 860)"><g class="rays" style="transform-origin:0px -90px">${Array.from({ length: 12 }, (_, i) => { const a = i / 12 * Math.PI * 2; return `<path d="M0 -90 L${f(Math.cos(a) * 80)} ${f(-90 + Math.sin(a) * 80)}" stroke="#3a3238" stroke-width="7"/>`; }).join('')}<circle cy="-90" r="80" fill="none" stroke="#3a3238" stroke-width="9"/></g><path d="M-100 0 H100 V-20 H-100 Z" fill="#3a3238"/></g>`)}
+${px(0.3, `<path d="M0 1240 V880 Q540 860 1080 880 V1240 Z" fill="#2a3a22"/><path d="M820 880 Q700 960 520 1000 Q300 1050 0 1060 V1080 Q320 1070 540 1020 Q720 980 840 890 Z" fill="url(#wt${u})" opacity=".75"/>
+${Array.from({ length: 8 }, (_, i) => `<path class="shim" style="--k:${f(i * 0.4)}s" d="M${f(120 + i * 90)} ${f(1060 - i * 10)} h40" stroke="#ffffff" stroke-width="3" opacity=".5"/>`).join('')}
+${Array.from({ length: 46 }, () => { const x = r() * W, y = 900 + r() * 220, c = r() > 0.5 ? '#e0405a' : '#f2a020', k = 0.7 + r() * 0.6; return `<g class="sway" style="--d:${f(3 + r() * 3)}s;transform-origin:${f(x)}px ${f(y + 30)}px"><path d="M${f(x)} ${f(y + 30)} V${f(y)}" stroke="#1a2a14" stroke-width="3"/><circle cx="${f(x)}" cy="${f(y)}" r="${f(10 * k)}" fill="${c}"/><circle cx="${f(x)}" cy="${f(y)}" r="${f(4 * k)}" fill="#fff0c0" opacity=".7"/></g>`; }).join('')}`)}
+${px(0.6, `<path d="M0 1240 V1150 Q540 1125 1080 1150 V1240 Z" fill="${INK}"/>
+<g transform="translate(600 1150)" fill="${INK}"><path d="M-50 0 L-40 -80 Q-80 -120 -60 -170 Q-20 -200 20 -170 Q30 -120 20 -80 L40 0 Z"/><circle cx="-80" cy="-176" r="22"/><path d="M-104 -182 Q-80 -212 -56 -182 Q-80 -190 -104 -182 Z"/><path d="M-50 -150 L-150 -40" stroke="${INK}" stroke-width="12" stroke-linecap="round"/><path d="M-160 -60 L-180 10 L-140 0 Z"/></g>
+<g transform="translate(250 1150)" fill="${INK}"><path d="M-50 0 Q-60 -40 -36 -60 Q-20 -110 14 -116 Q44 -100 48 -60 Q66 -40 60 0 Z"/><circle cx="20" cy="-136" r="21"/><path d="M40 -90 Q80 -80 96 -96 M40 -76 Q80 -60 96 -72" stroke="${INK}" stroke-width="9" fill="none" stroke-linecap="round"/></g>`)}
+${petals(24, '#e0405a')}${petals(14, '#f2a020')}${motes(24, 0, W, 860, 1120, '#fff0c8', 1.6)}`,
 };
 
 export const SCENE_NAMES = Object.keys(SCENES);
