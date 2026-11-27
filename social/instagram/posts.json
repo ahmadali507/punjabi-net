@@ -4084,7 +4084,7 @@
     },
     {
       "id": "044-fareed-nachaya-long",
-      "status": "approved",
+      "status": "posted",
       "kind": "reel",
       "style": "lyric",
       "form": "long",
@@ -4212,7 +4212,11 @@
         }
       ],
       "cover_at": 330.0,
-      "note": "Fareed Ayaz & Abu Muhammad 'Tere Ishq Nachaya' (IG 313199422652768, 700 s, no IG lyrics). The qawwali sings the kafi out of order with Urdu girahs: 94-190 v1 line 3 'Jhabde bohrin' + refrain; 192-245 Urdu/Punjabi girahs; 296-313 refrain; 314-420 verse 2 whole (314 'chhup gaya ve suraj', 322 'baahar reh gayi laali', 337 line 2, repeats, 351-362 'mere maahiya ve', 366 again, 376-420 line 3 with repeats); 420 Urdu girah 'agar khuda rooth jaye'; 472+ v1 lines 1-2; 571+ Bulleh's signature verse. Passage 305.6-416.8 (breath at 416.75 before the last repeat, which runs straight into the girah). Closing card over the harmonium intro 3-19.5 (Whisper hears nothing before 20.8). Sung variants (screen = audio, heard the same by Whisper small x3 and medium x2): line 2 'jaawaan main tere sadqe' (file: ve main sadqe hovaan), line 3 'aṛiya' (file: pira). Verse 2 was never posted (039 shelved). Text from src/content/poems. Checks: Whisper (small + medium) on out/<id>/music.wav hears the refrain tail, then verse 2 lines in order with repeats, nothing sung under the closing card; frames from the mp4 checked. 126.2 s."
+      "note": "Fareed Ayaz & Abu Muhammad 'Tere Ishq Nachaya' (IG 313199422652768, 700 s, no IG lyrics). The qawwali sings the kafi out of order with Urdu girahs: 94-190 v1 line 3 'Jhabde bohrin' + refrain; 192-245 Urdu/Punjabi girahs; 296-313 refrain; 314-420 verse 2 whole (314 'chhup gaya ve suraj', 322 'baahar reh gayi laali', 337 line 2, repeats, 351-362 'mere maahiya ve', 366 again, 376-420 line 3 with repeats); 420 Urdu girah 'agar khuda rooth jaye'; 472+ v1 lines 1-2; 571+ Bulleh's signature verse. Passage 305.6-416.8 (breath at 416.75 before the last repeat, which runs straight into the girah). Closing card over the harmonium intro 3-19.5 (Whisper hears nothing before 20.8). Sung variants (screen = audio, heard the same by Whisper small x3 and medium x2): line 2 'jaawaan main tere sadqe' (file: ve main sadqe hovaan), line 3 'aṛiya' (file: pira). Verse 2 was never posted (039 shelved). Text from src/content/poems. Checks: Whisper (small + medium) on out/<id>/music.wav hears the refrain tail, then verse 2 lines in order with repeats, nothing sung under the closing card; frames from the mp4 checked. 126.2 s.",
+      "posted_at": "2026-11-27T19:01:21+00:00",
+      "account": "punjabiidotnet",
+      "media_id": "4039836227362398083_16922094236",
+      "code": "DgQYaUSsJ-D"
     }
   ]
 }
