@@ -3939,7 +3939,7 @@
     },
     {
       "id": "043-sain-aik-alif-long",
-      "status": "approved",
+      "status": "posted",
       "kind": "reel",
       "style": "lyric",
       "form": "long",
@@ -4076,7 +4076,11 @@
         }
       ],
       "cover_at": 50.0,
-      "note": "Coke Studio S2 'Aik Alif (Studio Recording)', Rohail Hyatt, Noori, Saieen Zahoor (IG 1499053084522015, 429 s, no IG lyrics). 9-30 opening and alaap; Sain Zahoor sings Bulleh's dohra 'Parh parh alim fazil hoyon' (prh-prh-aalm-fazl-hoiion) whole, each couplet once: 32.8 c1, 46.1 c2, 65.7 c3, 78.4 c4, last word ~92; 93-101 instrumental; 105-150 refrain 'Ilmon bas karin o yaar' and 'ikko alif tere darkar' (almon-bs-krin-ao-iar verse 1 half-line; file spells علف, shown as sung الف); 150-163 'Allah Sain' chant (shown as an English aside); 166-176 instrumental under the closing card; 177 on is Noori's Urdu verse (not in our files). Text from src/content/poems. Checks: Whisper (small) on out/<id>/music.wav hears the four couplets, refrain, 'ikko alif' and chant in order, nothing under the closing card; frames from the mp4 checked (167.8 s)."
+      "note": "Coke Studio S2 'Aik Alif (Studio Recording)', Rohail Hyatt, Noori, Saieen Zahoor (IG 1499053084522015, 429 s, no IG lyrics). 9-30 opening and alaap; Sain Zahoor sings Bulleh's dohra 'Parh parh alim fazil hoyon' (prh-prh-aalm-fazl-hoiion) whole, each couplet once: 32.8 c1, 46.1 c2, 65.7 c3, 78.4 c4, last word ~92; 93-101 instrumental; 105-150 refrain 'Ilmon bas karin o yaar' and 'ikko alif tere darkar' (almon-bs-krin-ao-iar verse 1 half-line; file spells علف, shown as sung الف); 150-163 'Allah Sain' chant (shown as an English aside); 166-176 instrumental under the closing card; 177 on is Noori's Urdu verse (not in our files). Text from src/content/poems. Checks: Whisper (small) on out/<id>/music.wav hears the four couplets, refrain, 'ikko alif' and chant in order, nothing under the closing card; frames from the mp4 checked (167.8 s).",
+      "posted_at": "2026-11-27T13:02:04+00:00",
+      "account": "punjabiidotnet",
+      "media_id": "4039655136735494392_16922094236",
+      "code": "DgPvPGgM4D4"
     },
     {
       "id": "044-fareed-nachaya-long",
