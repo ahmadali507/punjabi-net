@@ -4220,7 +4220,7 @@
     },
     {
       "id": "045-abida-nachaya-long",
-      "status": "approved",
+      "status": "posted",
       "kind": "reel",
       "style": "lyric",
       "form": "long",
@@ -4378,7 +4378,11 @@
         }
       ],
       "cover_at": 150.0,
-      "note": "Abida Parveen 'Tere Ishq Nachaya' (IG 504369445544880, 286 s, no IG lyrics). Whisper small: 2-63 refrain x3, each with the tail 'chheti aaveen ve tabiba, nahin te main mar gaiyaan' (sung for v1 line 3 'jhabde bohrin ve tabiba'); 64-117 verse 2 (posted in 044, left out); 119-130 refrain; 131-145 instrumental; 145.8-187 verse 4 whole ('Is ishq de jhangi' twice, line 2 162.5, line 3 171.6, tail 180); 189-206.7 refrain + tail sung twice (Whisper on the spliced music.wav hears 'chheti bohrin ve tabiba, nahin te main mar gaiyaan' again to 206.7); 207-215 instrumental (closing card); 215-258 signature verse with sung variant line 1 ('Bulleh Shah nu saddo'), left out; 260-279 refrain, outro. Verses 1 lines 1-2 and 3 not sung. Text from src/content/poems; tail line shown as sung (file wording in 'file'). Checks: Whisper small on out/<id>/music.wav (whole + 95-142 windows) hears the refrain/tail in passage 1, verse 4 lines in order with repeats, refrain + tail to 133.7 (video s), nothing sung under the closing card (134-141.5); frames from the mp4 checked. 141.5 s."
+      "note": "Abida Parveen 'Tere Ishq Nachaya' (IG 504369445544880, 286 s, no IG lyrics). Whisper small: 2-63 refrain x3, each with the tail 'chheti aaveen ve tabiba, nahin te main mar gaiyaan' (sung for v1 line 3 'jhabde bohrin ve tabiba'); 64-117 verse 2 (posted in 044, left out); 119-130 refrain; 131-145 instrumental; 145.8-187 verse 4 whole ('Is ishq de jhangi' twice, line 2 162.5, line 3 171.6, tail 180); 189-206.7 refrain + tail sung twice (Whisper on the spliced music.wav hears 'chheti bohrin ve tabiba, nahin te main mar gaiyaan' again to 206.7); 207-215 instrumental (closing card); 215-258 signature verse with sung variant line 1 ('Bulleh Shah nu saddo'), left out; 260-279 refrain, outro. Verses 1 lines 1-2 and 3 not sung. Text from src/content/poems; tail line shown as sung (file wording in 'file'). Checks: Whisper small on out/<id>/music.wav (whole + 95-142 windows) hears the refrain/tail in passage 1, verse 4 lines in order with repeats, refrain + tail to 133.7 (video s), nothing sung under the closing card (134-141.5); frames from the mp4 checked. 141.5 s.",
+      "posted_at": "2026-11-28T13:01:34+00:00",
+      "account": "punjabiidotnet",
+      "media_id": "4040379882703743436_16922094236",
+      "code": "DgSUBiyMOnM"
     },
     {
       "id": "046-abida-samjhavan-long",
