@@ -4509,6 +4509,132 @@
       ],
       "cover_at": 708.0,
       "note": "Abida Parveen 'Bulle Noon Samjhavan' (IG 2448812431975103, 798 s, no IG lyrics). Whisper small: the kafi is interleaved with Sultan Bahu baits ('Na rab arsh mualla', 'Na main jogi na main jangam', 'Na main sunni na main shia') and an Urdu opening; Bulleh lines at 82-101 (refrain), 220-310 (refrain, lines 2-3), 412-512 (refrain, lines 4-5), 612.8-759.3 (refrain, line 6 x2, line 7, refrain, line 8 x2, line 9, refrain to 759.3; Whisper on 5-20 s windows), then more vocalising and refrains to the end (760-798), so the closing card goes over the instrumental 689-703.5. Passage 612.6-759.4 starts as the Bahu verse's last 'hoon' ends (612.8). Whisper hears nothing 639-646 and 689-704 (instrumental). Text from src/content/poems (Kafi 23); line 7 sung 'parhe hataiyan te'. New scenes sisters/garden (stills checked). Checks: Whisper small on out/<id>/music.wav in 20-40 s windows hears the refrain, line 6 x2, line 7, refrains, line 8 x2, line 9, refrains to 146.6 (video s), nothing under the closing card 146.7-159.8; frames from the mp4 checked. 159.8 s."
+    },
+    {
+      "id": "047-abida-samjhavan-ii-long",
+      "status": "approved",
+      "kind": "reel",
+      "style": "lyric",
+      "form": "long",
+      "title": "بلہے نوں سمجھاون آئیاں، بھیناں تے بھرجائیاں",
+      "poem": "blhe-non-smjhaon-aiian-bhinan-te-bhrjaiian",
+      "parts": [
+        {
+          "poem": "blhe-non-smjhaon-aiian-bhinan-te-bhrjaiian"
+        }
+      ],
+      "track": {
+        "id": "2448812431975103",
+        "query": "Abida Parveen Bulle Noon Samjhavan"
+      },
+      "singer": "Abida Parveen",
+      "credit": {
+        "pa": "بُلّھے شاہ",
+        "en": "Bulleh Shah"
+      },
+      "kicker": {
+        "en": "A kafi of Bulleh Shah",
+        "pa": "بلہے نوں سمجھاون آئیاں",
+        "src": "Kafi · Abida Parveen"
+      },
+      "audio": "two passages of the same recording as 046: 234.3-312.5 (refrain, instrumental break, line 2 x2, line 3, refrain) and 439.4-523.5 (refrain, line 4 x2, line 5, refrain, then the instrumental break 512.3-523.5 under the closing card); one slow crossfade between them",
+      "segments": [
+        {
+          "from": 234.3,
+          "to": 312.5
+        },
+        {
+          "from": 439.4,
+          "to": 523.5
+        }
+      ],
+      "xfade": 1.5,
+      "movements": [
+        {
+          "at": 234.3,
+          "pa": "بلہے نوں سمجھاون آئیاں",
+          "en": "Kafi"
+        }
+      ],
+      "lines": {
+        "L1": {
+          "pa": "بلہے نوں سمجھاون آئیاں، بھیناں تے بھرجائیاں",
+          "en": "His sisters and sisters-in-law came to make Bulleh see sense."
+        },
+        "L2": {
+          "pa": "منّ لے بلھیا ساڈا کہنا، چھڈّ دے پلہ رائیاں",
+          "en": "“Listen to us, Bulleh: let go of the Arain’s hem.”"
+        },
+        "L3": {
+          "pa": "آل نبی اولاد نبی نوں، توں کی لیکاں لائیاں",
+          "en": "“You are of the Prophet’s house and line: why bring shame on it?”"
+        },
+        "L4": {
+          "pa": "جہڑا سانوں سعید سدے، دوزخ ملن سجائیاں",
+          "en": "Whoever calls me a Syed shall be punished in hell."
+        },
+        "L5": {
+          "pa": "جو کوئی سانوں رائیں آکھے، بہشتیں پینگھاں پائیاں",
+          "en": "Whoever calls me an Arain shall swing on the swings of paradise."
+        }
+      },
+      "screens": [
+        {
+          "at": 234.3,
+          "kind": "title",
+          "scene": "sisters"
+        },
+        {
+          "at": 239.2,
+          "kind": "line",
+          "line": "L1",
+          "scene": "sisters"
+        },
+        {
+          "at": 266.3,
+          "kind": "line",
+          "line": "L2",
+          "scene": "shawl"
+        },
+        {
+          "at": 280.1,
+          "kind": "line",
+          "line": "L3",
+          "prev": "L2",
+          "scene": "kaaba"
+        },
+        {
+          "at": 289.3,
+          "kind": "line",
+          "line": "L1",
+          "scene": "sisters"
+        },
+        {
+          "at": 458.5,
+          "kind": "line",
+          "line": "L4",
+          "scene": "pyre"
+        },
+        {
+          "at": 472.1,
+          "kind": "line",
+          "line": "L5",
+          "prev": "L4",
+          "scene": "swing"
+        },
+        {
+          "at": 481.5,
+          "kind": "line",
+          "line": "L1",
+          "scene": "sisters"
+        },
+        {
+          "at": 512.3,
+          "kind": "end"
+        }
+      ],
+      "cover_at": 476.0,
+      "note": "Abida Parveen 'Bulle Noon Samjhavan' (IG 2448812431975103, 798 s), the same recording as 046 (which took lines 6-9). Two passages: 234.3-312.5 = refrain x3 (Whisper 234.5-250.8), instrumental 251-266, line 2 x2 (266.3, 274.7), line 3 (280.2-289.1, sung 'Aal Nabi aal de dinon, o kyon leekan laiyan'), refrain x4 to 310.9, instrumental to 312.5; then 439.4-523.5 = refrain (439.7), instrumental 446-458, line 4 x2 (458.6, 467.1), line 5 (472.9-481.6), refrains to 512.0, instrumental 512.3-523.5 under the closing card (Whisper hears nothing 512-524). Lines 1-5 text from src/content/poems (Kafi 23). Scenes sisters/shawl/kaaba/pyre/swing. Checks: Whisper small on out/<id>/music.wav in ~20 s windows hears refrain, line 2 (32.3), line 3 (45.9), refrain (54.9), line 4 (96.0), line 5 (109.6), refrains to 149.3, nothing under the card 149.6-160.8; stills checked. 160.8 s."
     }
   ]
 }
