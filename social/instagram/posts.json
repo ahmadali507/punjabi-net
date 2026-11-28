@@ -4386,7 +4386,7 @@
     },
     {
       "id": "046-abida-samjhavan-long",
-      "status": "approved",
+      "status": "posted",
       "kind": "reel",
       "style": "lyric",
       "form": "long",
@@ -4508,7 +4508,11 @@
         }
       ],
       "cover_at": 708.0,
-      "note": "Abida Parveen 'Bulle Noon Samjhavan' (IG 2448812431975103, 798 s, no IG lyrics). Whisper small: the kafi is interleaved with Sultan Bahu baits ('Na rab arsh mualla', 'Na main jogi na main jangam', 'Na main sunni na main shia') and an Urdu opening; Bulleh lines at 82-101 (refrain), 220-310 (refrain, lines 2-3), 412-512 (refrain, lines 4-5), 612.8-759.3 (refrain, line 6 x2, line 7, refrain, line 8 x2, line 9, refrain to 759.3; Whisper on 5-20 s windows), then more vocalising and refrains to the end (760-798), so the closing card goes over the instrumental 689-703.5. Passage 612.6-759.4 starts as the Bahu verse's last 'hoon' ends (612.8). Whisper hears nothing 639-646 and 689-704 (instrumental). Text from src/content/poems (Kafi 23); line 7 sung 'parhe hataiyan te'. New scenes sisters/garden (stills checked). Checks: Whisper small on out/<id>/music.wav in 20-40 s windows hears the refrain, line 6 x2, line 7, refrains, line 8 x2, line 9, refrains to 146.6 (video s), nothing under the closing card 146.7-159.8; frames from the mp4 checked. 159.8 s."
+      "note": "Abida Parveen 'Bulle Noon Samjhavan' (IG 2448812431975103, 798 s, no IG lyrics). Whisper small: the kafi is interleaved with Sultan Bahu baits ('Na rab arsh mualla', 'Na main jogi na main jangam', 'Na main sunni na main shia') and an Urdu opening; Bulleh lines at 82-101 (refrain), 220-310 (refrain, lines 2-3), 412-512 (refrain, lines 4-5), 612.8-759.3 (refrain, line 6 x2, line 7, refrain, line 8 x2, line 9, refrain to 759.3; Whisper on 5-20 s windows), then more vocalising and refrains to the end (760-798), so the closing card goes over the instrumental 689-703.5. Passage 612.6-759.4 starts as the Bahu verse's last 'hoon' ends (612.8). Whisper hears nothing 639-646 and 689-704 (instrumental). Text from src/content/poems (Kafi 23); line 7 sung 'parhe hataiyan te'. New scenes sisters/garden (stills checked). Checks: Whisper small on out/<id>/music.wav in 20-40 s windows hears the refrain, line 6 x2, line 7, refrains, line 8 x2, line 9, refrains to 146.6 (video s), nothing under the closing card 146.7-159.8; frames from the mp4 checked. 159.8 s.",
+      "posted_at": "2026-11-28T19:01:54+00:00",
+      "account": "punjabiidotnet",
+      "media_id": "4040561034668341652_16922094236",
+      "code": "DgS9NpssPmU"
     },
     {
       "id": "047-abida-samjhavan-ii-long",
