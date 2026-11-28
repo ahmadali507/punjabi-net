@@ -4639,6 +4639,119 @@
       ],
       "cover_at": 476.0,
       "note": "Abida Parveen 'Bulle Noon Samjhavan' (IG 2448812431975103, 798 s), the same recording as 046 (which took lines 6-9). Two passages: 234.3-312.5 = refrain x3 (Whisper 234.5-250.8), instrumental 251-266, line 2 x2 (266.3, 274.7), line 3 (280.2-289.1, sung 'Aal Nabi aal de dinon, o kyon leekan laiyan'), refrain x4 to 310.9, instrumental to 312.5; then 439.4-523.5 = refrain (439.7), instrumental 446-458, line 4 x2 (458.6, 467.1), line 5 (472.9-481.6), refrains to 512.0, instrumental 512.3-523.5 under the closing card (Whisper hears nothing 512-524). Lines 1-5 text from src/content/poems (Kafi 23). Scenes sisters/shawl/kaaba/pyre/swing. Checks: Whisper small on out/<id>/music.wav in ~20 s windows hears refrain, line 2 (32.3), line 3 (45.9), refrain (54.9), line 4 (96.0), line 5 (109.6), refrains to 149.3, nothing under the card 149.6-160.8; stills checked. 160.8 s."
+    },
+    {
+      "id": "048-sain-alif-allah-long",
+      "status": "approved",
+      "kind": "reel",
+      "style": "lyric",
+      "form": "long",
+      "title": "الف اللہ چنبے دی بُوٹی",
+      "poem": "alf-alh-chnbe-di-boti",
+      "parts": [
+        {
+          "poem": "alf-alh-chnbe-di-boti"
+        }
+      ],
+      "track": {
+        "id": "1760336888095249",
+        "query": "Sain Zahoor Alif Allah"
+      },
+      "singer": "Sain Zahoor",
+      "credit": {
+        "pa": "سلطان باہو",
+        "en": "Sultan Bahu"
+      },
+      "kicker": {
+        "en": "A bait of Sultan Bahu",
+        "pa": "الف اللہ چنبے دی بُوٹی",
+        "src": "Kalam · Sultan Bahu"
+      },
+      "audio": "one continuous passage: the instrumental intro under the title, the bait 'Alif Allah chambe di booti' whole (both couplets, each line once) with Sain Zahoor's 'Allah Hu' chants, closing card over the instrumental after the last chant",
+      "segments": [
+        {
+          "from": 36.0,
+          "to": 170.0
+        }
+      ],
+      "xfade": 1.5,
+      "movements": [
+        {
+          "at": 36.0,
+          "pa": "الف اللہ چنبے دی بُوٹی",
+          "en": "Bait"
+        }
+      ],
+      "spoken_label": "the singer chants",
+      "lines": {
+        "B1": {
+          "pa": "الف اللہ چنبے دی بُوٹی، مُرشد من وِچ لائی ہُو",
+          "en": "Alif, Allah: a jasmine sapling my murshid planted in my heart."
+        },
+        "B2": {
+          "pa": "نفی اثبات دا پانی مِلیُس، ہر رگے ہر جائی ہُو",
+          "en": "He watered it with “no god, but God”, and it reached every vein, every part of me."
+        },
+        "B3": {
+          "pa": "اندر بُوٹی مُشک مچایا، جاں پُھلّاں تے آئی ہُو",
+          "en": "Inside me the sapling spread its musk once it came into flower."
+        },
+        "B4": {
+          "pa": "جِیوے مُرشد کامِل باہُو، جیں ایہ بُوٹی لائی ہُو",
+          "en": "Long live the perfect murshid, Bahu, who planted this sapling."
+        }
+      },
+      "screens": [
+        {
+          "at": 36.0,
+          "kind": "title",
+          "scene": "champa"
+        },
+        {
+          "at": 46.6,
+          "kind": "line",
+          "line": "B1",
+          "scene": "champa"
+        },
+        {
+          "at": 56.8,
+          "kind": "line",
+          "line": "B2",
+          "prev": "B1",
+          "scene": "champa"
+        },
+        {
+          "at": 63.5,
+          "kind": "spoken",
+          "en": "Allah Hu… He alone is.",
+          "scene": "dervish"
+        },
+        {
+          "at": 116.2,
+          "kind": "line",
+          "line": "B3",
+          "scene": "bloom"
+        },
+        {
+          "at": 126.2,
+          "kind": "line",
+          "line": "B4",
+          "prev": "B3",
+          "scene": "darbar"
+        },
+        {
+          "at": 132.8,
+          "kind": "spoken",
+          "en": "Allah Hu… He alone is.",
+          "scene": "within"
+        },
+        {
+          "at": 157.0,
+          "kind": "end"
+        }
+      ],
+      "cover_at": 120.0,
+      "note": "Sain Zahoor 'Alif Allah Chambay Di Booti' (IG 1760336888095249, 421.6 s, no IG lyrics). Whisper small: 0-46 instrumental intro, line 1 46.6, line 2 56.9-62.9, 'Allah Hu' chants 63-85, instrumental 85-108, 'Allah' 108-110, line 3 116.3, line 4 126.3-132.3, 'Allah Hu' chants 132-156, instrumental to the 'Baghdad' bait at 180.7. Text from src/content/poems (alf-alh-chnbe-di-boti, commas added at the half-line). New scenes champa/bloom. Checks: Whisper small on out/<id>/music.wav windows hears line 1 (9-20.8), line 2 (20.8-27.6), chant, line 3 (78-90.3), line 4 (90.3-97.3) in order, each once; under the title and the closing card it only made up text (track 20-46 avg log-prob -4.35; track 152-180 no segments on the full-confidence pass), so both are instrumental. Frames from the mp4 checked (134.0 s)."
     }
   ]
 }

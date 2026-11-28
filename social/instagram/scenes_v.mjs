@@ -575,6 +575,40 @@ ${px(0.6, `<path d="M0 1240 V1150 Q540 1125 1080 1150 V1240 Z" fill="${INK}"/>
 <g transform="translate(600 1150)" fill="${INK}"><path d="M-50 0 L-40 -80 Q-80 -120 -60 -170 Q-20 -200 20 -170 Q30 -120 20 -80 L40 0 Z"/><circle cx="-80" cy="-176" r="22"/><path d="M-104 -182 Q-80 -212 -56 -182 Q-80 -190 -104 -182 Z"/><path d="M-50 -150 L-150 -40" stroke="${INK}" stroke-width="12" stroke-linecap="round"/><path d="M-160 -60 L-180 10 L-140 0 Z"/></g>
 <g transform="translate(250 1150)" fill="${INK}"><path d="M-50 0 Q-60 -40 -36 -60 Q-20 -110 14 -116 Q44 -100 48 -60 Q66 -40 60 0 Z"/><circle cx="20" cy="-136" r="21"/><path d="M40 -90 Q80 -80 96 -96 M40 -76 Q80 -60 96 -72" stroke="${INK}" stroke-width="9" fill="none" stroke-linecap="round"/></g>`)}
 ${petals(24, '#e0405a')}${petals(14, '#f2a020')}${motes(24, 0, W, 860, 1120, '#fff0c8', 1.6)}`,
+  // Bahu, "Alif Allah, a jasmine sapling, my murshid planted in my heart; he watered it with 'no god but God' into every
+  // vein": a shrine courtyard before dawn; the robed murshid kneels and pours water from a lota on a young champa sapling
+  // set in a heart-shaped bed of earth; under the ground its roots run out as glowing golden veins
+  champa: (u) => `<defs>${lin(`s${u}`, [[0, '#0a0c22'], [0.5, '#22264a'], [0.82, '#5a4a62'], [1, '#a07a6a']])}${rad(`g${u}`, '#ffe6a8', 0.9)}${rad(`lampglow${u}`, '#ffcf70')}${lin(`wt${u}`, [[0, '#e8f4ff'], [1, '#8ab0d0']])}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/>${stars(120, 20, 640)}<path d="M820 210 a70 70 0 1 0 40 128 a56 56 0 1 1 -40 -128 Z" fill="#f4ecd4" opacity=".9"/>`)}
+${px(0.12, `<path d="M120 1000 V560 Q120 380 300 330 Q480 380 480 560 V1000 Z" fill="#241c30"/><path d="M600 1000 V560 Q600 380 780 330 Q960 380 960 560 V1000 Z" fill="#241c30"/>
+<path d="M170 1000 V580 Q170 420 300 380 Q430 420 430 580 V1000 Z" fill="#120e1a"/><path d="M650 1000 V580 Q650 420 780 380 Q910 420 910 580 V1000 Z" fill="#120e1a"/>
+<path d="M440 330 Q540 220 640 330 Z" fill="#2c2238"/><rect x="535" y="200" width="10" height="40" fill="#2c2238"/>${diya(300, 990, 1.2, u)}${diya(780, 990, 1.2, u)}`)}
+${px(0.35, `<path d="M0 1240 V1000 Q540 970 1080 1000 V1240 Z" fill="#1e1610"/>
+${Array.from({ length: 9 }, (_, i) => { const a = -0.3 + i * 0.075, len = 260 + r() * 200; const x2 = 560 + Math.sin(a * 6) * len, y2 = 1060 + Math.abs(Math.cos(a * 6)) * len * 0.35; return `<path class="fl" style="--d:${f(2 + r() * 2)}s;--k:${f(r() * 2)}s" d="M560 1030 Q${f((560 + x2) / 2 + (r() * 80 - 40))} ${f(1060 + r() * 50)} ${f(x2)} ${f(y2)}" stroke="${GOLD}" stroke-width="${f(2 + r() * 3)}" fill="none" opacity=".75"/>`; }).join('')}
+<circle class="fl" cx="560" cy="960" r="200" fill="url(#g${u})" opacity=".55" style="--d:3.4s"/>
+<path d="M560 1050 C470 990 430 940 470 905 C500 880 540 900 560 930 C580 900 620 880 650 905 C690 940 650 990 560 1050 Z" fill="#3a2414" stroke="${DEEP}" stroke-width="4"/>
+<g class="sway" style="--d:5s;transform-origin:560px 960px"><path d="M560 960 Q556 900 566 840 Q572 800 562 770" stroke="#3a5a2a" stroke-width="7" fill="none"/>
+${[[566, 860, -1], [562, 820, 1], [564, 790, -1], [560, 900, 1]].map(([x, y, d]) => `<path d="M${x} ${y} q${d * 36} -14 ${d * 52} -40 q${d * -30} 6 ${d * -52} 40 Z" fill="#5a8a3a"/>`).join('')}<circle cx="562" cy="764" r="9" fill="#fff6dc"/><circle cx="562" cy="764" r="4" fill="${GOLD}"/></g>`)}
+${px(0.55, `<path d="M0 1240 V1140 Q540 1120 1080 1140 V1240 Z" fill="${INK}"/>
+<g transform="translate(860 1150) scale(1.4)" fill="${INK}"><path d="M-70 0 Q-80 -60 -50 -96 Q-40 -170 0 -186 Q40 -176 50 -130 Q66 -80 80 0 Z"/><circle cx="-14" cy="-206" r="26"/><path d="M-44 -214 Q-14 -260 18 -214 Q-14 -226 -44 -214 Z"/><path d="M-30 -196 Q-14 -160 4 -196" fill="${INK}"/>
+<path d="M-30 -150 Q-90 -150 -120 -176" stroke="${INK}" stroke-width="14" stroke-linecap="round" fill="none"/><path d="M-150 -196 Q-130 -214 -104 -200 Q-96 -176 -120 -162 Q-150 -164 -156 -184 Z"/><path d="M-152 -190 L-176 -200" stroke="${INK}" stroke-width="6"/></g>`)}
+<path d="M612 872 Q596 910 580 940" stroke="url(#wt${u})" stroke-width="5" fill="none" opacity=".8"/>${Array.from({ length: 14 }, (_, i) => `<circle class="mote" cx="${f(610 - r() * 8)}" cy="874" r="${f(2 + r() * 2)}" fill="#dceeff" style="--d:${f(1.2 + r() * 0.6)}s;--k:${f(i * 0.1)}s;--dx:${f(-24 - r() * 10)}px;--dy:${f(60 + r() * 20)}px" opacity=".85"/>`).join('')}
+${motes(30, 300, 820, 760, 1100, '#ffe6a8', 2.2)}`,
+
+  // "Inside, the sapling filled me with musk when it came into flower; long live the perfect murshid, Bahu, who planted
+  // it": the champa grown into a tree in full flower, cream-white blossoms with gold hearts glowing in the dark, scent
+  // rising as motes, petals drifting down on a seeker who sits beneath it with eyes closed
+  bloom: (u) => `<defs>${lin(`s${u}`, [[0, '#0c0e26'], [0.5, '#2a2a52'], [0.8, '#6a5070'], [1, '#c08a70']])}${rad(`g${u}`, '#fff4d0', 0.95)}${rad(`fl${u}`, '#ffffff', 0.9)}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/>${stars(110, 20, 700)}<circle cx="540" cy="560" r="560" fill="url(#g${u})" opacity=".55"/>`)}
+${px(0.15, `${ridge(960, 40, '#2a2238', 301, 150, 0.9)}`)}
+${px(0.35, `<path d="M0 1240 V1040 Q540 1010 1080 1040 V1240 Z" fill="#140e14"/>
+<g stroke="#1a1014" fill="none" stroke-linecap="round"><path d="M540 1060 Q520 900 548 760 Q570 640 540 520" stroke-width="44"/><path d="M546 780 Q660 700 780 680 Q860 660 900 600" stroke-width="22"/><path d="M540 700 Q420 640 320 640 Q240 630 190 580" stroke-width="20"/><path d="M542 560 Q600 470 640 380" stroke-width="16"/><path d="M540 600 Q470 500 420 420" stroke-width="15"/></g>
+<g fill="#1e2a1c">${Array.from({ length: 22 }, () => { const a = r() * Math.PI * 2, d = 120 + r() * 300; return `<ellipse cx="${f(540 + Math.cos(a) * d * 1.2)}" cy="${f(560 + Math.sin(a) * d * 0.55)}" rx="${f(60 + r() * 60)}" ry="${f(34 + r() * 30)}" opacity=".95"/>`; }).join('')}</g>
+${Array.from({ length: 70 }, () => { const a = r() * Math.PI * 2, d = 40 + r() * 400, x = 540 + Math.cos(a) * d * 1.15, y = 560 + Math.sin(a) * d * 0.55, k = 0.7 + r() * 0.6; return `<g class="tw" style="--d:${f(2 + r() * 3)}s;--k:${f(r() * 3)}s"><circle cx="${f(x)}" cy="${f(y)}" r="${f(22 * k)}" fill="url(#fl${u})" opacity=".35"/>${[0, 1, 2, 3, 4].map((j) => { const b = j / 5 * Math.PI * 2 + a; return `<ellipse cx="${f(x + Math.cos(b) * 8 * k)}" cy="${f(y + Math.sin(b) * 8 * k)}" rx="${f(8 * k)}" ry="${f(4.5 * k)}" transform="rotate(${f(b * 57.3)} ${f(x + Math.cos(b) * 8 * k)} ${f(y + Math.sin(b) * 8 * k)})" fill="#fff8e6"/>`; }).join('')}<circle cx="${f(x)}" cy="${f(y)}" r="${f(3.5 * k)}" fill="${GOLD}"/></g>`; }).join('')}`)}
+${px(0.6, `<path d="M0 1240 V1150 Q540 1130 1080 1150 V1240 Z" fill="${INK}"/>
+<g transform="translate(400 1150)" fill="${INK}"><path d="M-80 0 Q-90 -40 -56 -60 Q-50 -130 -10 -150 Q30 -144 40 -100 Q52 -56 80 -50 Q100 -30 90 0 Z"/><circle cx="-8" cy="-172" r="24"/><path d="M-36 -178 Q-8 -214 22 -178 Q-8 -190 -36 -178 Z"/></g>`)}
+${petals(30, '#fff6e0')}${motes(40, 200, 880, 400, 1100, '#fff0c8', 2.4)}`,
+
 };
 
 export const SCENE_NAMES = Object.keys(SCENES);
