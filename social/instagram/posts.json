@@ -4873,6 +4873,119 @@
       ],
       "cover_at": 255.0,
       "note": "Sain Zahoor 'Alif Allah Chambay Di Booti' (IG 1760336888095249), same recording as 048, next bait. Whisper small (full track + windows): 165-180 instrumental, line 1 180.7-189.4 (sung 'Baghdad shehar di kia nishani'), line 2 191.1-197.9 (sung 'leeran' for file 'cheeran'), 'Allah Hu' chants 198-215, instrumental 215-242 (window: no text), line 3 242.4-250.4, line 4 251.9-259 (sung 'Baghdad shehar de tukre'), chants 259-~288, 288-306 instrumental (window: no text), 'Alif-ala' bait at 305.4. Text from src/content/poems (b-bghdad-di-kia-nshani, commas added at the half-line). New scenes baghdad/rags. Checks: Whisper small on out/<id>/music.wav windows hears line 1 (12.7), line 2 (23.0), chant, line 3 (74.4), line 4 (83.9) in order, each once; nothing under the closing card (118-136); the title stretch only gives low-confidence noise that changes per window (percussion). Frames from the mp4 checked (136.0 s)."
+    },
+    {
+      "id": "050-sain-alif-ala-long",
+      "status": "approved",
+      "kind": "reel",
+      "style": "lyric",
+      "form": "long",
+      "title": "الف-الا پڑھیوں پڑھ حافظ ہوئیوں",
+      "poem": "alfala-prhion-prh-hafz-hoiion",
+      "parts": [
+        {
+          "poem": "alfala-prhion-prh-hafz-hoiion"
+        }
+      ],
+      "track": {
+        "id": "1760336888095249",
+        "query": "Sain Zahoor Alif Allah"
+      },
+      "singer": "Sain Zahoor",
+      "credit": {
+        "pa": "سلطان باہو",
+        "en": "Sultan Bahu"
+      },
+      "kicker": {
+        "en": "A bait of Sultan Bahu",
+        "pa": "الف-الا پڑھیوں پڑھ حافظ ہوئیوں",
+        "src": "Kalam · Sultan Bahu"
+      },
+      "audio": "one continuous passage: the instrumental under the title, the bait 'Alif-ala parhion parh hafiz hoyon' whole (4 lines once) with Sain Zahoor's 'Allah Hu' chants and the instrumental interlude, closing card over the instrumental at the end of the track",
+      "segments": [
+        {
+          "from": 290.0,
+          "to": 421.0
+        }
+      ],
+      "xfade": 1.5,
+      "movements": [
+        {
+          "at": 290.0,
+          "pa": "الف-الا پڑھیوں پڑھ حافظ ہوئیوں",
+          "en": "Bait"
+        }
+      ],
+      "spoken_label": "the singer chants",
+      "lines": {
+        "A1": {
+          "pa": "الف-الا پڑھیوں پڑھ حافظ ہوئیوں، ن گیا ہجابنو پردہ ہو",
+          "en": "Alif and the rest: you read, you became a hafiz, yet the veil was never lifted."
+        },
+        "A2": {
+          "pa": "پڑھ پڑھ عالم فاضل ہوئیوں، اجے بھی طالب زر دا ہو",
+          "en": "You read and read and became a learned scholar, yet you still crave gold."
+        },
+        "A3": {
+          "pa": "لکھ ہزار کتاباں پڑھیاں، پر ظالم نفس نہ مردا ہو",
+          "en": "You have read a hundred thousand books, but the cruel self does not die."
+        },
+        "A4": {
+          "pa": "باجھ فقیراں کسے نہ ماریا، باہو ایہو چور اندر دا ہو",
+          "en": "None but the faqirs could kill it, Bahu: this thief that lives within."
+        }
+      },
+      "screens": [
+        {
+          "at": 290.0,
+          "kind": "title",
+          "scene": "quran"
+        },
+        {
+          "at": 305.2,
+          "kind": "line",
+          "line": "A1",
+          "scene": "quran"
+        },
+        {
+          "at": 313.8,
+          "kind": "line",
+          "line": "A2",
+          "prev": "A1",
+          "scene": "qazi"
+        },
+        {
+          "at": 321.3,
+          "kind": "spoken",
+          "en": "Allah Hu… He alone is.",
+          "scene": "dervish"
+        },
+        {
+          "at": 368.3,
+          "kind": "line",
+          "line": "A3",
+          "scene": "scribe"
+        },
+        {
+          "at": 377.0,
+          "kind": "line",
+          "line": "A4",
+          "prev": "A3",
+          "scene": "dervish"
+        },
+        {
+          "at": 383.5,
+          "kind": "spoken",
+          "en": "Allah Hu… He alone is.",
+          "scene": "within"
+        },
+        {
+          "at": 409.5,
+          "kind": "end"
+        }
+      ],
+      "cover_at": 372.0,
+      "note": "Sain Zahoor 'Alif Allah Chambay Di Booti' (IG 1760336888095249), same recording as 048/049, third bait. Whisper small windows: 290-305 instrumental, line 1 305.4-313.3, line 2 314.0-321.0 (sung 'talib hoyon zar da' without 'ajay bhi'), 'Allah Hu' chants 321-331, instrumental 331-368 (windows 335-350, 348-362: no text), line 3 368.6-376.9 (sung 'lakh hazaar kitaban parhiyan, ajay nafs na marda'), line 4 377.3-383.4 (sung 'baajh faqiran Bahu kise na mariya'), chants 383.6-~408, instrumental 408-421 (windows 403-413, 408-418, 412-421.5: no text), track ends 421.6. Text from src/content/poems (alfala-prhion-prh-hafz-hoiion, half-lines joined at the comma). Checks: Whisper small on out/<id>/music.wav windows hears line 1 (15.4), line 2 (24.0), chants, line 3 (78.6), line 4 (87.2) in order, each once; nothing under the title (0-15) or the closing card (119.5-131). Frames from the mp4 checked (131.0 s). Scenes quran/qazi/dervish/scribe/within."
     }
   ]
 }
