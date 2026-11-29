@@ -4516,7 +4516,7 @@
     },
     {
       "id": "047-abida-samjhavan-ii-long",
-      "status": "approved",
+      "status": "posted",
       "kind": "reel",
       "style": "lyric",
       "form": "long",
@@ -4638,7 +4638,11 @@
         }
       ],
       "cover_at": 476.0,
-      "note": "Abida Parveen 'Bulle Noon Samjhavan' (IG 2448812431975103, 798 s), the same recording as 046 (which took lines 6-9). Two passages: 234.3-312.5 = refrain x3 (Whisper 234.5-250.8), instrumental 251-266, line 2 x2 (266.3, 274.7), line 3 (280.2-289.1, sung 'Aal Nabi aal de dinon, o kyon leekan laiyan'), refrain x4 to 310.9, instrumental to 312.5; then 439.4-523.5 = refrain (439.7), instrumental 446-458, line 4 x2 (458.6, 467.1), line 5 (472.9-481.6), refrains to 512.0, instrumental 512.3-523.5 under the closing card (Whisper hears nothing 512-524). Lines 1-5 text from src/content/poems (Kafi 23). Scenes sisters/shawl/kaaba/pyre/swing. Checks: Whisper small on out/<id>/music.wav in ~20 s windows hears refrain, line 2 (32.3), line 3 (45.9), refrain (54.9), line 4 (96.0), line 5 (109.6), refrains to 149.3, nothing under the card 149.6-160.8; stills checked. 160.8 s."
+      "note": "Abida Parveen 'Bulle Noon Samjhavan' (IG 2448812431975103, 798 s), the same recording as 046 (which took lines 6-9). Two passages: 234.3-312.5 = refrain x3 (Whisper 234.5-250.8), instrumental 251-266, line 2 x2 (266.3, 274.7), line 3 (280.2-289.1, sung 'Aal Nabi aal de dinon, o kyon leekan laiyan'), refrain x4 to 310.9, instrumental to 312.5; then 439.4-523.5 = refrain (439.7), instrumental 446-458, line 4 x2 (458.6, 467.1), line 5 (472.9-481.6), refrains to 512.0, instrumental 512.3-523.5 under the closing card (Whisper hears nothing 512-524). Lines 1-5 text from src/content/poems (Kafi 23). Scenes sisters/shawl/kaaba/pyre/swing. Checks: Whisper small on out/<id>/music.wav in ~20 s windows hears refrain, line 2 (32.3), line 3 (45.9), refrain (54.9), line 4 (96.0), line 5 (109.6), refrains to 149.3, nothing under the card 149.6-160.8; stills checked. 160.8 s.",
+      "posted_at": "2026-11-29T13:02:06+00:00",
+      "account": "punjabiidotnet",
+      "media_id": "4041104731206119346_16922094236",
+      "code": "DgU41ejsO-y"
     },
     {
       "id": "048-sain-alif-allah-long",
