@@ -4756,6 +4756,119 @@
       ],
       "cover_at": 120.0,
       "note": "Sain Zahoor 'Alif Allah Chambay Di Booti' (IG 1760336888095249, 421.6 s, no IG lyrics). Whisper small: 0-46 instrumental intro, line 1 46.6, line 2 56.9-62.9, 'Allah Hu' chants 63-85, instrumental 85-108, 'Allah' 108-110, line 3 116.3, line 4 126.3-132.3, 'Allah Hu' chants 132-156, instrumental to the 'Baghdad' bait at 180.7. Text from src/content/poems (alf-alh-chnbe-di-boti, commas added at the half-line). New scenes champa/bloom. Checks: Whisper small on out/<id>/music.wav windows hears line 1 (9-20.8), line 2 (20.8-27.6), chant, line 3 (78-90.3), line 4 (90.3-97.3) in order, each once; under the title and the closing card it only made up text (track 20-46 avg log-prob -4.35; track 152-180 no segments on the full-confidence pass), so both are instrumental. Frames from the mp4 checked (134.0 s)."
+    },
+    {
+      "id": "049-sain-baghdad-long",
+      "status": "approved",
+      "kind": "reel",
+      "style": "lyric",
+      "form": "long",
+      "title": "ب بغداد دی کیا نشانی",
+      "poem": "b-bghdad-di-kia-nshani",
+      "parts": [
+        {
+          "poem": "b-bghdad-di-kia-nshani"
+        }
+      ],
+      "track": {
+        "id": "1760336888095249",
+        "query": "Sain Zahoor Alif Allah"
+      },
+      "singer": "Sain Zahoor",
+      "credit": {
+        "pa": "سلطان باہو",
+        "en": "Sultan Bahu"
+      },
+      "kicker": {
+        "en": "A bait of Sultan Bahu",
+        "pa": "ب بغداد دی کیا نشانی",
+        "src": "Kalam · Sultan Bahu"
+      },
+      "audio": "one continuous passage: the instrumental under the title, the bait 'B Baghdad di kia nishani' whole (4 lines once) with Sain Zahoor's 'Allah Hu' chants and the instrumental interlude, closing card over the instrumental before the 'Alif-ala' bait",
+      "segments": [
+        {
+          "from": 168.0,
+          "to": 304.0
+        }
+      ],
+      "xfade": 1.5,
+      "movements": [
+        {
+          "at": 168.0,
+          "pa": "ب بغداد دی کیا نشانی",
+          "en": "Bait"
+        }
+      ],
+      "spoken_label": "the singer chants",
+      "lines": {
+        "B1": {
+          "pa": "ب بغداد دی کیا نشانی، اُچِّیاں لمِّیاں چِیراں ہُو",
+          "en": "B is for Baghdad: and its sign? Long, tall strips of torn cloth."
+        },
+        "B2": {
+          "pa": "تَن مَن میرا پُرزے پُرزے، جیوں درزی دیاں چیراں ہُو",
+          "en": "My body and soul are torn to pieces, like the scraps a tailor cuts."
+        },
+        "B3": {
+          "pa": "لِیراں دی گل کفنی پاکے، رَلساں سنگ فقیراں ہُو",
+          "en": "With a cloak of rags around my neck, I will join the faqirs."
+        },
+        "B4": {
+          "pa": "بغداد دے ٹکڑے منگساں، باہُو کرساں مِیراں مِیراں ہُو",
+          "en": "I will beg for crumbs of Baghdad, Bahu, crying “Miran, Miran!”"
+        }
+      },
+      "screens": [
+        {
+          "at": 168.0,
+          "kind": "title",
+          "scene": "baghdad"
+        },
+        {
+          "at": 180.6,
+          "kind": "line",
+          "line": "B1",
+          "scene": "baghdad"
+        },
+        {
+          "at": 191.0,
+          "kind": "line",
+          "line": "B2",
+          "prev": "B1",
+          "scene": "rags"
+        },
+        {
+          "at": 197.9,
+          "kind": "spoken",
+          "en": "Allah Hu… He alone is.",
+          "scene": "dervish"
+        },
+        {
+          "at": 242.3,
+          "kind": "line",
+          "line": "B3",
+          "scene": "seekers"
+        },
+        {
+          "at": 252.0,
+          "kind": "line",
+          "line": "B4",
+          "prev": "B3",
+          "scene": "baghdad"
+        },
+        {
+          "at": 259.4,
+          "kind": "spoken",
+          "en": "Allah Hu… He alone is.",
+          "scene": "within"
+        },
+        {
+          "at": 290.5,
+          "kind": "end"
+        }
+      ],
+      "cover_at": 255.0,
+      "note": "Sain Zahoor 'Alif Allah Chambay Di Booti' (IG 1760336888095249), same recording as 048, next bait. Whisper small (full track + windows): 165-180 instrumental, line 1 180.7-189.4 (sung 'Baghdad shehar di kia nishani'), line 2 191.1-197.9 (sung 'leeran' for file 'cheeran'), 'Allah Hu' chants 198-215, instrumental 215-242 (window: no text), line 3 242.4-250.4, line 4 251.9-259 (sung 'Baghdad shehar de tukre'), chants 259-~288, 288-306 instrumental (window: no text), 'Alif-ala' bait at 305.4. Text from src/content/poems (b-bghdad-di-kia-nshani, commas added at the half-line). New scenes baghdad/rags. Checks: Whisper small on out/<id>/music.wav windows hears line 1 (12.7), line 2 (23.0), chant, line 3 (74.4), line 4 (83.9) in order, each once; nothing under the closing card (118-136); the title stretch only gives low-confidence noise that changes per window (percussion). Frames from the mp4 checked (136.0 s)."
     }
   ]
 }

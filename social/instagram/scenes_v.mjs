@@ -609,6 +609,33 @@ ${px(0.6, `<path d="M0 1240 V1150 Q540 1130 1080 1150 V1240 Z" fill="${INK}"/>
 <g transform="translate(400 1150)" fill="${INK}"><path d="M-80 0 Q-90 -40 -56 -60 Q-50 -130 -10 -150 Q30 -144 40 -100 Q52 -56 80 -50 Q100 -30 90 0 Z"/><circle cx="-8" cy="-172" r="24"/><path d="M-36 -178 Q-8 -214 22 -178 Q-8 -190 -36 -178 Z"/></g>`)}
 ${petals(30, '#fff6e0')}${motes(40, 200, 880, 400, 1100, '#fff0c8', 2.4)}`,
 
+  // "What sign is there of Baghdad? Tall, long strips of cloth": Baghdad at night under a crescent, the green-domed
+  // shrine of the saint among domes and minarets, long torn pennants streaming from the minarets; a faqir in rags
+  // with a begging bowl walks toward it on the road
+  baghdad: (u) => `<defs>${lin(`s${u}`, [[0, '#070a1c'], [0.5, '#1a2044'], [0.8, '#4a3a5a'], [1, '#9a6a62']])}${rad(`g${u}`, '#ffe2a0', 0.9)}${rad(`lampglow${u}`, '#ffcf70')}${lin(`dm${u}`, [[0, '#4a9a6a'], [1, '#1e4a34']])}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/>${stars(130, 20, 620)}<path d="M790 170 a64 64 0 1 0 36 118 a52 52 0 1 1 -36 -118 Z" fill="#f4ecd4" opacity=".92"/><circle cx="540" cy="820" r="520" fill="url(#g${u})" opacity=".45"/>`)}
+${px(0.12, `<g fill="#241c30">${[[60, 820, 60], [200, 790, 70], [880, 800, 64], [990, 830, 50]].map(([x, y, rr]) => `<path d="M${x - rr} 960 V${y} Q${x - rr} ${y - rr * 1.3} ${x} ${y - rr * 1.6} Q${x + rr} ${y - rr * 1.3} ${x + rr} ${y} V960 Z"/>`).join('')}<rect x="0" y="900" width="${W}" height="80"/></g>`)}
+${px(0.25, `<g fill="#140f1c"><rect x="250" y="440" width="34" height="520"/><path d="M240 450 h54 l-8 -24 h-38 Z"/><path d="M256 426 Q267 360 278 426 Z"/><rect x="796" y="420" width="34" height="540"/><path d="M786 430 h54 l-8 -24 h-38 Z"/><path d="M802 406 Q813 340 824 406 Z"/>
+<path d="M330 960 V700 H750 V960 Z"/><path d="M380 700 Q380 560 540 500 Q700 560 700 700 Z" fill="url(#dm${u})"/><rect x="536" y="440" width="8" height="64"/><path d="M528 444 a14 14 0 1 0 10 -22 a11 11 0 1 1 -10 22 Z" fill="${GOLD}"/>
+${[410, 480, 550, 620].map((x) => `<path d="M${x} 960 V840 Q${x} 800 ${x + 25} 790 Q${x + 50} 800 ${x + 50} 840 V960 Z" fill="#2a1e18"/><path class="fl" style="--d:${f(1.4 + r())}s;--k:${f(r())}s" d="M${x + 8} 950 V846 Q${x + 8} 812 ${x + 25} 804 Q${x + 42} 812 ${x + 42} 846 V950 Z" fill="#ffcf70" opacity=".55"/>`).join('')}</g>
+${[[267, 470, -1], [813, 450, 1]].map(([x, y, d]) => Array.from({ length: 4 }, (_, i) => `<g class="sway" style="--d:${f(3 + r() * 2)}s;--k:${f(r() * 3)}s;transform-origin:${x}px ${y + i * 8}px"><path d="M${x} ${y + i * 8} q${d * (40 + i * 22)} ${60 + i * 20} ${d * (60 + i * 34)} ${240 + i * 60} l${d * -10} 2 q${d * -14} ${-150 - i * 40} ${d * -50} ${-242 - i * 60} Z" fill="${['#e8d8b8', '#c8a46a', '#e0c890', '#b08a60', '#f2e6cc'][i]}" opacity=".8"/></g>`).join('')).join('')}`)}
+${px(0.45, `<path d="M0 1240 V1020 Q540 990 1080 1020 V1240 Z" fill="#1a1210"/><path d="M470 1240 L520 1000 L560 1000 L640 1240 Z" fill="#2a1e16"/>`)}
+${px(0.6, `<path d="M0 1240 V1160 Q540 1140 1080 1160 V1240 Z" fill="${INK}"/>
+<g transform="translate(250 1160) scale(1.3)" fill="${INK}"><path d="M-30 0 L-22 -80 Q-34 -130 -20 -160 Q0 -172 20 -160 Q30 -130 22 -80 L30 0 Z"/>${Array.from({ length: 7 }, (_, i) => `<path d="M${-26 + i * 8} ${-20 - (i % 3) * 14} l${(i % 2 ? 6 : -6)} 22 l4 -2 Z"/>`).join('')}<circle cy="-184" r="19"/><path d="M-22 -188 Q0 -214 22 -188 Q0 -196 -22 -188 Z"/><path d="M16 -130 L52 -112" stroke="${INK}" stroke-width="9" stroke-linecap="round"/><path d="M40 -114 Q56 -96 72 -114 Z"/><path d="M-26 -150 L-60 0" stroke="${INK}" stroke-width="6"/></g>`)}
+${motes(36, 300, 800, 700, 1100, '#ffe2a0', 2.2)}`,
+
+  // "My body and soul are torn to pieces, like the scraps a tailor cuts": a lamp-lit tailor's room, bolts of cloth on
+  // a shelf, open shears on the floor, and torn strips of every colour falling around a seeker who sits with bowed head
+  rags: (u) => `<defs>${lin(`s${u}`, [[0, '#120c0a'], [0.6, '#2a1a14'], [1, '#3e2618']])}${rad(`g${u}`, '#f6c870', 0.9)}${rad(`lampglow${u}`, '#ffcf70')}</defs>
+${px(0, `<rect width="${W}" height="${H}" fill="url(#s${u})"/><circle cx="760" cy="520" r="520" fill="url(#g${u})" opacity=".6"/>`)}
+${px(0.15, `<path d="M120 300 H560 V320 H120 Z M120 520 H560 V540 H120 Z" fill="#1a100c"/>${[['#8a2a2a', 150], ['#c08a3a', 230], ['#2a4a6a', 310], ['#5a6a3a', 390], ['#7a3a5a', 470]].map(([c, x]) => `<rect x="${x}" y="200" width="70" height="100" rx="12" fill="${c}" opacity=".8"/><rect x="${x + 10}" y="430" width="60" height="90" rx="12" fill="${c}" opacity=".6"/>`).join('')}
+<path d="M640 120 V260" stroke="#1a100c" stroke-width="4"/>${diya(760, 600, 1.6, u)}<path d="M640 260 Q700 300 760 560" stroke="#1a100c" stroke-width="3" fill="none" opacity=".0"/>`)}
+${px(0.4, `<path d="M0 1240 V1020 Q540 1000 1080 1020 V1240 Z" fill="#1e140e"/>
+<g transform="translate(760 1040) rotate(-14)" fill="none" stroke="#c8b08a" stroke-width="7"><path d="M0 0 L140 -30 M0 0 L136 34"/><circle cx="-26" cy="-14" r="18"/><circle cx="-26" cy="22" r="18"/></g>`)}
+${px(0.6, `<path d="M0 1240 V1150 Q540 1130 1080 1150 V1240 Z" fill="${INK}"/>
+<g transform="translate(430 1150) scale(1.4)" fill="${INK}"><path d="M-80 0 Q-90 -40 -56 -60 Q-46 -120 -6 -136 Q34 -132 44 -96 Q56 -56 84 -50 Q100 -30 92 0 Z"/><circle cx="20" cy="-130" r="23"/><path d="M-4 -138 Q20 -168 46 -138 Q20 -148 -4 -138 Z"/></g>`)}
+${Array.from({ length: 34 }, () => `<rect class="petal" x="${f(r() * W)}" y="${f(-80 - r() * 400)}" width="${f(8 + r() * 10)}" height="${f(36 + r() * 60)}" rx="3" fill="${['#c03a3a', '#e0a040', '#3a6a9a', '#7a9a4a', '#a04a7a', '#e8dcc0'][Math.floor(r() * 6)]}" opacity="${f(0.6 + r() * 0.4)}" style="--d:${f(8 + r() * 6)}s;--k:${f(r() * 12)}s;--dx:${f(r() * 160 - 80)}px;--dy:${f(1300 + r() * 300)}px"/>`).join('')}${motes(24, 500, 1000, 400, 900, '#ffe0a0', 2)}`,
+
 };
 
 export const SCENE_NAMES = Object.keys(SCENES);
