@@ -4646,7 +4646,7 @@
     },
     {
       "id": "048-sain-alif-allah-long",
-      "status": "approved",
+      "status": "posted",
       "kind": "reel",
       "style": "lyric",
       "form": "long",
@@ -4755,7 +4755,11 @@
         }
       ],
       "cover_at": 120.0,
-      "note": "Sain Zahoor 'Alif Allah Chambay Di Booti' (IG 1760336888095249, 421.6 s, no IG lyrics). Whisper small: 0-46 instrumental intro, line 1 46.6, line 2 56.9-62.9, 'Allah Hu' chants 63-85, instrumental 85-108, 'Allah' 108-110, line 3 116.3, line 4 126.3-132.3, 'Allah Hu' chants 132-156, instrumental to the 'Baghdad' bait at 180.7. Text from src/content/poems (alf-alh-chnbe-di-boti, commas added at the half-line). New scenes champa/bloom. Checks: Whisper small on out/<id>/music.wav windows hears line 1 (9-20.8), line 2 (20.8-27.6), chant, line 3 (78-90.3), line 4 (90.3-97.3) in order, each once; under the title and the closing card it only made up text (track 20-46 avg log-prob -4.35; track 152-180 no segments on the full-confidence pass), so both are instrumental. Frames from the mp4 checked (134.0 s)."
+      "note": "Sain Zahoor 'Alif Allah Chambay Di Booti' (IG 1760336888095249, 421.6 s, no IG lyrics). Whisper small: 0-46 instrumental intro, line 1 46.6, line 2 56.9-62.9, 'Allah Hu' chants 63-85, instrumental 85-108, 'Allah' 108-110, line 3 116.3, line 4 126.3-132.3, 'Allah Hu' chants 132-156, instrumental to the 'Baghdad' bait at 180.7. Text from src/content/poems (alf-alh-chnbe-di-boti, commas added at the half-line). New scenes champa/bloom. Checks: Whisper small on out/<id>/music.wav windows hears line 1 (9-20.8), line 2 (20.8-27.6), chant, line 3 (78-90.3), line 4 (90.3-97.3) in order, each once; under the title and the closing card it only made up text (track 20-46 avg log-prob -4.35; track 152-180 no segments on the full-confidence pass), so both are instrumental. Frames from the mp4 checked (134.0 s).",
+      "posted_at": "2026-11-29T19:05:19+00:00",
+      "account": "punjabiidotnet",
+      "media_id": "4041287758184039525_16922094236",
+      "code": "DgVic3tscRl"
     },
     {
       "id": "049-sain-baghdad-long",
