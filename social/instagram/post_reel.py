@@ -6,6 +6,7 @@ app does it, so Instagram credits the artist and handles the licence.
     ~/.local/tts-venv/bin/python social/instagram/post_reel.py            # dry run: login check + what would post
     ~/.local/tts-venv/bin/python social/instagram/post_reel.py --publish  # post the next approved Reel (one per run)
     … post_reel.py --id <id> [--publish]                         # a specific Reel the owner asked for
+    Refuses to run within 40 h of the last posted reel (one reel per two days); --force overrides on owner request.
 """
 import json
 import logging
@@ -39,8 +40,17 @@ def with_site_link(caption, post):
     return '\n\n'.join(blocks[:at] + [line] + blocks[at:])
 
 
+MIN_GAP_H = 40  # owner 2026-11-30: one reel every two days (daily 13:00 UTC run, posts every other day)
+
+
 def main():
     data = json.loads(QUEUE.read_text())
+    stamps = [datetime.fromisoformat(p['posted_at']) for p in data['posts'] if p.get('posted_at')]
+    if stamps and '--force' not in sys.argv:
+        gap = (datetime.now(timezone.utc) - max(stamps)).total_seconds() / 3600
+        if gap < MIN_GAP_H:
+            print(f'Skip: last reel went up {gap:.1f} h ago; one reel per two days (needs {MIN_GAP_H} h). Nothing posted.')
+            return
     cl = client()
     me = cl.account_info()
     print(f'Logged in as @{me.username}')
