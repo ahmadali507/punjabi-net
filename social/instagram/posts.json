@@ -4763,7 +4763,7 @@
     },
     {
       "id": "049-sain-baghdad-long",
-      "status": "approved",
+      "status": "posted",
       "kind": "reel",
       "style": "lyric",
       "form": "long",
@@ -4872,7 +4872,11 @@
         }
       ],
       "cover_at": 255.0,
-      "note": "Sain Zahoor 'Alif Allah Chambay Di Booti' (IG 1760336888095249), same recording as 048, next bait. Whisper small (full track + windows): 165-180 instrumental, line 1 180.7-189.4 (sung 'Baghdad shehar di kia nishani'), line 2 191.1-197.9 (sung 'leeran' for file 'cheeran'), 'Allah Hu' chants 198-215, instrumental 215-242 (window: no text), line 3 242.4-250.4, line 4 251.9-259 (sung 'Baghdad shehar de tukre'), chants 259-~288, 288-306 instrumental (window: no text), 'Alif-ala' bait at 305.4. Text from src/content/poems (b-bghdad-di-kia-nshani, commas added at the half-line). New scenes baghdad/rags. Checks: Whisper small on out/<id>/music.wav windows hears line 1 (12.7), line 2 (23.0), chant, line 3 (74.4), line 4 (83.9) in order, each once; nothing under the closing card (118-136); the title stretch only gives low-confidence noise that changes per window (percussion). Frames from the mp4 checked (136.0 s)."
+      "note": "Sain Zahoor 'Alif Allah Chambay Di Booti' (IG 1760336888095249), same recording as 048, next bait. Whisper small (full track + windows): 165-180 instrumental, line 1 180.7-189.4 (sung 'Baghdad shehar di kia nishani'), line 2 191.1-197.9 (sung 'leeran' for file 'cheeran'), 'Allah Hu' chants 198-215, instrumental 215-242 (window: no text), line 3 242.4-250.4, line 4 251.9-259 (sung 'Baghdad shehar de tukre'), chants 259-~288, 288-306 instrumental (window: no text), 'Alif-ala' bait at 305.4. Text from src/content/poems (b-bghdad-di-kia-nshani, commas added at the half-line). New scenes baghdad/rags. Checks: Whisper small on out/<id>/music.wav windows hears line 1 (12.7), line 2 (23.0), chant, line 3 (74.4), line 4 (83.9) in order, each once; nothing under the closing card (118-136); the title stretch only gives low-confidence noise that changes per window (percussion). Frames from the mp4 checked (136.0 s).",
+      "posted_at": "2026-12-01T13:02:05+00:00",
+      "account": "punjabiidotnet",
+      "media_id": "4042554248661130565_16922094236",
+      "code": "DgaCau4sV1F"
     },
     {
       "id": "050-sain-alif-ala-long",
