@@ -80,3 +80,5 @@
 2026-12-02T13:00:21Z reel slot 13:00 skipped (one reel per two days; last reel 24.0 h ago)
 2026-12-03T13:00:33Z reel slot 13:00: login_required (saved session logged out, 403 on accounts/current_user); nothing posted (050-sain-alif-ala-long still approved, last reel 48.0 h ago). Asked owner for a fresh sessionid.
 2026-12-03T13:30:43Z sessionid request timed out (30 min); nothing posted, no queue work. 050 stays approved for the next run.
+2026-12-04T13:00:39Z reel slot 13:00: login_required again (403 on accounts/current_user); nothing posted (050-sain-alif-ala-long still approved, last reel 72.0 h ago). Asked owner for a fresh sessionid.
+2026-12-04T13:30:45Z sessionid request timed out (30 min); nothing posted, no queue work. 050 stays approved for the next run.
