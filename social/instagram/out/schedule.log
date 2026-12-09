@@ -89,3 +89,4 @@
 2026-12-07T13:00:34Z reel slot 13:00: login_required again (403 on accounts/current_user); nothing posted (050-sain-alif-ala-long still approved, last reel 144.0 h ago). Asked owner for a fresh sessionid.
 2026-12-07T13:30:43Z sessionid request timed out (30 min); nothing posted, no queue work. 050 stays approved for the next run.
 2026-12-08T13:00:08Z reel slot 13:00 skipped: owner reported the Instagram account revoked (2026-12-08); no post_reel.py run, no sessionid request, no queue work until the owner picks a new plan.
+2026-12-09T13:00:26Z reel slot 13:00 skipped: Instagram account revoked (owner, 2026-12-08); no post_reel.py run, no sessionid request, no queue work until the owner picks a new plan.
