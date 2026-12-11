@@ -31,4 +31,4 @@ Fill in your name if the form asks for it. Don't promise anything you won't keep
 
 | Date | Step | Ref / result |
 |---|---|---|
-| | Appeal sent | |
+| 2026-12-11 | Checked the app | Final: disabled on 2 Dec 2026 for "Community Standards". The screen says "You cannot request another review of this decision" and the data will be deleted. No appeal possible. |
