@@ -51,9 +51,13 @@ function readForm(req) {
 
 /** A form post must come from this dashboard's own pages. */
 function sameOrigin(req) {
+  // Behind the tunnel the Host header is the local address, so trust the browser's own signal first.
+  if (req.headers['sec-fetch-site'] === 'same-origin') return true;
   const origin = req.headers.origin;
   if (!origin) return false;
-  try { return new URL(origin).host === req.headers.host; } catch { return false; }
+  let host;
+  try { host = new URL(origin).host; } catch { return false; }
+  return [req.headers.host, req.headers['x-forwarded-host'], ADMIN_HOST].includes(host);
 }
 
 function loginPage(message = '') {
