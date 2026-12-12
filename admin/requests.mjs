@@ -4,7 +4,7 @@
  */
 import { spawn } from 'node:child_process';
 import { db, now, setFact, addEvent } from './db.mjs';
-import { freshWorktree, cleanWorktree, git, buildAndTest, pushToMain, withLock, waitForLive, builtHtml } from './repo.mjs';
+import { freshWorktree, cleanWorktree, git, buildAndTest, pushToMain, withLock, waitForDeploy } from './repo.mjs';
 
 const pending = () => db.prepare("select * from request where status = 'new' order by id").all();
 const done = (id, status, note) => db.prepare('update request set status = ?, done_at = ?, note = coalesce(?, note) where id = ?').run(status, now(), note, id);
@@ -23,8 +23,7 @@ async function undo(r) {
   const check = await buildAndTest();
   if (!check.ok) return done(r.id, 'failed', `The undo did not build: ${check.why}`);
   const sha = pushToMain();
-  const pages = JSON.parse(c.pages ?? '["/"]');
-  const live = await waitForLive(pages[0], builtHtml(pages[0]), 15);
+  const live = (await waitForDeploy(sha, 20)) === 'success';
   db.prepare("update change set status = 'undone', undone_at = ?, revert_sha = ? where id = ?").run(now(), sha, c.id);
   addEvent('undo', `Undid #${c.id}: ${c.title}${live ? '' : ' (Cloudflare still rebuilding)'}`);
   done(r.id, 'done');

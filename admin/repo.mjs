@@ -156,3 +156,30 @@ export function changedFiles() {
   }
   return out.filter((f) => !f.startsWith('.autopilot/') && f !== 'node_modules');
 }
+
+/**
+ * Waits until Cloudflare Pages has built and published `sha` (or a later commit), up to `minutes`.
+ * Returns 'success', 'failure', or 'timeout'.
+ */
+export async function waitForDeploy(sha, minutes = 25) {
+  const { cf, zoneIds } = await import('./cf.mjs');
+  const { account } = await zoneIds();
+  const host = new URL(SITE).host;
+  for (let i = 0; i < minutes * 2; i++) {
+    try {
+      const projects = await cf(`/accounts/${account}/pages/projects`);
+      const p = projects.find((x) => (x.domains ?? []).includes(host)) ?? projects[0];
+      const deps = await cf(`/accounts/${account}/pages/projects/${p.name}/deployments?env=production&per_page=10`);
+      const mine = deps.find((d) => d.deployment_trigger?.metadata?.commit_hash === sha);
+      const stage = mine?.latest_stage;
+      if (stage?.name === 'deploy' && stage.status === 'success') return 'success';
+      if (stage?.status === 'failure') return 'failure';
+      // A newer commit that already went live also carries this one.
+      if (!mine && deps[0]?.latest_stage?.status === 'success') {
+        try { git(['merge-base', '--is-ancestor', sha, deps[0].deployment_trigger.metadata.commit_hash], REPO); return 'success'; } catch { /* not yet */ }
+      }
+    } catch { /* try again */ }
+    await new Promise((r) => setTimeout(r, 30_000));
+  }
+  return 'timeout';
+}

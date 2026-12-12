@@ -8,7 +8,7 @@ import { readFileSync, existsSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { DATA, SITE } from './config.mjs';
 import { db, now, fact, setFact, addEvent, series, lastDays, connection } from './db.mjs';
-import { freshWorktree, cleanWorktree, run, buildAndTest, withPreview, pushToMain, waitForLive, builtHtml, withLock, FORBIDDEN, changedFiles, git, WORK } from './repo.mjs';
+import { freshWorktree, cleanWorktree, run, buildAndTest, withPreview, pushToMain, waitForDeploy, withLock, FORBIDDEN, changedFiles, git, WORK } from './repo.mjs';
 import { capture } from './shots.mjs';
 import * as gsc from './gsc.mjs';
 
@@ -201,8 +201,8 @@ async function improve() {
     .run(sha, now(), JSON.stringify({ before, after }), JSON.stringify({ expect: final.measure ?? null }), id);
   addEvent('ship', `Shipped #${id}: ${final.title}`);
 
-  const live = await waitForLive(pages[0], builtHtml(pages[0]));
-  if (live) {
+  const deployed = await waitForDeploy(sha);
+  if (deployed === 'success') {
     const codes = await Promise.all(pages.map((p) => fetch(new URL(p, SITE).href).then((r) => r.status).catch(() => 0)));
     if (codes.some((c) => c !== 200)) {
       db.prepare("insert into request (ts, action, arg, note) values (?, 'undo', ?, ?)").run(now(), String(id), `autopilot: live page answered ${codes.join(', ')}`);
@@ -211,7 +211,11 @@ async function improve() {
     db.prepare('update change set live_checked_at = ? where id = ?').run(now(), id);
     return finish('ok', `Shipped #${id} "${final.title}"; it is live.`, { change: id, cost });
   }
-  return finish('ok', `Shipped #${id} "${final.title}"; Cloudflare had not finished rebuilding after 20 minutes.`, { change: id, cost });
+  if (deployed === 'failure') {
+    db.prepare("insert into request (ts, action, arg, note) values (?, 'undo', ?, 'autopilot: Cloudflare could not build it')").run(now(), String(id));
+    return finish('failed', `Cloudflare failed to build #${id} "${final.title}"; undoing it.`, { change: id, cost });
+  }
+  return finish('ok', `Shipped #${id} "${final.title}"; Cloudflare had not finished rebuilding after 25 minutes.`, { change: id, cost });
 }
 
 const outcome = await withLock(async () => {
