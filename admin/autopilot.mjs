@@ -130,6 +130,7 @@ When done, write .autopilot/result.json exactly in this shape:
  "why": "2-4 plain sentences for the owner: the evidence and the reason. No jargon.",
  "what": "1-3 plain sentences: what changed and where.",
  "pages": ["/url/path", ...] (1-3 live URL paths that show the change best; existing pages unless the change adds one),
+ "focus": "a CSS selector for the changed part of the page, so the screenshots show it (or null)",
  "measure": "which number should move if this works"}
 If nothing is worth changing today, write {"action": "none", "why": "..."} and change no files.`;
 
@@ -186,8 +187,9 @@ async function improve() {
   const id = db.prepare(`insert into change (title, kind, size, status, why, what, pages, files) values (?,?,?,?,?,?,?,?)`)
     .run(String(final.title).slice(0, 80), final.kind ?? null, final.size ?? null, 'building', final.why ?? '', final.what ?? '', JSON.stringify(pages), JSON.stringify(files)).lastInsertRowid;
   const dir = join(SHOTS, String(id));
-  const before = await capture(SITE, pages, dir, 'before');
-  const after = await withPreview((base) => capture(base, pages, dir, 'after'));
+  const focus = typeof final.focus === 'string' && final.focus.length < 200 ? final.focus : null;
+  const before = await capture(SITE, pages, dir, 'before', focus);
+  const after = await withPreview((base) => capture(base, pages, dir, 'after', focus));
   const broken = after.filter((s) => s.status >= 400 || s.status === 0);
   if (broken.length) {
     db.prepare("update change set status = 'held', shots = ? where id = ?").run(JSON.stringify({ before, after }), id);

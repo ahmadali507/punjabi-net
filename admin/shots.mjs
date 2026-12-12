@@ -21,7 +21,7 @@ export const VIEWS = [['desktop', 1280, 800], ['phone', 390, 844]];
  * Takes pictures of `paths` on `base` into `dir`, named `<label>-<n>-<view>.jpg`.
  * Returns [{ path, view, file, status }]; a page that fails is reported, not thrown.
  */
-export async function capture(base, paths, dir, label) {
+export async function capture(base, paths, dir, label, focus = null) {
   mkdirSync(dir, { recursive: true });
   const browser = await chromium.launch({ executablePath: browserPath() });
   const out = [];
@@ -34,7 +34,16 @@ export async function capture(base, paths, dir, label) {
         try {
           const res = await page.goto(new URL(p, base).href, { waitUntil: 'networkidle', timeout: 45_000 });
           await page.waitForTimeout(400);
-          await page.screenshot({ path: join(dir, file), type: 'jpeg', quality: 72, fullPage: true, clip: undefined });
+          // With a focus selector, the picture starts at the changed part instead of the top of the page.
+          const target = focus ? await page.$(focus).catch(() => null) : null;
+          if (target) {
+            await target.scrollIntoViewIfNeeded();
+            await page.evaluate(() => window.scrollBy(0, -80));
+            await page.waitForTimeout(300);
+            await page.screenshot({ path: join(dir, file), type: 'jpeg', quality: 72 });
+          } else {
+            await page.screenshot({ path: join(dir, file), type: 'jpeg', quality: 72, fullPage: true });
+          }
           out.push({ path: p, view, file, status: res?.status() ?? 0 });
         } catch (e) {
           out.push({ path: p, view, file: null, status: 0, error: e.message.split('\n')[0] });
