@@ -1,0 +1,12 @@
+[Unit]
+Description=punjabii.net autopilot: one improvement to the site
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/azureuser/.t3/projects/punjabi-net
+Environment=PATH=/home/azureuser/.local/node/bin:/home/azureuser/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStartPre=-/home/azureuser/.local/node/bin/node admin/collect.mjs
+ExecStart=/home/azureuser/.local/node/bin/node admin/autopilot.mjs
+TimeoutStartSec=3h
+Nice=5

@@ -21,7 +21,12 @@ create table if not exists change (
 create table if not exists request (id integer primary key, ts text, action text, arg text, status text default 'new', done_at text, note text);
 create table if not exists session (token_hash text primary key, created_at text, expires_at text) without rowid;
 create table if not exists login_fail (ip text, ts integer);
+create table if not exists autorun (id integer primary key, started_at text, finished_at text, status text, summary text, change_id integer, cost_usd real);
 `);
+// Columns added after the first version.
+for (const col of ['pages text', 'files text', 'revert_sha text', 'measure text', 'live_checked_at text']) {
+  try { db.exec(`alter table change add column ${col}`); } catch { /* already there */ }
+}
 
 export const now = () => new Date().toISOString();
 

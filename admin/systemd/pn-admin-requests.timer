@@ -1,0 +1,9 @@
+[Unit]
+Description=punjabii.net admin: check for dashboard requests every 2 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitInactiveSec=2min
+
+[Install]
+WantedBy=timers.target

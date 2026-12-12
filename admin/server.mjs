@@ -5,7 +5,8 @@
 import { createServer } from 'node:http';
 import { readFileSync, statSync } from 'node:fs';
 import { join, extname, normalize } from 'node:path';
-import { ADMIN_DIR, ADMIN_HOST, PORT } from './config.mjs';
+import { ADMIN_DIR, ADMIN_HOST, PORT, DATA } from './config.mjs';
+import { db, now, fact } from './db.mjs';
 import { hasPassword, login, logout, signedIn, lockedFor } from './auth.mjs';
 import { layout, esc } from './ui.mjs';
 import * as pages from './pages.mjs';
@@ -75,6 +76,8 @@ function loginPage(message = '') {
 <body class="login-page"><main><h1><img src="/static/favicon.svg" alt="" width="28" height="28">punjabii.net <span>admin</span></h1>${body}</main></body></html>`;
 }
 
+const autoState = () => (fact('autopilot.state', 'on') === 'paused' ? 'paused' : 'on');
+
 const server = createServer(async (req, res) => {
   try {
     const url = new URL(req.url, 'http://x');
@@ -111,10 +114,28 @@ const server = createServer(async (req, res) => {
       if (!sameOrigin(req)) return send(res, 403, 'Forbidden');
       return redirect(res, '/login', { 'Set-Cookie': logout(req) });
     }
+    if (path === '/request' && req.method === 'POST') {
+      if (!sameOrigin(req)) return send(res, 403, 'Forbidden');
+      const form = await readForm(req);
+      const action = form.get('action');
+      const arg = form.get('arg') ?? '';
+      if (!['pause', 'resume', 'run', 'undo'].includes(action) || !/^\d{0,9}$/.test(arg)) return send(res, 400, 'Bad request');
+      if (!db.prepare("select 1 from request where action = ? and arg = ? and status in ('new','working')").get(action, arg)) {
+        db.prepare('insert into request (ts, action, arg) values (?,?,?)').run(now(), action, arg);
+      }
+      const back = form.get('back');
+      return redirect(res, back && ROUTES[back] ? back : '/autopilot');
+    }
+    const shot = /^\/shot\/(\d+)\/([a-z]+-\d-(?:desktop|phone)\.jpg)$/.exec(path);
+    if (shot && req.method === 'GET') {
+      try {
+        return send(res, 200, readFileSync(join(DATA, 'shots', shot[1], shot[2])), { 'Content-Type': 'image/jpeg', 'Cache-Control': 'private, max-age=86400' });
+      } catch { return send(res, 404, 'Not found'); }
+    }
     const route = ROUTES[path];
     if (route && req.method === 'GET') {
       const [active, title, render] = route;
-      return send(res, 200, layout({ title, active, body: render(), asset: ASSET, synced: pages.lastSync() }));
+      return send(res, 200, layout({ title, active, body: render(), asset: ASSET, synced: pages.lastSync(), autopilot: autoState() }));
     }
     return send(res, 404, layout({ title: 'Not found', active: '', body: '<div class="head"><h1>Page not found</h1></div>', asset: ASSET, synced: pages.lastSync() }));
   } catch (e) {

@@ -5,6 +5,7 @@
  */
 import { execFileSync } from 'node:child_process';
 import { cf, gql, zoneIds } from './cf.mjs';
+import * as gsc from './gsc.mjs';
 import { REPO, SITE } from './config.mjs';
 import { db, now, setMetric, setFact, setConnection, addEvent, setToplist, lastDays } from './db.mjs';
 
@@ -155,6 +156,49 @@ async function backlog() {
   return count ? `${count} unpublished changes` : null;
 }
 
+/** Google Search Console: clicks, times shown, rank; top searches and pages; sitemap status. */
+async function searchConsole() {
+  if (!gsc.hasKey()) return null;
+  let site;
+  try {
+    site = await gsc.property();
+  } catch (e) {
+    setConnection('gsc', 'Search Console', 'warn', e.message.slice(0, 160), 50);
+    return 'Search Console: not visible to the service account yet';
+  }
+  const iso = (d) => d.toISOString().slice(0, 10);
+  const end = iso(new Date(Date.now() - 864e5));
+  const start = iso(new Date(Date.now() - 90 * 864e5));
+  const daily = await gsc.query(site, { startDate: start, endDate: end, dimensions: ['date'], rowLimit: 200 });
+  for (const r of daily) {
+    const d = r.keys[0];
+    setMetric('gsc', d, 'clicks', r.clicks);
+    setMetric('gsc', d, 'impressions', r.impressions);
+    setMetric('gsc', d, 'position', r.position);
+  }
+  const last = daily.at(-1)?.keys[0] ?? end;
+  const from28 = iso(new Date(Date.parse(last) - 27 * 864e5));
+  const rows = (dim, limit) => gsc.query(site, { startDate: from28, endDate: last, dimensions: [dim], rowLimit: limit })
+    .then((rs) => rs.map((r) => ({ key: r.keys[0], clicks: r.clicks, impressions: r.impressions, ctr: r.ctr, position: r.position })));
+  const queries = await rows('query', 250);
+  const pagesTop = await rows('page', 250);
+  setFact('gsc.queries', queries.slice(0, 50));
+  setFact('gsc.pages', pagesTop.slice(0, 50));
+  // Searches where the site is shown a lot but sits just off the first page: the cheapest wins.
+  setFact('gsc.chances', queries.filter((q) => q.position >= 7 && q.position <= 25 && q.impressions >= 20)
+    .sort((a, b) => b.impressions - a.impressions).slice(0, 15));
+  setFact('gsc.zeroClickPages', pagesTop.filter((p) => p.clicks === 0 && p.impressions >= 30).slice(0, 30));
+  try {
+    setFact('gsc.sitemaps', (await gsc.sitemaps(site)).map((s) => ({
+      path: s.path, read: s.lastDownloaded ?? null, errors: Number(s.errors ?? 0), warnings: Number(s.warnings ?? 0),
+      submitted: (s.contents ?? []).reduce((a, c) => a + Number(c.submitted ?? 0), 0),
+    })));
+  } catch (e) { fails.push(`sitemaps: ${e.message}`); }
+  setFact('gsc.range', { from: from28, to: last, property: site });
+  setConnection('gsc', 'Search Console', 'ok', site, 50);
+  return `Search Console (${daily.length} days)`;
+}
+
 /** Sources that are not linked yet keep an honest "not linked" row until their collector exists. */
 function placeholders() {
   const off = (name, label, detail, sort) => {
@@ -173,6 +217,7 @@ await step('Visitor stats', visitors);
 await step('Deploy status', pages);
 await step('Live site', liveSite);
 await step('Unpublished changes', backlog);
+await step('Search Console', searchConsole);
 placeholders();
 const status = fails.length ? (notes.length ? 'partial' : 'failed') : 'ok';
 const summary = [notes.join(', '), fails.length ? `Problems: ${fails.join(' | ')}` : ''].filter(Boolean).join('. ');
