@@ -46,6 +46,10 @@ const RULES: Rule[] = [
   ...['ینگے', 'یگا', 'یگی', 'ےگا', 'ےگی', 'نگے', 'یساں', 'ساں', 'سی', 'سن'].map((end) => ({ end, to: ['نا'] })),
   // conjunctive participle written solid: کرکے
   { end: 'کے', to: ['نا'] },
+  // verbs with a stem in a long vowel: ہووے، کھاوے، ہوون، کھاون، ہوویں، پائیے، کریئے، کریو
+  { end: 'ووے', to: ['ونا'] }, { end: 'وون', to: ['ونا'] }, { end: 'وویں', to: ['ونا'] },
+  { end: 'اوے', to: ['انا'] }, { end: 'اون', to: ['انا'] }, { end: 'اویں', to: ['انا'] }, { end: 'اونا', to: ['انا'] },
+  { end: 'ئیے', to: ['نا'] }, { end: 'یئے', to: ['نا'] }, { end: 'ئیو', to: ['نا'] }, { end: 'یو', to: ['نا'] },
   // perfective: آئی، آئے، گئیاں؛ آکھیا، ہویا، رہیا
   { end: 'ئیاں', to: ['ئی', 'نا'] }, { end: 'ئیں', to: ['نا'] }, { end: 'ئی', to: ['نا'] }, { end: 'ئے', to: ['نا'] },
   { end: 'یاں', to: ['یا', 'ی', 'ا', 'نا'] },
@@ -73,6 +77,8 @@ function spellings(w: string): string[] {
   const out = [w];
   if (w.length > 2 && w.endsWith('ا') && !/(یا|ندا|دا)$/.test(w)) out.push(w.slice(0, -1) + 'ہ');
   if (w.length > 2 && w.endsWith('ہ')) out.push(w.slice(0, -1) + 'ا');
+  // texts transliterated from Gurmukhi write ؤ for و (سئیؤ، کیؤ، تؤں)
+  if (w.includes('ؤ')) out.push(...spellings(w.replace(/ؤ/g, 'و')));
   return out;
 }
 
@@ -99,4 +105,15 @@ export function candidates(word: string): string[] {
     }
   }
   return out;
+}
+
+/**
+ * A looser key for spellings that lost their Perso-Arabic letters on the way through
+ * Gurmukhi (آزز for عاجز, خاتر for خاطر, صرور for ضرور, مہرم for محرم): letters that sound
+ * alike in Punjabi are merged. A match through this key is a guess.
+ */
+const SOUND: Record<string, string> = { 'ذ': 'ز', 'ض': 'ز', 'ظ': 'ز', 'ص': 'س', 'ث': 'س', 'ط': 'ت', 'ح': 'ہ', 'ع': 'ا', 'غ': 'گ', 'ق': 'ک', 'ؤ': 'و', 'آ': 'ا' };
+const SOUND_RE = new RegExp(`[${Object.keys(SOUND).join('')}]`, 'g');
+export function skeleton(folded: string): string {
+  return folded.replace(SOUND_RE, (c) => SOUND[c]).replace(/(.)\1+/g, '$1');
 }

@@ -11,7 +11,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { sourcePa } from './pa';
-import { candidates, fold } from './lemma';
+import { candidates, fold, skeleton } from './lemma';
 
 type Entry = CollectionEntry<'dictionary'>;
 
@@ -29,6 +29,10 @@ export interface DictMeaning {
   base?: string;
   /** true when `base` is a guess from the word's ending. */
   guess?: boolean;
+  /** Machine-written gloss (src/data/glosses.json): the card says it is unchecked. */
+  machine?: boolean;
+  /** A short grammatical note ("oblique plural of …"). */
+  form?: string;
   /** The same spelling in a second source (often a different word: a homograph). */
   also?: { senses: string[]; source: string; href?: string };
 }
@@ -83,7 +87,7 @@ export function fromDictionary(e: Entry, locale: 'en' | 'pa', href: (id: string)
 
 interface LexEntry { hw: string; roman?: string; pos?: string; senses: string[]; src: string; ref?: string }
 interface LexSource { title: string; author?: string; year?: number | string; licence?: string; url?: string }
-interface Lexicon { sources: Record<string, LexSource>; index: Map<string, LexEntry[]> }
+interface Lexicon { sources: Record<string, LexSource>; index: Map<string, LexEntry[]>; loose: Map<string, LexEntry[]> }
 
 let lexicon: Lexicon | null | undefined;
 function loadLexicon(): Lexicon | null {
@@ -92,14 +96,19 @@ function loadLexicon(): Lexicon | null {
   if (!fs.existsSync(file)) return (lexicon = null);
   const raw = JSON.parse(fs.readFileSync(file, 'utf8')) as { sources: Record<string, LexSource>; entries: LexEntry[] };
   const index = new Map<string, LexEntry[]>();
+  const loose = new Map<string, LexEntry[]>();
+  const push = (m: Map<string, LexEntry[]>, k: string, e: LexEntry) => {
+    const list = m.get(k);
+    if (list) list.push(e);
+    else m.set(k, [e]);
+  };
   for (const e of raw.entries) {
     if (!e.hw || !e.senses?.length || e.src === 'wilson') continue; // Wilson comes from the collection, with its page
     const k = fold(e.hw);
-    const list = index.get(k);
-    if (list) list.push(e);
-    else index.set(k, [e]);
+    push(index, k, e);
+    push(loose, skeleton(k), e);
   }
-  return (lexicon = { sources: raw.sources ?? {}, index });
+  return (lexicon = { sources: raw.sources ?? {}, index, loose });
 }
 
 /** How a card credits its source (Wiktionary's licence requires naming it and the licence). */
@@ -124,15 +133,19 @@ function fromLexicon(word: string): DictMeaning | undefined {
   const lex = loadLexicon();
   if (!lex) return undefined;
   const folded = fold(word);
-  for (const c of candidates(folded)) {
-    const hits = lex.index.get(fold(c));
+  const cands = candidates(folded);
+  // as written or through a base form; failing that, through the loose spelling key
+  const tries = [...cands.map((c) => [c, lex.index] as const), ...cands.map((c) => [c, lex.loose, true] as const)];
+  for (const [c, map, isLoose] of tries) {
+    if (isLoose && c.length < 4) continue; // short words collide too easily
+    const hits = map.get(isLoose ? skeleton(fold(c)) : fold(c));
     if (!hits?.length) continue;
     // One entry per source; the Punjabi source leads, Platts next, Urdu Wiktionary last.
     const bySrc = new Map<string, LexEntry>();
     for (const h of [...hits].sort((x, y) => rank(x.src) - rank(y.src))) if (!bySrc.has(h.src)) bySrc.set(h.src, h);
     const [e, other] = [...bySrc.values()];
     const href = (x: LexEntry) => x.ref ?? lex.sources[x.src]?.url;
-    const guess = fold(c) !== folded;
+    const guess = fold(c) !== folded || (isLoose && fold(hits[0].hw) !== folded);
     return {
       hw: e.hw,
       romanized: e.roman ?? '',
@@ -152,6 +165,37 @@ function fromLexicon(word: string): DictMeaning | undefined {
 /** Sources of the lexicon, for the about page and card footers. */
 export function lexiconSources(): Record<string, LexSource> {
   return loadLexicon()?.sources ?? {};
+}
+
+/* ---------- machine-written glosses ---------- */
+
+interface Gloss { pos: string; senses: string[]; base: string; form: string; sure: boolean }
+let glosses: Map<string, Gloss> | null | undefined;
+function loadGlosses() {
+  if (glosses !== undefined) return glosses;
+  const file = path.join(process.cwd(), 'src/data/glosses.json');
+  if (!fs.existsSync(file)) return (glosses = null);
+  const raw = JSON.parse(fs.readFileSync(file, 'utf8')) as { words: Record<string, Gloss> };
+  return (glosses = new Map(Object.entries(raw.words)));
+}
+
+/** The last resort for a word no dictionary has: a gloss written from its lines in the poems. */
+function fromGlosses(word: string, locale: 'en' | 'pa'): DictMeaning | undefined {
+  const g = loadGlosses()?.get(fold(word));
+  if (!g) return undefined;
+  const base = g.base && fold(g.base) !== fold(word) ? g.base : undefined;
+  return {
+    hw: fold(word),
+    romanized: '',
+    pos: g.pos === 'name' ? 'proper noun' : g.pos,
+    senses: g.senses,
+    lang: 'en',
+    source: locale === 'pa' ? 'پنجابی ڈاٹ نیٹ (AI نال لکھیا، اجے پرکھیا نہیں)' : 'punjabi.net gloss (AI-assisted, unverified)',
+    base,
+    guess: base ? !g.sure || undefined : undefined,
+    form: g.form || undefined,
+    machine: true,
+  };
 }
 
 /* ---------- any text ---------- */
@@ -179,7 +223,7 @@ export async function meaningsFor(
       if (!k || lookup.has(k) || tried.has(k)) continue;
       tried.add(k);
       const e = dict.get(fold(w));
-      const m = e ? fromDictionary(e, locale, href) : fromLexicon(w);
+      const m = e ? fromDictionary(e, locale, href) : fromLexicon(w) ?? fromGlosses(w, locale);
       if (!m) continue;
       if (locale === 'pa') m.romanized = ''; // /pa shows no romanisation
       const id = `${m.source}|${m.hw}|${m.base ?? ''}`;

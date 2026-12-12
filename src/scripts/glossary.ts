@@ -13,7 +13,7 @@
  * jump, Enter or Space opens, Escape closes. The "Word meanings" toolbar button
  * (poem pages) turns all this on and off, remembered as pn-meanings.
  */
-interface Dict { hw: string; romanized: string; pos: string; senses: string[]; lang?: 'en' | 'pa'; href?: string; source: string; base?: string; guess?: boolean; also?: { senses: string[]; source: string; href?: string } }
+interface Dict { hw: string; romanized: string; pos: string; senses: string[]; lang?: 'en' | 'pa'; href?: string; source: string; base?: string; guess?: boolean; machine?: boolean; form?: string; also?: { senses: string[]; source: string; href?: string } }
 interface Meaning { en?: string; pos?: string; roman?: string; base?: string; note?: string; draft?: boolean; dict?: Dict }
 interface Data { items: Meaning[]; pos: Record<string, string>; base: string; guess?: string; keys?: Record<string, number> }
 
@@ -145,8 +145,9 @@ export function initGlossary() {
     $('[data-pron]').hidden = !pron;
     $('[data-en]').textContent = m.en ?? '';
     $('[data-en]').hidden = !m.en;
-    $('[data-note]').textContent = m.note ?? '';
-    $('[data-note]').hidden = !m.note;
+    const note = m.note ?? m.dict?.form;
+    $('[data-note]').textContent = note ?? '';
+    $('[data-note]').hidden = !note;
     const dict = $('[data-dict]');
     dict.hidden = !m.dict;
     dict.classList.toggle('gloss__dict--only', !m.en);
@@ -177,6 +178,7 @@ export function initGlossary() {
       }
     }
     $('[data-draft]').hidden = !m.draft;
+    $('[data-machine]').hidden = !m.dict?.machine;
 
     open?.setAttribute('aria-expanded', 'false');
     open?.classList.remove('is-open');

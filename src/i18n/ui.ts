@@ -664,6 +664,10 @@ export const ui = {
   'gloss.also': { en: 'Same spelling in', pa: 'ایہو لفظ ایس وچ وی:' },
   'gloss.see': { en: 'See meaning', pa: 'معنی ویکھو' },
   'gloss.source': { en: 'Source', pa: 'حوالہ' },
+  'gloss.machine': {
+    en: 'Written with AI from this word’s lines in the poems; no dictionary we use lists it. Not yet checked by an editor.',
+    pa: 'ایہ معنی AI نال کویتاواں دیاں سطراں توں لکھے گئے، ساڈی کسے لغت وچ ایہ لفظ نہیں۔ اجے کسے سمپادک نے نہیں پرکھے۔',
+  },
   'gloss.draft': {
     en: 'Editorial gloss, not yet reviewed.',
     pa: 'سمپادکی معنی، حالے جانچے نہیں گئے۔',
