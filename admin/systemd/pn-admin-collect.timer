@@ -1,0 +1,9 @@
+[Unit]
+Description=punjabii.net admin: pull numbers four times a day (01:00 UTC = 06:00 in Pakistan)
+
+[Timer]
+OnCalendar=*-*-* 01,07,13,19:00:00 UTC
+Persistent=true
+
+[Install]
+WantedBy=timers.target

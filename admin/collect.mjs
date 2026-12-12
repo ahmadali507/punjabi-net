@@ -1,0 +1,182 @@
+/**
+ * Collector: pulls numbers into the dashboard's database. Run by the pn-admin-collect timer and by hand:
+ *   node admin/collect.mjs
+ * Each source is tried on its own; one failing never stops the others. Nothing here writes to the site.
+ */
+import { execFileSync } from 'node:child_process';
+import { cf, gql, zoneIds } from './cf.mjs';
+import { REPO, SITE } from './config.mjs';
+import { db, now, setMetric, setFact, setConnection, addEvent, setToplist, lastDays } from './db.mjs';
+
+const notes = [];
+const fails = [];
+async function step(name, fn) {
+  try {
+    const note = await fn();
+    if (note) notes.push(note);
+  } catch (e) {
+    fails.push(`${name}: ${e.message}`);
+  }
+}
+
+/** Search-engine crawlers, by the browser family Cloudflare reports. */
+const CRAWLERS = [
+  ['google', /google/i], ['bing', /bing/i], ['yandex', /yandex/i], ['apple', /applebot/i],
+];
+const OTHER_BOT = /bot|spider|crawl|slurp|curl|python|go-http|unknown|wget|scrap|headless/i;
+
+/** Server-side traffic, as Cloudflare saw it. Mostly machines: this is not a visitor count. */
+async function serverTraffic() {
+  const { zone } = await zoneIds();
+  const days = lastDays(40);
+  const data = await gql(`{ viewer { zones(filter:{zoneTag:"${zone}"}) {
+    httpRequests1dGroups(limit: 60, filter:{date_geq:"${days[0]}", date_leq:"${days.at(-1)}"}, orderBy:[date_ASC]) {
+      dimensions { date } sum { requests pageViews browserMap { pageViews uaBrowserFamily } responseStatusMap { requests edgeResponseStatus } }
+    } } } }`);
+  const groups = data.viewer.zones[0]?.httpRequests1dGroups ?? [];
+  for (const g of groups) {
+    const day = g.dimensions.date;
+    const crawl = { google: 0, bing: 0, yandex: 0, apple: 0, other: 0 };
+    let browsers = 0;
+    for (const b of g.sum.browserMap) {
+      const hit = CRAWLERS.find(([, re]) => re.test(b.uaBrowserFamily));
+      if (hit) crawl[hit[0]] += b.pageViews;
+      else if (OTHER_BOT.test(b.uaBrowserFamily)) crawl.other += b.pageViews;
+      else browsers += b.pageViews;
+    }
+    setMetric('server', day, 'requests', g.sum.requests);
+    setMetric('server', day, 'pageviews', g.sum.pageViews);
+    setMetric('server', day, 'browser_named', browsers);
+    for (const k in crawl) setMetric('server', day, `crawl.${k}`, crawl[k]);
+    const st = (lo, hi) => g.sum.responseStatusMap.filter((s) => s.edgeResponseStatus >= lo && s.edgeResponseStatus <= hi).reduce((a, s) => a + s.requests, 0);
+    setMetric('server', day, 'status.404', st(404, 404));
+    setMetric('server', day, 'status.5xx', st(500, 599));
+  }
+  setConnection('cloudflare', 'Cloudflare', 'ok', 'token works', 10);
+  return `server traffic for ${groups.length} days`;
+}
+
+/**
+ * Real visitors, from the Cloudflare Web Analytics beacon already on the site (browsers only, no bots).
+ * Needs the token permission "Account Analytics: Read".
+ */
+async function visitors() {
+  const { account } = await zoneIds();
+  const days = lastDays(40);
+  const base = `accountTag:"${account}"`;
+  const range = (d) => `date_geq:"${d[0]}", date_leq:"${d.at(-1)}", requestHost:"${new URL(SITE).host}", bot:0`;
+  let data;
+  try {
+    data = await gql(`{ viewer { accounts(filter:{${base}}) {
+      days: rumPageloadEventsAdaptiveGroups(limit: 60, filter:{${range(days)}}, orderBy:[date_ASC]) { count sum { visits } dimensions { date } }
+    } } }`);
+  } catch (e) {
+    const denied = /not authorized|authz|access/i.test(e.message);
+    setConnection('visitors', 'Visitor stats', denied ? 'warn' : 'error',
+      denied ? 'token needs "Account Analytics: Read"' : e.message.slice(0, 120), 20);
+    if (denied) return 'visitor stats: permission missing';
+    throw e;
+  }
+  for (const g of data.viewer.accounts[0]?.days ?? []) {
+    setMetric('visitors', g.dimensions.date, 'pageviews', g.count);
+    setMetric('visitors', g.dimensions.date, 'visits', g.sum.visits);
+  }
+  const week = lastDays(7);
+  const tops = { page: 'requestPath', referrer: 'refererHost', country: 'countryName', device: 'deviceType' };
+  for (const [kind, dim] of Object.entries(tops)) {
+    try {
+      const d = await gql(`{ viewer { accounts(filter:{${base}}) {
+        rows: rumPageloadEventsAdaptiveGroups(limit: 15, filter:{${range(week)}}, orderBy:[count_DESC]) { count dimensions { ${dim} } }
+      } } }`);
+      setToplist('visitors', kind, (d.viewer.accounts[0]?.rows ?? []).map((r) => [r.dimensions[dim] || '(direct)', r.count]));
+    } catch (e) {
+      fails.push(`visitors by ${kind}: ${e.message}`);
+    }
+  }
+  setConnection('visitors', 'Visitor stats', 'ok', 'Cloudflare Web Analytics', 20);
+  return 'visitor stats';
+}
+
+/** Latest deployment of the live site. Needs the token permission "Cloudflare Pages: Read". */
+async function pages() {
+  const { account } = await zoneIds();
+  let projects;
+  try {
+    projects = await cf(`/accounts/${account}/pages/projects`);
+  } catch (e) {
+    const denied = /authentic|authoriz|permission/i.test(e.message);
+    setConnection('pages', 'Deploy status', denied ? 'warn' : 'error', denied ? 'token needs "Cloudflare Pages: Read"' : e.message.slice(0, 120), 30);
+    if (denied) return 'deploy status: permission missing';
+    throw e;
+  }
+  const p = projects.find((x) => (x.domains ?? []).includes(new URL(SITE).host)) ?? projects[0];
+  const d = p?.latest_deployment;
+  if (d) {
+    setFact('deploy', {
+      project: p.name, at: d.created_on, status: d.latest_stage?.status ?? null,
+      commit: d.deployment_trigger?.metadata?.commit_hash?.slice(0, 7) ?? null,
+      message: d.deployment_trigger?.metadata?.commit_message?.split('\n')[0] ?? null,
+    });
+  }
+  setConnection('pages', 'Deploy status', 'ok', p ? `project ${p.name}` : 'no project found', 30);
+  return 'deploy status';
+}
+
+/** What the live site publishes: page count from the sitemaps, and whether the home page answers. */
+async function liveSite() {
+  const t0 = Date.now();
+  const home = await fetch(SITE, { signal: AbortSignal.timeout(20_000) });
+  setFact('live', { status: home.status, ms: Date.now() - t0, at: now() });
+  const locs = (xml) => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  const index = await (await fetch(`${SITE}/sitemap-index.xml`, { signal: AbortSignal.timeout(20_000) })).text();
+  const parts = {};
+  let total = 0;
+  for (const url of locs(index)) {
+    const n = locs(await (await fetch(url, { signal: AbortSignal.timeout(30_000) })).text()).length;
+    const name = /sitemap-([a-z]+)-/.exec(url)?.[1] ?? 'other';
+    parts[name] = (parts[name] ?? 0) + n;
+    total += n;
+  }
+  setFact('sitemap', { total, parts, at: now() });
+  setMetric('site', new Date().toISOString().slice(0, 10), 'pages', total);
+  return `${total} pages in the sitemap`;
+}
+
+/** How far the code on this server is ahead of GitHub, which is what the live site is built from. */
+async function backlog() {
+  const git = (...a) => execFileSync('git', a, { cwd: REPO, encoding: 'utf8', timeout: 60_000 }).trim();
+  try { git('fetch', '--quiet', 'origin'); } catch { /* offline: use the last known state */ }
+  const count = Number(git('rev-list', '--count', 'origin/main..main'));
+  const items = git('log', 'origin/main..main', '--format=%ad%x09%s', '--date=short', '-n', '60')
+    .split('\n').filter(Boolean).map((l) => { const [date, subject] = l.split('\t'); return { date, subject }; });
+  const live = git('log', 'origin/main', '-1', '--format=%ad%x09%h%x09%s', '--date=short').split('\t');
+  setFact('backlog', { count, items, live: { date: live[0], commit: live[1], subject: live[2] } });
+  setConnection('github', 'GitHub', 'ok', count ? `${count} changes not published` : 'in step with the server', 40);
+  return count ? `${count} unpublished changes` : null;
+}
+
+/** Sources that are not linked yet keep an honest "not linked" row until their collector exists. */
+function placeholders() {
+  const off = (name, label, detail, sort) => {
+    if (!db.prepare("select 1 from connection where name = ? and status != 'off'").get(name)) setConnection(name, label, 'off', detail, sort);
+  };
+  off('gsc', 'Search Console', 'not linked', 50);
+  off('bing', 'Bing Webmaster', 'not linked', 51);
+  off('youtube', 'YouTube', 'not linked', 60);
+  off('instagram', 'Instagram', 'not linked', 61);
+  off('tiktok', 'TikTok', 'not linked', 62);
+}
+
+const run = db.prepare('insert into run (started_at, status) values (?, ?)').run(now(), 'running');
+await step('Server traffic', serverTraffic);
+await step('Visitor stats', visitors);
+await step('Deploy status', pages);
+await step('Live site', liveSite);
+await step('Unpublished changes', backlog);
+placeholders();
+const status = fails.length ? (notes.length ? 'partial' : 'failed') : 'ok';
+const summary = [notes.join(', '), fails.length ? `Problems: ${fails.join(' | ')}` : ''].filter(Boolean).join('. ');
+db.prepare('update run set finished_at = ?, status = ?, summary = ? where id = ?').run(now(), status, summary, run.lastInsertRowid);
+addEvent('collect', status === 'ok' ? 'Pulled the latest numbers' : `Pulled numbers, with problems: ${fails.join(' | ')}`);
+console.log(status, '-', summary);
+process.exit(status === 'failed' ? 1 : 0);

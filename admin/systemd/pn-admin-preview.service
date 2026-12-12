@@ -1,0 +1,8 @@
+[Unit]
+Description=punjabii.net admin: temporary preview link (until admin.punjabii.net is set up)
+After=network-online.target pn-admin.service
+
+[Service]
+ExecStart=/home/azureuser/.local/bin/cloudflared tunnel --no-autoupdate --url http://127.0.0.1:4400
+Restart=always
+RestartSec=5

@@ -1,0 +1,12 @@
+[Unit]
+Description=punjabii.net admin dashboard (127.0.0.1:4400)
+After=network-online.target
+
+[Service]
+WorkingDirectory=/home/azureuser/.t3/projects/punjabi-net
+ExecStart=/home/azureuser/.local/node/bin/node admin/server.mjs
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target

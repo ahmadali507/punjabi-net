@@ -1,0 +1,11 @@
+[Unit]
+Description=punjabii.net admin: Cloudflare tunnel for admin.punjabii.net
+After=network-online.target pn-admin.service
+
+[Service]
+ExecStart=/home/azureuser/.local/bin/cloudflared tunnel --no-autoupdate run --token-file %h/.config/punjabii-admin/tunnel-token
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
