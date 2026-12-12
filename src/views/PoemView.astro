@@ -28,13 +28,21 @@ const en = locale === 'en';
 
 const poet = (await getEntry(d.poet))!;
 const form = (await getEntry(d.form))!;
-const more = (await poemsByPoet(poet.id)).filter((p) => p.id !== poem.id && (!d.work || p.data.work?.id.id !== d.work.id.id)).slice(0, 6);
+// More from this poet: the six poems that come after this one in the poet's list (wrapping round),
+// not the list's first six, so each page suggests different poems and every poem is linked from others.
+const byPoet = await poemsByPoet(poet.id);
+const self = byPoet.findIndex((p) => p.id === poem.id);
+const more = [...byPoet.slice(self + 1), ...byPoet.slice(0, Math.max(self, 0))]
+  .filter((p) => p.id !== poem.id && (!d.work || p.data.work?.id.id !== d.work.id.id))
+  .slice(0, 6);
 // A part of a qissa, book or collection: where it sits, and its neighbours.
 const work = d.work ? (await getEntry(d.work.id))! : undefined;
 const siblings = d.work ? await poemsOfWork(d.work.id.id) : [];
 const at = siblings.findIndex((p) => p.id === poem.id);
 const prevPart = at > 0 ? siblings[at - 1] : undefined;
 const nextPart = at >= 0 && at < siblings.length - 1 ? siblings[at + 1] : undefined;
+// The parts that follow, by title, at the foot of the page: the bar at the top only gives numbers.
+const nextParts = at >= 0 ? siblings.slice(at + 1, at + 7) : [];
 const { Content } = await render(poem);
 const hasNotes = Boolean(poem.body?.trim());
 const { items: gloss, lookup } = await wordMeanings(poem, (id) => localePath(locale, `/dictionary/${id}`), locale);
@@ -208,6 +216,22 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
           <div><dt><T k="poem.verification" /></dt><dd>{verificationPa(d.verification_note)}</dd></div>
         )}
       </dl>
+
+      {work && nextParts.length > 0 && (
+        <section class="more no-print" aria-labelledby="next-parts" data-pagefind-ignore>
+          <h2 class="eyebrow" id="next-parts"><T k="work.next" /> · {en ? work.data.title_en : <Pa t={work.data.title} />}</h2>
+          <ul class="poem-list">
+            {nextParts.map((p) => (
+              <li>
+                <span class="poem-list__n muted">{num(p.data.work!.n)}</span>
+                <a href={localePath(locale, `/poems/${p.id}`)}><Pa t={p.data.title} /></a>
+                {en && p.data.title_en && <span class="muted" lang="en"> {p.data.title_en}</span>}
+                {p.data.verses.length === 0 && <span class="badge"><T k="poem.textPending" /></span>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <aside class="poet-card no-print" aria-labelledby="about-poet" data-pagefind-ignore>
         <h2 class="eyebrow" id="about-poet"><T k="poem.aboutPoet" /></h2>
