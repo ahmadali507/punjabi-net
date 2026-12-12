@@ -205,7 +205,6 @@ function placeholders() {
     if (!db.prepare("select 1 from connection where name = ? and status != 'off'").get(name)) setConnection(name, label, 'off', detail, sort);
   };
   off('gsc', 'Search Console', 'not linked', 50);
-  off('bing', 'Bing Webmaster', 'not linked', 51);
   off('youtube', 'YouTube', 'not linked', 60);
   off('instagram', 'Instagram', 'not linked', 61);
   off('tiktok', 'TikTok', 'not linked', 62);

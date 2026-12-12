@@ -63,6 +63,8 @@ export function today() {
     brief.push(['info', `Google's crawler read ${num(sum(c7.google))} pages in the last 7 days. Bing's read ${num(sum(c7.bing))}.`]);
   }
   if (live) brief.push([live.status === 200 ? 'ok' : 'bad', live.status === 200 ? `The live site is up and answered in ${num(live.ms)} ms. It lists ${num(site?.total)} pages.` : `The live site answered with an error (${live.status}).`]);
+  const dep = fact('deploy');
+  if (dep?.at) brief.push([dep.status === 'success' ? 'ok' : dep.status === 'failure' ? 'bad' : 'info', `Last site rebuild: ${dateTime(dep.at)} ${ZONE_LABEL}, ${dep.status ?? 'in progress'} (${dep.message ?? dep.commit ?? ''}).`]);
   if (backlog?.count) brief.push(['warn', `${backlog.count} changes on this server are not on the live site yet.`]);
   if (fact('autopilot.state', 'on') === 'paused') brief.push(['warn', 'The autopilot is paused.']);
 

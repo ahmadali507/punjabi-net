@@ -144,7 +144,15 @@ export const FORBIDDEN = [
 ];
 
 export function changedFiles() {
-  return git(['status', '--porcelain', '--untracked-files=all']).split('\n').filter(Boolean)
-    .map((l) => l.slice(3).replace(/^"|"$/g, '').split(' -> ').pop())
-    .filter((f) => !f.startsWith('.autopilot/') && f !== 'node_modules');
+  // Porcelain lines start with a two-letter status and a space, so the output must not be trimmed.
+  const raw = execFileSync('git', ['status', '--porcelain', '-z', '--untracked-files=all'], { cwd: WORK, encoding: 'utf8' });
+  const out = [];
+  const parts = raw.split('\0');
+  for (let i = 0; i < parts.length; i++) {
+    const e = parts[i];
+    if (e.length < 4) continue;
+    out.push(e.slice(3));
+    if (e[0] === 'R' || e[0] === 'C') i++; // a rename is followed by its old path
+  }
+  return out.filter((f) => !f.startsWith('.autopilot/') && f !== 'node_modules');
 }
