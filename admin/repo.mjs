@@ -36,6 +36,31 @@ export function cleanWorktree() {
   try { git(['worktree', 'prune'], REPO); } catch { /* nothing to prune */ }
 }
 
+/** Build output that local previews leave in the main checkout; every build makes it again. */
+const BUILD_OUTPUTS = ['dist', 'dist-preview'];
+
+/**
+ * Deletes the main checkout's build output (about 1 GB) once nobody is using it: no process has a file
+ * open in it, no build or preview is running there, and nothing in it changed for `idleMinutes`.
+ * Returns the MB freed. The autopilot never needs it: it builds in its own worktree.
+ */
+export function cleanBuildOutputs({ idleMinutes = 60 } = {}) {
+  const sh = (cmd) => { try { return execFileSync('bash', ['-c', cmd], { cwd: REPO, encoding: 'utf8', timeout: 120_000 }).trim(); } catch (e) { return (e.stdout ?? '').trim(); } };
+  // A build or preview started from the main checkout (astro, pagefind, npm run build/preview).
+  const busy = sh(`for p in /proc/[0-9]*; do [ "$p" = "/proc/$$" ] && continue; [ "$(readlink $p/cwd 2>/dev/null)" = "${REPO}" ] || continue; tr '\\0' ' ' < $p/cmdline 2>/dev/null | grep -qE 'astro|pagefind|run (build|preview)' && echo busy && break; done`);
+  let freed = 0;
+  for (const name of BUILD_OUTPUTS) {
+    const dir = join(REPO, name);
+    if (!existsSync(dir) || busy) continue;
+    if (sh(`lsof -t +D ${JSON.stringify(dir)} 2>/dev/null | head -1`)) continue;
+    if (sh(`find ${JSON.stringify(dir)} -newermt '-${idleMinutes} minutes' -print -quit`)) continue;
+    const mb = Number(sh(`du -sm ${JSON.stringify(dir)} | cut -f1`)) || 0;
+    rmSync(dir, { recursive: true, force: true });
+    freed += mb;
+  }
+  return freed;
+}
+
 /** Runs a command, keeping the last part of its output. Resolves { code, out }. */
 export function run(cmd, args, { cwd = WORK, timeoutMs = 20 * 60_000, env = {} } = {}) {
   return new Promise((resolve) => {

@@ -8,7 +8,7 @@ import { readFileSync, existsSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { DATA, SITE } from './config.mjs';
 import { db, now, fact, setFact, addEvent, series, lastDays, connection } from './db.mjs';
-import { freshWorktree, cleanWorktree, run, buildAndTest, withPreview, pushToMain, waitForDeploy, withLock, FORBIDDEN, changedFiles, git, WORK } from './repo.mjs';
+import { freshWorktree, cleanWorktree, cleanBuildOutputs, run, buildAndTest, withPreview, pushToMain, waitForDeploy, withLock, FORBIDDEN, changedFiles, git, WORK } from './repo.mjs';
 import { capture } from './shots.mjs';
 import * as gsc from './gsc.mjs';
 
@@ -230,6 +230,10 @@ const outcome = await withLock(async () => {
     finish('failed', `The run stopped with an error: ${e.message.slice(0, 300)}`);
   } finally {
     cleanWorktree();
+    try {
+      const mb = cleanBuildOutputs();
+      if (mb) addEvent('cleanup', `Removed ${mb} MB of old local build output`);
+    } catch (e) { addEvent('cleanup', `Cleanup failed: ${e.message.slice(0, 200)}`); }
   }
 });
 if (outcome?.locked) finish('skipped', 'Another autopilot job was already running.');

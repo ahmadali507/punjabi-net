@@ -10,3 +10,5 @@ ExecStartPre=-/home/azureuser/.local/node/bin/node admin/collect.mjs
 ExecStart=/home/azureuser/.local/node/bin/node admin/autopilot.mjs
 TimeoutStartSec=3h
 Nice=5
+# Clean up after every run, including runs that were stopped, timed out or crashed.
+ExecStopPost=-/home/azureuser/.local/node/bin/node admin/cleanup.mjs
