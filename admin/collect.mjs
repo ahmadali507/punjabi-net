@@ -179,7 +179,8 @@ async function searchConsole() {
   const last = daily.at(-1)?.keys[0] ?? end;
   const from28 = iso(new Date(Date.parse(last) - 27 * 864e5));
   const rows = (dim, limit) => gsc.query(site, { startDate: from28, endDate: last, dimensions: [dim], rowLimit: limit })
-    .then((rs) => rs.map((r) => ({ key: r.keys[0], clicks: r.clicks, impressions: r.impressions, ctr: r.ctr, position: r.position })));
+    .then((rs) => rs.map((r) => ({ key: r.keys[0], clicks: r.clicks, impressions: r.impressions, ctr: r.ctr, position: r.position }))
+      .sort((a, b) => b.clicks - a.clicks || b.impressions - a.impressions));
   const queries = await rows('query', 250);
   const pagesTop = await rows('page', 250);
   setFact('gsc.queries', queries.slice(0, 50));
