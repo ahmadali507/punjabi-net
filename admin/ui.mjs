@@ -80,11 +80,12 @@ export const status = (s) => `<span class="st st-${s}" title="${WORD[s] ?? s}"><
  * A line chart. The data rides in a data attribute and admin.js draws it at the real width, with a
  * crosshair tooltip. The table underneath is the same data for anyone who wants the exact numbers.
  */
-export function chart({ days, series, unit = '' }) {
-  const data = { days: days.map(day), series: series.map((s, i) => ({ name: s.name, slot: i + 1, values: s.values })), unit };
+export function chart({ days, series, unit = '', invert = false, digits = 0 }) {
+  const data = { days: days.map(day), series: series.map((s, i) => ({ name: s.name, slot: i + 1, values: s.values })), unit, invert, digits };
+  const cell = (v) => (v == null ? '–' : digits ? `${v.toFixed(digits)}${unit}` : `${num(v)}${unit}`);
   const legend = series.length > 1
     ? `<ul class="legend">${series.map((s, i) => `<li><i class="sw s${i + 1}"></i>${esc(s.name)}</li>`).join('')}</ul>` : '';
-  const rows = days.map((d, i) => `<tr><th scope="row">${day(d)}</th>${series.map((s) => `<td>${num(s.values[i])}</td>`).join('')}</tr>`).reverse().join('');
+  const rows = days.map((d, i) => `<tr><th scope="row">${day(d)}</th>${series.map((s) => `<td>${cell(s.values[i])}</td>`).join('')}</tr>`).reverse().join('');
   return `<figure class="chart" data-chart="${esc(JSON.stringify(data))}">${legend}<div class="plot" role="img" aria-label="Line chart: ${esc(series.map((s) => s.name).join(', '))}, ${day(days[0])} to ${day(days.at(-1))}"></div>
 <details><summary>Show as a table</summary><div class="scroll"><table><thead><tr><th scope="col">Day</th>${series.map((s) => `<th scope="col">${esc(s.name)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div></details></figure>`;
 }
@@ -96,3 +97,46 @@ export function bars(rows) {
 }
 
 export const callout = (title, html, kind = '') => `<div class="callout ${kind}"><h3>${esc(title)}</h3>${html}</div>`;
+
+/**
+ * One bar split into parts that add up to a whole (for example: pages in Google's index, left out,
+ * not checked yet). parts: [{ name, value, cls, mark }]. Legend and numbers always sit beside it.
+ */
+export function stack(parts, { total = null } = {}) {
+  const t = total ?? sum(parts.map((p) => p.value));
+  const shown = parts.filter((p) => p.value > 0);
+  const pc = (v) => (t ? (v / t) * 100 : 0);
+  const pctText = (v) => { const x = pc(v); return x > 0 && x < 1 ? '<1%' : `${Math.round(x)}%`; };
+  return `<div class="stack" role="img" aria-label="${esc(shown.map((p) => `${p.name}: ${num(p.value)}`).join(', '))}">${
+    shown.map((p) => `<i class="${p.cls}" style="flex-grow:${p.value}" title="${esc(p.name)}: ${num(p.value)}"></i>`).join('')}</div>
+<ul class="stack-legend">${parts.map((p) => `<li><i class="sw-box ${p.cls}"></i><span class="lbl">${p.mark ? `<b>${p.mark}</b> ` : ''}${esc(p.name)}</span><span class="v">${num(p.value)} · ${pctText(p.value)}</span></li>`).join('')}</ul>`;
+}
+
+/**
+ * A ranked table with an inline bar in the main number column, so the size of each row reads at a
+ * glance and the exact numbers stay in the table. cols: [{ label, get, fmt?, bar? }].
+ */
+export function rankTable(rows, cols, { empty = 'No data yet.', limit = 15 } = {}) {
+  if (!rows?.length) return `<p class="quiet">${esc(empty)}</p>`;
+  const list = rows.slice(0, limit);
+  const barCol = cols.find((c) => c.bar);
+  const max = barCol ? Math.max(...list.map((r) => barCol.get(r) ?? 0), 1) : 1;
+  const cellOf = (c, r) => {
+    const v = c.get(r);
+    const text = c.html ? c.html(r) : esc(c.fmt ? c.fmt(v, r) : typeof v === 'number' ? num(v) : v ?? '–');
+    if (!c.bar) return text;
+    const w = v ? Math.max(1, (v / max) * 100) : 0;
+    return `<span class="cellbar"><span class="track">${w ? `<i style="width:${w.toFixed(1)}%"></i>` : ''}</span><span>${text}</span></span>`;
+  };
+  return `<div class="scroll"><table class="rank"><thead><tr>${cols.map((c) => `<th scope="col"${c.bar ? ' class="barcol"' : ''}>${esc(c.label)}</th>`).join('')}</tr></thead><tbody>${
+    list.map((r) => `<tr>${cols.map((c, i) => (i === 0 ? `<th scope="row" class="wrap" dir="auto">${cellOf(c, r)}</th>` : `<td${c.bar ? ' class="barcol"' : ''}>${cellOf(c, r)}</td>`)).join('')}</tr>`).join('')
+  }</tbody></table></div>${rows.length > limit ? `<p class="foot">Top ${limit} of ${num(rows.length)}.</p>` : ''}`;
+}
+
+/** A change in percent as a small arrow and number; null when there is nothing fair to compare. */
+export const change = (now, before, { min = 5, invert = false } = {}) => {
+  if (before == null || before < min) return '<span class="quiet">–</span>';
+  const p = Math.round(((now - before) / before) * 100);
+  const good = invert ? p <= 0 : p >= 0;
+  return `<span class="delta ${good ? 'up' : 'down'}">${p >= 0 ? '▲' : '▼'} ${Math.abs(p)}%</span>`;
+};

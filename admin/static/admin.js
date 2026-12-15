@@ -2,7 +2,7 @@
    carries the same numbers, so nothing depends on this script. */
 (() => {
   const NS = 'http://www.w3.org/2000/svg';
-  const fmt = new Intl.NumberFormat('en');
+  const fmt = new Intl.NumberFormat('en', { maximumFractionDigits: 1 });
   const short = (v) => (v >= 1e6 ? `${+(v / 1e6).toFixed(1)}M` : v >= 1e4 ? `${+(v / 1e3).toFixed(0)}K` : fmt.format(v));
   function niceMax(v) {
     if (v <= 0) return 4;
@@ -27,14 +27,18 @@
     const longest = Math.max(...data.series.map((s) => s.name.length));
     const m = { l: 38, r: direct ? 14 + longest * 6.6 : 12, t: 10, b: 24 };
     const max = niceMax(Math.max(...data.series.flatMap((s) => s.values.map((v) => v ?? 0))));
+    const lo = data.invert ? 1 : 0;
     const x = (i) => m.l + (n === 1 ? 0 : (i / (n - 1)) * (W - m.l - m.r));
-    const y = (v) => m.t + (1 - v / max) * (H - m.t - m.b);
+    /* invert: rank charts, where 1 is best and sits at the top */
+    const y = (v) => m.t + (data.invert ? (v - lo) / (max - lo) : 1 - v / max) * (H - m.t - m.b);
+    const unit = data.unit || '';
+    const label = (v) => (data.digits ? `${(+v).toFixed(data.digits)}${unit}` : `${fmt.format(v)}${unit}`);
 
     plot.textContent = '';
     const svg = el('svg', { viewBox: `0 0 ${W} ${H}` }, plot);
-    for (const t of [0, max / 2, max]) {
+    for (const t of data.invert ? [1, Math.round((1 + max) / 2), max] : [0, max / 2, max]) {
       el('line', { class: 'grid-line', x1: m.l, x2: W - m.r, y1: y(t), y2: y(t) }, svg);
-      el('text', { x: m.l - 8, y: y(t) + 4, 'text-anchor': 'end' }, svg).textContent = short(t);
+      el('text', { x: m.l - 8, y: y(t) + 4, 'text-anchor': 'end' }, svg).textContent = data.invert ? `#${t}` : short(t) + unit;
     }
     const ticks = n > 2 ? [0, Math.floor((n - 1) / 2), n - 1] : [0, n - 1];
     ticks.forEach((i, k) => {
@@ -104,7 +108,7 @@
         const name = document.createElement('span');
         name.textContent = s.name;
         const val = document.createElement('span');
-        val.textContent = v == null ? '–' : fmt.format(v);
+        val.textContent = v == null ? '–' : data.invert ? `#${(+v).toFixed(1)}` : label(v);
         row.append(dot, name, val);
         tip.appendChild(row);
       });

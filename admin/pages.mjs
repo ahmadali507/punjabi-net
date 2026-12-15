@@ -1,5 +1,6 @@
 /** The five dashboard pages. Every number comes from the database; anything not connected says so. */
 import { db, series, fact, connections, connection, lastDays } from './db.mjs';
+import { gscPage, RANGES, sectionHead } from './searchpage.mjs';
 import { esc, num, day, time, dateTime, ZONE_LABEL, sum, head, panel, tile, status, chart, bars, callout } from './ui.mjs';
 
 const ENGINES = [['google', 'Google'], ['bing', 'Bing'], ['yandex', 'Yandex'], ['apple', 'Apple']];
@@ -111,48 +112,8 @@ export function today() {
   ].join('\n');
 }
 
-function gscSection() {
-  const gd = gscDays(28);
-  const cv = series('gsc', 'clicks', gd), iv = series('gsc', 'impressions', gd), pos = series('gsc', 'position', gd);
-  const clicks = sum(cv), imps = sum(iv);
-  const range = fact('gsc.range');
-  const prevDays = gd.length ? db.prepare("select distinct day from metric where source = 'gsc' and day < ? order by day desc limit 28").all(gd[0]).map((r) => r.day) : [];
-  const prev = (key) => sum(series('gsc', key, prevDays.slice().reverse()));
-  const enough = prevDays.length >= 20;
-  const avgPos = imps ? sum(gd.map((_, i) => (pos[i] ?? 0) * (iv[i] ?? 0))) / imps : null;
-  const tiles = [
-    tile({ label: 'Clicks · 28 days', value: num(clicks), delta: enough ? pct(clicks, prev('clicks')) : null, sub: enough ? 'vs the 28 days before' : '', spark: cv }),
-    tile({ label: 'Times shown · 28 days', value: num(imps), delta: enough ? pct(imps, prev('impressions')) : null, sub: enough ? 'vs the 28 days before' : '', spark: iv }),
-    tile({ label: 'Click rate', value: imps ? `${((clicks / imps) * 100).toFixed(1)}%` : '–', sub: 'clicks ÷ times shown' }),
-    tile({ label: 'Average position', value: avgPos ? `#${avgPos.toFixed(1)}` : '–', sub: 'lower is better' }),
-  ].join('');
-  const table = (rows, label, link) => (rows?.length
-    ? `<div class="scroll"><table><thead><tr><th scope="col">${label}</th><th scope="col">Clicks</th><th scope="col">Shown</th><th scope="col">Position</th></tr></thead><tbody>${
-      rows.slice(0, 12).map((r) => {
-        let k = r.key;
-        if (link) { try { k = decodeURIComponent(k.replace(/^https?:\/\/[^/]+/, '')) || '/'; } catch { /* keep raw */ } }
-        return `<tr><th scope="row" class="wrap">${esc(k)}</th><td>${num(r.clicks)}</td><td>${num(r.impressions)}</td><td>${r.position.toFixed(1)}</td></tr>`;
-      }).join('')
-    }</tbody></table></div>` : '<p class="quiet">No data yet.</p>');
-  const chances = fact('gsc.chances') ?? [];
-  const maps = fact('gsc.sitemaps') ?? [];
-  return [
-    `<div class="tiles">${tiles}</div>`,
-    gd.length ? '<div class="grid two-even">' + panel('Clicks from Google', chart({ days: gd, series: [{ name: 'Clicks', values: cv }] }), { note: `${day(gd[0])} – ${day(gd.at(-1))}` })
-      + panel('Times shown in Google', chart({ days: gd, series: [{ name: 'Times shown', values: iv }] })) + '</div>' : '',
-    '<div class="grid two-even">',
-    panel('Top searches', table(fact('gsc.queries'), 'Search', false), { note: '28 days' }),
-    panel('Top pages', table(fact('gsc.pages'), 'Page', true), { note: '28 days' }),
-    '</div>',
-    '<div class="grid two">',
-    panel('Chances I spotted', chances.length ? `<p class="lede">Searches where Google shows the site often but below the top results. The autopilot reads this list every day.</p>${table(chances, 'Search', false)}` : '<p class="quiet">None yet. They appear once Google shows the site for more searches.</p>'),
-    panel('Sitemaps in Search Console', maps.length ? `<ul class="cons">${maps.map((m) => `<li>${status(m.errors ? 'error' : 'ok')}<span class="name">${esc(m.path.replace(/^https?:\/\/[^/]+/, ''))}</span><small>${m.read ? `read ${esc(dateTime(m.read))}` : 'not read yet'} · ${num(m.submitted)} pages${m.errors ? ` · ${m.errors} errors` : ''}</small></li>`).join('')}</ul>` : '<p class="quiet">No sitemap submitted in Search Console yet.</p>'),
-    '</div>',
-    `<p class="foot">Search Console property ${esc(range?.property ?? '')}. Google's numbers arrive 2–3 days late.</p>`,
-  ].join('\n');
-}
-
-export function search() {
+export function search(params = new URLSearchParams()) {
+  const range = RANGES.some(([k]) => k === params.get('range')) ? params.get('range') : '28';
   const days = serverDays(30);
   const c = crawl(days);
   const site = fact('sitemap');
@@ -172,9 +133,10 @@ export function search() {
   const g = connection('gsc');
 
   return [
-    head('How people find the site on Google', linked('gsc') ? 'From Google Search Console, read four times a day.' : 'Clicks and rankings appear here once Search Console is linked.'),
-    linked('gsc') ? gscSection()
+    head('How people find the site on Google', linked('gsc') ? 'Everything from Google Search Console, pulled four times a day, so you never need to open it.' : 'Clicks and rankings appear here once Search Console is linked.'),
+    linked('gsc') ? gscPage(range)
       : callout(g?.status === 'warn' ? 'Search Console is almost linked' : 'Google Search Console is not linked yet', `<p>${g?.status === 'warn' ? esc(g.detail) : 'Clicks, times shown, click rate, rankings and top searches all come from Search Console. Until it is linked, this tab shows only what the server can see: how often each search engine comes to read the site.'}</p>`, 'warn'),
+    sectionHead('Search engines reading the site', 'What the server sees: how often each search engine comes to read pages.'),
     panel('Search engines reading the site', days.length ? `<p class="lede">${esc(pace)}</p>${chart({ days, series: ENGINES.map(([k, name]) => ({ name, values: c[k] })) })}` : '<p class="quiet">No numbers yet.</p>', { note: 'pages read per day' }),
     '<div class="grid two">',
     panel('Last 7 days against the week before', days.length ? table : '<p class="quiet">No numbers yet.</p>'),

@@ -37,7 +37,7 @@ async function accessToken() {
 export const serviceEmail = () => (hasKey() ? JSON.parse(readFileSync(KEY, 'utf8')).client_email : null);
 
 async function call(path, body) {
-  const res = await fetch(API + path, {
+  const res = await fetch(path.startsWith('https://') ? path : API + path, {
     method: body ? 'POST' : 'GET',
     headers: { Authorization: `Bearer ${await accessToken()}`, ...(body ? { 'Content-Type': 'application/json' } : {}) },
     body: body ? JSON.stringify(body) : undefined,
@@ -67,4 +67,20 @@ export async function query(site, body) {
 
 export async function sitemaps(site) {
   return (await call(`/sites/${encodeURIComponent(site)}/sitemaps`)).sitemap ?? [];
+}
+
+/** Google's index status for one page (URL Inspection API: about 2,000 a day per property). */
+export async function inspect(site, url) {
+  const r = await call('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', { inspectionUrl: url, siteUrl: site, languageCode: 'en' });
+  return r.inspectionResult ?? {};
+}
+
+/** Every row of a Search Analytics query, page by page (25,000 rows a page). */
+export async function queryAll(site, body) {
+  const out = [];
+  for (let start = 0; ; start += 25_000) {
+    const rows = await query(site, { ...body, rowLimit: 25_000, startRow: start });
+    out.push(...rows);
+    if (rows.length < 25_000) return out;
+  }
 }

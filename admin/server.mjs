@@ -135,7 +135,7 @@ const server = createServer(async (req, res) => {
     const route = ROUTES[path];
     if (route && req.method === 'GET') {
       const [active, title, render] = route;
-      return send(res, 200, layout({ title, active, body: render(), asset: ASSET, synced: pages.lastSync(), autopilot: autoState() }));
+      return send(res, 200, layout({ title, active, body: render(url.searchParams), asset: ASSET, synced: pages.lastSync(), autopilot: autoState() }));
     }
     return send(res, 404, layout({ title: 'Not found', active: '', body: '<div class="head"><h1>Page not found</h1></div>', asset: ASSET, synced: pages.lastSync() }));
   } catch (e) {

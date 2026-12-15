@@ -6,6 +6,7 @@
 import { execFileSync } from 'node:child_process';
 import { cf, gql, zoneIds } from './cf.mjs';
 import * as gsc from './gsc.mjs';
+import { syncRows, syncTypes, syncAppearance, inspectBatch, saveSiteUrls } from './gscsync.mjs';
 import { REPO, SITE } from './config.mjs';
 import { db, now, setMetric, setFact, setConnection, addEvent, setToplist, lastDays } from './db.mjs';
 
@@ -132,13 +133,17 @@ async function liveSite() {
   const index = await (await fetch(`${SITE}/sitemap-index.xml`, { signal: AbortSignal.timeout(20_000) })).text();
   const parts = {};
   let total = 0;
+  const all = [];
   for (const url of locs(index)) {
-    const n = locs(await (await fetch(url, { signal: AbortSignal.timeout(30_000) })).text()).length;
+    const list = locs(await (await fetch(url, { signal: AbortSignal.timeout(30_000) })).text());
+    all.push(...list);
+    const n = list.length;
     const name = /sitemap-([a-z]+)-/.exec(url)?.[1] ?? 'other';
     parts[name] = (parts[name] ?? 0) + n;
     total += n;
   }
   setFact('sitemap', { total, parts, at: now() });
+  if (all.length) saveSiteUrls(all);
   setMetric('site', new Date().toISOString().slice(0, 10), 'pages', total);
   return `${total} pages in the sitemap`;
 }
@@ -168,8 +173,8 @@ async function searchConsole() {
   }
   const iso = (d) => d.toISOString().slice(0, 10);
   const end = iso(new Date(Date.now() - 864e5));
-  const start = iso(new Date(Date.now() - 90 * 864e5));
-  const daily = await gsc.query(site, { startDate: start, endDate: end, dimensions: ['date'], rowLimit: 200 });
+  const start = iso(new Date(Date.now() - 480 * 864e5));
+  const daily = await gsc.query(site, { startDate: start, endDate: end, dimensions: ['date'], rowLimit: 1000 });
   for (const r of daily) {
     const d = r.keys[0];
     setMetric('gsc', d, 'clicks', r.clicks);
@@ -196,8 +201,15 @@ async function searchConsole() {
     })));
   } catch (e) { fails.push(`sitemaps: ${e.message}`); }
   setFact('gsc.range', { from: from28, to: last, property: site });
+  const extra = [];
+  try { extra.push(`${await syncRows(site)} detail rows`); } catch (e) { fails.push(`Search Console detail: ${e.message}`); }
+  try { await syncTypes(site); await syncAppearance(site); } catch (e) { fails.push(`Search Console types: ${e.message}`); }
+  try {
+    const r = await inspectBatch(site, Number(process.env.GSC_INSPECT ?? 300));
+    extra.push(`${r.done} pages checked in Google's index${r.stop ? ' (daily allowance used up)' : ''}`);
+  } catch (e) { fails.push(`index check: ${e.message}`); }
   setConnection('gsc', 'Search Console', 'ok', site, 50);
-  return `Search Console (${daily.length} days)`;
+  return `Search Console (${daily.length} days${extra.length ? `, ${extra.join(', ')}` : ''})`;
 }
 
 /** Sources that are not linked yet keep an honest "not linked" row until their collector exists. */
