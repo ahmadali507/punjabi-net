@@ -2,6 +2,7 @@
 import { db, series, fact, connections, connection, lastDays } from './db.mjs';
 import { gscPage, RANGES, sectionHead } from './searchpage.mjs';
 import { bingSection } from './bingpage.mjs';
+import { instagramSection } from './igpage.mjs';
 import { esc, num, day, time, dateTime, ZONE_LABEL, sum, head, panel, tile, status, chart, bars, callout } from './ui.mjs';
 
 const ENGINES = [['google', 'Google'], ['bing', 'Bing'], ['yandex', 'Yandex'], ['apple', 'Apple']];
@@ -151,12 +152,10 @@ export function social() {
   const ch = ['youtube', 'instagram', 'tiktok'].map(connection).filter(Boolean);
   const chips = ch.map((c) => `<li class="chip ${c.status === 'ok' ? 'on' : ''}">${status(c.status)} ${esc(c.label)}<small>${esc(c.detail)}</small></li>`).join('');
   return [
-    head('How the posts are doing', 'One layout for every channel: followers, views, each post, best time to post.'),
+    head('How the posts are doing', 'Followers, views and every post, straight from each channel.'),
     `<ul class="chips">${chips}</ul>`,
-    callout('No channel is linked yet', `<p>There is nothing to show until a channel is linked. Each one is read through its official stats service, with a sign-in from you.</p>
-<ul><li><strong>YouTube:</strong> tell me if a channel exists. Linking it takes one Google sign-in.</li>
-<li><strong>Instagram:</strong> the @punjabiidotnet account is disabled, so there is nothing to read.</li>
-<li><strong>TikTok:</strong> no account yet.</li></ul>`, 'warn'),
+    instagramSection(),
+    linked('youtube') ? '' : callout('YouTube is not linked yet', '<p>Next in line: one Google sign-in, then views, watch time, subscribers and every Short appear here.</p>', 'warn'),
   ].join('\n');
 }
 

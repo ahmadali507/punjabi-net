@@ -7,6 +7,7 @@ import { execFileSync } from 'node:child_process';
 import { cf, gql, zoneIds } from './cf.mjs';
 import * as gsc from './gsc.mjs';
 import * as bing from './bing.mjs';
+import * as ig from './ig.mjs';
 import { syncRows, syncTypes, syncAppearance, inspectBatch, saveSiteUrls } from './gscsync.mjs';
 import { REPO, SITE } from './config.mjs';
 import { db, now, setMetric, setFact, setConnection, addEvent, setToplist, lastDays } from './db.mjs';
@@ -264,6 +265,67 @@ async function bingStats() {
   return `Bing (${traffic.length} days of traffic, ${crawl.length} days of crawl numbers)`;
 }
 
+const IG_ID = '17841424496735616';
+/** Instagram: followers, daily reach/views/visits/interactions, every post with its numbers, audience. */
+async function instagram() {
+  if (!ig.hasKey()) return null;
+  const a = await ig.account(IG_ID);
+  const today = new Date().toISOString().slice(0, 10);
+  setMetric('ig', today, 'followers', a.followers_count);
+  setMetric('ig', today, 'following', a.follows_count);
+  setMetric('ig', today, 'posts', a.media_count);
+  setFact('ig.account', { username: a.username, name: a.name, followers: a.followers_count, following: a.follows_count, posts: a.media_count, picture: a.profile_picture_url ?? null });
+  // Daily totals: one call per day for the last 7 days (Instagram only gives these as totals).
+  const DAILY = ['reach', 'views', 'profile_views', 'accounts_engaged', 'total_interactions'];
+  for (let k = 7; k >= 1; k--) {
+    const d = new Date(Date.now() - k * 864e5).toISOString().slice(0, 10);
+    const since = Math.floor(Date.parse(`${d}T00:00:00Z`) / 1000);
+    try {
+      const r = await ig.get(`${IG_ID}/insights`, { metric: DAILY.join(','), period: 'day', metric_type: 'total_value', since, until: since + 86400 });
+      for (const m of r.data ?? []) setMetric('ig', d, m.name, m.total_value?.value ?? 0);
+    } catch (e) { fails.push(e.message); break; }
+  }
+  // Every post, with its own numbers.
+  const media = [];
+  let url = { fields: 'id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count', limit: 50 };
+  const first = await ig.get(`${IG_ID}/media`, url);
+  for (const m of first.data ?? []) {
+    const reel = m.media_product_type === 'REELS';
+    let stats = {};
+    for (const metrics of [reel ? 'reach,views,saved,shares,likes,comments,ig_reels_avg_watch_time,total_interactions' : 'reach,views,saved,shares,likes,comments,total_interactions', 'reach,views,saved,shares']) {
+      try {
+        const r = await ig.get(`${m.id}/insights`, { metric: metrics });
+        for (const x of r.data ?? []) stats[x.name] = x.values?.[0]?.value ?? 0;
+        break;
+      } catch { /* try the shorter list */ }
+    }
+    media.push({ id: m.id, caption: (m.caption ?? '').slice(0, 300), type: reel ? 'REEL' : m.media_type, at: m.timestamp, link: m.permalink, likes: m.like_count ?? 0, comments: m.comments_count ?? 0, ...stats });
+  }
+  setFact('ig.media', media);
+  try {
+    const out = [];
+    for (const m of media.filter((x) => x.comments > 0).slice(0, 10)) {
+      const c = await ig.get(`${m.id}/comments`, { fields: 'id,text,username,timestamp' });
+      for (const x of c.data ?? []) out.push({ id: x.id, post: m.id, text: x.text, user: x.username, at: x.timestamp });
+    }
+    setFact('ig.comments', out.sort((x, y) => y.at.localeCompare(x.at)).slice(0, 30));
+  } catch (e) { fails.push(e.message); }
+  // Audience: Instagram only reports it once an account has 100 followers.
+  const aud = {};
+  for (const b of ['country', 'city', 'age', 'gender']) {
+    try {
+      const r = await ig.get(`${IG_ID}/insights`, { metric: 'follower_demographics', period: 'lifetime', metric_type: 'total_value', breakdown: b });
+      const rows = r.data?.[0]?.total_value?.breakdowns?.[0]?.results ?? [];
+      if (rows.length) aud[b] = rows.map((x) => ({ key: x.dimension_values.join(' '), value: x.value })).sort((x, y) => y.value - x.value).slice(0, 15);
+    } catch { /* not available yet */ }
+  }
+  setFact('ig.audience', aud);
+  const q = await ig.get(`${IG_ID}/content_publishing_limit`, { fields: 'quota_usage,config' }).catch(() => null);
+  setFact('ig.quota', q?.data?.[0] ? { used: q.data[0].quota_usage, total: q.data[0].config?.quota_total } : null);
+  setConnection('instagram', 'Instagram', 'ok', `@${a.username}`, 61);
+  return `Instagram @${a.username} (${media.length} posts)`;
+}
+
 /** Sources that are not linked yet keep an honest "not linked" row until their collector exists. */
 function placeholders() {
   const off = (name, label, detail, sort) => {
@@ -283,6 +345,7 @@ await step('Live site', liveSite);
 await step('Unpublished changes', backlog);
 await step('Search Console', searchConsole);
 await step('Bing', bingStats);
+await step('Instagram', instagram);
 placeholders();
 const status = fails.length ? (notes.length ? 'partial' : 'failed') : 'ok';
 const summary = [notes.join(', '), fails.length ? `Problems: ${fails.join(' | ')}` : ''].filter(Boolean).join('. ');
