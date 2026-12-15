@@ -1,6 +1,7 @@
 /** The five dashboard pages. Every number comes from the database; anything not connected says so. */
 import { db, series, fact, connections, connection, lastDays } from './db.mjs';
 import { gscPage, RANGES, sectionHead } from './searchpage.mjs';
+import { bingSection } from './bingpage.mjs';
 import { esc, num, day, time, dateTime, ZONE_LABEL, sum, head, panel, tile, status, chart, bars, callout } from './ui.mjs';
 
 const ENGINES = [['google', 'Google'], ['bing', 'Bing'], ['yandex', 'Yandex'], ['apple', 'Apple']];
@@ -133,9 +134,10 @@ export function search(params = new URLSearchParams()) {
   const g = connection('gsc');
 
   return [
-    head('How people find the site on Google', linked('gsc') ? 'Everything from Google Search Console, pulled four times a day, so you never need to open it.' : 'Clicks and rankings appear here once Search Console is linked.'),
+    head('How people find the site on Google and Bing', linked('gsc') ? 'Everything from Google Search Console and Bing Webmaster Tools, pulled four times a day, so you never need to open them.' : 'Clicks and rankings appear here once Search Console is linked.'),
     linked('gsc') ? gscPage(range)
       : callout(g?.status === 'warn' ? 'Search Console is almost linked' : 'Google Search Console is not linked yet', `<p>${g?.status === 'warn' ? esc(g.detail) : 'Clicks, times shown, click rate, rankings and top searches all come from Search Console. Until it is linked, this tab shows only what the server can see: how often each search engine comes to read the site.'}</p>`, 'warn'),
+    bingSection(),
     sectionHead('Search engines reading the site', 'What the server sees: how often each search engine comes to read pages.'),
     panel('Search engines reading the site', days.length ? `<p class="lede">${esc(pace)}</p>${chart({ days, series: ENGINES.map(([k, name]) => ({ name, values: c[k] })) })}` : '<p class="quiet">No numbers yet.</p>', { note: 'pages read per day' }),
     '<div class="grid two">',

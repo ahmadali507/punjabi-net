@@ -6,6 +6,7 @@
 import { execFileSync } from 'node:child_process';
 import { cf, gql, zoneIds } from './cf.mjs';
 import * as gsc from './gsc.mjs';
+import * as bing from './bing.mjs';
 import { syncRows, syncTypes, syncAppearance, inspectBatch, saveSiteUrls } from './gscsync.mjs';
 import { REPO, SITE } from './config.mjs';
 import { db, now, setMetric, setFact, setConnection, addEvent, setToplist, lastDays } from './db.mjs';
@@ -212,6 +213,57 @@ async function searchConsole() {
   return `Search Console (${daily.length} days${extra.length ? `, ${extra.join(', ')}` : ''})`;
 }
 
+/** Bing Webmaster Tools: clicks, times shown, searches, pages, crawl and index counts, sitemaps. */
+async function bingStats() {
+  if (!bing.hasKey()) return null;
+  const sites = await bing.get('GetUserSites', {});
+  const me = (sites ?? []).find((s) => s.Url === bing.SITE_URL);
+  if (!me?.IsVerified) {
+    setConnection('bing', 'Bing Webmaster', 'warn', 'site not verified in Bing yet', 51);
+    return 'Bing: site not verified yet';
+  }
+  const traffic = (await bing.get('GetRankAndTrafficStats')) ?? [];
+  for (const r of traffic) {
+    const d = bing.bingDay(r.Date);
+    if (!d) continue;
+    setMetric('bing', d, 'clicks', r.Clicks ?? 0);
+    setMetric('bing', d, 'impressions', r.Impressions ?? 0);
+  }
+  const crawl = (await bing.get('GetCrawlStats')) ?? [];
+  const CRAWL = { CrawledPages: 'crawled', CrawlErrors: 'errors', InIndex: 'in_index', InLinks: 'in_links', BlockedByRobotsTxt: 'blocked', Code2xx: 'code2xx', Code301: 'code301', Code302: 'code302', Code4xx: 'code4xx', Code5xx: 'code5xx' };
+  for (const r of crawl) {
+    const d = bing.bingDay(r.Date);
+    if (!d) continue;
+    for (const [k, name] of Object.entries(CRAWL)) if (r[k] != null) setMetric('bingcrawl', d, name, r[k]);
+  }
+  // Searches and pages come as weekly rows; keep the last 4 weeks Bing has, summed per search or page.
+  const roll = (rows) => {
+    const latest = Math.max(0, ...rows.map((r) => Date.parse(bing.bingDay(r.Date) ?? 0) || 0));
+    const m = new Map();
+    for (const r of rows) {
+      const t = Date.parse(bing.bingDay(r.Date) ?? 0) || 0;
+      if (latest && t < latest - 27 * 864e5) continue;
+      const x = m.get(r.Query) ?? { key: r.Query, clicks: 0, impressions: 0, possum: 0 };
+      x.clicks += r.Clicks ?? 0; x.impressions += r.Impressions ?? 0; x.possum += (r.AvgImpressionPosition ?? 0) * (r.Impressions ?? 0);
+      m.set(r.Query, x);
+    }
+    return [...m.values()].map((x) => ({ key: x.key, clicks: x.clicks, impressions: x.impressions, position: x.impressions ? x.possum / x.impressions : null }))
+      .sort((a, b) => b.clicks - a.clicks || b.impressions - a.impressions).slice(0, 100);
+  };
+  setFact('bing.queries', roll((await bing.get('GetQueryStats')) ?? []));
+  setFact('bing.pages', roll((await bing.get('GetPageStats')) ?? []));
+  setFact('bing.issues', ((await bing.get('GetCrawlIssues')) ?? []).slice(0, 200).map((r) => ({ url: r.Url, code: r.HttpCode, issues: r.Issues, links: r.InLinks })));
+  setFact('bing.feeds', ((await bing.get('GetFeeds')) ?? []).map((f) => ({ url: f.Url, status: f.Status, urls: f.UrlCount, crawled: bing.bingDay(f.LastCrawled), submitted: bing.bingDay(f.Submitted) })));
+  try {
+    const l = await bing.get('GetLinkCounts', { page: 0 });
+    setFact('bing.links', (l?.Links ?? []).slice(0, 50).map((x) => ({ url: x.Url, count: x.Count })));
+  } catch (e) { fails.push(`Bing links: ${e.message}`); }
+  const q = await bing.get('GetUrlSubmissionQuota');
+  setFact('bing.quota', { daily: q?.DailyQuota ?? null, monthly: q?.MonthlyQuota ?? null });
+  setConnection('bing', 'Bing Webmaster', 'ok', bing.SITE_URL, 51);
+  return `Bing (${traffic.length} days of traffic, ${crawl.length} days of crawl numbers)`;
+}
+
 /** Sources that are not linked yet keep an honest "not linked" row until their collector exists. */
 function placeholders() {
   const off = (name, label, detail, sort) => {
@@ -230,6 +282,7 @@ await step('Deploy status', pages);
 await step('Live site', liveSite);
 await step('Unpublished changes', backlog);
 await step('Search Console', searchConsole);
+await step('Bing', bingStats);
 placeholders();
 const status = fails.length ? (notes.length ? 'partial' : 'failed') : 'ok';
 const summary = [notes.join(', '), fails.length ? `Problems: ${fails.join(' | ')}` : ''].filter(Boolean).join('. ');
