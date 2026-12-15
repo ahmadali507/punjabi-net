@@ -18,7 +18,7 @@ export function bingSection() {
   const days = daysOf('bing', 28), cdays = daysOf('bingcrawl', 90);
   const feeds = fact('bing.feeds') ?? [];
   const feedPanel = panel('Sitemaps in Bing', feeds.length
-    ? `<ul class="cons">${feeds.map((f) => `<li>${status(FEED[f.status] ?? 'error')}<span class="name">${esc(path(f.url))}</span><small>${esc(f.status)}${f.crawled ? ` · read ${esc(day(f.crawled))}` : ' · not read yet'} · ${num(f.urls)} pages</small></li>`).join('')}</ul>`
+    ? `<ul class="cons">${feeds.map((f) => `<li>${status(FEED[f.status] ?? 'error')}<span class="name">${esc(path(f.url))}</span><small>${esc(f.status)}${f.crawled ? ` · read ${esc(day(f.crawled))}` : ' · not read yet'} · ${num(f.urls)} ${/index/.test(f.url) ? "sitemaps inside" : "pages"}</small></li>`).join('')}</ul>`
     : '<p class="quiet">No sitemap submitted in Bing.</p>');
 
   if (!days.length && !cdays.length) {
