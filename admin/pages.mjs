@@ -3,6 +3,7 @@ import { db, series, fact, connections, connection, lastDays } from './db.mjs';
 import { gscPage, RANGES, sectionHead } from './searchpage.mjs';
 import { bingSection } from './bingpage.mjs';
 import { instagramSection } from './igpage.mjs';
+import { youtubeSection } from './ytpage.mjs';
 import { esc, num, day, time, dateTime, ZONE_LABEL, sum, head, panel, tile, status, chart, bars, callout } from './ui.mjs';
 
 const ENGINES = [['google', 'Google'], ['bing', 'Bing'], ['yandex', 'Yandex'], ['apple', 'Apple']];
@@ -154,8 +155,8 @@ export function social() {
   return [
     head('How the posts are doing', 'Followers, views and every post, straight from each channel.'),
     `<ul class="chips">${chips}</ul>`,
+    youtubeSection(),
     instagramSection(),
-    linked('youtube') ? '' : callout('YouTube is not linked yet', '<p>Next in line: one Google sign-in, then views, watch time, subscribers and every Short appear here.</p>', 'warn'),
   ].join('\n');
 }
 

@@ -8,6 +8,7 @@ import { cf, gql, zoneIds } from './cf.mjs';
 import * as gsc from './gsc.mjs';
 import * as bing from './bing.mjs';
 import * as ig from './ig.mjs';
+import * as yt from './yt.mjs';
 import { syncRows, syncTypes, syncAppearance, inspectBatch, saveSiteUrls } from './gscsync.mjs';
 import { REPO, SITE } from './config.mjs';
 import { db, now, setMetric, setFact, setConnection, addEvent, setToplist, lastDays } from './db.mjs';
@@ -326,6 +327,61 @@ async function instagram() {
   return `Instagram @${a.username} (${media.length} posts)`;
 }
 
+/** YouTube: channel totals, daily views / watch time / subscribers, every video, where viewers come from. */
+async function youtube() {
+  if (!yt.hasKey()) return null;
+  const iso = (d) => d.toISOString().slice(0, 10);
+  const ch = (await yt.data('channels', { part: 'snippet,statistics,contentDetails', mine: 'true' })).items?.[0];
+  if (!ch) throw new Error('no channel found for this sign-in');
+  const today = iso(new Date());
+  setMetric('yt', today, 'subscribers', Number(ch.statistics.subscriberCount));
+  setMetric('yt', today, 'total_views', Number(ch.statistics.viewCount));
+  setMetric('yt', today, 'videos', Number(ch.statistics.videoCount));
+  setFact('yt.channel', { id: ch.id, title: ch.snippet.title, handle: ch.snippet.customUrl ?? null, subscribers: Number(ch.statistics.subscriberCount), views: Number(ch.statistics.viewCount), videos: Number(ch.statistics.videoCount) });
+  const start = iso(new Date(Date.now() - 400 * 864e5)), end = iso(new Date(Date.now() - 864e5));
+  const A = (extra) => yt.analytics({ ids: 'channel==MINE', startDate: start, endDate: end, ...extra });
+  const daily = await A({ dimensions: 'day', metrics: 'views,estimatedMinutesWatched,averageViewDuration,subscribersGained,subscribersLost,likes,comments,shares', sort: 'day' });
+  const NAMES = ['views', 'minutes', 'avg_seconds', 'subs_gained', 'subs_lost', 'likes', 'comments', 'shares'];
+  for (const r of daily.rows ?? []) NAMES.forEach((n, i) => setMetric('yt', r[0], n, r[i + 1]));
+  // Every video: the uploads list, then each video's totals and its own analytics.
+  const ids = [];
+  let pageToken;
+  do {
+    const r = await yt.data('playlistItems', { part: 'contentDetails', playlistId: ch.contentDetails.relatedPlaylists.uploads, maxResults: 50, ...(pageToken ? { pageToken } : {}) });
+    ids.push(...(r.items ?? []).map((i) => i.contentDetails.videoId));
+    pageToken = r.nextPageToken;
+  } while (pageToken && ids.length < 200);
+  const videos = [];
+  for (let i = 0; i < ids.length; i += 50) {
+    const r = await yt.data('videos', { part: 'snippet,statistics,contentDetails,status', id: ids.slice(i, i + 50).join(',') });
+    for (const v of r.items ?? []) {
+      const secs = (/PT(?:(\d+)M)?(?:(\d+)S)?/.exec(v.contentDetails.duration) ?? []).slice(1).map(Number);
+      const dur = (secs[0] || 0) * 60 + (secs[1] || 0);
+      videos.push({ id: v.id, title: v.snippet.title, at: v.snippet.publishedAt, seconds: dur, short: dur <= 180, privacy: v.status.privacyStatus, views: Number(v.statistics.viewCount ?? 0), likes: Number(v.statistics.likeCount ?? 0), comments: Number(v.statistics.commentCount ?? 0) });
+    }
+  }
+  try {
+    const per = await A({ dimensions: 'video', metrics: 'views,estimatedMinutesWatched,averageViewPercentage,subscribersGained', sort: '-views', maxResults: 50 });
+    const m = new Map((per.rows ?? []).map((r) => [r[0], r]));
+    for (const v of videos) { const r = m.get(v.id); if (r) Object.assign(v, { minutes: r[2], avg_pct: r[3], subs: r[4] }); }
+  } catch (e) { fails.push(e.message); }
+  setFact('yt.videos', videos.sort((a, b) => b.at.localeCompare(a.at)));
+  // Where viewers come from and who they are (all-time).
+  const breakdown = async (dimensions, metrics = 'views,estimatedMinutesWatched') => {
+    try { return ((await A({ dimensions, metrics, sort: `-${metrics.split(',')[0]}`, maxResults: 15 })).rows ?? []).map((r) => ({ key: r[0], views: r[1], minutes: r[2] })); } catch { return []; }
+  };
+  setFact('yt.sources', await breakdown('insightTrafficSourceType'));
+  setFact('yt.countries', await breakdown('country'));
+  setFact('yt.devices', await breakdown('deviceType'));
+  setFact('yt.surfaces', await breakdown('creatorContentType'));
+  try {
+    const r = await A({ dimensions: 'ageGroup,gender', metrics: 'viewerPercentage' });
+    setFact('yt.demo', (r.rows ?? []).map((x) => ({ age: x[0], gender: x[1], pct: x[2] })));
+  } catch { setFact('yt.demo', []); }
+  setConnection('youtube', 'YouTube', 'ok', ch.snippet.title, 60);
+  return `YouTube ${ch.snippet.title} (${videos.length} videos)`;
+}
+
 /** Sources that are not linked yet keep an honest "not linked" row until their collector exists. */
 function placeholders() {
   const off = (name, label, detail, sort) => {
@@ -346,6 +402,7 @@ await step('Unpublished changes', backlog);
 await step('Search Console', searchConsole);
 await step('Bing', bingStats);
 await step('Instagram', instagram);
+await step('YouTube', youtube);
 placeholders();
 const status = fails.length ? (notes.length ? 'partial' : 'failed') : 'ok';
 const summary = [notes.join(', '), fails.length ? `Problems: ${fails.join(' | ')}` : ''].filter(Boolean).join('. ');
