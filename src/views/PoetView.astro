@@ -6,7 +6,7 @@ import T from '~/components/T.astro';
 import Source from '~/components/Source.astro';
 import { Image } from 'astro:assets';
 import { render } from 'astro:content';
-import { asLocale, localePath, t } from '~/i18n';
+import { asLocale, localePath, num, t } from '~/i18n';
 import { abs, ids, plainYear } from '~/lib/seo';
 import { SITE } from '~/site.config';
 import { lifespan, paDigits, poemsByPoet, poemsOfWork, worksByPoet, type Poet } from '~/lib/content';
@@ -59,11 +59,16 @@ const holdings = [
 const description = en
   ? `${d.name.en} (${d.name.pa}${dates ? `, ${dates}` : ''}): ${d.bio_short.replace(/\.$/, '')}.${holdings ? ` Read ${holdings} in Shahmukhi on ${SITE.name}.` : ''}`
   : d.bio_short_pa;
+// People search for a poet by name, often adding "poetry" or "biography": the title says the page holds both.
+// The poetry sits below the biography, so the intro also offers a jump straight to it.
+const showPoems = !inCopyright && poems.length > 0;
+const hasPoetry = works.length > 0 || showPoems;
+const pageTitle = en ? `${d.name.en} (${d.name.pa})${hasPoetry ? ': Punjabi poetry and biography' : ''}` : d.name.pa;
 
 // First letter of the Shahmukhi name, for the no-portrait tile.
 const initial = new Intl.Segmenter().segment(d.name.pa)[Symbol.iterator]().next().value?.segment ?? '';
 ---
-<Base title={en ? `${d.name.en} (${d.name.pa})` : d.name.pa} description={description} type="profile" jsonLd={jsonLd} crumbs={crumbs} pageType="ProfilePage">
+<Base title={pageTitle} description={description} type="profile" jsonLd={jsonLd} crumbs={crumbs} pageType="ProfilePage">
   <article class="column poet" data-pagefind-body={en || undefined} data-pagefind-filter="type:poet" data-pagefind-meta={`title:${en ? `${d.name.en} · ${d.name.pa}` : d.name.pa}`}>
     {en && <meta data-pagefind-meta="pa[content]" content={d.name.pa} />}
     <header class="poet__head">
@@ -120,6 +125,18 @@ const initial = new Intl.Segmenter().segment(d.name.pa)[Symbol.iterator]().next(
             <p class="poet__dates muted">{[dates, d.region_pa].filter(Boolean).join(' · ')}</p>
             {d.bio_short_pa && <p class="poet__lede">{d.bio_short_pa}</p>}
           </>
+        )}
+        {hasPoetry && (
+          <p class="button-row poet__jump" data-pagefind-ignore>
+            {works.length > 0 && (
+              <a class="button button--sm button--primary" href="#poet-whole-works"><T k="poet.works" /> · {num(locale, works.length)}</a>
+            )}
+            {showPoems && (
+              <a class={`button button--sm${works.length > 0 ? '' : ' button--primary'}`} href="#poet-poems">
+                {works.length > 0 ? <T k="poet.singlePoems" /> : <T k="nav.poems" />} · {num(locale, poems.length)}
+              </a>
+            )}
+          </p>
         )}
       </div>
     </header>
