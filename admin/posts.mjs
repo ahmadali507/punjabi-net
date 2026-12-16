@@ -18,6 +18,8 @@ db.exec(`create table if not exists post (
   video text, video_secs real, platforms text default '["youtube","instagram"]',
   results text, error text, posted_at text, busy_since text, note text)`);
 
+try { db.exec('alter table post add column tap integer default 0'); } catch { /* already there */ }
+
 export const FFMPEG = process.env.FFMPEG ?? join(homedir(), '.local/tools/bin/ffmpeg');
 export const FFPROBE = process.env.FFPROBE ?? join(homedir(), '.local/tools/bin/ffprobe');
 export const MAX_SECONDS = 180;

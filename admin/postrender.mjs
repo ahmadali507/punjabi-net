@@ -33,7 +33,7 @@ export async function renderPost(id) {
   const p = get(id);
   const src = poem(p.poem);
   const D = Math.min(MAX_SECONDS, (p.a_to ?? p.audio_secs) - (p.a_from ?? 0));
-  if (!p.audio || !(D > 5)) throw new Error('Upload the audio first.');
+  if (!p.audio || !(D > 5)) throw new Error('Upload the audio first, or choose tap-along and set the length.');
   const times = cleanTimings(json(p.timings, []), src.lines.length, D);
   const timed = src.lines.map((l, i) => ({ ...l, t: times[i] })).filter((l) => l.t != null);
   if (!timed.length) throw new Error('Mark when at least one line starts.');
@@ -133,7 +133,7 @@ ${pageHtml}
   chain += `[${prev}]format=yuv420p[v]`;
   const out = mediaPath(id, 'video.mp4');
   const af = `afade=t=in:d=0.4,afade=t=out:st=${Math.max(0, D - 1.6).toFixed(2)}:d=1.6`;
-  execFileSync(FFMPEG, ['-y', '-loglevel', 'error', ...inputs, '-ss', String(p.a_from ?? 0), '-t', D.toFixed(3), '-i', p.audio,
+  execFileSync(FFMPEG, ['-y', '-loglevel', 'error', ...inputs, ...(p.tap ? ['-f', 'lavfi', '-t', D.toFixed(3), '-i', 'anullsrc=r=44100:cl=stereo'] : ['-ss', String(p.a_from ?? 0), '-t', D.toFixed(3), '-i', p.audio]),
     '-filter_complex', N > 1 ? chain : `[0:v]format=yuv420p[v]`, '-map', '[v]', '-map', `${N}:a`, '-af', af,
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-r', String(FPS), '-c:a', 'aac', '-b:a', '192k', '-ar', '44100', '-ac', '2',
     '-movflags', '+faststart', '-t', D.toFixed(3), out], { stdio: ['ignore', 'ignore', 'inherit'] });

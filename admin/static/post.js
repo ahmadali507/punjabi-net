@@ -21,9 +21,19 @@
     } catch { say($('#upload-state'), 'Upload failed. Try again.'); }
   });
 
+  $('#use-tap')?.addEventListener('click', async () => {
+    const r = await post('/post/save', { id, mode: 'tap', length: $('#tap-length').value });
+    if (r.error) alert(r.error); else location.reload();
+  });
+
   const list = $('#lines');
   if (!list) return;
   const player = $('#player');
+  let t0 = null, stopped = null;
+  const now = () => (player ? player.currentTime : t0 == null ? 0 : ((stopped ?? performance.now()) - t0) / 1000);
+  $('#clock-start')?.addEventListener('click', () => { t0 = performance.now(); stopped = null; });
+  $('#clock-stop')?.addEventListener('click', () => { stopped = performance.now(); });
+  if (!player) setInterval(() => { if (t0 != null && stopped == null) say($('#clock'), `${Math.floor(now() / 60)}:${String(Math.floor(now() % 60)).padStart(2, '0')}`); }, 250);
   const start = Number(list.dataset.start) || 0;
   const rows = [...list.querySelectorAll('.tl')];
   const input = (r) => r.querySelector('input');
@@ -34,8 +44,8 @@
   rows.forEach((r) => { if (val(r)) mark(r); });
   const tap = () => {
     const r = next();
-    if (!r || !player) return;
-    input(r).value = Math.max(0, player.currentTime - start).toFixed(2);
+    if (!r || (!player && t0 == null)) return;
+    input(r).value = Math.max(0, now() - start).toFixed(2);
     mark(r); r.scrollIntoView({ block: 'center', behavior: 'smooth' });
   };
   $('#tap')?.addEventListener('click', tap);

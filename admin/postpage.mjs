@@ -51,7 +51,7 @@ function detail(p) {
   parts.push(head(p.title, `${p.poet_en} · ${src.formEn}`));
   if (p.error) parts.push(callout('Something went wrong', `<p>${esc(p.error)}</p>`, 'warn'));
   if (st === 'posted') {
-    parts.push(panel('Posted', `<ul class="cons">${Object.entries(results).map(([k, v]) => `<li>${status('ok')}<span class="name">${k === 'youtube' ? 'YouTube' : 'Instagram'}</span><small>${v.url ? `<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.url)}</a>` : esc(v.id)}${v.privacy && v.privacy !== 'public' ? ` · <b>${esc(v.privacy)}</b>: open YouTube Studio and set it to Public` : ''}</small></li>`).join('')}</ul><p class="quiet">${esc(dateTime(p.posted_at))} ${ZONE_LABEL}. The video and audio files have been deleted from the server.</p>`));
+    parts.push(panel('Posted', `<ul class="cons">${Object.entries(results).map(([k, v]) => `<li>${status('ok')}<span class="name">${k === 'youtube' ? 'YouTube' : k === 'manual' ? 'Posted by hand' : 'Instagram'}</span><small>${v.url ? `<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.url)}</a>` : esc(v.id)}${v.privacy && v.privacy !== 'public' ? ` · <b>${esc(v.privacy)}</b>: open YouTube Studio and set it to Public` : ''}</small></li>`).join('')}</ul><p class="quiet">${esc(dateTime(p.posted_at))} ${ZONE_LABEL}. The video and audio files have been deleted from the server.</p>`));
     return parts.join('\n');
   }
 
@@ -59,17 +59,20 @@ function detail(p) {
   parts.push(panel('1 · Audio', `
 <p class="lede">Upload the audio you picked (mp3, m4a, wav). Use a recording you may publish; recordings by commercial labels can get the video muted or blocked.</p>
 <div class="field"><label for="singer">Sung by (shown in the caption; leave empty if not a singer)</label><div class="row"><input id="singer" type="text" value="${esc(p.singer)}" data-post="${p.id}" data-field="singer"><button type="button" class="btn" id="save-singer">Save</button></div></div>
-${p.audio ? `<audio id="player" controls preload="auto" src="/post/${p.id}/audio"></audio>
+${p.tap ? `<p class="quiet">Tap-along mode: the video is silent and ${esc(mmss(p.a_to))} long. You add the song in Instagram or YouTube when you post.</p>` : ''}
+${p.audio && !p.tap ? `<audio id="player" controls preload="auto" src="/post/${p.id}/audio"></audio>
 <p class="quiet">${esc(mmss(p.audio_secs))} long. The video will use from <b>${esc(mmss(p.a_from ?? 0))}</b> to <b>${esc(mmss(p.a_to ?? p.audio_secs))}</b> (${esc(mmss(secs))}, at most 3:00).</p>
 <div class="row"><label>Start at (seconds)<input id="a-from" type="text" inputmode="decimal" value="${p.a_from ?? 0}"></label><label>End at (seconds)<input id="a-to" type="text" inputmode="decimal" value="${Math.round(p.a_to ?? p.audio_secs)}"></label><button type="button" class="btn" id="save-range">Save range</button></div>`
-  : '<p class="quiet">No audio yet.</p>'}
-<div class="row"><input id="audio-file" type="file" accept="audio/*,video/mp4"><button type="button" class="btn ${p.audio ? '' : 'primary'}" id="upload-audio">${p.audio ? 'Replace audio' : 'Upload audio'}</button><span id="upload-state" class="quiet"></span></div>`, { cls: 'postpanel' }));
+  : p.tap ? '' : '<p class="quiet">No audio yet.</p>'}
+<div class="row"><input id="audio-file" type="file" accept="audio/*,video/mp4"><button type="button" class="btn ${p.audio ? '' : 'primary'}" id="upload-audio">${p.audio && !p.tap ? 'Replace audio' : 'Upload audio'}</button><span id="upload-state" class="quiet"></span></div>
+<hr><p class="lede"><b>Or: tap along, no audio file.</b> Play the song on your phone or computer and tap each line as it starts. The video comes out silent and timed to that song. You then add the same song from Instagram's or YouTube's own music library when you post by hand, and the app credits the singer.</p>
+<div class="row"><label>Length of the part you will use (seconds)<input id="tap-length" type="text" inputmode="numeric" value="${p.tap ? Math.round(p.a_to) : 60}"></label><button type="button" class="btn ${p.tap ? '' : 'primary'}" id="use-tap">${p.tap ? 'Change length' : 'Use tap-along'}</button></div>`, { cls: 'postpanel' }));
 
   // 2 timing
   if (p.audio) {
     parts.push(panel('2 · When each line starts', `
-<p class="lede">Press play, then press <b>Next line</b> (or the space bar) at the moment each line starts being sung. Edit any time by hand, or press ✕ to leave a line out.</p>
-<div class="row"><button type="button" class="btn primary" id="tap">Next line starts now</button><button type="button" class="btn" id="undo">Undo last</button><button type="button" class="btn" id="clear">Clear all</button><span id="clock" class="quiet">0:00</span></div>
+<p class="lede">${p.tap ? 'Press <b>Start the clock</b> at the same moment you press play on the song, then press <b>Next line</b> (or the space bar) as each line starts being sung.' : 'Press play, then press <b>Next line</b> (or the space bar) at the moment each line starts being sung.'} Edit any time by hand, or press ✕ to leave a line out.</p>
+<div class="row">${p.tap ? '<button type="button" class="btn" id="clock-start">Start the clock</button><button type="button" class="btn" id="clock-stop">Stop</button>' : ''}<button type="button" class="btn primary" id="tap">Next line starts now</button><button type="button" class="btn" id="undo">Undo last</button><button type="button" class="btn" id="clear">Clear all</button><span id="clock" class="quiet">0:00</span></div>
 <ol class="timeline-edit" id="lines" data-post="${p.id}" data-start="${p.a_from ?? 0}">${lines}</ol>
 <div class="row"><button type="button" class="btn primary" id="save-times">Save timing</button><span id="times-state" class="quiet"></span></div>`));
   }
@@ -82,7 +85,17 @@ ${busy && st === 'rendering' ? '' : form('render', p.id, p.video ? 'Render again
   }
 
   // 4 caption + approve
-  if (ready || st === 'publishing') {
+  if (ready && p.tap) {
+    const cap = p.caption || suggestCaption(p);
+    parts.push(panel('4 · Post by hand', `
+<p class="lede">The video is silent. Download it, open Instagram or YouTube on your phone, add the <b>same song from the app's music library</b> (start it at the same point you tapped from), paste this caption, and post.</p>
+<p><a class="btn primary" href="/post/${p.id}/video?dl=1">Download the video</a></p>
+<form method="post" action="/post/act" class="stack-form"><input type="hidden" name="id" value="${p.id}">
+<label for="caption">Caption (copy it, it names the poet and the singer)</label>
+<textarea id="caption" name="caption" rows="5" dir="auto">${esc(cap)}</textarea>
+<p class="quiet">YouTube title: <bdi><b>${esc(youtubeTitle(p))}</b></bdi></p>
+<div class="row"><button class="btn" type="submit" name="action" value="caption">Save caption</button><button class="btn primary" type="submit" name="action" value="handposted">I posted it. Delete the video from the server.</button></div></form>`));
+  } else if (ready || st === 'publishing') {
     const cap = p.caption || suggestCaption(p);
     parts.push(panel('4 · Caption and approval', `
 <form method="post" action="/post/act" class="stack-form">

@@ -83,14 +83,14 @@ function loginPage(message = '') {
 
 
 /** Serve a file with Range support (browsers seek audio and video with it; Instagram fetches the video this way). */
-function serveFile(req, res, file, type) {
+function serveFile(req, res, file, type, extra = {}) {
   let size;
   try { size = statSync(file).size; } catch { return send(res, 404, 'Not found'); }
   const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range ?? '');
   let [a, b] = [0, size - 1];
   if (m) { a = m[1] === '' ? size - Number(m[2]) : Number(m[1]); b = m[1] !== '' && m[2] !== '' ? Math.min(Number(m[2]), size - 1) : size - 1; }
   if (a > b || a < 0 || a >= size) return send(res, 416, '', { 'Content-Range': `bytes */${size}` });
-  res.writeHead(m ? 206 : 200, { 'Content-Type': type, 'Content-Length': b - a + 1, 'Accept-Ranges': 'bytes', ...(m ? { 'Content-Range': `bytes ${a}-${b}/${size}` } : {}), 'Cache-Control': 'private, no-store', 'X-Content-Type-Options': 'nosniff' });
+  res.writeHead(m ? 206 : 200, { 'Content-Type': type, 'Content-Length': b - a + 1, 'Accept-Ranges': 'bytes', ...(m ? { 'Content-Range': `bytes ${a}-${b}/${size}` } : {}), 'Cache-Control': 'private, no-store', 'X-Content-Type-Options': 'nosniff', ...extra });
   if (req.method === 'HEAD') return res.end();
   createReadStream(file, { start: a, end: b }).pipe(res);
 }
@@ -170,7 +170,8 @@ const server = createServer(async (req, res) => {
     if (pm && req.method === 'GET') {
       const p = P.get(pm[1]);
       if (!p) return send(res, 404, 'Not found');
-      return serveFile(req, res, pm[2] === 'audio' ? p.audio : P.mediaPath(p.id, 'video.mp4'), pm[2] === 'audio' ? 'audio/mpeg' : 'video/mp4');
+      if (pm[2] === 'audio' && p.tap) return send(res, 404, 'Not found');
+      return serveFile(req, res, pm[2] === 'audio' ? p.audio : P.mediaPath(p.id, 'video.mp4'), pm[2] === 'audio' ? 'audio/mpeg' : 'video/mp4', url.searchParams.get('dl') ? { 'Content-Disposition': `attachment; filename="punjabii-${p.id}.mp4"` } : {});
     }
     if (path === '/post/audio' && req.method === 'POST') {
       if (!sameOrigin(req)) return json(res, 403, { error: 'Forbidden' });
@@ -194,6 +195,11 @@ const server = createServer(async (req, res) => {
       const p = P.get(b.id);
       if (!p || p.status === 'posted') return json(res, 404, { error: 'No such post' });
       const f = {};
+      if (b.mode === 'tap') {
+        const len = Number(b.length);
+        if (!(len >= 10 && len <= P.MAX_SECONDS)) return json(res, 400, { error: 'Give the length of the part you will use, between 10 and 180 seconds.' });
+        Object.assign(f, { tap: 1, audio: 'tap-along', audio_secs: len, a_from: 0, a_to: len, video: null, status: 'draft', error: null });
+      }
       if ('singer' in b) f.singer = String(b.singer ?? '').trim().slice(0, 80);
       if ('a_from' in b || 'a_to' in b) {
         const from = Number(b.a_from), to = Number(b.a_to);
@@ -217,6 +223,11 @@ const server = createServer(async (req, res) => {
       const busy = ['rendering', 'publishing'].includes(p.status) && p.busy_since && Date.now() - Date.parse(p.busy_since) < 15 * 60_000;
       if (busy) return redirect(res, back);
       if (action === 'render' && p.audio) { P.update(p.id, { status: 'rendering', busy_since: now(), error: null }); work('render', p.id); }
+      if (action === 'handposted' && p.tap && p.video) {
+        P.update(p.id, { status: 'posted', posted_at: now(), results: JSON.stringify({ manual: { id: 'by hand', url: null } }), caption: (form.get('caption') ?? p.caption ?? '').trim().slice(0, 2000) });
+        P.deleteMedia(p.id);
+        return redirect(res, back);
+      }
       if (action === 'caption' || action === 'publish') {
         const cap = (form.get('caption') ?? '').replace(/\r/g, '').trim().slice(0, 2000);
         const pf = form.getAll('pf').filter((x) => ['youtube', 'instagram'].includes(x));
