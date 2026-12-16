@@ -31,7 +31,7 @@ export const json = (s, fallback) => { try { return JSON.parse(s ?? 'null') ?? f
 export const CANDIDATES = [
   'ranjha-ranjha-krdi-ni-min-ape-ranjha',
   'tire-shq-nchaia-kr-ke-thia-thia',
-  'main-ni-min-kihnon-akhan',
+  'miri-bkl-de-vch-chor-ni',
   'alf-alh-chnbe-di-boti',
   'ak-alf-prho-chtkara-ae',
 ];
