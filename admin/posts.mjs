@@ -100,7 +100,7 @@ export function probeAudio(file) {
 /** The suggested caption: short, plain, no verses. */
 export function suggestCaption(p) {
   const tag = p.poet_en.replace(/[^A-Za-z]/g, '');
-  return [`Kalam of Sufi poet: ${p.poet_en}`, p.singer ? `Sung in the melodious voice of legendary artist: ${p.singer}` : '', '', `#Punjabi #SufiKalam #${tag}`].filter((x, i) => x || i === 2).join('\n');
+  return [`Kalam of Sufi poet: ${p.poet_en}`, /^AI\b/i.test(p.singer) ? 'Voice: AI-generated in the style of a Sufi kafi. Not a real singer.' : p.singer ? `Sung in the melodious voice of legendary artist: ${p.singer}` : '', '', `#Punjabi #SufiKalam #${tag}${/^AI\b/i.test(p.singer) ? ' #AIvoice' : ''}`].filter((x, i) => x || i === 2).join('\n');
 }
 
 export function youtubeTitle(p) {
