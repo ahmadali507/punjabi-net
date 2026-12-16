@@ -1,0 +1,128 @@
+/**
+ * The posting queue: one short video a day for YouTube Shorts and Instagram Reels.
+ * A post goes: draft (a poem picked) -> audio uploaded -> lines timed -> rendered -> approved -> posted.
+ * The video and the audio live on the VPS only until the post is live, then they are deleted.
+ */
+import { readFileSync, mkdirSync, rmSync, existsSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { homedir } from 'node:os';
+import { parse } from 'yaml';
+import { db, now } from './db.mjs';
+import { DATA, REPO } from './config.mjs';
+
+db.exec(`create table if not exists post (
+  id integer primary key, created_at text, poem text, title text, poet text, poet_pa text, poet_en text,
+  singer text default '', caption text default '', status text default 'draft',
+  audio text, audio_secs real, a_from real default 0, a_to real, timings text,
+  video text, video_secs real, platforms text default '["youtube","instagram"]',
+  results text, error text, posted_at text, busy_since text, note text)`);
+
+export const FFMPEG = process.env.FFMPEG ?? join(homedir(), '.local/tools/bin/ffmpeg');
+export const FFPROBE = process.env.FFPROBE ?? join(homedir(), '.local/tools/bin/ffprobe');
+export const MAX_SECONDS = 180;
+export const postDir = (id) => join(DATA, 'posts', String(Number(id)));
+export const mediaPath = (id, name) => join(postDir(id), name);
+export const json = (s, fallback) => { try { return JSON.parse(s ?? 'null') ?? fallback; } catch { return fallback; } };
+
+/** The five kalams picked first (slugs of poems already in the archive; the text is always read from them). */
+export const CANDIDATES = [
+  'ranjha-ranjha-krdi-ni-min-ape-ranjha',
+  'tire-shq-nchaia-kr-ke-thia-thia',
+  'main-ni-min-kihnon-akhan',
+  'alf-alh-chnbe-di-boti',
+  'ak-alf-prho-chtkara-ae',
+];
+
+const front = (file) => parse(readFileSync(file, 'utf8').split(/^---$/m)[1]);
+
+/** A poem straight from the archive: lines in order, each remembering its verse and whether it is a refrain. */
+export function poem(slug) {
+  if (!/^[a-z0-9-]+$/.test(slug)) throw new Error('bad poem name');
+  const p = front(join(REPO, 'src/content/poems', `${slug}.md`));
+  const poet = front(join(REPO, 'src/content/poets', `${p.poet}.md`));
+  const form = front(join(REPO, 'src/content/forms', `${p.form}.md`));
+  const lines = [];
+  p.verses.forEach((v, vi) => v.text.split('\n').map((t) => t.trim()).filter(Boolean).forEach((text) => lines.push({ text, verse: vi, refrain: Boolean(v.refrain) })));
+  return { slug, title: p.title, poet: p.poet, poetPa: poet.name.pa, poetEn: poet.name.en, formPa: form.name.pa, formEn: form.name.en, lines, sourceBook: p.source?.book ?? '' };
+}
+
+export function seed() {
+  const have = new Set(db.prepare('select poem from post').all().map((r) => r.poem));
+  for (const slug of CANDIDATES) {
+    if (have.has(slug)) continue;
+    const p = poem(slug);
+    db.prepare('insert into post (created_at, poem, title, poet, poet_pa, poet_en, a_to) values (?,?,?,?,?,?,null)')
+      .run(now(), slug, p.title, p.poet, p.poetPa, p.poetEn);
+  }
+}
+
+export const get = (id) => db.prepare('select * from post where id = ?').get(Number(id));
+export const all = () => db.prepare('select * from post order by case status when \'posted\' then 1 else 0 end, id').all();
+export function update(id, fields) {
+  const keys = Object.keys(fields);
+  db.prepare(`update post set ${keys.map((k) => `${k} = ?`).join(', ')} where id = ?`).run(...keys.map((k) => fields[k]), Number(id));
+}
+
+/** How the post stands: which step is next. */
+export function step(p) {
+  if (p.status === 'posted') return 'posted';
+  if (p.status === 'publishing') return 'publishing';
+  if (p.status === 'rendering') return 'rendering';
+  if (!p.audio) return 'audio';
+  const t = json(p.timings, []);
+  if (!t.some((x) => x != null)) return 'timing';
+  if (!p.video) return 'render';
+  return p.status === 'failed' ? 'failed' : 'approve';
+}
+
+/** Times (seconds from the start of the video) for every line; null means that line is left out of the video. */
+export function cleanTimings(raw, count, duration) {
+  const t = Array.from({ length: count }, (_, i) => (raw?.[i] == null || raw[i] === '' ? null : Number(raw[i])));
+  let last = -1;
+  return t.map((x) => {
+    if (x == null || !Number.isFinite(x) || x < 0 || x > duration - 1) return null;
+    if (x < last + 0.6) x = last + 0.6;
+    if (x > duration - 1) return null;
+    last = x;
+    return +x.toFixed(2);
+  });
+}
+
+export function probeAudio(file) {
+  const out = execFileSync(FFPROBE, ['-v', 'error', '-select_streams', 'a:0', '-show_entries', 'stream=codec_type:format=duration', '-of', 'json', file], { encoding: 'utf8' });
+  const j = JSON.parse(out);
+  const secs = Number(j.format?.duration);
+  if (!j.streams?.length || !Number.isFinite(secs) || secs < 5) throw new Error('That file has no usable audio.');
+  return secs;
+}
+
+/** The suggested caption: short, plain, no verses. */
+export function suggestCaption(p) {
+  const tag = p.poet_en.replace(/[^A-Za-z]/g, '');
+  return [`Kalam of Sufi poet: ${p.poet_en}`, p.singer ? `Sung in the melodious voice of legendary artist: ${p.singer}` : '', '', `#Punjabi #SufiKalam #${tag}`].filter((x, i) => x || i === 2).join('\n');
+}
+
+export function youtubeTitle(p) {
+  const tail = ` · ${p.poet_en} #Shorts`;
+  let title = p.title;
+  if (title.length + tail.length > 100) title = title.slice(0, 100 - tail.length - 1).replace(/\s+\S*$/, '') + '…';
+  return title + tail;
+}
+
+/** Delete the media once a post is live (or on request). The row stays as the record. */
+export function deleteMedia(id) {
+  rmSync(postDir(id), { recursive: true, force: true });
+  update(id, { audio: null, video: null });
+}
+
+export const hasVideo = (id) => existsSync(mediaPath(id, 'video.mp4')) && statSync(mediaPath(id, 'video.mp4')).size > 0;
+export const ensureDir = (id) => mkdirSync(postDir(id), { recursive: true, mode: 0o700 });
+
+/** One post a day: the last post must be at least this long ago. */
+export const GAP_HOURS = 20;
+export function waitHours() {
+  const last = db.prepare("select posted_at from post where status = 'posted' order by posted_at desc limit 1").get()?.posted_at;
+  if (!last) return 0;
+  return Math.max(0, GAP_HOURS - (Date.now() - Date.parse(last)) / 36e5);
+}

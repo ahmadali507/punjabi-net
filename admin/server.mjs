@@ -3,13 +3,17 @@
  * it through a Cloudflare tunnel. Every page needs a signed-in session.
  */
 import { createServer } from 'node:http';
-import { readFileSync, statSync } from 'node:fs';
+import { spawn } from 'node:child_process';
+import { readFileSync, statSync, createReadStream, createWriteStream, existsSync, unlinkSync } from 'node:fs';
+import { pipeline } from 'node:stream/promises';
 import { join, extname, normalize } from 'node:path';
 import { ADMIN_DIR, ADMIN_HOST, PORT, DATA } from './config.mjs';
 import { db, now, fact } from './db.mjs';
 import { hasPassword, login, logout, signedIn, lockedFor } from './auth.mjs';
 import { layout, esc } from './ui.mjs';
 import * as pages from './pages.mjs';
+import { postPage } from './postpage.mjs';
+import * as P from './posts.mjs';
 
 const STATIC = join(ADMIN_DIR, 'static');
 const TYPES = { '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png' };
@@ -18,11 +22,12 @@ const ROUTES = {
   '/': ['today', 'Today', pages.today],
   '/search': ['search', 'Search', pages.search],
   '/social': ['social', 'Social', pages.social],
+  '/post': ['post', 'Post', postPage],
   '/changes': ['changes', 'Site changes', pages.changes],
   '/autopilot': ['autopilot', 'Autopilot', pages.autopilot],
 };
 const HEADERS = {
-  'Content-Security-Policy': "default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; form-action 'self'; base-uri 'none'; frame-ancestors 'none'",
+  'Content-Security-Policy': "default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'",
   'X-Content-Type-Options': 'nosniff',
   'X-Frame-Options': 'DENY',
   'Referrer-Policy': 'no-referrer',
@@ -37,13 +42,13 @@ function send(res, code, body, headers = {}) {
 }
 const redirect = (res, to, headers = {}) => send(res, 303, '', { Location: to, ...headers });
 
-function readForm(req) {
+function readForm(req, limit = 4096) {
   return new Promise((resolve, reject) => {
     let size = 0;
     const chunks = [];
     req.on('data', (c) => {
       size += c.length;
-      if (size > 4096) { reject(new Error('too large')); req.destroy(); } else chunks.push(c);
+      if (size > limit) { reject(new Error('too large')); req.destroy(); } else chunks.push(c);
     });
     req.on('end', () => resolve(new URLSearchParams(Buffer.concat(chunks).toString('utf8'))));
     req.on('error', reject);
@@ -76,6 +81,31 @@ function loginPage(message = '') {
 <body class="login-page"><main><h1><img src="/static/favicon.svg" alt="" width="28" height="28">punjabii.net <span>admin</span></h1>${body}</main></body></html>`;
 }
 
+
+/** Serve a file with Range support (browsers seek audio and video with it; Instagram fetches the video this way). */
+function serveFile(req, res, file, type) {
+  let size;
+  try { size = statSync(file).size; } catch { return send(res, 404, 'Not found'); }
+  const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range ?? '');
+  let [a, b] = [0, size - 1];
+  if (m) { a = m[1] === '' ? size - Number(m[2]) : Number(m[1]); b = m[1] !== '' && m[2] !== '' ? Math.min(Number(m[2]), size - 1) : size - 1; }
+  if (a > b || a < 0 || a >= size) return send(res, 416, '', { 'Content-Range': `bytes */${size}` });
+  res.writeHead(m ? 206 : 200, { 'Content-Type': type, 'Content-Length': b - a + 1, 'Accept-Ranges': 'bytes', ...(m ? { 'Content-Range': `bytes ${a}-${b}/${size}` } : {}), 'Cache-Control': 'private, no-store', 'X-Content-Type-Options': 'nosniff' });
+  if (req.method === 'HEAD') return res.end();
+  createReadStream(file, { start: a, end: b }).pipe(res);
+}
+function readJson(req, limit = 65536) {
+  return new Promise((resolve, reject) => {
+    let size = 0; const chunks = [];
+    req.on('data', (c) => { size += c.length; if (size > limit) { reject(new Error('too large')); req.destroy(); } else chunks.push(c); });
+    req.on('end', () => { try { resolve(JSON.parse(Buffer.concat(chunks).toString('utf8'))); } catch (e) { reject(e); } });
+    req.on('error', reject);
+  });
+}
+const json = (res, code, obj) => send(res, code, JSON.stringify(obj), { 'Content-Type': 'application/json; charset=utf-8' });
+const work = (action, id, flag = '') => spawn(process.execPath, [join(ADMIN_DIR, 'postwork.mjs'), action, String(id), flag].filter(Boolean), { detached: true, stdio: 'ignore' }).unref();
+const MAX_AUDIO = 120 * 1024 * 1024;
+
 const autoState = () => (fact('autopilot.state', 'on') === 'paused' ? 'paused' : 'on');
 
 const server = createServer(async (req, res) => {
@@ -93,6 +123,15 @@ const server = createServer(async (req, res) => {
       } catch { return send(res, 404, 'Not found'); }
     }
     if (path === '/healthz') return send(res, 200, 'ok', { 'Content-Type': 'text/plain' });
+
+
+    // Instagram fetches the video from a private, short-lived link while a post is going out.
+    const pub = /^\/m\/([a-f0-9]{48})\.mp4$/.exec(path);
+    if (pub && (req.method === 'GET' || req.method === 'HEAD')) {
+      const link = fact(`post.link.${pub[1]}`);
+      if (!link || link.exp < Date.now()) return send(res, 404, 'Not found');
+      return serveFile(req, res, P.mediaPath(link.id, 'video.mp4'), 'video/mp4');
+    }
 
     if (path === '/login') {
       if (req.method === 'GET') return signedIn(req) ? redirect(res, '/') : send(res, 200, loginPage());
@@ -125,6 +164,69 @@ const server = createServer(async (req, res) => {
       }
       const back = form.get('back');
       return redirect(res, back && ROUTES[back] ? back : '/autopilot');
+    }
+
+    const pm = /^\/post\/(\d+)\/(audio|video)$/.exec(path);
+    if (pm && req.method === 'GET') {
+      const p = P.get(pm[1]);
+      if (!p) return send(res, 404, 'Not found');
+      return serveFile(req, res, pm[2] === 'audio' ? p.audio : P.mediaPath(p.id, 'video.mp4'), pm[2] === 'audio' ? 'audio/mpeg' : 'video/mp4');
+    }
+    if (path === '/post/audio' && req.method === 'POST') {
+      if (!sameOrigin(req)) return json(res, 403, { error: 'Forbidden' });
+      const p = P.get(url.searchParams.get('id'));
+      if (!p || p.status === 'posted') return json(res, 404, { error: 'No such post' });
+      if (Number(req.headers['content-length'] ?? 0) > MAX_AUDIO) return json(res, 413, { error: 'That file is too big (limit 120 MB).' });
+      P.ensureDir(p.id);
+      const file = P.mediaPath(p.id, 'audio.bin');
+      let got = 0;
+      req.on('data', (c) => { got += c.length; if (got > MAX_AUDIO) req.destroy(); });
+      try { await pipeline(req, createWriteStream(file, { mode: 0o600 })); } catch { try { unlinkSync(file); } catch {} return json(res, 400, { error: 'Upload stopped.' }); }
+      try {
+        const secs = P.probeAudio(file);
+        P.update(p.id, { audio: file, audio_secs: secs, a_from: 0, a_to: Math.min(secs, P.MAX_SECONDS), video: null, status: 'draft', error: null });
+      } catch (e) { try { unlinkSync(file); } catch {} return json(res, 400, { error: e.message }); }
+      return json(res, 200, { ok: true });
+    }
+    if (path === '/post/save' && req.method === 'POST') {
+      if (!sameOrigin(req)) return json(res, 403, { error: 'Forbidden' });
+      let b; try { b = await readJson(req); } catch { return json(res, 400, { error: 'Bad request' }); }
+      const p = P.get(b.id);
+      if (!p || p.status === 'posted') return json(res, 404, { error: 'No such post' });
+      const f = {};
+      if ('singer' in b) f.singer = String(b.singer ?? '').trim().slice(0, 80);
+      if ('a_from' in b || 'a_to' in b) {
+        const from = Number(b.a_from), to = Number(b.a_to);
+        if (!(from >= 0) || !(to > from + 5) || to > (p.audio_secs ?? 0) + 0.5) return json(res, 400, { error: 'Check the start and end times: the end must be after the start and inside the audio.' });
+        f.a_from = from; f.a_to = Math.min(to, from + P.MAX_SECONDS); f.video = null;
+      }
+      if (Array.isArray(b.timings)) {
+        const n = P.poem(p.poem).lines.length, dur = Math.min(P.MAX_SECONDS, (p.a_to ?? p.audio_secs) - (p.a_from ?? 0));
+        f.timings = JSON.stringify(P.cleanTimings(b.timings, n, dur)); f.video = null;
+      }
+      P.update(p.id, f);
+      return json(res, 200, { ok: true });
+    }
+    if (path === '/post/act' && req.method === 'POST') {
+      if (!sameOrigin(req)) return send(res, 403, 'Forbidden');
+      const form = await readForm(req, 16384);
+      const p = P.get(form.get('id'));
+      const back = `/post?id=${p?.id ?? ''}`;
+      if (!p || p.status === 'posted') return redirect(res, '/post');
+      const action = form.get('action');
+      const busy = ['rendering', 'publishing'].includes(p.status) && p.busy_since && Date.now() - Date.parse(p.busy_since) < 15 * 60_000;
+      if (busy) return redirect(res, back);
+      if (action === 'render' && p.audio) { P.update(p.id, { status: 'rendering', busy_since: now(), error: null }); work('render', p.id); }
+      if (action === 'caption' || action === 'publish') {
+        const cap = (form.get('caption') ?? '').replace(/\r/g, '').trim().slice(0, 2000);
+        const pf = form.getAll('pf').filter((x) => ['youtube', 'instagram'].includes(x));
+        P.update(p.id, { caption: cap, ...(pf.length ? { platforms: JSON.stringify(pf) } : {}) });
+        if (action === 'publish' && form.get('approve') === '1' && p.video && pf.length) {
+          P.update(p.id, { status: 'publishing', busy_since: now(), error: null });
+          work('publish', p.id, form.get('force') === '1' ? 'force' : '');
+        }
+      }
+      return redirect(res, back);
     }
     const shot = /^\/shot\/(\d+)\/([a-z]+-\d-(?:desktop|phone)\.jpg)$/.exec(path);
     if (shot && req.method === 'GET') {

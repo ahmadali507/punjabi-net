@@ -10,7 +10,7 @@ const TOKEN = join(SECRETS, 'yt-token.json'), CLIENT = join(SECRETS, 'yt-client.
 export const hasKey = () => existsSync(TOKEN) && existsSync(CLIENT);
 
 let cached = null;
-async function accessToken() {
+export async function accessToken() {
   if (cached && cached.exp > Date.now() + 60_000) return cached.token;
   const c = JSON.parse(readFileSync(CLIENT, 'utf8')), t = JSON.parse(readFileSync(TOKEN, 'utf8'));
   const res = await fetch(c.token_uri, {

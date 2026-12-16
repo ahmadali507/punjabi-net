@@ -1,0 +1,143 @@
+/**
+ * Renders a post to a 1080x1920 MP4: the site's paper look, the poem's lines arriving one at a time as
+ * they are sung, the audio the owner chose. Plain layout, no illustrations.
+ * One still picture per state, joined with short cross-fades by ffmpeg (fast on a small server).
+ */
+import { createRequire } from 'node:module';
+import { execFileSync, execSync } from 'node:child_process';
+import { readFileSync, mkdirSync, rmSync, readdirSync } from 'node:fs';
+import { homedir } from 'node:os';
+import { join } from 'node:path';
+import { REPO } from './config.mjs';
+import { poem, get, update, json, mediaPath, postDir, FFMPEG, cleanTimings, MAX_SECONDS } from './posts.mjs';
+
+const require = createRequire(join(homedir(), '.local/tools/'));
+const { chromium } = require('playwright-core');
+const FPS = 30, FADE = 0.4, PER_PAGE = 5;
+const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const font = (f) => `url(data:font/woff2;base64,${readFileSync(join(REPO, 'public/fonts', f)).toString('base64')})`;
+const LOGO = (size) => `<svg width="${size}" height="${size}" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#23211d"/><g fill="none" stroke="#c9962a" stroke-width="3.6" stroke-linecap="round"><path d="M18 17 q 3 -4.5 6 0 t 6 0 t 6 0 t 6 0"/><path d="M15 24.5 q 4 -4.5 8 0 t 8 0 t 8 0 t 8 0"/><path d="M12 32 q 5 -4.5 10 0 t 10 0 t 10 0 t 10 0"/><path d="M15 39.5 q 4 -4.5 8 0 t 8 0 t 8 0 t 8 0"/><path d="M18 47 q 3 -4.5 6 0 t 6 0 t 6 0 t 6 0"/></g></svg>`;
+
+function pagesOf(lines) {
+  // Consecutive timed lines of the same verse share a page, at most PER_PAGE to a page.
+  const pages = [];
+  for (const l of lines) {
+    const last = pages.at(-1);
+    if (last && last.verse === l.verse && last.lines.length < PER_PAGE) last.lines.push(l);
+    else pages.push({ verse: l.verse, lines: [l] });
+  }
+  return pages;
+}
+
+export async function renderPost(id) {
+  const p = get(id);
+  const src = poem(p.poem);
+  const D = Math.min(MAX_SECONDS, (p.a_to ?? p.audio_secs) - (p.a_from ?? 0));
+  if (!p.audio || !(D > 5)) throw new Error('Upload the audio first.');
+  const times = cleanTimings(json(p.timings, []), src.lines.length, D);
+  const timed = src.lines.map((l, i) => ({ ...l, t: times[i] })).filter((l) => l.t != null);
+  if (!timed.length) throw new Error('Mark when at least one line starts.');
+  const pages = pagesOf(timed);
+  pages.forEach((pg, pi) => pg.lines.forEach((l, k) => { l.page = pi; l.k = k; }));
+
+  // The states, each from its start time: the title card, every line arriving, the end card.
+  const lastStart = timed.at(-1).t;
+  const endAt = Math.min(D - 1.5, Math.max(lastStart + 3, D - 3));
+  const states = [{ at: 0, kind: 'title' }, ...timed.map((l) => ({ at: l.t, kind: 'line', page: l.page, k: l.k })), { at: Math.max(endAt, lastStart + 1.2), kind: 'end' }];
+  if (states[1].at < 0.8) states.splice(0, 1); // the first line starts right away: no title card
+
+  const dir = postDir(id), frames = join(dir, 'frames');
+  rmSync(frames, { recursive: true, force: true });
+  mkdirSync(frames, { recursive: true });
+
+  const pageHtml = pages.map((pg, pi) => `<div class="pg" data-p="${pi}">${pg.lines.map((l, k) => `<p class="l${l.refrain ? ' r' : ''}" data-k="${k}">${esc(l.text)}</p>`).join('')}</div>`).join('');
+  const html = `<!doctype html><html lang="pnb" dir="rtl"><head><meta charset="utf-8"><style>
+@font-face{font-family:N;src:${font('nastaliq-core.woff2')}}@font-face{font-family:N;src:${font('nastaliq-ext.woff2')}}
+@font-face{font-family:S;src:${font('serif-core.woff2')};font-weight:400 700}@font-face{font-family:S;src:${font('serif-ext.woff2')};font-weight:400 700}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#f6f3ec;color:#23211d;font-family:N;position:relative}
+.paper{position:absolute;inset:0;background:radial-gradient(80% 50% at 50% 35%,#fbf9f4,transparent 75%),radial-gradient(120% 60% at 50% 110%,rgba(133,92,0,.07),transparent 60%)}
+.grain{position:absolute;inset:0;opacity:.35;mix-blend-mode:multiply}
+.border{position:absolute;inset:44px;border:1.5px solid rgba(133,92,0,.28)}
+.border::after{content:"";position:absolute;inset:10px;border:1px solid rgba(133,92,0,.14)}
+.top{position:absolute;top:120px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:18px}
+.kicker{font-size:40px;color:#855c00;opacity:.85}
+.scene{position:absolute;inset:44px;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.title{font-size:96px;line-height:1.7;color:#855c00;padding:0 60px;text-wrap:balance}
+.rule{width:150px;height:2px;background:rgba(133,92,0,.5);margin:26px auto 30px}
+.pname{font-size:66px;line-height:1.5}
+.pen{direction:ltr;font:600 30px S;letter-spacing:.22em;text-transform:uppercase;color:#77736b;margin-top:8px}
+.pg{position:absolute;inset:300px 90px 420px;display:none;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.l{font-size:var(--fs,80px);line-height:1.95;text-wrap:balance;opacity:0}
+.l.on{opacity:.55}.l.cur{opacity:1}
+.l.r{color:#855c00}
+.vfoot{position:absolute;bottom:170px;left:0;right:0;text-align:center;display:none}
+.vfoot .pname{font-size:52px;color:#855c00}.vfoot .pen{font-size:24px}
+.end .name{direction:ltr;font:600 80px S;color:#23211d;margin-top:30px}
+.end .hook{font-size:60px;line-height:1.9;margin-top:24px}
+.end .hen{direction:ltr;font:400 38px S;color:#77736b}
+</style></head><body>
+<div class="paper"></div>
+<svg class="grain" width="1080" height="1920"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .35  0 0 0 0 .3  0 0 0 .5 0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
+<div class="border"></div>
+<div class="top" id="top">${LOGO(64)}<div class="kicker">${esc(src.formPa)}</div></div>
+<div class="scene" id="title"><div class="title">${esc(src.title)}</div><div class="rule"></div><div class="pname">${esc(src.poetPa)}</div><div class="pen">${esc(src.poetEn)}</div></div>
+${pageHtml}
+<div class="vfoot" id="foot"><div class="pname">${esc(src.poetPa)}</div><div class="pen">${esc(src.poetEn)}</div></div>
+<div class="scene end" id="end">${LOGO(110)}<div class="name">punjabii.net</div><div class="hook">پنجابی شاعری پڑھن وچ تہاڈا ساتھی</div><div class="hen">to help you read Punjabi poetry</div></div>
+</body></html>`;
+
+  const shell = execSync('ls -d ~/.cache/ms-playwright/chromium_headless_shell-*/chrome-*/headless_shell 2>/dev/null | tail -1', { shell: '/bin/bash', encoding: 'utf8' }).trim();
+  const browser = await chromium.launch(shell ? { executablePath: shell } : {});
+  try {
+    const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
+    await page.setContent(html, { waitUntil: 'load' });
+    await page.evaluate(() => document.fonts.ready);
+    // The biggest type size at which every line fits on at most two rows and the whole page fits.
+    await page.evaluate(() => {
+      document.querySelectorAll('.pg').forEach((pg) => {
+        pg.style.display = 'flex';
+        for (let fs = 104; fs >= 40; fs -= 2) {
+          pg.style.setProperty('--fs', `${fs}px`);
+          const lineH = pg.querySelector('.l').getBoundingClientRect().height;
+          const tall = [...pg.querySelectorAll('.l')].some((l) => l.getBoundingClientRect().height > lineH * 2.2);
+          if (!tall && pg.scrollHeight <= pg.clientHeight) break;
+        }
+        pg.style.display = 'none';
+      });
+    });
+    for (let i = 0; i < states.length; i++) {
+      await page.evaluate((s) => {
+        const $ = (q) => document.querySelector(q);
+        $('#title').style.display = s.kind === 'title' ? 'flex' : 'none';
+        $('#end').style.display = s.kind === 'end' ? 'flex' : 'none';
+        $('#top').style.display = s.kind === 'line' ? 'flex' : 'none';
+        $('#foot').style.display = s.kind === 'line' ? 'block' : 'none';
+        document.querySelectorAll('.pg').forEach((pg) => {
+          const show = s.kind === 'line' && Number(pg.dataset.p) === s.page;
+          pg.style.display = show ? 'flex' : 'none';
+          if (show) pg.querySelectorAll('.l').forEach((l) => { const k = Number(l.dataset.k); l.className = `l${l.classList.contains('r') ? ' r' : ''}${k < s.k ? ' on' : k === s.k ? ' cur' : ''}`; });
+        });
+      }, states[i]);
+      await page.screenshot({ path: join(frames, `${String(i).padStart(3, '0')}.jpg`), type: 'jpeg', quality: 92 });
+    }
+  } finally { await browser.close(); }
+
+  // Join the stills: each fade is centred on the moment the next state starts.
+  const N = states.length;
+  const s = states.map((x, i) => (i === 0 ? 0 : Math.max(0, x.at - FADE / 2)));
+  const len = (i) => (i + 1 < N ? s[i + 1] + FADE - s[i] : D - s[i] + 0.5);
+  const inputs = states.flatMap((_, i) => ['-loop', '1', '-framerate', String(FPS), '-t', len(i).toFixed(3), '-i', join(frames, `${String(i).padStart(3, '0')}.jpg`)]);
+  let chain = '', prev = '0:v';
+  for (let i = 1; i < N; i++) { chain += `[${prev}][${i}:v]xfade=transition=fade:duration=${FADE}:offset=${s[i].toFixed(3)}[v${i}];`; prev = `v${i}`; }
+  chain += `[${prev}]format=yuv420p[v]`;
+  const out = mediaPath(id, 'video.mp4');
+  const af = `afade=t=in:d=0.4,afade=t=out:st=${Math.max(0, D - 1.6).toFixed(2)}:d=1.6`;
+  execFileSync(FFMPEG, ['-y', '-loglevel', 'error', ...inputs, '-ss', String(p.a_from ?? 0), '-t', D.toFixed(3), '-i', p.audio,
+    '-filter_complex', N > 1 ? chain : `[0:v]format=yuv420p[v]`, '-map', '[v]', '-map', `${N}:a`, '-af', af,
+    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-r', String(FPS), '-c:a', 'aac', '-b:a', '192k', '-ar', '44100', '-ac', '2',
+    '-movflags', '+faststart', '-t', D.toFixed(3), out], { stdio: ['ignore', 'ignore', 'inherit'] });
+  rmSync(frames, { recursive: true, force: true });
+  update(id, { video: out, video_secs: D, status: 'draft', error: null });
+  return { seconds: D, states: N };
+}

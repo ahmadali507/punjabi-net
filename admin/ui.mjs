@@ -15,10 +15,11 @@ const ICON = {
   search: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
   social: '<circle cx="8" cy="9" r="3.2"/><path d="M2.5 19.5c.6-3.2 2.7-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17" cy="8" r="2.5"/><path d="M16 13.6c2.8-.3 4.9 1.5 5.5 4.4"/>',
   changes: '<path d="M4 7h10"/><path d="m11 3.5 3.5 3.5L11 10.5"/><path d="M20 17H10"/><path d="m13 13.5-3.5 3.5 3.5 3.5"/>',
+  post: '<path d="M4 12 20 4l-4.5 16-3.5-6.5z"/><path d="m12 13.5 3.5-5"/>',
   autopilot: '<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/>',
 };
 const TABS = [
-  ['today', '/', 'Today'], ['search', '/search', 'Search'], ['social', '/social', 'Social'],
+  ['today', '/', 'Today'], ['search', '/search', 'Search'], ['social', '/social', 'Social'], ['post', '/post', 'Post'],
   ['changes', '/changes', 'Site changes'], ['autopilot', '/autopilot', 'Autopilot'],
 ];
 

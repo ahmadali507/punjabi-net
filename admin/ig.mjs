@@ -23,3 +23,10 @@ export async function get(path, params = {}) {
 export async function account(id) {
   return get(id, { fields: 'id,username,name,followers_count,follows_count,media_count,profile_picture_url' });
 }
+
+export async function post(path, params = {}) {
+  const res = await fetch(`${API}/${path}`, { method: 'POST', body: new URLSearchParams({ ...params, access_token: token() }), signal: AbortSignal.timeout(60_000) });
+  const json = await res.json();
+  if (json.error) throw new Error(`Instagram ${path.split('/').pop()}: ${json.error.message}`.slice(0, 240));
+  return json;
+}

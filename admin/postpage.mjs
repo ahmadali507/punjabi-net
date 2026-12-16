@@ -1,0 +1,111 @@
+/** The Post tab: candidates, then one post at a time through audio, timing, preview and approval. */
+import { esc, num, head, panel, callout, dateTime, status } from './ui.mjs';
+import { ZONE_LABEL } from './ui.mjs';
+import { sectionHead } from './searchpage.mjs';
+import { seed, all, get, poem, step, json, suggestCaption, cleanTimings, waitHours, MAX_SECONDS, youtubeTitle } from './posts.mjs';
+import { connection } from './db.mjs';
+
+const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
+const STEP = {
+  audio: ['off', 'needs audio'], timing: ['off', 'needs line timing'], render: ['off', 'ready to render'], rendering: ['warn', 'rendering…'],
+  approve: ['warn', 'waiting for your approval'], publishing: ['warn', 'posting…'], posted: ['ok', 'posted'], failed: ['error', 'something failed'],
+};
+const form = (action, id, label, { cls = 'btn', extra = '' } = {}) => `<form method="post" action="/post/act" class="inline"><input type="hidden" name="action" value="${action}"><input type="hidden" name="id" value="${id}">${extra}<button class="${cls}" type="submit">${esc(label)}</button></form>`;
+
+function list() {
+  const rows = all();
+  const wait = waitHours();
+  const cards = rows.map((p) => {
+    let src; try { src = poem(p.poem); } catch { return ''; }
+    const [st, word] = STEP[step(p)] ?? ['off', p.status];
+    const first = src.lines.slice(0, 2).map((l) => l.text).join(' ، ');
+    return `<li class="postcard"><div class="pc-main"><div class="pc-title" dir="auto">${esc(p.title)}</div>
+<div class="pc-meta">${esc(p.poet_en)} · ${esc(src.formEn)} · ${num(src.lines.length)} lines</div>
+<div class="pc-first" dir="auto">${esc(first)}</div></div>
+<div class="pc-side">${status(st)} <span>${esc(word)}</span>${p.posted_at ? `<small>${esc(dateTime(p.posted_at))} ${ZONE_LABEL}</small>` : ''}<a class="btn${step(p) === 'posted' ? '' : ' primary'}" href="/post?id=${p.id}">${step(p) === 'posted' ? 'View' : 'Open'}</a></div></li>`;
+  }).join('');
+  return [
+    head('Post to YouTube and Instagram', 'One short video a day: a poem in our look, each line arriving as it is sung, with the audio you choose.'),
+    wait > 0 ? callout('One post a day', `<p>The last post went out recently. The next one can go in about ${wait.toFixed(0)} hour${wait.toFixed(0) === '1' ? '' : 's'}.</p>`) : '',
+    sectionHead('Five kalams to choose from', 'Text comes straight from the archive. Open one, add the audio you picked, and mark where each line starts.'),
+    `<ul class="postlist">${cards}</ul>`,
+  ].join('\n');
+}
+
+function detail(p) {
+  const src = poem(p.poem);
+  const st = step(p);
+  const times = json(p.timings, []);
+  const secs = p.audio_secs ? Math.min(MAX_SECONDS, (p.a_to ?? p.audio_secs) - (p.a_from ?? 0)) : null;
+  const busy = st === 'rendering' || st === 'publishing';
+  const results = json(p.results, {});
+  const platforms = json(p.platforms, []);
+  const ready = ['approve', 'failed'].includes(st) && p.video;
+  const yt = connection('youtube')?.status === 'ok', igc = connection('instagram')?.status === 'ok';
+  const wait = waitHours();
+
+  const lines = src.lines.map((l, i) => `<li class="tl" data-i="${i}"><span class="tl-t"><input type="text" inputmode="decimal" aria-label="Line ${i + 1} starts at (seconds)" value="${times[i] == null ? '' : times[i]}" placeholder="–"></span><span class="tl-x" dir="auto">${esc(l.text)}</span><button type="button" class="btn small" data-skip="${i}" title="Leave this line out">✕</button></li>`).join('');
+
+  const parts = [];
+  parts.push(`<p><a href="/post">← All posts</a></p>`);
+  parts.push(head(p.title, `${p.poet_en} · ${src.formEn}`));
+  if (p.error) parts.push(callout('Something went wrong', `<p>${esc(p.error)}</p>`, 'warn'));
+  if (st === 'posted') {
+    parts.push(panel('Posted', `<ul class="cons">${Object.entries(results).map(([k, v]) => `<li>${status('ok')}<span class="name">${k === 'youtube' ? 'YouTube' : 'Instagram'}</span><small>${v.url ? `<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.url)}</a>` : esc(v.id)}${v.privacy && v.privacy !== 'public' ? ` · <b>${esc(v.privacy)}</b>: open YouTube Studio and set it to Public` : ''}</small></li>`).join('')}</ul><p class="quiet">${esc(dateTime(p.posted_at))} ${ZONE_LABEL}. The video and audio files have been deleted from the server.</p>`));
+    return parts.join('\n');
+  }
+
+  // 1 audio
+  parts.push(panel('1 · Audio', `
+<p class="lede">Upload the audio you picked (mp3, m4a, wav). Use a recording you may publish; recordings by commercial labels can get the video muted or blocked.</p>
+<div class="field"><label for="singer">Sung by (shown in the caption; leave empty if not a singer)</label><div class="row"><input id="singer" type="text" value="${esc(p.singer)}" data-post="${p.id}" data-field="singer"><button type="button" class="btn" id="save-singer">Save</button></div></div>
+${p.audio ? `<audio id="player" controls preload="auto" src="/post/${p.id}/audio"></audio>
+<p class="quiet">${esc(mmss(p.audio_secs))} long. The video will use from <b>${esc(mmss(p.a_from ?? 0))}</b> to <b>${esc(mmss(p.a_to ?? p.audio_secs))}</b> (${esc(mmss(secs))}, at most 3:00).</p>
+<div class="row"><label>Start at (seconds)<input id="a-from" type="text" inputmode="decimal" value="${p.a_from ?? 0}"></label><label>End at (seconds)<input id="a-to" type="text" inputmode="decimal" value="${Math.round(p.a_to ?? p.audio_secs)}"></label><button type="button" class="btn" id="save-range">Save range</button></div>`
+  : '<p class="quiet">No audio yet.</p>'}
+<div class="row"><input id="audio-file" type="file" accept="audio/*,video/mp4"><button type="button" class="btn ${p.audio ? '' : 'primary'}" id="upload-audio">${p.audio ? 'Replace audio' : 'Upload audio'}</button><span id="upload-state" class="quiet"></span></div>`, { cls: 'postpanel' }));
+
+  // 2 timing
+  if (p.audio) {
+    parts.push(panel('2 · When each line starts', `
+<p class="lede">Press play, then press <b>Next line</b> (or the space bar) at the moment each line starts being sung. Edit any time by hand, or press ✕ to leave a line out.</p>
+<div class="row"><button type="button" class="btn primary" id="tap">Next line starts now</button><button type="button" class="btn" id="undo">Undo last</button><button type="button" class="btn" id="clear">Clear all</button><span id="clock" class="quiet">0:00</span></div>
+<ol class="timeline-edit" id="lines" data-post="${p.id}" data-start="${p.a_from ?? 0}">${lines}</ol>
+<div class="row"><button type="button" class="btn primary" id="save-times">Save timing</button><span id="times-state" class="quiet"></span></div>`));
+  }
+
+  // 3 preview
+  if (p.audio && st !== 'timing') {
+    parts.push(panel('3 · Preview', `${busy && st === 'rendering' ? `<p>Rendering the video… this takes a couple of minutes. This page refreshes by itself.</p><meta http-equiv="refresh" content="8">`
+      : p.video ? `<video controls playsinline preload="metadata" class="preview" src="/post/${p.id}/video"></video><p class="quiet">${esc(mmss(p.video_secs))} · 1080×1920</p>` : '<p class="quiet">Not rendered yet.</p>'}
+${busy && st === 'rendering' ? '' : form('render', p.id, p.video ? 'Render again (after changing timing or audio)' : 'Render the video', { cls: `btn${p.video ? '' : ' primary'}` })}`));
+  }
+
+  // 4 caption + approve
+  if (ready || st === 'publishing') {
+    const cap = p.caption || suggestCaption(p);
+    parts.push(panel('4 · Caption and approval', `
+<form method="post" action="/post/act" class="stack-form">
+<input type="hidden" name="id" value="${p.id}">
+<label for="caption">Caption (Instagram) and the top of the YouTube description</label>
+<textarea id="caption" name="caption" rows="5" dir="auto">${esc(cap)}</textarea>
+<p class="quiet">YouTube title: <bdi><b>${esc(youtubeTitle(p))}</b></bdi></p>
+<fieldset><legend>Post to</legend>
+<label class="chk"><input type="checkbox" name="pf" value="youtube" ${platforms.includes('youtube') && yt ? 'checked' : ''} ${yt ? '' : 'disabled'}> YouTube Short${yt ? '' : ' (not linked)'}</label>
+<label class="chk"><input type="checkbox" name="pf" value="instagram" ${platforms.includes('instagram') && igc ? 'checked' : ''} ${igc ? '' : 'disabled'}> Instagram Reel${igc ? '' : ' (not linked)'}</label></fieldset>
+<p class="quiet">YouTube: videos uploaded by a new, unverified app start as <b>Private</b>. If that happens, I will say so here, and you set it to Public once in YouTube Studio.</p>
+${wait > 0 ? `<label class="chk"><input type="checkbox" name="force" value="1"> Post anyway (the last post was less than a day ago)</label>` : ''}
+<label class="chk strong"><input type="checkbox" name="approve" value="1" required> I have watched the video and approve posting it.</label>
+<div class="row"><button class="btn" type="submit" name="action" value="caption">Save caption only</button><button class="btn primary" type="submit" name="action" value="publish" ${busy ? 'disabled' : ''}>Approve and post now</button></div>
+</form>${st === 'publishing' ? '<p>Posting… this page refreshes by itself.</p><meta http-equiv="refresh" content="8">' : ''}`));
+  }
+  parts.push(`<script src="/static/post.js" defer></script>`);
+  return parts.join('\n');
+}
+
+export function postPage(params) {
+  seed();
+  const id = params.get('id');
+  const p = id ? get(id) : null;
+  return p ? detail(p) : list();
+}
