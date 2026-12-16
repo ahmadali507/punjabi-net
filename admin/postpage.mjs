@@ -8,7 +8,7 @@ import { connection } from './db.mjs';
 const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
 const STEP = {
   audio: ['off', 'needs audio'], timing: ['off', 'needs line timing'], render: ['off', 'ready to render'], rendering: ['warn', 'rendering…'],
-  approve: ['warn', 'waiting for your approval'], publishing: ['warn', 'posting…'], posted: ['ok', 'posted'], failed: ['error', 'something failed'],
+  approve: ['warn', 'waiting for your approval'], scheduled: ['ok', 'approved, posts at 3 pm PKT'], publishing: ['warn', 'posting…'], posted: ['ok', 'posted'], failed: ['error', 'something failed'],
 };
 const form = (action, id, label, { cls = 'btn', extra = '' } = {}) => `<form method="post" action="/post/act" class="inline"><input type="hidden" name="action" value="${action}"><input type="hidden" name="id" value="${id}">${extra}<button class="${cls}" type="submit">${esc(label)}</button></form>`;
 
@@ -95,6 +95,8 @@ ${busy && st === 'rendering' ? '' : form('render', p.id, p.video ? 'Render again
 <textarea id="caption" name="caption" rows="5" dir="auto">${esc(cap)}</textarea>
 <p class="quiet">YouTube title: <bdi><b>${esc(youtubeTitle(p))}</b></bdi></p>
 <div class="row"><button class="btn" type="submit" name="action" value="caption">Save caption</button><button class="btn primary" type="submit" name="action" value="handposted">I posted it. Delete the video from the server.</button></div></form>`));
+  } else if (st === 'scheduled') {
+    parts.push(panel('4 · Approved', `<p class="lede">Approved. It goes out at the next free 3 pm (Pakistan time) slot to ${esc(platforms.join(' + '))}.</p>${form('unschedule', p.id, 'Take it back out of the queue')}`));
   } else if (ready || st === 'publishing') {
     const cap = p.caption || suggestCaption(p);
     parts.push(panel('4 · Caption and approval', `
@@ -109,7 +111,8 @@ ${busy && st === 'rendering' ? '' : form('render', p.id, p.video ? 'Render again
 <p class="quiet">YouTube: videos uploaded by a new, unverified app start as <b>Private</b>. If that happens, I will say so here, and you set it to Public once in YouTube Studio.</p>
 ${wait > 0 ? `<label class="chk"><input type="checkbox" name="force" value="1"> Post anyway (the last post was less than a day ago)</label>` : ''}
 <label class="chk strong"><input type="checkbox" name="approve" value="1" required> I have watched the video and approve posting it.</label>
-<div class="row"><button class="btn" type="submit" name="action" value="caption">Save caption only</button><button class="btn primary" type="submit" name="action" value="publish" ${busy ? 'disabled' : ''}>Approve and post now</button></div>
+<div class="row"><button class="btn" type="submit" name="action" value="caption">Save caption only</button><button class="btn primary" type="submit" name="action" value="schedule" ${busy ? 'disabled' : ''}>Approve for 3 pm</button><button class="btn" type="submit" name="action" value="publish" ${busy ? 'disabled' : ''}>Approve and post now</button></div>
+<p class="quiet">“Approve for 3 pm” queues it: one approved video goes out every day at 3 pm Pakistan time, oldest first.</p>
 </form>${st === 'publishing' ? '<p>Posting… this page refreshes by itself.</p><meta http-equiv="refresh" content="8">' : ''}`));
   }
   parts.push(`<script src="/static/post.js" defer></script>`);

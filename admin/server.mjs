@@ -228,10 +228,12 @@ const server = createServer(async (req, res) => {
         P.deleteMedia(p.id);
         return redirect(res, back);
       }
-      if (action === 'caption' || action === 'publish') {
+      if (action === 'unschedule' && p.status === 'scheduled') { P.update(p.id, { status: 'draft' }); return redirect(res, back); }
+      if (action === 'caption' || action === 'publish' || action === 'schedule') {
         const cap = (form.get('caption') ?? '').replace(/\r/g, '').trim().slice(0, 2000);
         const pf = form.getAll('pf').filter((x) => ['youtube', 'instagram'].includes(x));
         P.update(p.id, { caption: cap, ...(pf.length ? { platforms: JSON.stringify(pf) } : {}) });
+        if (action === 'schedule' && form.get('approve') === '1' && p.video && pf.length) P.update(p.id, { status: 'scheduled', error: null });
         if (action === 'publish' && form.get('approve') === '1' && p.video && pf.length) {
           P.update(p.id, { status: 'publishing', busy_since: now(), error: null });
           work('publish', p.id, form.get('force') === '1' ? 'force' : '');

@@ -71,6 +71,7 @@ export function step(p) {
   if (p.status === 'posted') return 'posted';
   if (p.status === 'publishing') return 'publishing';
   if (p.status === 'rendering') return 'rendering';
+  if (p.status === 'scheduled' && p.video) return 'scheduled';
   if (!p.audio) return 'audio';
   const t = json(p.timings, []);
   if (!t.some((x) => x != null)) return 'timing';

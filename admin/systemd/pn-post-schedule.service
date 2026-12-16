@@ -1,0 +1,9 @@
+[Unit]
+Description=punjabii.net admin: post the next approved Short/Reel (daily 3 pm PKT)
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/azureuser/.t3/projects/punjabi-net
+Environment=PATH=/home/azureuser/.local/node/bin:/home/azureuser/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/home/azureuser/.local/node/bin/node admin/postschedule.mjs
+TimeoutStartSec=1h
