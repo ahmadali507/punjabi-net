@@ -9,7 +9,7 @@ import { readFileSync, mkdirSync, rmSync, readdirSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { REPO } from './config.mjs';
-import { poem, get, update, json, mediaPath, postDir, FFMPEG, cleanTimings, MAX_SECONDS } from './posts.mjs';
+import { poem, get, update, json, mediaPath, postDir, FFMPEG, cleanTimings, MAX_SECONDS, reelLines } from './posts.mjs';
 
 const require = createRequire(join(homedir(), '.local/tools/'));
 const { chromium } = require('playwright-core');
@@ -36,7 +36,7 @@ export async function renderPost(id) {
   const D = Math.min(MAX_SECONDS, (p.a_to ?? p.audio_secs) - (p.a_from ?? 0));
   if (!p.audio || !(D > 5)) throw new Error('Upload the audio first, or choose tap-along and set the length.');
   const times = cleanTimings(json(p.timings, []), src.lines.length, D);
-  const timed = src.lines.map((l, i) => ({ ...l, t: times[i] })).filter((l) => l.t != null);
+  const timed = reelLines(p, src).map((l, i) => ({ ...l, t: times[i] })).filter((l) => l.t != null);
   if (!timed.length) throw new Error('Mark when at least one line starts.');
   const pages = pagesOf(timed);
   pages.forEach((pg, pi) => pg.lines.forEach((l, k) => { l.page = pi; l.k = k; }));
@@ -51,7 +51,7 @@ export async function renderPost(id) {
   rmSync(frames, { recursive: true, force: true });
   mkdirSync(frames, { recursive: true });
 
-  const pageHtml = pages.map((pg, pi) => `<div class="pg" data-p="${pi}">${pg.lines.map((l, k) => `<p class="l${l.refrain ? ' r' : ''}" data-k="${k}">${esc(l.text)}</p>`).join('')}</div>`).join('');
+  const pageHtml = pages.map((pg, pi) => `<div class="pg" data-p="${pi}">${pg.lines.map((l, k) => `<p class="l${l.refrain ? ' r' : ''}" data-k="${k}">${esc(l.text).split(/(?<=،)\s*/).map((h) => `<span class="h">${h}</span>`).join('')}</p>`).join('')}</div>`).join('');
   const html = `<!doctype html><html lang="pnb" dir="rtl"><head><meta charset="utf-8"><style>
 @font-face{font-family:N;src:${font('nastaliq-core.woff2')}}@font-face{font-family:N;src:${font('nastaliq-ext.woff2')}}
 @font-face{font-family:S;src:${font('serif-core.woff2')};font-weight:400 700}@font-face{font-family:S;src:${font('serif-ext.woff2')};font-weight:400 700}
@@ -70,7 +70,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:#f6f3ec;color:#23211d
 .pen{direction:ltr;font:600 30px S;letter-spacing:.22em;text-transform:uppercase;color:#77736b;margin-top:8px}
 .pg{position:absolute;inset:300px 90px 420px;display:none;flex-direction:column;justify-content:center;align-items:center;text-align:center}
 .l{font-size:var(--fs,80px);line-height:1.95;text-wrap:balance;opacity:0}
-.l.on{opacity:.55}.l.cur{opacity:1}
+.l .h{display:block}.l.on{opacity:.55}.l.cur{opacity:1}
 .l.r{color:#855c00}
 .vfoot{position:absolute;bottom:170px;left:0;right:0;text-align:center;display:none}
 .vfoot .pname{font-size:52px;color:#855c00}.vfoot .pen{font-size:24px}
@@ -94,14 +94,15 @@ ${pageHtml}
     const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
     await page.setContent(html, { waitUntil: 'load' });
     await page.evaluate(() => document.fonts.ready);
-    // The biggest type size at which every line fits on at most two rows and the whole page fits.
+    // The biggest type size at which each comma half fits on one row (two rows at small sizes) and the whole page fits.
     await page.evaluate(() => {
       document.querySelectorAll('.pg').forEach((pg) => {
         pg.style.display = 'flex';
         for (let fs = 104; fs >= 40; fs -= 2) {
           pg.style.setProperty('--fs', `${fs}px`);
-          const lineH = pg.querySelector('.l').getBoundingClientRect().height;
-          const tall = [...pg.querySelectorAll('.l')].some((l) => l.getBoundingClientRect().height > lineH * 2.2);
+          // Each comma half on one row where the size allows (a row is 1.95 x the type size).
+          const row = fs * 1.95;
+          const tall = [...pg.querySelectorAll('.h')].some((h) => h.getBoundingClientRect().height > row * (fs > 56 ? 1.3 : 2.3));
           if (!tall && pg.scrollHeight <= pg.clientHeight) break;
         }
         pg.style.display = 'none';

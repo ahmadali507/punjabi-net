@@ -2,7 +2,7 @@
 import { esc, num, head, panel, callout, dateTime, status } from './ui.mjs';
 import { ZONE_LABEL } from './ui.mjs';
 import { sectionHead } from './searchpage.mjs';
-import { seed, all, get, poem, step, json, suggestCaption, cleanTimings, waitHours, MAX_SECONDS, youtubeTitle } from './posts.mjs';
+import { seed, all, get, poem, step, json, suggestCaption, cleanTimings, waitHours, MAX_SECONDS, youtubeTitle, reelLines } from './posts.mjs';
 import { connection } from './db.mjs';
 
 const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
@@ -44,7 +44,8 @@ function detail(p) {
   const yt = connection('youtube')?.status === 'ok', igc = connection('instagram')?.status === 'ok';
   const wait = waitHours();
 
-  const lines = src.lines.map((l, i) => `<li class="tl" data-i="${i}"><span class="tl-t"><input type="text" inputmode="decimal" aria-label="Line ${i + 1} starts at (seconds)" value="${times[i] == null ? '' : times[i]}" placeholder="–"></span><span class="tl-x" dir="auto">${esc(l.text)}</span><button type="button" class="btn small" data-skip="${i}" title="Leave this line out">✕</button></li>`).join('');
+  const shown = reelLines(p, src);
+  const lines = src.lines.map((l, i) => `<li class="tl" data-i="${i}"><span class="tl-t"><input type="text" inputmode="decimal" aria-label="Line ${i + 1} starts at (seconds)" value="${times[i] == null ? '' : times[i]}" placeholder="–"></span><input class="tl-x${shown[i].sungEdit ? ' edited' : ''}" type="text" dir="rtl" lang="pnb" aria-label="Line ${i + 1} as sung" data-orig="${esc(l.text)}" value="${esc(shown[i].text)}"><button type="button" class="btn small" data-skip="${i}" title="Leave this line out">✕</button></li>`).join('');
 
   const parts = [];
   parts.push(`<p><a href="/post">← All posts</a></p>`);
@@ -74,7 +75,7 @@ ${p.note === 'symphony' ? '<p class="quiet">The audio now is a symphony made for
   // 2 timing
   if (p.audio) {
     parts.push(panel('2 · When each line starts', `
-<p class="lede">${p.tap ? 'Press <b>Start the clock</b> at the same moment you press play on the song, then press <b>Next line</b> (or the space bar) as each line starts being sung.' : 'Press play, then press <b>Next line</b> (or the space bar) at the moment each line starts being sung.'} Edit any time by hand, or press ✕ to leave a line out.</p>
+<p class="lede">${p.tap ? 'Press <b>Start the clock</b> at the same moment you press play on the song, then press <b>Next line</b> (or the space bar) as each line starts being sung.' : 'Press play, then press <b>Next line</b> (or the space bar) at the moment each line starts being sung.'} Edit any time by hand, or press ✕ to leave out a line the singer does not sing. If the singer's words differ from the poem, change the line's words to what is sung: the video shows them as sung, and the poem in the archive stays as it is.</p>
 <div class="row">${p.tap ? '<button type="button" class="btn" id="clock-start">Start the clock</button><button type="button" class="btn" id="clock-stop">Stop</button>' : ''}<button type="button" class="btn primary" id="tap">Next line starts now</button><button type="button" class="btn" id="undo">Undo last</button><button type="button" class="btn" id="clear">Clear all</button><span id="clock" class="quiet">0:00</span></div>
 <ol class="timeline-edit" id="lines" data-post="${p.id}" data-start="${p.a_from ?? 0}">${lines}</ol>
 <div class="row"><button type="button" class="btn primary" id="save-times">Save timing</button><span id="times-state" class="quiet"></span></div>`));

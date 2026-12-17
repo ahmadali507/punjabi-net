@@ -36,7 +36,7 @@
   if (!player) setInterval(() => { if (t0 != null && stopped == null) say($('#clock'), `${Math.floor(now() / 60)}:${String(Math.floor(now() % 60)).padStart(2, '0')}`); }, 250);
   const start = Number(list.dataset.start) || 0;
   const rows = [...list.querySelectorAll('.tl')];
-  const input = (r) => r.querySelector('input');
+  const input = (r) => r.querySelector('.tl-t input');
   const val = (r) => input(r).value.trim();
   const next = () => rows.find((r) => !val(r) && !r.dataset.skip);
   const filled = () => rows.filter((r) => val(r));
@@ -63,7 +63,8 @@
   });
   $('#save-times')?.addEventListener('click', async () => {
     const timings = rows.map((r) => (val(r) === '' ? null : Number(val(r))));
-    const r = await post('/post/save', { id, timings });
+    const sung = rows.map((r) => { const x = r.querySelector('.tl-x'); const v = x.value.trim(); return v && v !== x.dataset.orig ? v : null; });
+    const r = await post('/post/save', { id, timings, sung });
     say($('#times-state'), r.error ?? `Saved ${timings.filter((x) => x != null).length} line times. Now render the video below.`);
     if (!r.error) setTimeout(() => location.reload(), 900);
   });

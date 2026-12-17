@@ -295,7 +295,9 @@ form.inline { display: inline; }
 .tl { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-bottom: 1px solid var(--rule); }
 .tl:last-child { border-bottom: 0; }
 .tl-t input { width: 68px; text-align: center; }
-.tl-x { flex: 1; font-size: 20px; line-height: 1.8; }
+.tl-x { flex: 1; min-width: 0; font-size: 20px; line-height: 1.8; font-family: inherit; padding: 2px 8px; border: 1px solid transparent; background: transparent; color: inherit; border-radius: 6px; }
+.tl-x:hover, .tl-x:focus { border-color: var(--rule); background: var(--bg, transparent); }
+.tl-x.edited { color: #855c00; }
 .tl.marked { background: color-mix(in srgb, var(--ok, #2f7d4f) 9%, transparent); }
 .tl.skipped .tl-x { opacity: .35; text-decoration: line-through; }
 .stack-form { display: grid; gap: 12px; }

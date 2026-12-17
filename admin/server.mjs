@@ -185,7 +185,7 @@ const server = createServer(async (req, res) => {
       try { await pipeline(req, createWriteStream(file, { mode: 0o600 })); } catch { try { unlinkSync(file); } catch {} return json(res, 400, { error: 'Upload stopped.' }); }
       try {
         const secs = P.probeAudio(file);
-        P.update(p.id, { note: null, card_at: null, tap: 0, audio: file, audio_secs: secs, a_from: 0, a_to: Math.min(secs, P.MAX_SECONDS), video: null, status: 'draft', error: null });
+        P.update(p.id, { note: null, card_at: null, sung: null, tap: 0, audio: file, audio_secs: secs, a_from: 0, a_to: Math.min(secs, P.MAX_SECONDS), video: null, status: 'draft', error: null });
       } catch (e) { try { unlinkSync(file); } catch {} return json(res, 400, { error: e.message }); }
       return json(res, 200, { ok: true });
     }
@@ -205,6 +205,10 @@ const server = createServer(async (req, res) => {
         const from = Number(b.a_from), to = Number(b.a_to);
         if (!(from >= 0) || !(to > from + 5) || to > (p.audio_secs ?? 0) + 0.5) return json(res, 400, { error: 'Check the start and end times: the end must be after the start and inside the audio.' });
         f.a_from = from; f.a_to = Math.min(to, from + P.MAX_SECONDS); f.video = null;
+      }
+      if (Array.isArray(b.sung)) {
+        const n = P.poem(p.poem).lines.length;
+        f.sung = JSON.stringify(Array.from({ length: n }, (_, i) => (typeof b.sung[i] === 'string' && b.sung[i].trim() ? b.sung[i].trim().slice(0, 300) : null))); f.video = null;
       }
       if (Array.isArray(b.timings)) {
         const n = P.poem(p.poem).lines.length, dur = Math.min(P.MAX_SECONDS, (p.a_to ?? p.audio_secs) - (p.a_from ?? 0));
