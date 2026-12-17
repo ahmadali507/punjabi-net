@@ -91,3 +91,5 @@
 2026-12-08T13:00:08Z reel slot 13:00 skipped: owner reported the Instagram account revoked (2026-12-08); no post_reel.py run, no sessionid request, no queue work until the owner picks a new plan.
 2026-12-09T13:00:26Z reel slot 13:00 skipped: Instagram account revoked (owner, 2026-12-08); no post_reel.py run, no sessionid request, no queue work until the owner picks a new plan.
 2026-12-10T13:00:19Z reel slot 13:00 skipped: Instagram account revoked (owner, 2026-12-08); no post_reel.py run, no sessionid request, no queue work until the owner picks a new plan.
+2026-12-17T05:22:40Z stale re-enable request (from 2026-11-23 skip) declined: midnight PKT reel task left disabled; Instagram account disabled 2026-12-02 and one-reel-per-two-days rule (2026-11-30) supersede it. Nothing posted or built.
+2026-12-17T05:22:56Z reel slot 13:00 skipped: Instagram account disabled (2026-12-02, final); no post_reel.py run, no sessionid request, no queue work until the owner picks a new plan.
