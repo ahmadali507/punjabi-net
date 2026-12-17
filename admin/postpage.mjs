@@ -27,7 +27,7 @@ function list() {
   return [
     head('Post to YouTube and Instagram', 'One short video a day: a poem in our look, each line arriving as it is sung, with the audio you choose.'),
     wait > 0 ? callout('One post a day', `<p>The last post went out recently. The next one can go in about ${wait.toFixed(0)} hour${wait.toFixed(0) === '1' ? '' : 's'}.</p>`) : '',
-    sectionHead('Five kalams to choose from', 'Text comes straight from the archive. Open one, add the audio you picked, and mark where each line starts.'),
+    sectionHead('Reels', 'One goes out each day at 3 pm (PKT), oldest approved first. Open one to watch it, change the caption, or hold it back.'),
     `<ul class="postlist">${cards}</ul>`,
   ].join('\n');
 }
@@ -56,8 +56,10 @@ function detail(p) {
     return parts.join('\n');
   }
 
-  // 1 audio
-  parts.push(panel('1 · Audio', `
+  // 1 audio (a finished reel keeps only its video: the source recording is deleted once the reel is made)
+  if (!p.audio && p.video) parts.push(panel('1 · Audio', `<p class="lede">Made from ${p.singer ? `${esc(p.singer)}'s recording` : 'the recording you sent'}. The recording was deleted from the server once the reel was rendered; only the video is kept, until it is posted.</p>
+<div class="field"><label for="singer">Sung by (shown in the caption)</label><div class="row"><input id="singer" type="text" value="${esc(p.singer)}" data-post="${p.id}" data-field="singer"><button type="button" class="btn" id="save-singer">Save</button></div></div>`));
+  else parts.push(panel('1 · Audio', `
 <p class="lede">Upload the audio you picked (mp3, m4a, wav). Use a recording you may publish; recordings by commercial labels can get the video muted or blocked.</p>
 <div class="field"><label for="singer">Sung by (shown in the caption; leave empty if not a singer)</label><div class="row"><input id="singer" type="text" value="${esc(p.singer)}" data-post="${p.id}" data-field="singer"><button type="button" class="btn" id="save-singer">Save</button></div></div>
 ${p.tap ? `<p class="quiet">Tap-along mode: the video is silent and ${esc(mmss(p.a_to))} long. You add the song in Instagram or YouTube when you post.</p>` : ''}
@@ -73,8 +75,11 @@ ${p.note === 'symphony' ? '<p class="quiet">The audio now is a symphony made for
 <div class="row"><label>Length of the part you will use (seconds)<input id="tap-length" type="text" inputmode="numeric" value="${p.tap ? Math.round(p.a_to) : 60}"></label><button type="button" class="btn ${p.tap ? '' : 'primary'}" id="use-tap">${p.tap ? 'Change length' : 'Use tap-along'}</button></div>`, { cls: 'postpanel' }));
 
   // 2 timing
-  if (p.audio) {
-    parts.push(panel('2 · When each line starts', `
+  if (p.audio || json(p.script, []).length) {
+    const script = json(p.script, []);
+    if (script.length) parts.push(panel('2 · Lines as sung', `<p class="lede">This reel follows the singer's own order, refrains and repeats included. Each line shows from the moment it is sung, in the words that are sung.</p>
+<ol class="timeline-edit">${[...script].sort((a, b) => a.t - b.t).map((l) => `<li class="tl"><span class="tl-t">${esc(mmss(l.t))}</span><span class="tl-x" dir="rtl">${esc(l.text)}</span></li>`).join('')}</ol>`));
+    else parts.push(panel('2 · When each line starts', `
 <p class="lede">${p.tap ? 'Press <b>Start the clock</b> at the same moment you press play on the song, then press <b>Next line</b> (or the space bar) as each line starts being sung.' : 'Press play, then press <b>Next line</b> (or the space bar) at the moment each line starts being sung.'} Edit any time by hand, or press ✕ to leave out a line the singer does not sing. If the singer's words differ from the poem, change the line's words to what is sung: the video shows them as sung, and the poem in the archive stays as it is.</p>
 <div class="row">${p.tap ? '<button type="button" class="btn" id="clock-start">Start the clock</button><button type="button" class="btn" id="clock-stop">Stop</button>' : ''}<button type="button" class="btn primary" id="tap">Next line starts now</button><button type="button" class="btn" id="undo">Undo last</button><button type="button" class="btn" id="clear">Clear all</button><span id="clock" class="quiet">0:00</span></div>
 <ol class="timeline-edit" id="lines" data-post="${p.id}" data-start="${p.a_from ?? 0}">${lines}</ol>
@@ -82,10 +87,10 @@ ${p.note === 'symphony' ? '<p class="quiet">The audio now is a symphony made for
   }
 
   // 3 preview
-  if (p.audio && st !== 'timing') {
+  if ((p.audio || p.video) && st !== 'timing') {
     parts.push(panel('3 · Preview', `${busy && st === 'rendering' ? `<p>Rendering the video… this takes a couple of minutes. This page refreshes by itself.</p><meta http-equiv="refresh" content="8">`
       : p.video ? `<video controls playsinline preload="metadata" class="preview" src="/post/${p.id}/video"></video><p class="quiet">${esc(mmss(p.video_secs))} · 1080×1920</p>` : '<p class="quiet">Not rendered yet.</p>'}
-${busy && st === 'rendering' ? '' : form('render', p.id, p.video ? 'Render again (after changing timing or audio)' : 'Render the video', { cls: `btn${p.video ? '' : ' primary'}` })}`));
+${busy && st === 'rendering' || !p.audio ? '' : form('render', p.id, p.video ? 'Render again (after changing timing or audio)' : 'Render the video', { cls: `btn${p.video ? '' : ' primary'}` })}`));
   }
 
   // 4 caption + approve

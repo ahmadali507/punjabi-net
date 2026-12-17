@@ -25,6 +25,27 @@ try { db.exec('alter table post add column card_at real'); } catch { /* already 
 // when the singing differs from the poem, the reel shows what is sung; the archive poem itself is never changed.
 try { db.exec('alter table post add column sung text'); } catch { /* already there */ }
 
+// A reel that follows the singer's own order (refrains, repeats, verses out of order): JSON
+// [{ t, text, verse, refrain }] with t in seconds from the start of the video, text as sung.
+try { db.exec('alter table post add column script text'); } catch { /* already there */ }
+
+/** The script's lines in time order, or null when the post is timed per poem line instead. */
+export function scriptLines(p, duration) {
+  const s = json(p.script, null);
+  if (!Array.isArray(s) || !s.length) return null;
+  return s.filter((x) => Number.isFinite(x.t) && x.t >= 0 && x.t < duration - 1 && String(x.text ?? '').trim())
+    .sort((a, b) => a.t - b.t).map((x) => ({ text: String(x.text).trim(), verse: Number(x.verse) || 0, refrain: Boolean(x.refrain), t: x.t }));
+}
+
+/** A new post for a poem in the archive. */
+export function createPost(slug, fields = {}) {
+  const p = poem(slug);
+  const r = db.prepare('insert into post (created_at, poem, title, poet, poet_pa, poet_en) values (?,?,?,?,?,?)').run(now(), slug, p.title, p.poet, p.poetPa, p.poetEn);
+  const id = Number(r.lastInsertRowid);
+  if (Object.keys(fields).length) update(id, fields);
+  return id;
+}
+
 /** The lines as the reel shows them: the poem's lines with the sung wording put in where it differs. */
 export function reelLines(p, src) {
   const sung = json(p.sung, []);
@@ -38,14 +59,8 @@ export const postDir = (id) => join(DATA, 'posts', String(Number(id)));
 export const mediaPath = (id, name) => join(postDir(id), name);
 export const json = (s, fallback) => { try { return JSON.parse(s ?? 'null') ?? fallback; } catch { return fallback; } };
 
-/** The five kalams picked first (slugs of poems already in the archive; the text is always read from them). */
-export const CANDIDATES = [
-  'ranjha-ranjha-krdi-ni-min-ape-ranjha',
-  'tire-shq-nchaia-kr-ke-thia-thia',
-  'miri-bkl-de-vch-chor-ni',
-  'alf-alh-chnbe-di-boti',
-  'ak-alf-prho-chtkara-ae',
-];
+/** Kalams added on first load (none now: reels are made from the owner's own recordings, 2026-12-17). */
+export const CANDIDATES = [];
 
 const front = (file) => parse(readFileSync(file, 'utf8').split(/^---$/m)[1]);
 
@@ -83,9 +98,10 @@ export function step(p) {
   if (p.status === 'publishing') return 'publishing';
   if (p.status === 'rendering') return 'rendering';
   if (p.status === 'scheduled' && p.video) return 'scheduled';
+  if (!p.audio && p.video) return p.status === 'failed' ? 'failed' : 'approve'; // finished reel, source audio deleted
   if (!p.audio) return 'audio';
   const t = json(p.timings, []);
-  if (!t.some((x) => x != null)) return 'timing';
+  if (!t.some((x) => x != null) && !json(p.script, []).length) return 'timing';
   if (!p.video) return 'render';
   return p.status === 'failed' ? 'failed' : 'approve';
 }

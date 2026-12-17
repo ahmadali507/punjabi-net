@@ -9,7 +9,7 @@ import { readFileSync, mkdirSync, rmSync, readdirSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { REPO } from './config.mjs';
-import { poem, get, update, json, mediaPath, postDir, FFMPEG, cleanTimings, MAX_SECONDS, reelLines } from './posts.mjs';
+import { poem, get, update, json, mediaPath, postDir, FFMPEG, cleanTimings, MAX_SECONDS, reelLines, scriptLines } from './posts.mjs';
 
 const require = createRequire(join(homedir(), '.local/tools/'));
 const { chromium } = require('playwright-core');
@@ -35,8 +35,10 @@ export async function renderPost(id) {
   const src = poem(p.poem);
   const D = Math.min(MAX_SECONDS, (p.a_to ?? p.audio_secs) - (p.a_from ?? 0));
   if (!p.audio || !(D > 5)) throw new Error('Upload the audio first, or choose tap-along and set the length.');
-  const times = cleanTimings(json(p.timings, []), src.lines.length, D);
-  const timed = reelLines(p, src).map((l, i) => ({ ...l, t: times[i] })).filter((l) => l.t != null);
+  const timed = scriptLines(p, D) ?? (() => {
+    const times = cleanTimings(json(p.timings, []), src.lines.length, D);
+    return reelLines(p, src).map((l, i) => ({ ...l, t: times[i] })).filter((l) => l.t != null);
+  })();
   if (!timed.length) throw new Error('Mark when at least one line starts.');
   const pages = pagesOf(timed);
   pages.forEach((pg, pi) => pg.lines.forEach((l, k) => { l.page = pi; l.k = k; }));
