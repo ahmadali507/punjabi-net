@@ -16,7 +16,8 @@ const { chromium } = require('playwright-core');
 const FPS = 30, FADE = 0.4, PER_PAGE = 5;
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const font = (f) => `url(data:font/woff2;base64,${readFileSync(join(REPO, 'public/fonts', f)).toString('base64')})`;
-const LOGO = (size) => `<svg width="${size}" height="${size}" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#23211d"/><g fill="none" stroke="#c9962a" stroke-width="3.6" stroke-linecap="round"><path d="M18 17 q 3 -4.5 6 0 t 6 0 t 6 0 t 6 0"/><path d="M15 24.5 q 4 -4.5 8 0 t 8 0 t 8 0 t 8 0"/><path d="M12 32 q 5 -4.5 10 0 t 10 0 t 10 0 t 10 0"/><path d="M15 39.5 q 4 -4.5 8 0 t 8 0 t 8 0 t 8 0"/><path d="M18 47 q 3 -4.5 6 0 t 6 0 t 6 0 t 6 0"/></g></svg>`;
+// The pen nib and ink drop (social/instagram/profile/logo/logo-light.svg), on the reel's paper with no background square.
+const LOGO = (size) => `<svg width="${size}" height="${size}" viewBox="0 0 200 200"><g transform="translate(10.62 26.1) scale(0.7635)"><g transform="translate(10 -12) rotate(40 100 100)"><path d="M80 26 H120 V40 C121 60 126 76 124 92 C121 114 110 132 100 152 C90 132 79 114 76 92 C74 76 79 60 80 40 Z" fill="#1d1b18"/><rect x="80" y="40" width="40" height="3.2" fill="#f6f3ec"/><path d="M100 98 V150" stroke="#f6f3ec" stroke-width="3.2" stroke-linecap="round"/><circle cx="100" cy="94" r="6.5" fill="#f6f3ec"/></g><path d="M76 140 C82 151 88 158 88 166 A12 12 0 0 1 64 166 C64 158 70 151 76 140 Z" fill="#e0a72e"/></g></svg>`;
 
 function pagesOf(lines) {
   // Consecutive timed lines of the same verse share a page, at most PER_PAGE to a page.
@@ -60,7 +61,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:#f6f3ec;color:#23211d
 .grain{position:absolute;inset:0;opacity:.35;mix-blend-mode:multiply}
 .border{position:absolute;inset:44px;border:1.5px solid rgba(133,92,0,.28)}
 .border::after{content:"";position:absolute;inset:10px;border:1px solid rgba(133,92,0,.14)}
-.top{position:absolute;top:120px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:18px}
+.top{position:absolute;top:90px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:4px}
 .kicker{font-size:40px;color:#855c00;opacity:.85}
 .scene{position:absolute;inset:44px;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .title{font-size:96px;line-height:1.7;color:#855c00;padding:0 60px;text-wrap:balance}
@@ -80,11 +81,11 @@ body{width:1080px;height:1920px;overflow:hidden;background:#f6f3ec;color:#23211d
 <div class="paper"></div>
 <svg class="grain" width="1080" height="1920"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .35  0 0 0 0 .3  0 0 0 .5 0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
 <div class="border"></div>
-<div class="top" id="top">${LOGO(64)}<div class="kicker">${esc(src.formPa)}</div></div>
+<div class="top" id="top">${LOGO(140)}<div class="kicker">${esc(src.formPa)}</div></div>
 <div class="scene" id="title"><div class="title">${esc(src.title)}</div><div class="rule"></div><div class="pname">${esc(src.poetPa)}</div><div class="pen">${esc(src.poetEn)}</div></div>
 ${pageHtml}
 <div class="vfoot" id="foot"><div class="pname">${esc(src.poetPa)}</div><div class="pen">${esc(src.poetEn)}</div></div>
-<div class="scene end" id="end">${LOGO(110)}<div class="name">punjabii.net</div><div class="hook">پنجابی شاعری پڑھن وچ تہاڈا ساتھی</div><div class="hen">to help you read Punjabi poetry</div></div>
+<div class="scene end" id="end">${LOGO(260)}<div class="name">punjabii.net</div><div class="hook">پنجابی شاعری پڑھن وچ تہاڈا ساتھی</div><div class="hen">to help you read Punjabi poetry</div></div>
 </body></html>`;
 
   const shell = execSync('ls -d ~/.cache/ms-playwright/chromium_headless_shell-*/chrome-*/headless_shell 2>/dev/null | tail -1', { shell: '/bin/bash', encoding: 'utf8' }).trim();
