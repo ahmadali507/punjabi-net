@@ -100,9 +100,25 @@ export function probeAudio(file) {
   return secs;
 }
 
+/** A soft original symphony (admin/symphony.py) as the post's audio, every line timed to it: no singing. */
+export function makeSymphony(id) {
+  const p = get(id);
+  const n = poem(p.poem).lines.length;
+  if (n > 60) throw new Error('This poem is too long for one video.');
+  ensureDir(id);
+  const wav = mediaPath(id, 'symphony.wav'), out = mediaPath(id, 'audio.m4a');
+  const py = join(homedir(), '.local/tts-venv/bin/python');
+  const r = JSON.parse(execFileSync(py, ['-I', join(REPO, 'admin/symphony.py'), wav, String(n), '--seed', String(1 + Math.floor(Math.random() * 9999))], { encoding: 'utf8', timeout: 300_000 }));
+  execFileSync(FFMPEG, ['-y', '-loglevel', 'error', '-i', wav, '-c:a', 'aac', '-b:a', '192k', out]);
+  rmSync(wav, { force: true });
+  update(id, { audio: out, audio_secs: r.seconds, a_from: 0, a_to: r.seconds, tap: 0, singer: '', note: 'symphony', timings: JSON.stringify(r.timings), video: null, error: null });
+  return r;
+}
+
 /** The suggested caption: short, plain, no verses. */
 export function suggestCaption(p) {
   const tag = p.poet_en.replace(/[^A-Za-z]/g, '');
+  if (p.note === 'symphony') return [`Kalam of Sufi poet: ${p.poet_en}`, 'Music: an original soft symphony, made for punjabii.net', '', `#Punjabi #SufiKalam #${tag} #PunjabiPoetry`].join('\n');
   return [`Kalam of Sufi poet: ${p.poet_en}`, /^AI\b/i.test(p.singer) ? 'Voice: AI-generated in the style of a Sufi kafi. Not a real singer.' : p.singer ? `Sung in the melodious voice of legendary artist: ${p.singer}` : '', '', `#Punjabi #SufiKalam #${tag}${/^AI\b/i.test(p.singer) ? ' #AIvoice' : ''}`].filter((x, i) => x || i === 2).join('\n');
 }
 

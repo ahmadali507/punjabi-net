@@ -65,6 +65,9 @@ ${p.audio && !p.tap ? `<audio id="player" controls preload="auto" src="/post/${p
 <div class="row"><label>Start at (seconds)<input id="a-from" type="text" inputmode="decimal" value="${p.a_from ?? 0}"></label><label>End at (seconds)<input id="a-to" type="text" inputmode="decimal" value="${Math.round(p.a_to ?? p.audio_secs)}"></label><button type="button" class="btn" id="save-range">Save range</button></div>`
   : p.tap ? '' : '<p class="quiet">No audio yet.</p>'}
 <div class="row"><input id="audio-file" type="file" accept="audio/*,video/mp4"><button type="button" class="btn ${p.audio ? '' : 'primary'}" id="upload-audio">${p.audio && !p.tap ? 'Replace audio' : 'Upload audio'}</button><span id="upload-state" class="quiet"></span></div>
+<hr><p class="lede"><b>Or: a soft symphony, no singing.</b> I compose an original instrumental piece (strings, cello, harp, flute) for this poem, time every line to it and render the video in one go. Nothing to license. Each press makes a new piece.</p>
+${p.note === 'symphony' ? '<p class="quiet">The audio now is a symphony made for this poem.</p>' : ''}
+<div class="row">${form('symphony', p.id, p.note === 'symphony' ? 'Make a different symphony' : 'Make a symphony and render', { cls: `btn${p.audio ? '' : ' primary'}` })}</div>
 <hr><p class="lede"><b>Or: tap along, no audio file.</b> Play the song on your phone or computer and tap each line as it starts. The video comes out silent and timed to that song. You then add the same song from Instagram's or YouTube's own music library when you post by hand, and the app credits the singer.</p>
 <div class="row"><label>Length of the part you will use (seconds)<input id="tap-length" type="text" inputmode="numeric" value="${p.tap ? Math.round(p.a_to) : 60}"></label><button type="button" class="btn ${p.tap ? '' : 'primary'}" id="use-tap">${p.tap ? 'Change length' : 'Use tap-along'}</button></div>`, { cls: 'postpanel' }));
 

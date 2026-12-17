@@ -1,6 +1,6 @@
 /** Background jobs for the posting queue, started by the dashboard: node postwork.mjs render|publish <id> [force] */
 import { now } from './db.mjs';
-import { get, update } from './posts.mjs';
+import { get, update, makeSymphony } from './posts.mjs';
 import { renderPost } from './postrender.mjs';
 import { publishPost } from './postpublish.mjs';
 
@@ -8,7 +8,12 @@ const [action, id, flag] = process.argv.slice(2);
 const p = get(id);
 if (!p) process.exit(1);
 try {
-  if (action === 'render') {
+  if (action === 'symphony') {
+    update(id, { status: 'rendering', busy_since: now(), error: null, video: null });
+    makeSymphony(id);
+    await renderPost(id);
+    update(id, { status: 'draft', busy_since: null });
+  } else if (action === 'render') {
     update(id, { status: 'rendering', busy_since: now(), error: null, video: null });
     await renderPost(id);
     update(id, { status: 'draft', busy_since: null });

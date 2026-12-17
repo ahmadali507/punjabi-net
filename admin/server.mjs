@@ -171,7 +171,7 @@ const server = createServer(async (req, res) => {
       const p = P.get(pm[1]);
       if (!p) return send(res, 404, 'Not found');
       if (pm[2] === 'audio' && p.tap) return send(res, 404, 'Not found');
-      return serveFile(req, res, pm[2] === 'audio' ? p.audio : P.mediaPath(p.id, 'video.mp4'), pm[2] === 'audio' ? 'audio/mpeg' : 'video/mp4', url.searchParams.get('dl') ? { 'Content-Disposition': `attachment; filename="punjabii-${p.id}.mp4"` } : {});
+      return serveFile(req, res, pm[2] === 'audio' ? p.audio : P.mediaPath(p.id, 'video.mp4'), pm[2] === 'audio' ? (p.audio.endsWith('.m4a') ? 'audio/mp4' : 'audio/mpeg') : 'video/mp4', url.searchParams.get('dl') ? { 'Content-Disposition': `attachment; filename="punjabii-${p.id}.mp4"` } : {});
     }
     if (path === '/post/audio' && req.method === 'POST') {
       if (!sameOrigin(req)) return json(res, 403, { error: 'Forbidden' });
@@ -185,7 +185,7 @@ const server = createServer(async (req, res) => {
       try { await pipeline(req, createWriteStream(file, { mode: 0o600 })); } catch { try { unlinkSync(file); } catch {} return json(res, 400, { error: 'Upload stopped.' }); }
       try {
         const secs = P.probeAudio(file);
-        P.update(p.id, { audio: file, audio_secs: secs, a_from: 0, a_to: Math.min(secs, P.MAX_SECONDS), video: null, status: 'draft', error: null });
+        P.update(p.id, { note: null, tap: 0, audio: file, audio_secs: secs, a_from: 0, a_to: Math.min(secs, P.MAX_SECONDS), video: null, status: 'draft', error: null });
       } catch (e) { try { unlinkSync(file); } catch {} return json(res, 400, { error: e.message }); }
       return json(res, 200, { ok: true });
     }
@@ -198,7 +198,7 @@ const server = createServer(async (req, res) => {
       if (b.mode === 'tap') {
         const len = Number(b.length);
         if (!(len >= 10 && len <= P.MAX_SECONDS)) return json(res, 400, { error: 'Give the length of the part you will use, between 10 and 180 seconds.' });
-        Object.assign(f, { tap: 1, audio: 'tap-along', audio_secs: len, a_from: 0, a_to: len, video: null, status: 'draft', error: null });
+        Object.assign(f, { note: null, tap: 1, audio: 'tap-along', audio_secs: len, a_from: 0, a_to: len, video: null, status: 'draft', error: null });
       }
       if ('singer' in b) f.singer = String(b.singer ?? '').trim().slice(0, 80);
       if ('a_from' in b || 'a_to' in b) {
@@ -222,6 +222,7 @@ const server = createServer(async (req, res) => {
       const action = form.get('action');
       const busy = ['rendering', 'publishing'].includes(p.status) && p.busy_since && Date.now() - Date.parse(p.busy_since) < 15 * 60_000;
       if (busy) return redirect(res, back);
+      if (action === 'symphony') { P.update(p.id, { status: 'rendering', busy_since: now(), error: null }); work('symphony', p.id); }
       if (action === 'render' && p.audio) { P.update(p.id, { status: 'rendering', busy_since: now(), error: null }); work('render', p.id); }
       if (action === 'handposted' && p.tap && p.video) {
         P.update(p.id, { status: 'posted', posted_at: now(), results: JSON.stringify({ manual: { id: 'by hand', url: null } }), caption: (form.get('caption') ?? p.caption ?? '').trim().slice(0, 2000) });
