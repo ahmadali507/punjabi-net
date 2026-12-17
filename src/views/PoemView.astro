@@ -52,8 +52,15 @@ const hasText = d.verses.length > 0;
 const dates = en ? lifespan(poet.data) : lifespanPa(poet.data);
 
 const pageTitle = en ? `${d.title_en ?? d.title} · ${poet.data.name.en}` : `${d.title} · ${poet.data.name.pa}`;
+// Punjabi pages: the search-result summary opens with the poem's own first lines, verbatim (joined with " / "),
+// then its form and poet. Form and poet alone gave every page of a poet the same summary (all 956 of
+// Damodar's sections read "قصہ، دمودر۔"), and a search for a line found none of its words there.
+const firstLines = d.verses.flatMap((v) => v.text.split('\n')).map((l) => l.trim()).filter(Boolean).slice(0, 8).join(' / ');
+const opening = firstLines.length > 130 ? `${firstLines.slice(0, 130).replace(/\s+\S*$/, '').replace(/[\s/]+$/, '')} …` : firstLines;
 const description: string = !en
-  ? `${form.data.name.pa}، ${poet.data.name.pa}${hasText ? '' : '۔ متن حالے چڑھایا نہیں گیا'}۔`
+  ? hasText && opening
+    ? `${opening} — ${form.data.name.pa}، ${poet.data.name.pa}۔`
+    : `${form.data.name.pa}، ${poet.data.name.pa}۔ متن حالے چڑھایا نہیں گیا۔`
   : hasText
   ? `${d.title_en ? `${d.title_en} (${d.title})` : d.title}: ${/^[aeiou]/i.test(form.data.name.en) ? 'an' : 'a'} ${form.data.name.en.toLowerCase()} by ${poet.data.name.en}${dates ? ` (${dates})` : ''}${work ? `, from ${work.data.title_en}` : ''}. Full text in Shahmukhi${d.translation ? ' with an English translation' : ''}, with word meanings.`
   : `${form.data.name.en} by ${poet.data.name.en}. Text not yet entered.`;
