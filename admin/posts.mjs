@@ -19,6 +19,8 @@ db.exec(`create table if not exists post (
   results text, error text, posted_at text, busy_since text, note text)`);
 
 try { db.exec('alter table post add column tap integer default 0'); } catch { /* already there */ }
+// When the closing card comes in (seconds into the video); null: 3 s before the end.
+try { db.exec('alter table post add column card_at real'); } catch { /* already there */ }
 
 export const FFMPEG = process.env.FFMPEG ?? join(homedir(), '.local/tools/bin/ffmpeg');
 export const FFPROBE = process.env.FFPROBE ?? join(homedir(), '.local/tools/bin/ffprobe');
@@ -111,7 +113,7 @@ export function makeSymphony(id) {
   const r = JSON.parse(execFileSync(py, ['-I', join(REPO, 'admin/symphony.py'), wav, String(n), '--seed', String(1 + Math.floor(Math.random() * 9999))], { encoding: 'utf8', timeout: 300_000 }));
   execFileSync(FFMPEG, ['-y', '-loglevel', 'error', '-i', wav, '-c:a', 'aac', '-b:a', '192k', out]);
   rmSync(wav, { force: true });
-  update(id, { audio: out, audio_secs: r.seconds, a_from: 0, a_to: r.seconds, tap: 0, singer: '', note: 'symphony', timings: JSON.stringify(r.timings), video: null, error: null });
+  update(id, { audio: out, audio_secs: r.seconds, a_from: 0, a_to: r.seconds, card_at: null, tap: 0, singer: '', note: 'symphony', timings: JSON.stringify(r.timings), video: null, error: null });
   return r;
 }
 

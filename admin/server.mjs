@@ -185,7 +185,7 @@ const server = createServer(async (req, res) => {
       try { await pipeline(req, createWriteStream(file, { mode: 0o600 })); } catch { try { unlinkSync(file); } catch {} return json(res, 400, { error: 'Upload stopped.' }); }
       try {
         const secs = P.probeAudio(file);
-        P.update(p.id, { note: null, tap: 0, audio: file, audio_secs: secs, a_from: 0, a_to: Math.min(secs, P.MAX_SECONDS), video: null, status: 'draft', error: null });
+        P.update(p.id, { note: null, card_at: null, tap: 0, audio: file, audio_secs: secs, a_from: 0, a_to: Math.min(secs, P.MAX_SECONDS), video: null, status: 'draft', error: null });
       } catch (e) { try { unlinkSync(file); } catch {} return json(res, 400, { error: e.message }); }
       return json(res, 200, { ok: true });
     }
@@ -198,7 +198,7 @@ const server = createServer(async (req, res) => {
       if (b.mode === 'tap') {
         const len = Number(b.length);
         if (!(len >= 10 && len <= P.MAX_SECONDS)) return json(res, 400, { error: 'Give the length of the part you will use, between 10 and 180 seconds.' });
-        Object.assign(f, { note: null, tap: 1, audio: 'tap-along', audio_secs: len, a_from: 0, a_to: len, video: null, status: 'draft', error: null });
+        Object.assign(f, { note: null, card_at: null, tap: 1, audio: 'tap-along', audio_secs: len, a_from: 0, a_to: len, video: null, status: 'draft', error: null });
       }
       if ('singer' in b) f.singer = String(b.singer ?? '').trim().slice(0, 80);
       if ('a_from' in b || 'a_to' in b) {

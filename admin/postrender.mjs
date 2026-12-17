@@ -43,7 +43,7 @@ export async function renderPost(id) {
 
   // The states, each from its start time: the title card, every line arriving, the end card.
   const lastStart = timed.at(-1).t;
-  const endAt = Math.min(D - 1.5, Math.max(lastStart + 3, D - 3));
+  const endAt = p.card_at > lastStart + 1 && p.card_at < D - 1 ? p.card_at : Math.min(D - 1.5, Math.max(lastStart + 3, D - 3));
   const states = [{ at: 0, kind: 'title' }, ...timed.map((l) => ({ at: l.t, kind: 'line', page: l.page, k: l.k })), { at: Math.max(endAt, lastStart + 1.2), kind: 'end' }];
   if (states[1].at < 0.8) states.splice(0, 1); // the first line starts right away: no title card
 
