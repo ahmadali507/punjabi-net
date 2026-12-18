@@ -291,6 +291,11 @@ html[lang='pnb'] .menu__links { font-size: 1.1rem; }
   .is-searching .bar-actions { display: flex !important; }
   .is-searching .bar-actions > :not(.bar-lang) { display: none; }
 }
+/* Six links fit the bar from 56rem only with slightly closer spacing; wider screens keep the full gaps. */
+@media (min-width: 56rem) and (max-width: 68rem) {
+  .bar { gap: 1.25rem; }
+  .nav { gap: 1.1rem; }
+}
 
 /* ---------- Badge ---------- */
 .badge {

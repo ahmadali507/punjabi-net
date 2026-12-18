@@ -15,6 +15,7 @@ const locale = asLocale(Astro.currentLocale);
 const here = stripLocale(cleanPath(Astro.url.pathname));
 const nav: { key: UIKey; path: string }[] = [
   { key: 'nav.poets', path: '/poets' },
+  { key: 'nav.works', path: '/works' },
   { key: 'nav.poems', path: '/poems' },
   { key: 'nav.dictionary', path: '/dictionary' },
   { key: 'nav.proverbs', path: '/proverbs' },

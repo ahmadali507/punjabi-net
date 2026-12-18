@@ -27,6 +27,10 @@ export const ui = {
     en: 'Poets',
     pa: 'شاعر',
   },
+  'nav.works': {
+    en: 'Works',
+    pa: 'لکھتاں',
+  },
   'nav.poems': {
     en: 'Poems',
     pa: 'کلام',
@@ -218,6 +222,9 @@ export const ui = {
   'work.toContents': { en: 'Contents', pa: 'تتکرا' },
   'work.openPart': { en: 'Open this part on its own page', pa: 'ایہہ حصہ وکھرے صفحے تے کھولو' },
   'work.chapter': { en: 'Chapter', pa: 'باب' },
+  // The /works list. The Punjabi words are the ones the poet page already uses (poet.works).
+  'works.title': { en: 'Complete works', pa: 'لکھتاں' },
+  'works.count': { en: '{n} complete works', pa: '{n} لکھتاں' },
   'poet.singlePoems': { en: 'Single poems', pa: 'وکھرا کلام' },
   'poet.books': { en: 'Books', pa: 'کتاباں' },
 
