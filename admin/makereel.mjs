@@ -5,7 +5,7 @@
  * Times are seconds in the source recording. `card_at` is when the closing card comes in (after the last
  * sung word, over the music). The passage from..to is cut, the video rendered, and the cut audio deleted:
  * only the video stays on the server, until it is posted. With "schedule": true the reel joins the
- * daily 3 pm queue (the owner asked for that when sending the recordings).
+ * daily evening queue (the owner asked for that when sending the recordings).
  */
 import { readFileSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';

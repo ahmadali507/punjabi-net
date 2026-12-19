@@ -162,11 +162,12 @@ export function deleteMedia(id) {
   update(id, { audio: null, video: null });
 }
 
+export const hasYtCut = (id) => existsSync(mediaPath(id, 'video-yt.mp4'));
 export const hasVideo = (id) => existsSync(mediaPath(id, 'video.mp4')) && statSync(mediaPath(id, 'video.mp4')).size > 0;
 export const ensureDir = (id) => mkdirSync(postDir(id), { recursive: true, mode: 0o700 });
 
-/** One post a day: the last post must be at least this long ago. */
-export const GAP_HOURS = 20;
+/** One post a day: the last post must be at least this long ago (18 h: the evening window can move back from 10 pm to 6 pm). */
+export const GAP_HOURS = 18;
 export function waitHours() {
   const last = db.prepare("select posted_at from post where status = 'posted' order by posted_at desc limit 1").get()?.posted_at;
   if (!last) return 0;

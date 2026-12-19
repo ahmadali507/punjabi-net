@@ -166,12 +166,12 @@ const server = createServer(async (req, res) => {
       return redirect(res, back && ROUTES[back] ? back : '/autopilot');
     }
 
-    const pm = /^\/post\/(\d+)\/(audio|video)$/.exec(path);
+    const pm = /^\/post\/(\d+)\/(audio|video|ytvideo)$/.exec(path);
     if (pm && req.method === 'GET') {
       const p = P.get(pm[1]);
       if (!p) return send(res, 404, 'Not found');
       if (pm[2] === 'audio' && p.tap) return send(res, 404, 'Not found');
-      return serveFile(req, res, pm[2] === 'audio' ? p.audio : P.mediaPath(p.id, 'video.mp4'), pm[2] === 'audio' ? (p.audio.endsWith('.m4a') ? 'audio/mp4' : 'audio/mpeg') : 'video/mp4', url.searchParams.get('dl') ? { 'Content-Disposition': `attachment; filename="punjabii-${p.id}.mp4"` } : {});
+      return serveFile(req, res, pm[2] === 'audio' ? p.audio : P.mediaPath(p.id, pm[2] === 'ytvideo' ? 'video-yt.mp4' : 'video.mp4'), pm[2] === 'audio' ? (p.audio.endsWith('.m4a') ? 'audio/mp4' : 'audio/mpeg') : 'video/mp4', url.searchParams.get('dl') ? { 'Content-Disposition': `attachment; filename="punjabii-${p.id}.mp4"` } : {});
     }
     if (path === '/post/audio' && req.method === 'POST') {
       if (!sameOrigin(req)) return json(res, 403, { error: 'Forbidden' });

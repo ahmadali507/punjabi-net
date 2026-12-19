@@ -2,13 +2,13 @@
 import { esc, num, head, panel, callout, dateTime, status } from './ui.mjs';
 import { ZONE_LABEL } from './ui.mjs';
 import { sectionHead } from './searchpage.mjs';
-import { seed, all, get, poem, step, json, suggestCaption, cleanTimings, waitHours, MAX_SECONDS, youtubeTitle, reelLines } from './posts.mjs';
+import { seed, all, get, poem, step, json, suggestCaption, cleanTimings, waitHours, MAX_SECONDS, youtubeTitle, reelLines, hasYtCut } from './posts.mjs';
 import { connection } from './db.mjs';
 
 const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
 const STEP = {
   audio: ['off', 'needs audio'], timing: ['off', 'needs line timing'], render: ['off', 'ready to render'], rendering: ['warn', 'rendering…'],
-  approve: ['warn', 'waiting for your approval'], scheduled: ['ok', 'approved, posts at 3 pm PKT'], publishing: ['warn', 'posting…'], posted: ['ok', 'posted'], failed: ['error', 'something failed'],
+  approve: ['warn', 'waiting for your approval'], scheduled: ['ok', 'approved, posts this evening'], publishing: ['warn', 'posting…'], posted: ['ok', 'posted'], failed: ['error', 'something failed'],
 };
 const form = (action, id, label, { cls = 'btn', extra = '' } = {}) => `<form method="post" action="/post/act" class="inline"><input type="hidden" name="action" value="${action}"><input type="hidden" name="id" value="${id}">${extra}<button class="${cls}" type="submit">${esc(label)}</button></form>`;
 
@@ -27,7 +27,7 @@ function list() {
   return [
     head('Post to YouTube and Instagram', 'One short video a day: a poem in our look, each line arriving as it is sung, with the audio you choose.'),
     wait > 0 ? callout('One post a day', `<p>The last post went out recently. The next one can go in about ${wait.toFixed(0)} hour${wait.toFixed(0) === '1' ? '' : 's'}.</p>`) : '',
-    sectionHead('Reels', 'One goes out each day at 3 pm (PKT), oldest approved first. Open one to watch it, change the caption, or hold it back.'),
+    sectionHead('Reels', 'One goes out each evening, oldest approved first: 6–7 pm (PKT) for four days, then 8–9 pm, then 10–11 pm, then back to 6 pm. YouTube gets the same lines over our own symphony, never the singing. Open one to watch it, change the caption, or hold it back.'),
     `<ul class="postlist">${cards}</ul>`,
   ].join('\n');
 }
@@ -87,9 +87,10 @@ ${p.note === 'symphony' ? '<p class="quiet">The audio now is a symphony made for
   }
 
   // 3 preview
+  const hasYt = hasYtCut(p.id);
   if ((p.audio || p.video) && st !== 'timing') {
     parts.push(panel('3 · Preview', `${busy && st === 'rendering' ? `<p>Rendering the video… this takes a couple of minutes. This page refreshes by itself.</p><meta http-equiv="refresh" content="8">`
-      : p.video ? `<video controls playsinline preload="metadata" class="preview" src="/post/${p.id}/video"></video><p class="quiet">${esc(mmss(p.video_secs))} · 1080×1920</p>` : '<p class="quiet">Not rendered yet.</p>'}
+      : p.video ? `${hasYt ? '<p><b>Instagram</b>: with the singing</p>' : ''}<video controls playsinline preload="metadata" class="preview" src="/post/${p.id}/video"></video><p class="quiet">${esc(mmss(p.video_secs))} · 1080×1920</p>${hasYt ? `<p><b>YouTube</b>: the same lines over our own symphony, no singing</p><video controls playsinline preload="metadata" class="preview" src="/post/${p.id}/ytvideo"></video>` : ''}` : '<p class="quiet">Not rendered yet.</p>'}
 ${busy && st === 'rendering' || !p.audio ? '' : form('render', p.id, p.video ? 'Render again (after changing timing or audio)' : 'Render the video', { cls: `btn${p.video ? '' : ' primary'}` })}`));
   }
 
@@ -105,7 +106,7 @@ ${busy && st === 'rendering' || !p.audio ? '' : form('render', p.id, p.video ? '
 <p class="quiet">YouTube title: <bdi><b>${esc(youtubeTitle(p))}</b></bdi></p>
 <div class="row"><button class="btn" type="submit" name="action" value="caption">Save caption</button><button class="btn primary" type="submit" name="action" value="handposted">I posted it. Delete the video from the server.</button></div></form>`));
   } else if (st === 'scheduled') {
-    parts.push(panel('4 · Approved', `<p class="lede">Approved. It goes out at the next free 3 pm (Pakistan time) slot to ${esc(platforms.join(' + '))}.</p>${form('unschedule', p.id, 'Take it back out of the queue')}`));
+    parts.push(panel('4 · Approved', `<p class="lede">Approved. It goes out in the next evening window (Pakistan time) to ${esc(platforms.join(' + '))}.</p>${form('unschedule', p.id, 'Take it back out of the queue')}`));
   } else if (ready || st === 'publishing') {
     const cap = p.caption || suggestCaption(p);
     parts.push(panel('4 · Caption and approval', `
@@ -120,8 +121,8 @@ ${busy && st === 'rendering' || !p.audio ? '' : form('render', p.id, p.video ? '
 <p class="quiet">YouTube: videos uploaded by a new, unverified app start as <b>Private</b>. If that happens, I will say so here, and you set it to Public once in YouTube Studio.</p>
 ${wait > 0 ? `<label class="chk"><input type="checkbox" name="force" value="1"> Post anyway (the last post was less than a day ago)</label>` : ''}
 <label class="chk strong"><input type="checkbox" name="approve" value="1" required> I have watched the video and approve posting it.</label>
-<div class="row"><button class="btn" type="submit" name="action" value="caption">Save caption only</button><button class="btn primary" type="submit" name="action" value="schedule" ${busy ? 'disabled' : ''}>Approve for 3 pm</button><button class="btn" type="submit" name="action" value="publish" ${busy ? 'disabled' : ''}>Approve and post now</button></div>
-<p class="quiet">“Approve for 3 pm” queues it: one approved video goes out every day at 3 pm Pakistan time, oldest first.</p>
+<div class="row"><button class="btn" type="submit" name="action" value="caption">Save caption only</button><button class="btn primary" type="submit" name="action" value="schedule" ${busy ? 'disabled' : ''}>Approve for this evening</button><button class="btn" type="submit" name="action" value="publish" ${busy ? 'disabled' : ''}>Approve and post now</button></div>
+<p class="quiet">“Approve for this evening” queues it: one approved video goes out each evening, oldest first, at a different minute inside the window (6–7, 8–9 or 10–11 pm PKT, moving every four days).</p>
 </form>${st === 'publishing' ? '<p>Posting… this page refreshes by itself.</p><meta http-equiv="refresh" content="8">' : ''}`));
   }
   parts.push(`<script src="/static/post.js" defer></script>`);

@@ -9,7 +9,7 @@ import { readFileSync, mkdirSync, rmSync, readdirSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { REPO } from './config.mjs';
-import { poem, get, update, json, mediaPath, postDir, FFMPEG, cleanTimings, MAX_SECONDS, reelLines, scriptLines } from './posts.mjs';
+import { poem, get, update, json, mediaPath, postDir, FFMPEG, cleanTimings, MAX_SECONDS, reelLines, scriptLines, ensureDir } from './posts.mjs';
 
 const require = createRequire(join(homedir(), '.local/tools/'));
 const { chromium } = require('playwright-core');
@@ -30,6 +30,7 @@ function pagesOf(lines) {
   return pages;
 }
 
+/** The reel as it goes to Instagram: the post's own audio (the singer), lines as sung. Then the YouTube cut. */
 export async function renderPost(id) {
   const p = get(id);
   const src = poem(p.poem);
@@ -39,17 +40,51 @@ export async function renderPost(id) {
     const times = cleanTimings(json(p.timings, []), src.lines.length, D);
     return reelLines(p, src).map((l, i) => ({ ...l, t: times[i] })).filter((l) => l.t != null);
   })();
+  const r = await renderVideo(p, src, { timed, D, audio: p.tap ? null : p.audio, from: p.a_from ?? 0, cardAt: p.card_at, out: mediaPath(id, 'video.mp4') });
+  update(id, { video: mediaPath(id, 'video.mp4'), video_secs: D, status: 'draft', error: null });
+  if (needsYouTubeCut(p)) await renderYouTubeCut(id);
+  return r;
+}
+
+/**
+ * Owner rule 2026-12-19: YouTube never gets the sung recording. It gets the same kalam, the same lines, over an
+ * original soft symphony (admin/symphony.py). Each line once, in the order it is first sung.
+ */
+export const needsYouTubeCut = (p) => p.note !== 'symphony' && json(p.platforms, []).includes('youtube');
+export async function renderYouTubeCut(id) {
+  const p = get(id);
+  const src = poem(p.poem);
+  const sung = scriptLines(p, Infinity) ?? (() => {
+    const times = cleanTimings(json(p.timings, []), src.lines.length, Infinity);
+    const timedLines = reelLines(p, src).filter((_, i) => times[i] != null);
+    return timedLines.length ? timedLines : reelLines(p, src);
+  })();
+  const seen = new Set();
+  const lines = sung.filter((l) => !seen.has(l.text) && seen.add(l.text));
+  ensureDir(id);
+  const wav = mediaPath(id, 'yt-symphony.wav');
+  const py = join(homedir(), '.local/tts-venv/bin/python');
+  try {
+    const m = JSON.parse(execFileSync(py, ['-I', join(REPO, 'admin/symphony.py'), wav, String(lines.length), '--seed', String(1 + Math.floor(Math.random() * 9999))], { encoding: 'utf8', timeout: 600_000 }));
+    const timed = lines.map((l, i) => ({ text: l.text, verse: l.verse, refrain: l.refrain, t: m.timings[i] }));
+    await renderVideo(p, src, { timed, D: m.seconds, audio: wav, from: 0, cardAt: null, out: mediaPath(id, 'video-yt.mp4') });
+  } finally { rmSync(wav, { force: true }); }
+  return mediaPath(id, 'video-yt.mp4');
+}
+
+async function renderVideo(p, src, { timed, D, audio, from, cardAt, out }) {
+  const id = p.id;
   if (!timed.length) throw new Error('Mark when at least one line starts.');
   const pages = pagesOf(timed);
   pages.forEach((pg, pi) => pg.lines.forEach((l, k) => { l.page = pi; l.k = k; }));
 
   // The states, each from its start time: the title card, every line arriving, the end card.
   const lastStart = timed.at(-1).t;
-  const endAt = p.card_at > lastStart + 1 && p.card_at < D - 1 ? p.card_at : Math.min(D - 1.5, Math.max(lastStart + 3, D - 3));
+  const endAt = cardAt > lastStart + 1 && cardAt < D - 1 ? cardAt : Math.min(D - 1.5, Math.max(lastStart + 3, D - 3));
   const states = [{ at: 0, kind: 'title' }, ...timed.map((l) => ({ at: l.t, kind: 'line', page: l.page, k: l.k })), { at: Math.max(endAt, lastStart + 1.2), kind: 'end' }];
   if (states[1].at < 0.8) states.splice(0, 1); // the first line starts right away: no title card
 
-  const dir = postDir(id), frames = join(dir, 'frames');
+  const dir = postDir(id), frames = join(dir, `frames-${Date.now()}`);
   rmSync(frames, { recursive: true, force: true });
   mkdirSync(frames, { recursive: true });
 
@@ -135,13 +170,11 @@ ${pageHtml}
   let chain = '', prev = '0:v';
   for (let i = 1; i < N; i++) { chain += `[${prev}][${i}:v]xfade=transition=fade:duration=${FADE}:offset=${s[i].toFixed(3)}[v${i}];`; prev = `v${i}`; }
   chain += `[${prev}]format=yuv420p[v]`;
-  const out = mediaPath(id, 'video.mp4');
   const af = `afade=t=in:d=0.4,afade=t=out:st=${Math.max(0, D - 1.6).toFixed(2)}:d=1.6`;
-  execFileSync(FFMPEG, ['-y', '-loglevel', 'error', ...inputs, ...(p.tap ? ['-f', 'lavfi', '-t', D.toFixed(3), '-i', 'anullsrc=r=44100:cl=stereo'] : ['-ss', String(p.a_from ?? 0), '-t', D.toFixed(3), '-i', p.audio]),
+  execFileSync(FFMPEG, ['-y', '-loglevel', 'error', ...inputs, ...(!audio ? ['-f', 'lavfi', '-t', D.toFixed(3), '-i', 'anullsrc=r=44100:cl=stereo'] : ['-ss', String(from), '-t', D.toFixed(3), '-i', audio]),
     '-filter_complex', N > 1 ? chain : `[0:v]format=yuv420p[v]`, '-map', '[v]', '-map', `${N}:a`, '-af', af,
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-r', String(FPS), '-c:a', 'aac', '-b:a', '192k', '-ar', '44100', '-ac', '2',
     '-movflags', '+faststart', '-t', D.toFixed(3), out], { stdio: ['ignore', 'ignore', 'inherit'] });
   rmSync(frames, { recursive: true, force: true });
-  update(id, { video: out, video_secs: D, status: 'draft', error: null });
   return { seconds: D, states: N };
 }

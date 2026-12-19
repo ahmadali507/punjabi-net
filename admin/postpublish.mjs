@@ -3,18 +3,25 @@
  * which fetches the video from a short-lived private link on this server). Each platform is done once; a retry
  * skips the one that already worked. The media is deleted when every chosen platform is done.
  */
-import { readFileSync, statSync } from 'node:fs';
+import { readFileSync, statSync, existsSync } from 'node:fs';
 import { randomBytes } from 'node:crypto';
 import { setFact, db, now, addEvent } from './db.mjs';
 import { ADMIN_HOST } from './config.mjs';
 import * as yt from './yt.mjs';
 import * as ig from './ig.mjs';
+import { needsYouTubeCut, renderYouTubeCut } from './postrender.mjs';
 import { get, update, json, mediaPath, deleteMedia, suggestCaption, youtubeTitle, waitHours } from './posts.mjs';
 
 const IG_ID = '17841424496735616';
 
 async function toYouTube(p, caption) {
-  const file = mediaPath(p.id, 'video.mp4');
+  // Owner rule 2026-12-19: never the sung recording on YouTube; the same kalam over our own symphony instead.
+  let file = mediaPath(p.id, 'video.mp4');
+  if (needsYouTubeCut(p)) {
+    file = mediaPath(p.id, 'video-yt.mp4');
+    if (!existsSync(file)) await renderYouTubeCut(p.id);
+    caption = suggestCaption({ ...p, note: 'symphony' });
+  }
   const body = readFileSync(file);
   const meta = {
     snippet: {
