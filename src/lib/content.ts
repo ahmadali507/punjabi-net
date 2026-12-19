@@ -88,6 +88,20 @@ export function lifespan(p: Poet['data']): string {
   return `${p.born ?? ''} – ${p.died ?? ''}`.trim();
 }
 
+/**
+ * A text's own first lines, verbatim, joined with " / " and cut at a word near `max` letters: the opening
+ * of a search-result summary, so a search for a line finds its words there.
+ */
+export function openingLines(verses: { text: string }[], max = 130): string {
+  const lines: string[] = [];
+  for (const v of verses) {
+    for (const l of v.text.split('\n')) if (l.trim() && lines.length < 8) lines.push(l.trim());
+    if (lines.length >= 8) break;
+  }
+  const s = lines.join(' / ');
+  return s.length > max ? `${s.slice(0, max).replace(/\s+\S*$/, '').replace(/[\s/]+$/, '')} …` : s;
+}
+
 /* ---------- Word meanings ---------- */
 
 export interface GlossData {

@@ -13,7 +13,7 @@ import { getCollection, getEntry, render } from 'astro:content';
 import { asLocale, localePath, t, PA_LANG } from '~/i18n';
 import type { UIKey } from '~/i18n/ui';
 import { lifespanPa } from '~/lib/pa';
-import { chaptersOf, lifespan, paDigits, poemsOfWork, worksByPoet, type Work } from '~/lib/content';
+import { chaptersOf, lifespan, openingLines, paDigits, poemsOfWork, worksByPoet, type Work } from '~/lib/content';
 import { abs, ids } from '~/lib/seo';
 import '~/styles/reader.css';
 import '~/styles/work.css';
@@ -37,10 +37,22 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
 const others = (await worksByPoet(poet.id)).filter((w) => w.id !== work.id);
 const next = others.find((w) => w.data.order > d.order) ?? others[0];
 const collection = d.kind === 'collection';
-const pageTitle = en ? `${d.title_en} · ${poet.data.name.en}` : `${d.title} · ${poet.data.name.pa}`;
+// Titles name the work the way people search for it ("Heer by Waris Shah", "Kafian by Bulleh Shah"), in both
+// scripts, and say what the page holds. "Abyat (Sultan Bahu) · Sultan Bahu" gave the poet twice, and
+// "Heer · Waris Shah" or "Dohre · Khwaja Ghulam Farid" said nothing of the full text being here.
+const poetSuffix = ` (${poet.data.name.en})`;
+const nameEn = d.title_en.endsWith(poetSuffix) ? d.title_en.slice(0, -poetSuffix.length) : d.title_en;
+const byEn = nameEn.includes(poet.data.name.en) ? '' : ` by ${poet.data.name.en}`;
+const pageTitle = en
+  ? `${nameEn}${byEn}${d.title.includes('(') ? ` · ${d.title}` : ` (${d.title})`}: full Punjabi text`
+  : d.title.includes(poet.data.name.pa) ? d.title : `${d.title} · ${poet.data.name.pa}`;
+// A collection counts its poems; a qissa or book counts its parts.
+const unit = collection ? 'poems' : 'parts';
+// Punjabi summaries open with the work's own first lines, verbatim, as Punjabi poem pages do.
+const opening = en ? '' : openingLines(parts.flatMap((p) => p.data.verses));
 const description = en
-  ? `${d.title_en}, the complete ${form.data.name.en.toLowerCase()} by ${poet.data.name.en}, in Shahmukhi: ${parts.length} parts.`
-  : `${d.title}، ${poet.data.name.pa} دا پورا ${form.data.name.pa}۔`;
+  ? `${nameEn}${byEn}${dates ? ` (${dates})` : ''}: the complete ${t(locale, `work.kind.${d.kind}` as UIKey).toLowerCase()} in Shahmukhi, ${parts.length === 1 ? 'the whole text' : `all ${parts.length} ${unit}`} on one page, with word meanings.`
+  : `${opening ? `${opening} — ` : ''}${d.title}، ${poet.data.name.pa} دا پورا ${form.data.name.pa}۔`;
 const site = Astro.site!;
 const jsonLd = {
   '@type': 'Book',

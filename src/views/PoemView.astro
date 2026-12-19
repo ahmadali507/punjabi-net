@@ -14,7 +14,7 @@ import { getEntry, render } from 'astro:content';
 import { asLocale, localePath, t, PA_LANG } from '~/i18n';
 import type { UIKey } from '~/i18n/ui';
 import { lifespanPa, verificationPa } from '~/lib/pa';
-import { lifespan, paDigits, poemsByPoet, poemsOfWork, segmentLine, wordMeanings, type Poem } from '~/lib/content';
+import { lifespan, openingLines, paDigits, poemsByPoet, poemsOfWork, segmentLine, wordMeanings, type Poem } from '~/lib/content';
 import { POS } from '~/content.config';
 import { abs, ids, type Crumb } from '~/lib/seo';
 import '~/styles/reader.css';
@@ -55,8 +55,7 @@ const pageTitle = en ? `${d.title_en ?? d.title} · ${poet.data.name.en}` : `${d
 // Punjabi pages: the search-result summary opens with the poem's own first lines, verbatim (joined with " / "),
 // then its form and poet. Form and poet alone gave every page of a poet the same summary (all 956 of
 // Damodar's sections read "قصہ، دمودر۔"), and a search for a line found none of its words there.
-const firstLines = d.verses.flatMap((v) => v.text.split('\n')).map((l) => l.trim()).filter(Boolean).slice(0, 8).join(' / ');
-const opening = firstLines.length > 130 ? `${firstLines.slice(0, 130).replace(/\s+\S*$/, '').replace(/[\s/]+$/, '')} …` : firstLines;
+const opening = openingLines(d.verses);
 const description: string = !en
   ? hasText && opening
     ? `${opening} — ${form.data.name.pa}، ${poet.data.name.pa}۔`
