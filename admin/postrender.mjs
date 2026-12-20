@@ -5,10 +5,11 @@
  */
 import { createRequire } from 'node:module';
 import { execFileSync, execSync } from 'node:child_process';
-import { readFileSync, mkdirSync, rmSync, readdirSync } from 'node:fs';
+import { readFileSync, mkdirSync, rmSync, readdirSync, renameSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { REPO } from './config.mjs';
+import { db } from './db.mjs';
 import { poem, get, update, json, mediaPath, postDir, FFMPEG, cleanTimings, MAX_SECONDS, reelLines, scriptLines, ensureDir } from './posts.mjs';
 
 const require = createRequire(join(homedir(), '.local/tools/'));
@@ -18,6 +19,68 @@ const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>'
 const font = (f) => `url(data:font/woff2;base64,${readFileSync(join(REPO, 'public/fonts', f)).toString('base64')})`;
 // The pen nib and ink drop (social/instagram/profile/logo/logo-light.svg), on the reel's paper with no background square.
 const LOGO = (size) => `<svg width="${size}" height="${size}" viewBox="0 0 200 200"><g transform="translate(10.62 26.1) scale(0.7635)"><g transform="translate(10 -12) rotate(40 100 100)"><path d="M80 26 H120 V40 C121 60 126 76 124 92 C121 114 110 132 100 152 C90 132 79 114 76 92 C74 76 79 60 80 40 Z" fill="#1d1b18"/><rect x="80" y="40" width="40" height="3.2" fill="#f6f3ec"/><path d="M100 98 V150" stroke="#f6f3ec" stroke-width="3.2" stroke-linecap="round"/><circle cx="100" cy="94" r="6.5" fill="#f6f3ec"/></g><path d="M76 140 C82 151 88 158 88 166 A12 12 0 0 1 64 166 C64 158 70 151 76 140 Z" fill="#e0a72e"/></g></svg>`;
+
+// Where to find us, for the end card: the accounts as the dashboard last read them.
+const fact = (k) => { try { return JSON.parse(db.prepare('select value from fact where key = ?').get(k)?.value ?? 'null'); } catch { return null; } };
+const IG_ICON = `<svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#855c00" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="#855c00" stroke="none"/></svg>`;
+const YT_ICON = `<svg width="60" height="54" viewBox="0 0 26 24"><rect x="1" y="4" width="24" height="16" rx="5" fill="#855c00"/><path d="M10.5 8.5v7l6-3.5z" fill="#f6f3ec"/></svg>`;
+
+// The paper every frame sits on (fonts, page colour, grain, border).
+const PAPER_CSS = () => `@font-face{font-family:N;src:${font('nastaliq-core.woff2')}}@font-face{font-family:N;src:${font('nastaliq-ext.woff2')}}
+@font-face{font-family:S;src:${font('serif-core.woff2')};font-weight:400 700}@font-face{font-family:S;src:${font('serif-ext.woff2')};font-weight:400 700}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#f6f3ec;color:#23211d;font-family:N;position:relative}
+.paper{position:absolute;inset:0;background:radial-gradient(80% 50% at 50% 35%,#fbf9f4,transparent 75%),radial-gradient(120% 60% at 50% 110%,rgba(133,92,0,.07),transparent 60%)}
+.grain{position:absolute;inset:0;opacity:.35;mix-blend-mode:multiply}
+.border{position:absolute;inset:44px;border:1.5px solid rgba(133,92,0,.28)}
+.border::after{content:"";position:absolute;inset:10px;border:1px solid rgba(133,92,0,.14)}
+`;
+const SCENE_CSS = `.scene{position:absolute;inset:44px;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center}`;
+const PAPER_HTML = `<div class="paper"></div>
+<svg class="grain" width="1080" height="1920"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .35  0 0 0 0 .3  0 0 0 .5 0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
+<div class="border"></div>
+`;
+// The closing card: who we are, then where to follow us (owner request 2026-12-20: ask viewers to follow and subscribe).
+const END_CSS = `.end .name{direction:ltr;font:600 80px S;color:#23211d;margin-top:30px}
+.end .hook{font-size:60px;line-height:1.9;margin-top:24px}
+.end .hen{direction:ltr;font:400 38px S;color:#77736b}
+.end .cta{font-size:62px;line-height:1.75;color:#855c00;margin-top:50px}
+.end .cen{direction:ltr;font:600 34px S;letter-spacing:.2em;text-transform:uppercase;color:#23211d;margin-top:4px}
+.end .acc{direction:ltr;display:flex;flex-direction:column;align-items:flex-start;gap:26px;margin-top:44px;padding:34px 54px;border:1.5px solid rgba(133,92,0,.35);border-radius:28px;background:rgba(255,255,255,.35)}
+.end .acc div{display:flex;align-items:center;gap:26px;font:600 44px S;color:#23211d}
+.end .acc span{text-align:left}
+.end .acc small{font:400 30px S;color:#77736b;display:block}`;
+function endCard() {
+  const ig = { username: 'punjabi_poetry_sanjhi', ...fact('ig.account') }, yt = { title: 'Punjabi-Hub', ...fact('yt.channel') };
+  return `<div class="scene end" id="end">${LOGO(200)}<div class="name">punjabii.net</div><div class="hen">to help you read Punjabi poetry</div>
+<div class="cta">ساڈے نال جُڑے رہو<br>فالو تے سبسکرائب کرو</div><div class="cen">Follow &amp; Subscribe</div>
+<div class="acc"><div>${IG_ICON}<span><small>Instagram</small>@${esc(ig.username)}</span></div><div>${YT_ICON}<span><small>YouTube</small>${esc(yt.title)}</span></div></div></div>`;
+}
+
+/**
+ * Puts the current end card over a finished video from `at` seconds to the end (cross-fading in), keeping its sound.
+ * For videos whose source audio is gone: the reel is not rendered again, only its closing card is replaced.
+ */
+export async function stampEndCard(file, at) {
+  const still = `${file}.end.jpg`, tmp = `${file}.tmp.mp4`;
+  const html = `<!doctype html><html lang="pnb" dir="rtl"><head><meta charset="utf-8"><style>${PAPER_CSS()}${SCENE_CSS}${END_CSS}</style></head><body>${PAPER_HTML}${endCard()}</body></html>`;
+  const shell = execSync('ls -d ~/.cache/ms-playwright/chromium_headless_shell-*/chrome-*/headless_shell 2>/dev/null | tail -1', { shell: '/bin/bash', encoding: 'utf8' }).trim();
+  const browser = await chromium.launch(shell ? { executablePath: shell } : {});
+  try {
+    const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
+    await page.setContent(html, { waitUntil: 'load' });
+    await page.evaluate(() => document.fonts.ready);
+    await page.evaluate(() => { document.querySelector('#end').style.display = 'flex'; });
+    await page.screenshot({ path: still, type: 'jpeg', quality: 92 });
+  } finally { await browser.close(); }
+  const st = Math.max(0, at - FADE / 2);
+  try {
+    execFileSync(FFMPEG, ['-y', '-loglevel', 'error', '-i', file, '-loop', '1', '-framerate', String(FPS), '-i', still,
+      '-filter_complex', `[1:v]format=yuva420p,fade=t=in:st=${st.toFixed(3)}:d=${FADE}:alpha=1[e];[0:v][e]overlay=enable='gte(t,${st.toFixed(3)})':shortest=1,format=yuv420p[v]`,
+      '-map', '[v]', '-map', '0:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-r', String(FPS), '-c:a', 'copy', '-movflags', '+faststart', tmp], { stdio: ['ignore', 'ignore', 'inherit'] });
+    renameSync(tmp, file);
+  } finally { rmSync(still, { force: true }); rmSync(tmp, { force: true }); }
+}
 
 function pagesOf(lines) {
   // Consecutive timed lines of the same verse share a page, at most PER_PAGE to a page.
@@ -90,18 +153,9 @@ async function renderVideo(p, src, { timed, D, audio, from, cardAt, out }) {
 
   const pageHtml = pages.map((pg, pi) => `<div class="pg" data-p="${pi}">${pg.lines.map((l, k) => `<p class="l${l.refrain ? ' r' : ''}" data-k="${k}">${esc(l.text).split(/(?<=،)\s*/).map((h) => `<span class="h">${h}</span>`).join('')}</p>`).join('')}</div>`).join('');
   const html = `<!doctype html><html lang="pnb" dir="rtl"><head><meta charset="utf-8"><style>
-@font-face{font-family:N;src:${font('nastaliq-core.woff2')}}@font-face{font-family:N;src:${font('nastaliq-ext.woff2')}}
-@font-face{font-family:S;src:${font('serif-core.woff2')};font-weight:400 700}@font-face{font-family:S;src:${font('serif-ext.woff2')};font-weight:400 700}
-*{margin:0;box-sizing:border-box}
-body{width:1080px;height:1920px;overflow:hidden;background:#f6f3ec;color:#23211d;font-family:N;position:relative}
-.paper{position:absolute;inset:0;background:radial-gradient(80% 50% at 50% 35%,#fbf9f4,transparent 75%),radial-gradient(120% 60% at 50% 110%,rgba(133,92,0,.07),transparent 60%)}
-.grain{position:absolute;inset:0;opacity:.35;mix-blend-mode:multiply}
-.border{position:absolute;inset:44px;border:1.5px solid rgba(133,92,0,.28)}
-.border::after{content:"";position:absolute;inset:10px;border:1px solid rgba(133,92,0,.14)}
-.top{position:absolute;top:90px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:4px}
+${PAPER_CSS()}.top{position:absolute;top:90px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:4px}
 .kicker{font-size:40px;color:#855c00;opacity:.85}
-.scene{position:absolute;inset:44px;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-.title{font-size:96px;line-height:1.7;color:#855c00;padding:0 60px;text-wrap:balance}
+${SCENE_CSS}.title{font-size:96px;line-height:1.7;color:#855c00;padding:0 60px;text-wrap:balance}
 .rule{width:150px;height:2px;background:rgba(133,92,0,.5);margin:26px auto 30px}
 .pname{font-size:66px;line-height:1.5}
 .pen{direction:ltr;font:600 30px S;letter-spacing:.22em;text-transform:uppercase;color:#77736b;margin-top:8px}
@@ -111,18 +165,12 @@ body{width:1080px;height:1920px;overflow:hidden;background:#f6f3ec;color:#23211d
 .l.r{color:#855c00}
 .vfoot{position:absolute;bottom:170px;left:0;right:0;text-align:center;display:none}
 .vfoot .pname{font-size:52px;color:#855c00}.vfoot .pen{font-size:24px}
-.end .name{direction:ltr;font:600 80px S;color:#23211d;margin-top:30px}
-.end .hook{font-size:60px;line-height:1.9;margin-top:24px}
-.end .hen{direction:ltr;font:400 38px S;color:#77736b}
-</style></head><body>
-<div class="paper"></div>
-<svg class="grain" width="1080" height="1920"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .35  0 0 0 0 .3  0 0 0 .5 0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
-<div class="border"></div>
-<div class="top" id="top">${LOGO(140)}<div class="kicker">${esc(src.formPa)}</div></div>
+${END_CSS}</style></head><body>
+${PAPER_HTML}<div class="top" id="top">${LOGO(140)}<div class="kicker">${esc(src.formPa)}</div></div>
 <div class="scene" id="title"><div class="title">${esc(src.title)}</div><div class="rule"></div><div class="pname">${esc(src.poetPa)}</div><div class="pen">${esc(src.poetEn)}</div></div>
 ${pageHtml}
 <div class="vfoot" id="foot"><div class="pname">${esc(src.poetPa)}</div><div class="pen">${esc(src.poetEn)}</div></div>
-<div class="scene end" id="end">${LOGO(260)}<div class="name">punjabii.net</div><div class="hook">پنجابی شاعری پڑھن وچ تہاڈا ساتھی</div><div class="hen">to help you read Punjabi poetry</div></div>
+${endCard()}
 </body></html>`;
 
   const shell = execSync('ls -d ~/.cache/ms-playwright/chromium_headless_shell-*/chrome-*/headless_shell 2>/dev/null | tail -1', { shell: '/bin/bash', encoding: 'utf8' }).trim();
