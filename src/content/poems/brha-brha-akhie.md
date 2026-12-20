@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "بِرہا بِرہا آکھیے"
+title_en: "Birha Birha Aakhiye"
 verses:
   - text: "بِرہا بِرہا آکھیے\nبِرہا تُوں سُلطان"
   - text: "جِت تن بِرہوں نہ اُپجے\nسو تن جان مسان"

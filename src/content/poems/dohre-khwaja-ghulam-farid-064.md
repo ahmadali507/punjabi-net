@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "حسن پرستی رمز اجائب"
+title_en: "Husn Parasti Ramz Ajaib"
 verses:
   - text: "حسن پرستی رمز اجائب\nحاصل عشقَ مجازی ۔"
   - text: "در حقیقت عشقَ حقیقی\nدر پردے کسرت سازی ۔"

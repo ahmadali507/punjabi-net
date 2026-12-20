@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فرید کڈے ایہہ ہکڑا اتے ہن بھی تھیسی ہک"
+title_en: "Farid Kadde Ehh Hikarra Ate Hun Bhi Thisi Hik"
 verses:
   - text: "فرید کڈے ایہہ ہکڑا اتے ہن بھی تھیسی ہک ۔۔\nاو پئی ٹناں ن کرے تیہی لائیوس سک ۔۔"
 source:

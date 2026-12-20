@@ -2,6 +2,7 @@
 poet: guru-arjan
 form: shalok
 title: "دُنی وجائی وجدی"
+title_en: "Duni Vajai Vajdi"
 verses:
   - text: "دُنی وجائی وجدی\nتُوں بھی وجّیں نال\nسوئی جِیو نہ وجدا\nجس اللہ کردا سار"
 source:

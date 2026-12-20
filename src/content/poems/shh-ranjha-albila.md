@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: kafi
 title: "شہ رانجھا البیلا"
+title_en: "Shah Ranjha Albela"
 verses:
   - text: "شہ رانجھا البیلا\nجوگی جادوگر وے\nراول بنسی جوڑ سُنائی\nوِسر گیوم گھار ور وے"
   - text: "یار رانجھیٹے مُرلی واہی\nکر کر پیچ ہُنر وے\nانہد بین بجا من موہیس\nرُلدی بُوٹے جھر وے"

@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "مینوں ہردم رہندا چاء"
+title_en: "Mainu Hardam Rehnda Chaa"
 verses:
   - text: "مینوں ہردم رہندا چاء،\nسجن دے شوخ نظارے دا ۔"
   - text: "برہوں کیتا میں ولّ پھیرا،\nہار شنگار پیا بھٹھّ میرا،\nمیرے سینے رڑکے سانگ،\nگجھڑا عشقَ پیارے دا ۔"

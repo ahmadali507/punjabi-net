@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "پنجاب"
+title_en: "Punjab"
 verses:
   - text: "بنتر"
   - text: "پنجاب ! کراں کی صفت تیری، شاناں دے سبھ سامان تیرے،\nجل-پون تیرا، ہرؤل تیری، دریا، پربت، میدان تیرے ۔"

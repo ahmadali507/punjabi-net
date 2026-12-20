@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "تھیواں ہار تینڈے گل دا دلبر اصلوں دور ن تھیواں"
+title_en: "Theewan Haar Tainde Gal Da Dilbar Aslon Door Na Theewan"
 verses:
   - text: "تھیواں ہار تینڈے گل دا دلبر اصلوں دور ن تھیواں ۔\nیا تیڈے پیراں دی تھیواں جتی قدماں ہیٹھ منڈیواں ۔"
   - text: "عجز نیاز دی مڈی ساڈی نت باندی یار سدیواں ۔\nآکھ فرید تیں رخ دلبر دا ہر دم ڈیکھ تے جیواں ۔"

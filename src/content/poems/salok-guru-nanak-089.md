@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "صاحبُ میرا اجلا جے کو چتِ کرےئِ"
+title_en: "Sahib Mera Ujla Je Ko Chit Karei"
 verses:
   - text: "صاحبُ میرا اجلا جے کو چتِ کرےئِ ۔۔\nنانک سوئی سیویئے سدا سدا جو دیئ ۔۔\nنانک سوئی سیویئے جتُ سیویئے دکھ جائ ۔۔\nاوگن وننجنِ گن روہِ من سکھ وسے آئِ ۔۔956)۔۔"
 source:

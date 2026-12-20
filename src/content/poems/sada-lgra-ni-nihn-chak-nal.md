@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "ساڈا لگڑا نی نیہں چاک نال"
+title_en: "Sada Lagda Ni Neh Chaak Naal"
 verses:
   - text: "ساڈا لگڑا نی نیہں چاک نال،\nہن مائی سمجھ سرت سنبھال ۔"
   - text: "لوکاں بھانے چاک نتھاواں\nمیں جت ول دیکھاں ات ولّ پاواں،\nمن موہیا اوہدی لٹک چال ۔"

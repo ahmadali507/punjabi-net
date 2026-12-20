@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ ٹبھی مارن گاکھڑی سدھراں لکھ کرینِ"
+title_en: "Farida Tubhi Maaran Gaakhri Sadhran Lakh Karin"
 verses:
   - text: "فریدہ ٹبھی مارن گاکھڑی سدھراں لکھ کرینِ ۔۔\nجناں دا من دھپیا، سے مانک لبھینِ ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "پیارے لال کیا بھرواسا دم دا"
+title_en: "Pyare Laal Kya Bharwasa Dam Da"
 verses:
   - text: "پیارے لال کیا بھرواسا دم دا ۔رہاؤ۔"
   - text: "اڈیا بھور تھیا پردیسی\nاگے راہ اگمّ دا ۔\nکوڑی دنیاں کوڑ پسارا\nجیوں موتی شبنم دا ۔1۔"

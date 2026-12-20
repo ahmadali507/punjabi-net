@@ -2,6 +2,7 @@
 poet: aqil-muhammad-jogi
 form: kafi
 title: "حق ہے، حق ہے، حق ہے"
+title_en: "Haq Hai, Haq Hai, Haq Hai"
 verses:
   - text: "حق ہے، حق ہے، حق ہے\nبیا کُل کُوڑ ناحق ہے"
   - text: "حق باطل، حق ہے فی الواقع\nپر ایہہ رمز ادق ہے"

@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "میرے گھر آیا پیا ہمارا"
+featured: true
+title_en: "Mere Ghar Aaya Piya Hamara"
 verses:
   - text: "واہ واہ واحدت کینہ شور، انحد بانسری دی گھنگور،\nاساں ہن پایا تخت لاہور، میرے گھر آیا پیا ہمارا ۔"
   - text: "جل گئے میرے کھوٹ نکھوٹ، لگ گئی پریم سچے دی چوٹ،\nہن سانوں اوس خصم دی اوٹ، میرے گھر آیا پیا ہمارا ۔"
@@ -16,3 +18,5 @@ work:
   id: kafian-bulleh-shah
   n: 100
 ---
+
+A kafi of joy by Bulleh Shah with the refrain "Mere ghar aaya piya hamara", "my beloved has come to my home". The opening speaks of the clamour of wahdat, oneness, and the deep sound of the anhad flute, the unstruck music heard within. The beloved's arrival burns away all impurity; the blow of true love has struck; the cup of ecstasy is in hand and he has forgotten his own name and attributes. Now the whole world looks red, the colour of a bride's joy. He no longer counts years or numbers: Bulleh's Lord has come close and fulfilled his hope. In Sufi poetry the beloved coming home is God revealed within the heart.

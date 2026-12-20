@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "کیتے ہوئے پاتساہِ کیتے ہو جانگے"
+title_en: "Kete Hoye Patshah Kete Ho Jange"
 verses:
   - text: "کیتے ہوئے پاتساہِ کیتے ہو جانگے ۔\nکیتے رانے راؤ کمائی کھانگے ۔\nکیتے لئیئن گڑ کوٹ لائِ کیتے جام کی ۔\nوجدا تین لوک نوَ کھنڈ دہائی رام کی ۔"
 source:

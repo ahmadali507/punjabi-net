@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "جوبن گیا تاں گھلیا"
+title_en: "Joban Gaya Taan Ghalya"
 verses:
   - text: "جوبن گیا تاں گھلیا،\nربا تیری مہر ن جاوے ۔"
   - text: "آیا ساونِ من پرچاون،\nسئیاں کھیڈنِ ساویں ۔رہاؤ۔"

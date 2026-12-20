@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "سائیں چھپ تماشے نوں آیا"
+title_en: "Sain Chhup Tamashe Nu Aaya"
 verses:
   - text: "سائیں چھپ تماشے نوں آیا،\nتسیں رل مل نام دھیاؤ ۔"
   - text: "لٹک سجن دی ناہیں چھپدی، ساری خلقت سکدی تپدی،\nتسیں دور نہ ڈھونڈن جاؤ، تسیں رل مل نام دھیاؤ ۔"

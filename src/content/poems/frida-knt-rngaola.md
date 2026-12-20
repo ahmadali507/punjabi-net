@@ -2,6 +2,7 @@
 poet: guru-arjan
 form: shalok
 title: "فریدا کنت رنگاولا"
+title_en: "Farida Kant Rangavla"
 verses:
   - text: "فریدا کنت رنگاولا\nوڈّا بے محتاج\nاللہ سیتی رکھیا\nایہہ سچاوا ساج"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ اکے ت لوڑ مقدمی، اکے ت الہُ لوڑ"
+title_en: "Farida Ike Ta Lorr Muqaddami, Ike Ta Allah Lorr"
 verses:
   - text: "فریدہ اکے ت لوڑ مقدمی، اکے ت الہُ لوڑ ۔۔\nدو دھرِ بیڑیں ن لتّ دھرِ، ونجھہِ وکھت بوڑِ ۔۔"
 source:

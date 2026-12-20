@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "نال سجن دے رہیئے"
+title_en: "Naal Sajan De Rahiye"
 verses:
   - text: "نال سجن دے رہیئے ۔"
   - text: "جھڑکاں جھمباں تے تقصیراں،\nسو بھی سر تے سہیئے ۔"

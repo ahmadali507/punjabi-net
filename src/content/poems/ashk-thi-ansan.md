@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "اشکُ تھی انسانُ"
+title_en: "Ishq Thi Insan"
 verses:
   - text: "اشکُ تھی انسانُ، آیو سیلانی سیر تے ۔\nصورتَ میں آدم جے، آدم دمُ مہمانُ ۔\nسچا توں سلطانُ، ستگور سچُ سنایو ۔"
 source:

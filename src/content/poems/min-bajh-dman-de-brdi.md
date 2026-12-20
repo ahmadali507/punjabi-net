@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میں باجھ دماں دے بردی"
+title_en: "Main Bajh Daman De Bardi"
 verses:
   - text: "میں باجھ دماں دے بردی،\nتوں جھڑکاں نہ دے یار ۔"
   - text: "رل مل سئیاں مارن بولی،\nصورتَ تیری توں میں گھولی،\nدرشن دیکھن نوں مردی ۔"

@@ -2,6 +2,7 @@
 poet: shah-sharaf
 form: kafi
 title: "برکھے اگنِ دکھاوے پانی"
+title_en: "Barkhe Agan Dikhave Pani"
 verses:
   - text: "برکھے اگنِ دکھاوے پانی\nروندیاں رینِ وہانی\nتاں میں سار وچھوڑے دی جانی"
   - text: "میں برہُ کھڑی رجھانیاں\nمیں سار وچھوڑے دی جانیاں"

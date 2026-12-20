@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا جے توں غازی بننیں، لکّ بنھ تلوار"
+title_en: "Bulleya Je Toon Ghazi Bannain, Lakk Banh Talwar"
 verses:
   - text: "بلھیا جے توں غازی بننیں، لکّ بنھ تلوار۔\nپہلوں رنگھڑ مار کے ، پچھوں کافر مار ۔"
 source:

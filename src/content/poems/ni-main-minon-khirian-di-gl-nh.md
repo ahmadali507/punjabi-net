@@ -2,6 +2,8 @@
 poet: shah-hussain
 form: kafi
 title: "نی مائیں مینوں کھیڑیاں دی گَل نہ آکھ"
+featured: true
+title_en: "Ni Mai Mainu Kheriyan Di Gal Na Aakh"
 verses:
   - text: "نی مائیں مینوں کھیڑیاں دی گَل نہ آکھ"
   - text: "رانجھن میرا میں رانجھے دی، کھیڑیاں نوں کُوڑی جھاک\nلوک جانیں ہِیر کملی ہوئی، ہیرے دا ور چاک\nکہے حُسین فقیر سائیں دا، جان دا مولٰی پاک"
@@ -15,3 +17,5 @@ work:
   id: kafian-shah-hussain
   n: 90
 ---
+
+A short kafi by Shah Hussain in the voice of Heer: "Ni mai mainu Kheriyan di gal na aakh", "mother, do not speak to me of the Kheras". The Kheras are the family into which Heer is married against her will in the Heer Ranjha story. Ranjha is mine and I am Ranjha's, she says; the Kheras' hopes are false. People think Heer has gone mad, but Heer's bridegroom is the chak, the herdsman Ranjha. In Sufi reading the soul belongs only to God, and the forced marriage is attachment to the world. Hussain, faqir of the Lord, ends: only the pure Lord knows.

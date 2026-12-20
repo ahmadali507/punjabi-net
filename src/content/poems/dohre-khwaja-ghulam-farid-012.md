@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "روز اضل دی در دلبر دی قیمت عشقَ غلامے"
+title_en: "Roz Azal Di Dar Dilbar Di Qeemat Ishq Ghulame"
 verses:
   - text: "روز اضل دی در دلبر دی قیمت عشقَ غلامے ۔\nتانگ تنگیدی کانگ اڈیندی روواں صبح و شامے ۔"
   - text: "ن کوئی خط دلدار دا آیا ن قاصد پیگامے ۔\nآخ فرید دل دردوں ماندی ہن مٹھڑی بیارامے ۔"

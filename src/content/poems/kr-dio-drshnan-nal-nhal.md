@@ -2,6 +2,7 @@
 poet: bhai-vir-singh
 form: nazm
 title: "کر دیو درشناں نال نہال"
+title_en: "Kar Deyo Darshnan Naal Nihal"
 verses:
   - text: "کلغیاں والیا، سہنیاں، دولیا !\nکر دیو درشناں نال نہال !"
   - text: "ترٹھّ پؤ ترٹھّ پؤ موج دے مالکا !\nپھیرا اک پھیر چا پاؤ خاں دیال !"

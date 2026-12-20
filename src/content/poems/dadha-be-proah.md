@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "ڈاڈھا بے پرواہ"
+title_en: "Dadha Be Parwah"
 verses:
   - text: "ڈاڈھا بے پرواہ،\nمیڈی لاج تیں پر آہی ۔"
   - text: "ہتھی مہندی پیریں مہندی،\nکھارے چائ بہائی ۔\nسسّ نناناں دیندیاں طعنے،\nداج وہونی آئی ۔"

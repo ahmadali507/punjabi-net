@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: nazm
 title: "ہفت روز میراں شاہ"
+title_en: "Haft Roz Miran Shah"
 verses:
   - text: "1. ہفت روز (ستوارا)"
   - text: "چھنچر وار اڈیکدی،\nنت من موہن یار ۔\nبرہوں گھمن گھیریاں،\nموہے سوجھے آر نہ پار ۔"

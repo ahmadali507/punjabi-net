@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "نی اسیں آؤ کھڈاہاں لڈی"
+title_en: "Ni Asin Aao Khidahan Luddi"
 verses:
   - text: "نی اسیں آؤ کھڈاہاں لڈی ۔رہاؤ۔"
   - text: "نؤ تارُ ڈورُ گڈی دی،\nاسیں لے کر ہاں اڈی ۔1۔"

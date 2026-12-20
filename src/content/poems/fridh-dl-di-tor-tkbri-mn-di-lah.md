@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ دل دی توڑ تکبری من دی لاہِ بھراندِ"
+title_en: "Farida Dil Di Torr Takabbari Man Di Laah Bharand"
 verses:
   - text: "فریدہ دل دی توڑ تکبری من دی لاہِ بھراندِ ۔۔\nدرویسا کوُ لوڑیئے رخاں دی جیراندِ ۔۔"
 source:

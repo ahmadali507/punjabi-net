@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "پچھل رات نہ جاگیو"
+title_en: "Pichhal Raat Na Jagyo"
 verses:
   - text: "پچھل رات نہ جاگیو\nجِیوندڑو مویوں\nجے تیں رب وِساریا\nتَیں رب نہ وسریو"
 source:

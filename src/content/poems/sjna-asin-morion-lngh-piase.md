@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "سجنا، اسیں موریؤں لنگھ پیاسے"
+title_en: "Sajna, Asin Moriyon Langh Pyase"
 verses:
   - text: "سجنا، اسیں موریؤں لنگھ پیاسے ۔\nبھلا ہویا گڑ مکھیاں کھادھا،\nاسیں بھن بھناٹوں چھٹیاسے ۔رہاؤ۔"
   - text: "ڈھنڈ پرانی کتیاں لکی،\nاسیں سرور ماہِ دھوتیاسے ۔1۔"

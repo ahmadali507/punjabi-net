@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "اکھیاں لگ گئیاں، چشتی صابر دوارے"
+title_en: "Akhiyan Lag Gaiyan, Chishti Sabir Dware"
 verses:
   - text: "اکھیاں لگ گئیاں، چشتی صابر دوارے ۔"
   - text: "سئیؤ کلیر جاواں، رو رو حالَ سناواں،\nدل دا مطلب پاواں، چشتی صابر دوارے ۔"

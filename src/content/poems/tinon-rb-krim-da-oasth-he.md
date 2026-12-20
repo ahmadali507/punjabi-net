@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "تینوں ربّ کریم دا واسطہ ہے"
+title_en: "Tainu Rab Karim Da Wasta Hai"
 verses:
   - text: "تینوں ربّ کریم دا واسطہ ہے،\nآویں وے دلبر پیاریا ۔"
   - text: "چھوڑ اساں کہڑا وسایا،\nبھاگ چنگیرے جہنوں لے گل لایا،\nکت گن سانوں وساریا ۔"

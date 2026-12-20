@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ جاں جاں جیوے تاں تاں پھرے الکھُ"
+title_en: "Farida Jan Jan Jive Tan Tan Phire Alakh"
 verses:
   - text: "فریدہ جاں جاں جیوے تاں تاں پھرے الکھُ ۔۔\nدرگہہ سچا تا تھیوے، جاں کھپھنُ مول نہ رکھ ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "رانجھے ولوں سانوں ورج نہ مائی"
+title_en: "Ranjhe Valon Sanu Varj Na Mai"
 verses:
   - text: "رانجھے ولوں سانوں ورج نہ مائی،\nپر عشقَ عقل دا ویر ۔"
   - text: "ماہی نے سانوں سبق پڑھایا،\nکفر اسلامو جاگ اٹھایا،\nکی کعبہ کی دیر ۔"

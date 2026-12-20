@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "اِک پِکھا نہ گالائیں"
+title_en: "Ik Pikha Na Galayin"
 verses:
   - text: "اِک پِکھا نہ گالائیں\nسبھناں میں سچا دھنی\nہیاو نہ کہیں ٹھاہیں\nنانک سبھ امَولویں"
 source:

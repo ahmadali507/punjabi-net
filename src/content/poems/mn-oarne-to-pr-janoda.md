@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "من وارنے تؤ پر جانودا"
+title_en: "Man Vaarne Tau Par Janvda"
 verses:
   - text: "من وارنے تؤ پر جانودا ۔رہاؤ۔"
   - text: "گھول گھمائی صدقے کیتی،\nسانوں جے کوئی ملے وو گرانو دا ۔1۔"

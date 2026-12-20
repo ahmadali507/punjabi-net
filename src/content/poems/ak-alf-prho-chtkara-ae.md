@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "اِک الف پڑھو چُھٹکارا اے"
+featured: true
+title_en: "Ik Alif Parho Chhutkara Ae"
 verses:
   - text: "اِک الف پڑھو چُھٹکارا اے"
     refrain: true
@@ -30,3 +32,5 @@ work:
   id: kafian-bulleh-shah
   n: 45
 ---
+
+A kafi by Bulleh Shah with the refrain "Ik alif parho chhutkara ae", "read the one alif and you are free". Alif, the first letter of the alphabet and a single upright stroke, stands for the One God. From one alif came two, three, four, then thousands and countless numbers, yet the point of that one alif stands apart. Why carry loads of books, he asks, or learn the whole Quran by heart if the mind still wanders like a messenger? He closes with a seed that grows into a great tree; when the tree passes away, the single seed remains. It is a picture of wahdat, the oneness behind all things.

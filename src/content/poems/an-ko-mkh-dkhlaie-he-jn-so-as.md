@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "ان کو مکھ دکھلائے ہے، جن سو اس کی پریت"
+title_en: "Un Ko Mukh Dikhlaye Hai, Jin So Us Ki Preet"
 verses:
   - text: "ان کو مکھ دکھلائے ہے، جن سو اس کی پریت ۔\nان کو ہی ملتا ہے، وہ جو اس کے ہیں میت ۔"
 source:

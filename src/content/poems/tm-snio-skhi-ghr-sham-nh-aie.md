@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "تم سنیو سخی گھر شام نہ آئے"
+title_en: "Tum Suniyo Sakhi Ghar Shaam Na Aaye"
 verses:
   - text: "تم سنیو سخی گھر شام نہ آئے،\nکیسے پھاگ میں ہوری کھیلونگی ۔"
   - text: "جہی دل میں ٹھنی کروں اور یتن،\nگل پا الفی چھوڑوں اپنا وطن،\nجہاں شام وسے وہاں جاؤنگی ۔"

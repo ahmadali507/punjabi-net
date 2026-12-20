@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "اکنا دے گھر پتّ، پتاں گھر پوترے"
+title_en: "Ikna De Ghar Putt, Puttan Ghar Potre"
 verses:
   - text: "اکنا دے گھر پتّ، پتاں گھر پوترے\nاکناں دے گھر دھیاں، دھیاں گھر دوہترے\nاکناں دے گھر اک ہی، جم کے جائے مر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ توں توں کریدے جو موئے موئے بھی تو تو کرن"
+title_en: "Farida Tun Tun Karede Jo Moye Moye Bhi Tu Tu Karan"
 verses:
   - text: "فریدہ توں توں کریدے جو موئے موئے بھی تو تو کرن ۔۔\nجنی توں توں ن کیا تنی ن سنجھاتو تن ۔۔\nسانئیں سندے ناکھوے دائم پری رونِ ۔۔\nربّ ن بھنے پوریاں مندے فقیرن ۔۔"
 source:

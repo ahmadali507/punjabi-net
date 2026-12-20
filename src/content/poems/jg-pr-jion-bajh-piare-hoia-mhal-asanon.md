@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "جگّ پر جیون باجھ پیارے ہویا محال اسانوں"
+title_en: "Jagg Par Jeevan Bajh Pyare Hoya Muhal Asanu"
 verses:
   - text: "جگّ پر جیون باجھ پیارے ہویا محال اسانوں\nبھل گئی سدھ بدھ جاں لگا عشقَ کمال اسانوں"
   - text: "باغ تماشے کھیڈن ہسن ہوئے خواب اسانوں\nجاون دخ محمد جس دن ہوئے جمال اسانوں"

@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "بن درشن بہت دن بیتے"
+title_en: "Bin Darshan Bahut Din Beete"
 verses:
   - text: "بن درشن بہت دن بیتے،\nوے پیاریا آ مل ۔"
   - text: "بھاہ عشقَ دی تن من بھڑکے،\nبرہوں سانگ سینے وچ رڑکے،\nسکھ چھڈّ اساں دکھ لیتے،\nوے پیاریا آ مل ۔"

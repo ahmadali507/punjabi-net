@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "کلِ ہوئی کتے مہی کھاجُ ہویا مردارُ"
+title_en: "Kal Hoi Kute Muhi Khaaj Hoya Murdar"
 verses:
   - text: "کلِ ہوئی کتے مہی کھاجُ ہویا مردارُ ۔۔\nکوڑُ بولِ بولِ بھؤکنا چوکا دھرمُ بیچار ک ۔۔\nجن جیوندیا پتِ نہی مویا مندی سوئِ ۔۔\nلکھیا ہووے نانکا کرتا کرے سو ہوئِ ۔۔1243)۔۔"
 source:

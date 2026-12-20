@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "سؤ اولامھے دنے کے راتی ملنھِ سہنس"
+title_en: "Sau Olaamhe Dine Ke Raati Milanh Sahans"
 verses:
   - text: "سؤ اولامھے دنے کے راتی ملنھِ سہنس ۔۔\nصفتِ سلاہنُ چھڈِ کے کرنگی لگا ہنسُ ۔۔\nپھٹُ اویہا جیویا جتُ کھائِ ودھایا پیٹُ ۔۔\nنانک سچے نام ونُ سبھو دسمنُ ہیتُ ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ جنی صبر کمال جِ کر کماون کانیا"
+title_en: "Farida Jinni Sabr Kamal Je Kar Kamavan Kaaniya"
 verses:
   - text: "فریدہ جنی صبر کمال جِ کر کماون کانیا ۔۔\nہنے سندے بان خلق خالی ن کرے ۔۔"
 source:

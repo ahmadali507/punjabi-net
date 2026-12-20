@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کندھی وہن، نہ ڈھاہ"
+title_en: "Kandhi Vahan, Na Dhaah"
 verses:
   - text: "کندھی وہن، نہ ڈھاہ\nتُوں بھی لیکھا دیونا\nجدھر رب رضاءِ\nوہن تداوں گَو کرے"
 source:

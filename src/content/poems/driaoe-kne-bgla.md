@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "دریاوے کنّے بگلا"
+title_en: "Dariyave Kanne Bagla"
 verses:
   - text: "دریاوے کنّے بگلا\nبیٹھا کیل کرے\nکیل کریندے ہنجھ نُوں\nاچنتے باز پئے\nباز پئے تِس رب دے\nکیلاں وِسریاں\nجو من چِت نہ چیتے سن\nسو گالھیں رب کیاں"
 source:

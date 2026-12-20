@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "خدا خدا بھی سندے ہا سے ڈیکھن دے وچّ آیا"
+title_en: "Khuda Khuda Bhi Sunde Ha Se Dekhan De Vich Aaya"
 verses:
   - text: "خدا خدا بھی سندے ہا سے ڈیکھن دے وچّ آیا ۔\nانی تے من انی بن آپ نبی فرمایا ۔"
   - text: "رانجھڑے راج انوکھے سانوں ماہی ہے سمجھایا ۔\nنازک وی دل لٹن کارن بن پیر فرید ن آیا ۔"

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ اے بہہ جاندیاں گھتھیاں رکھیاں رب دھوار"
+title_en: "Farida E Bah Jandiyan Ghuthiyan Rakhiyan Rab Dhuar"
 verses:
   - text: "فریدہ اے بہہ جاندیاں گھتھیاں رکھیاں رب دھوار ۔۔\nجاں جاں اس جہان مے تاں تاں رب چتار ۔۔"
 source:

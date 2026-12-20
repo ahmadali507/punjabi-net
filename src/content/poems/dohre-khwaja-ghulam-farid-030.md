@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "عشقَ مجازی راز دی بازی ایہو عشقَ اعلیٰ نورِ"
+title_en: "Ishq Mijazi Raz Di Bazi Eho Ishq Aala Noor"
 verses:
   - text: "عشقَ مجازی راز دی بازی ایہو عشقَ اعلیٰ نورِ ۔\nبٹھّ پئی دنیاں دولت سوکت ساکوں عشقَ منزورے ۔"
   - text: "حسن پرستی مہز عبادت دل بے وسّ مجبورے ۔\nغلام فریدہ سمجھن عارف دراصل حقیقت دورے ۔"

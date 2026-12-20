@@ -2,6 +2,8 @@
 poet: khwaja-ghulam-farid
 form: kafi
 title: "سُن سمجھ ڑے زاہد جاہد توں"
+featured: true
+title_en: "Sun Samajh Re Zahid"
 verses:
   - text: "سُن سمجھ ڑے زاہد جاہد توں\nہِن عشق دے ایہہ کلمات عجب\nہے گالھ عجب، ہے حال عجب\nہے چال عجب، ہے گھات عجب"
   - text: "ہے ذوق عجب، ہے شوق عجب\nہے عین عجب، ہے بین عجب\nہے ذکر عجب، ہے فکر عجب\nہے نفی عجب، اثبات عجب"
@@ -34,3 +36,5 @@ source:
   url: "https://wikisource.org/wiki/%D8%B3%D9%8F%D9%86_%D8%B3%D9%85%D8%AC%DA%BE_%DA%91%DB%92_%D8%B2%D8%A7%DB%81%D8%AF_%D8%AC%D8%A7%DB%81%D8%AF_%D8%AA%D9%88%DA%BA"
 verification_note: "Transcribed from Wikisource, where the text is marked public domain (PD-old). Not yet checked against a printed edition."
 ---
+
+A long kafi by Khwaja Ghulam Farid that opens "Sun samajh re zahid jahid tu, hin ishq de eh kalmaat ajab", "listen and understand, you ascetic and striver: these words of love are wondrous". Almost every phrase ends with ajab, wondrous: wondrous taste and longing, wondrous zikr and thought, wondrous nafi and isbat (the denial and affirmation of the creed). True lovers see the face of God in every form and give up their own being. Farid tells the reader to set aside legal rules and doctrine and follow the path of Ibn Arabi, the great teacher of wahdat al-wujud, the oneness of being. It ends: a hundred matters come down to one.

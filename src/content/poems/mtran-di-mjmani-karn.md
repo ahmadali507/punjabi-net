@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "متراں دی مجمانی کارن"
+title_en: "Mitran Di Mijmani Karan"
 verses:
   - text: "متراں دی مجمانی کارن،\nدل دا لوہو چھانیدا ۔رہاؤ۔"
   - text: "کاڈھ کلیجہ کیتا بیرے،\nسو بھی ناہیں لایق تیرے،\nہور توفیق نہیں کچھ میرے،\nاک کٹورا پانی دا ۔1۔"

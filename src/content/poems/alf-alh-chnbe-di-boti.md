@@ -2,6 +2,7 @@
 poet: sultan-bahu
 form: bait
 title: "الف اللہ چنبے دی بُوٹی"
+title_en: "Alif Allah Chambe Di Booti"
 verses:
   - text: "الف اللہ چنبے دی بُوٹی مُرشد من وِچ لائی ہُو\nنفی اثبات دا پانی مِلیُس ہر رگے ہر جائی ہُو"
   - text: "اندر بُوٹی مُشک مچایا جاں پُھلّاں تے آئی ہُو\nجِیوے مُرشد کامِل باہُو جیں ایہ بُوٹی لائی ہُو"
@@ -16,3 +17,5 @@ work:
   id: abyat-sultan-bahu
   n: 1
 ---
+
+This is probably Sultan Bahu's most famous bait, a four-line verse with every line ending in "Hu", "He", a Sufi cry for God. It opens "Alif Allah chambe di booti murshid man vich laai Hu", "my murshid planted the jasmine sprig of Allah in my heart". Alif, the first letter, begins the name Allah. The plant is watered by nafi and isbat, the denial and affirmation of the creed, "there is no god but God", in every vein. When it flowered inside, its fragrance spread everywhere. The last line blesses the perfect murshid (murshid-e-kamil, spiritual guide) who planted it. It is among the most sung of all Punjabi Sufi verses.

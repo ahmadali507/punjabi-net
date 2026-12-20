@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جِن لوئن جگ موہئیا"
+title_en: "Jin Loin Jag Mohiya"
 verses:
   - text: "جِن لوئن جگ موہئیا\nسے لوئن میں ڈِٹھ\nکجّل ریکھ نہ سہیندیاں\nسَے پنکھی سوئے بہٹھ"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ تنے ٹول کرینِ"
+title_en: "Farida Tine Tol Karin"
 verses:
   - text: "فریدہ تنے ٹول کرینِ ۔۔\nمٹھا بولن نوُ چلن ہتھوں بھی کچھ دینِ ۔۔"
 source:

@@ -2,6 +2,8 @@
 poet: khwaja-ghulam-farid
 form: kafi
 title: "میڈا عشق وی توں میڈا یار وی توں"
+featured: true
+title_en: "Meda Ishq Vi Tu Meda Yaar Vi Tu"
 verses:
   - text: "میڈا عشق وی توں میڈا یار وی توں\nمیڈا دین وی توں ایمان وی توں"
   - text: "میڈا جسم وی توں میڈا روح وی توں\nمیڈا قلب وی توں جِند جان وی توں"
@@ -33,3 +35,5 @@ source:
   url: "https://wikisource.org/wiki/%D9%85%DB%8C%DA%88%D8%A7_%D8%B9%D8%B4%D9%82_%D9%88%DB%8C_%D8%AA%D9%88%DA%BA_%D9%85%DB%8C%DA%88%D8%A7_%DB%8C%D8%A7%D8%B1_%D9%88%DB%8C_%D8%AA%D9%88%DA%BA"
 verification_note: "Transcribed from Wikisource, where the text is marked public domain (PD-old). Not yet checked against a printed edition."
 ---
+
+This is the best-known kafi of Khwaja Ghulam Farid, the Sufi poet of the Rohi desert, and one of the most sung kafis of all. It opens "Meda ishq vi tu, meda yaar vi tu, meda deen vi tu, imaan vi tu", "you are my love and my friend, my religion and my faith". Line after line the Beloved becomes everything: body and soul, Kaaba, qibla, mosque and Quran, prayer, fasting, pilgrimage and alms, learning and inner knowledge, zikr and ecstasy, and the murshid (guide) himself. He is also called by the lover's names, Sanwal, Shyam, Man Mohan. It is a complete statement of devotion in which God is all, close to wahdat al-wujud, the oneness of being.

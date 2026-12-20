@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "اب کیوں ساجن چر لائیو رے"
+title_en: "Ab Kyun Sajan Chir Laiyo Re"
 verses:
   - text: "اب کیوں ساجن چر لائیو رے ؟"
   - text: "ایسی آئی من میں کائی،\nدکھ سکھ سبھ ونجائیو رے،\nہار شنگار کو آگ لگاؤں،\nگھٹ اپر ڈھانڈ مچائیو رے ؛\nاب کیوں ساجن چر لائیو رے ؟"

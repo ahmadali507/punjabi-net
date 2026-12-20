@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کاگدُ گھنو ہورُ مس گھنو ہمارو پیار"
+title_en: "Kaagad Ghano Hor Mas Ghano Hamaro Pyar"
 verses:
   - text: "کاگدُ گھنو ہورُ مس گھنو ہمارو پیار ۔۔\nانتر ہیئرے بسِ رہے کہ لکھے پیارے یار ۔۔"
 source:

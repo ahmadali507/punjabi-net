@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جاں تُوں کھٹن ویل تاں"
+title_en: "Jan Tun Khatan Vel Tan"
 verses:
   - text: "جاں تُوں کھٹن ویل تاں\nتُوں رتّا دُنی سیوں\nمرگ سوائی نِینہہ\nجاں بھریا تاں لدیا"
 source:

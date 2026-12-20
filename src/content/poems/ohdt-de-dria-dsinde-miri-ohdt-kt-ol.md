@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "وحدت دے دریا دسیندے، میری وحدت کت ول دھائی"
+title_en: "Wahdat De Darya Dasende, Meri Wahdat Kit Val Dhai"
 verses:
   - text: "وحدت دے دریا دسیندے، میری وحدت کت ول دھائی۔\nمرشد کامل پار لنگھایا ، باجھ تلھے سرناہی ۔"
 source:

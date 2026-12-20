@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فرید پنکھ پروہنی"
+title_en: "Farid Pankh Parohni"
 verses:
   - text: "فرید پنکھ پروہنی\nدُنی سہاوا باغ\nنَوبت وجّی صبح سِیوں\nچلّن کاکر ساج"
 source:

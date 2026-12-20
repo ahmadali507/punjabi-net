@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا رنگ مہلیں جا چڑھیوں، لوکی پچھن آکھن خیر"
+title_en: "Bulleya Rang Mahlin Ja Charhiyon, Loki Puchhan Aakhan Khair"
 verses:
   - text: "بلھیا رنگ مہلیں جا چڑھیوں، لوکی پچھن آکھن خیر ۔\nاساں ایہہ کجھ دنیاں توں وٹیا،منہ کالا تے نیلے پیر ۔"
 source:

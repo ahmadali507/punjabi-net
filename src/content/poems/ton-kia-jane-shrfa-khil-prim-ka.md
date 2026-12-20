@@ -2,6 +2,7 @@
 poet: shah-sharaf
 form: kafi
 title: "توں کیا جانے شرفا کھیل پریم کا"
+title_en: "Toon Kya Jane Sharfa Khel Prem Ka"
 verses:
   - text: "توں کیا جانے شرفا کھیل پریم کا\nپریم کا کھیل نہیں تے کھیلا"
   - text: "باتی ہوئِ کے تن نہیں جارا\nلکڑی ہوئِ جل بھیو ن انگارا\nن تے سر کلوتر سہارا"

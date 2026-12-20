@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میں حاضر بندی تیری آں"
+title_en: "Main Hazir Bandi Teri Aan"
 verses:
   - text: "میں حاضر بندی تیری آں،\nآ لے میری سار ۔"
   - text: "بانوری بھئیاں نال نہ گئیاں،\nرہیاں میں پائِ کھڑو،\nمندا حضر تیرا کدے پا پھیرا،\nمیں تاں جان کراں بلہار ۔"

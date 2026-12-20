@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "صاحب دی کر چاکری"
+title_en: "Sahib Di Kar Chakri"
 verses:
   - text: "صاحب دی کر چاکری\nدِل دی لاہ بھراند\nدرویشاں نُوں لوڑئیے\nرُکھاں دی جیراند"
 source:

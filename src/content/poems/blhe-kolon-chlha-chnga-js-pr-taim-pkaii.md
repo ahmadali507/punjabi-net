@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلہے کولوں چلھا چنگا، جس پر تائم پکائی دا"
+title_en: "Bulleh Kolon Chulha Changa, Jis Par Taim Pakai Da"
 verses:
   - text: "بلہے کولوں چلھا چنگا، جس پر تائم پکائی دا ۔\nرل فقیراں مجلس کیتی، بھورا بھورا کھائی دا ۔"
 source:

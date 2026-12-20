@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "جس نگری ٹھاکر جسُ ناہیں"
+title_en: "Jis Nagri Thakur Jas Nahin"
 verses:
   - text: "جس نگری ٹھاکر جسُ ناہیں،\nسو کاکر کوکر بستی ہے ۔"
   - text: "اگر چندن کی سارُ ن جانے،\nپاتھر سیتی گھستی ہے ۔"

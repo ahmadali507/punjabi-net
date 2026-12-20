@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ کالی میڈی کملی کالا میڈا ویس"
+title_en: "Farida Kaali Maiddi Kambli Kaala Maidda Ves"
 verses:
   - text: "فریدہ کالی میڈی کملی کالا میڈا ویس ۔۔\nگنہی بھریا مو پھراں لوکُ جانے درویس ۔۔"
 source:

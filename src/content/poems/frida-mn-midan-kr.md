@@ -2,6 +2,8 @@
 poet: baba-farid
 form: shalok
 title: "فریدا من میدان کر"
+featured: true
+title_en: "Farida Man Maidan Kar"
 verses:
   - text: "فریدا من میدان کر\nٹوئے ٹبّے لاہ"
   - text: "اَگے مُول نہ آوسی\nدوزخ سندی بھاہ"
@@ -13,3 +15,5 @@ work:
   id: shalok-baba-farid
   n: 74
 ---
+
+A shalok by Baba Farid: "Farida man maidan kar, toye tibbe laah", "Farid, make your mind a level field; flatten its pits and mounds". The pits and mounds are the ups and downs of desire, pride, anger and envy that make the heart uneven. The second half gives the reward: then the fire of hell will never come near you. Levelling the field is a farmer's image, natural for the poet of rural Punjab, and it pictures the Sufi work of purifying the heart and finding inner balance. Like Farid's other shaloks it is short, practical and memorable.

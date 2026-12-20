@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "کستوری نے زلف تیری تھیں بو اجائب پائی"
+title_en: "Kasturi Ne Zulf Teri Thin Bu Ajaib Payi"
 verses:
   - text: "کستوری نے زلف تیری تھیں بو اجائب پائی\nمنہ تیرے تھیں پھلّ گلاباں لدھا رنگ صفائی"
   - text: "مہر تیری دی گرمی کولوں مہرِ تریلی آئی\nلسا ہویا چن محمد حسنِ محبت لائی"

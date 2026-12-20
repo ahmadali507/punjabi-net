@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "امن دے وچ رکھ یار سوہنے دی"
+title_en: "Aman De Vich Rakh Yaar Sohne Di"
 verses:
   - text: "امن دے وچ رکھ یار سوہنے دی، اﷲ سنگت ساری ۔\nتنہں دے نال اساں ڈی آہے، یکدل یا رب یاری ۔\nدوستی دے وچ پچھیں جے میں کوں، سچل رکھن سچاری ۔"
 source:

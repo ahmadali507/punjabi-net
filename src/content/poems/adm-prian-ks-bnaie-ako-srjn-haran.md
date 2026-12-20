@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "آدم پریاں کس بنائے اکو سرجن-ہاران"
+title_en: "Aadam Pariyan Kis Banaye Ikko Sirjan Haran"
 verses:
   - text: "آدم پریاں کس بنائے اکو سرجن-ہاران\nحسن عشقَ دو نام رکھائیوسُ نور اکو منڈھ سارا"
   - text: "مہبوباں دی صورتَ اتے اسے دا چمکارا\nعاشق دے دل عشقَ محمد اوہو سر-نیارا"

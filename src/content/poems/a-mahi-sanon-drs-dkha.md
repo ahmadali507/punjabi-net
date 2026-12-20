@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "آ ماہی سانوں درس دکھا"
+title_en: "Aa Mahi Sanu Daras Dikha"
 verses:
   - text: "آ ماہی سانوں درس دکھا،\nوے صدقہ مجھیاں دا ۔"
   - text: "سانگ حضر دی سینہ سلدی،\nمیں روز سنیہے لکھ لکھ گھلدی،\nآن گلے لگ جا ۔"

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "ربا میرے گوڈے دے ہیٹھ پروٹڑا"
+title_en: "Rabba Mere Gode De Heth Parotra"
 verses:
   - text: "ربا میرے گوڈے دے ہیٹھ پروٹڑا،\nمیں کتنی ہاں چائیں چائیں ۔رہاؤ۔"
   - text: "تن طنبور رگاں دیاں تاراں،\nمیں جپنی ہاں سانئیں سانئیں ۔1۔"

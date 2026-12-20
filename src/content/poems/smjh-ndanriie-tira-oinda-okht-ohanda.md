@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "سمجھ ندانڑیئے، تیرا ویندا وکھت وہاندا"
+title_en: "Samajh Nadaniye, Tera Venda Vakht Vahanda"
 verses:
   - text: "سمجھ ندانڑیئے، تیرا ویندا وکھت وہاندا ۔رہاؤ۔"
   - text: "اہِ دنیاں دوہِ چارِ دہاڑے،\nدیکھدیاں لد جاندا ۔1۔"

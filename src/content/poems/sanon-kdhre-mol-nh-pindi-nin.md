@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سانوں کدھرے مول نہ پیندی نیں"
+title_en: "Sanu Kidhre Mool Na Paindi Ni"
 verses:
   - text: "سانوں کدھرے مول نہ پیندی نیں،\nدسّ پیارے چاک دی ۔"
   - text: "پاندھے پنڈت پچھ پچھ ہاری،\nعشقَ پیا دا مشکل بھاری،\nکھولھ جٹاں سر پاواں نیں،\nسئیؤ مٹھی خاک دی ۔"

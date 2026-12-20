@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کھڑکی کھلی عرب دی کھلے سبھ دوار"
+title_en: "Khirki Khuli Arab Di Khule Sabh Duar"
 verses:
   - text: "کھڑکی کھلی عرب دی کھلے سبھ دوار ۔۔\nمنگ فریدہ منگناں ایہا منگن بار ۔۔"
 source:

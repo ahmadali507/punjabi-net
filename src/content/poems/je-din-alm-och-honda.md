@@ -2,6 +2,8 @@
 poet: sultan-bahu
 form: bait
 title: "جے دِین عِلم وِچ ہون٘دا"
+featured: true
+title_en: "Je Deen Ilm Vich Honda"
 verses:
   - text: "جے دِین عِلم وِچ ہون٘دا سِر نیزے کیوں چَڑھدے ہُو\nاٹھاراں ہزار جو عالَم آہا اَگّے حُسین دے مردے ہُو\nجے کر بیعت رسولی ﷺ مَن٘دے پانی کیوں بند کَردے ہُو\nصادق دِین تِنہّاں باہُو جے سِر قربانی کردے ہُو"
 source:
@@ -12,3 +14,5 @@ work:
   id: abyat-sultan-bahu
   n: 110
 ---
+
+A bait by Sultan Bahu, every line ending with "Hu" (He, God), recalling the tragedy of Karbala. It opens "Je deen ilm vich honda, sir neze kyun charhde Hu", "if faith lay in learning, why were heads raised on spears?". The heads are those of Imam Hussain, the Prophet's grandson, and his companions, killed at Karbala. If those people had truly honoured their allegiance to the Prophet, Bahu asks, why did they cut off the water? The last line: true in faith are those who sacrifice their heads. The point is that religion lives in love and sacrifice, not in learning alone.

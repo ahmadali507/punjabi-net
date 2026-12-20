@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "کوئی نہیں اعتبار اس یار دا"
+title_en: "Koi Nahin Aitbar Is Yaar Da"
 verses:
   - text: "کوئی نہیں اعتبار اس یار دا،\nقدیمی بے پرواہ ۔"
   - text: "اکنا ناز ادا دکھلاوے،\nاکنا ہسکے درس دکھاوے،\nسوئیؤ کردا جو من بھاوے،\nاکنا وچ جدائیاں ماردا ۔"

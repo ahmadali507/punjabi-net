@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "کوئی دم جینودیاں رشنائی"
+title_en: "Koi Dam Jeenvdiyan Rushnai"
 verses:
   - text: "کوئی دم جینودیاں رشنائی،\nمیاں دی خبر ن کائی ۔رہاؤ۔"
   - text: "چہوں جنیاں رلِ ڈولی چائی،\nساہرڑے پہنچائی ۔"

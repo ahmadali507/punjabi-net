@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "سنجڑی روہی دل نوں موہی پھردی کملیاں وانگے"
+title_en: "Sanjri Rohi Dil Nun Mohi Phirdi Kamliyan Wange"
 verses:
   - text: "سنجڑی روہی دل نوں موہی پھردی کملیاں وانگے ۔\nیار مٹھی دا نظر ن آدا ڈیکھاں حالَ دے لانگھے ۔"
   - text: "نظر مہر دی دلبر بھالے روہی پندھ اڑانگے ۔\nغلام فرید یار ملم ہن رب جوڑے چا سانگے ۔"

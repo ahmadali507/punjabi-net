@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "جیون آدرش"
+title_en: "Jeevan Adarsh"
 verses:
   - text: "جیون دا آدرش\nچنن دی،\nمن وچ، جد بھی اٹھے امنگ،"
   - text: "راجا، جوگی،\nپنڈت، دانی،\nجودھا، بننا منگ نسنگ ۔"

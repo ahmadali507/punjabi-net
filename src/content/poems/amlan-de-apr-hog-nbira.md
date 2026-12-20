@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "عملاں دے اپرِ ہوگ نبیڑا"
+title_en: "Amlan De Upar Hog Nabera"
 verses:
   - text: "عملاں دے اپرِ ہوگ نبیڑا،\nکیا صوفی کیا بھنگی ۔رہاؤ۔"
   - text: "جو ربّ بھاوے سوئی تھیسی،\nسائی بات ہے چنگی ۔1۔"

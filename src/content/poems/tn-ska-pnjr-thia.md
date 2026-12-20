@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "تن سُکّا پِنجر تھیا"
+title_en: "Tan Sukka Pinjar Thiya"
 verses:
   - text: "تن سُکّا پِنجر تھیا\nتلیاں کُھونڈن کاگ\nاَجے سو رب نہ بوہڑیو\nدیکھ بندے کے بھاگ"
 source:

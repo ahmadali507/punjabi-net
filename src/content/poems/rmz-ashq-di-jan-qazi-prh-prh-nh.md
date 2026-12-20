@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "رمز عشقَ دی جان قاضی، پڑھ پڑھ نہ ہو ناخاں قاضی"
+title_en: "Ramz Ishq Di Jaan Qazi, Parh Parh Na Ho Nakhan Qazi"
 verses:
   - text: "رمز عشقَ دی جان قاضی، پڑھ پڑھ نہ ہو ناخاں قاضی ۔"
   - text: "علم لدنی علم ہے نیارا، باطن دا ایہہ کھیل ہے سارا،\nدو جگّ اندر تارنہارا، رانجھا ساڈا ایمان قاضی ۔"

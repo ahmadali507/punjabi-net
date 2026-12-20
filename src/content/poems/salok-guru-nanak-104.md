@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "ودی سو وجگِ نانکا سچا ویکھے سوئِ"
+title_en: "Vadi Su Vajag Nanaka Sacha Vekhe Soe"
 verses:
   - text: "ودی سو وجگِ نانکا سچا ویکھے سوئِ ۔۔\nسبھنی چھالہ ماریہ کرتا کرے سو ہوئِ ۔۔\nاگے جاتِ ن جورُ ہے اگے جیؤ نوے ۔۔\nجن کی لیکھے پتِ پوے چنگے سیئی کیئ ۔۔"
 source:

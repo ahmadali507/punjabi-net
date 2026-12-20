@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "رنا ہوئیا بودھیا پرس ہوئے سیاد"
+title_en: "Rana Hoia Bodhia Puras Hoye Sayad"
 verses:
   - text: "رنا ہوئیا بودھیا پرس ہوئے سیاد ۔۔\nسیتلُ سنجمُ سچ بھنی کھانا کھاجُ اہاجُ ۔۔\nسرمُ گیا گھرِ آپنے پتِ اٹھِ چلی نالِ ۔۔\nنانک سچا ایکو ہے اؤرُ ن سچا بھالِ ۔۔1243)۔۔"
 source:

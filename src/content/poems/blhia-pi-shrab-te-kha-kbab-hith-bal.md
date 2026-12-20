@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا پی شراب تے کھا کباب، ہیٹھ بال ہڈاں دی اگّ"
+title_en: "Bulleya Pi Sharab Te Kha Kabab, Heth Baal Haddan Di Agg"
 verses:
   - text: "بلھیا پی شراب تے کھا کباب، ہیٹھ بال ہڈاں دی اگّ ۔\nچوری کر تے بھنّ گھر ربّ دا، اوس ٹھگاں دے ٹھگّ نوں ٹھگّ ۔"
 source:

@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "ٹھاکر دوارے ٹھگّ بسیں، بھائی دوار مسیت"
+title_en: "Thakur Duare Thag Basen, Bhai Duar Maseet"
 verses:
   - text: "ٹھاکر دوارے ٹھگّ بسیں، بھائی دوار مسیت ۔\nہرِ کے دوارے بھکھّ بسیں، ہمری ایہہ پرتیت ۔"
 source:

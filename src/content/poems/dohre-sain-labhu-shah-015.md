@@ -2,6 +2,7 @@
 poet: sain-labhu-shah
 form: dohra
 title: "قیدو نے میری شہرت کیتی، تیرے بھائیاں دھکے مارے"
+title_en: "Kaido Ne Meri Shohrat Keeti, Tere Bhaiyan Dhakke Maare"
 verses:
   - text: "قیدو نے میری شہرت کیتی، تیرے بھائیاں دھکے مارے ۔\nوہڑیوں سانوں باہر کڈھیا، تیرے پیو مارے للکارے ۔"
   - text: "مگر مہیں دے کھپّ کھپّ موئے، اساں اوکھے وقت گزارے ۔\nلبھو شاہ اسیں وچے ای گل گئے، نہ ہوئے کسے کنارے ۔"

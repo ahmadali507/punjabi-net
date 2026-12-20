@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "چبّن، چلن، رتن"
+title_en: "Chabban, Chalan, Ratan"
 verses:
   - text: "چبّن، چلن، رتن\nسے سنئیڑ بھی گئے\nہئیڑے مُتّی دھاہ\nسَے جانی چل گئے"
 source:

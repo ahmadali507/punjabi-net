@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "آکھاں کھلی ساڈے لڑے"
+title_en: "Akhan Khuli Sade Lare"
 verses:
   - text: "آکھاں کھلی ساڈے لڑے\nآ رانجھن مال چرانئی ہا ۔"
   - text: "کٹیاں تیں بن بیٹھیاں رہندیاں\nآ اپنے بھانڑ وسائی ہا ۔"

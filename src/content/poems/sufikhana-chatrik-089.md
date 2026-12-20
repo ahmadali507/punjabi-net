@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "نہیں"
+title_en: "Nahin"
 verses:
   - text: "مینوں کوئی غصہ گلہ نہیں،\nپائی میں کدے دہائی نہیں ۔"
   - text: "بے-ترسی مونہوں کڈھی نہیں،\nکوئی تہمت جھوٹھی لائی نہیں ۔"

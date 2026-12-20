@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "نانک ایہہ جیؤ مچھلی جھیورُ ترسنا کالُ"
+title_en: "Nanak Ehh Jio Machhuli Jhivar Trisna Kaal"
 verses:
   - text: "نانک ایہہ جیؤ مچھلی جھیورُ ترسنا کالُ ۔۔\nمنوآ اندھ ن چیتئی پڑے اچنتا جالُ ۔۔\nنانک چتُ اچیت ہے چنتا بدھا جائ ۔۔\nندرِ کرے جے اپنی تا آپے لئے ملائِ ۔۔955)۔۔"
 source:

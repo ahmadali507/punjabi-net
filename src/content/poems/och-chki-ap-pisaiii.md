@@ -2,6 +2,7 @@
 poet: shah-sharaf
 form: kafi
 title: "وچِ چکی آپِ پیسائیئ"
+title_en: "Vich Chakki Aap Pisaiye"
 verses:
   - text: "وچِ چکی آپِ پیسائیئ\nوچ رنگن پائِ رنگائیئ\nہوئِ کپڑ کاچھ کچھائیئ\nتا سہُ دے انگ سمائیٔے"
   - text: "ایوں پریم پیالہ پیونا\nجگِ اندرِ مرِ مرِ جیونا"

@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "سوال تے جواب"
+title_en: "Sawal Te Jawab"
 verses:
   - text: "دوہرے"
   - text: "پہلی تک وچ سوال تے دوجی وچ جواب"

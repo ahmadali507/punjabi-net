@@ -2,6 +2,7 @@
 poet: muhammad-boota-gujrati
 form: siharfi
 title: "سی ہرفی (محمد بوٹا گجراتی)"
+title_en: "Si Harfi (Muhammad Boota Gujrati)"
 verses:
   - text: "ہے ہر پاسے دسے ماہی مینوں\nجدھر کنڈ کراں گنہاگار ہوواں"
   - text: "حاصل ہووے مقصود مراد والی\nجے کر یار سندی خدمتگار ہوواں"

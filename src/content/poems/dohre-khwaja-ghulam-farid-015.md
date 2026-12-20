@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "سرخی کجلا ناز نہوڑے ساکو ول ول خون کریندے"
+title_en: "Surkhi Kajla Naz Nihore Saku Wal Wal Khoon Karende"
 verses:
   - text: "سرخی کجلا ناز نہوڑے ساکو ول ول خون کریندے ۔\nکیتا قید محبت ساکوں چا دلبر منہ لوکیندے ۔"
   - text: "سوزوں سوز تے درد پکاراں ن دلبر گل لیندے ۔\nآکھ فرید ہن میں مٹھڑی کوں کیوں ڈیس پردیس رلیندے ۔"

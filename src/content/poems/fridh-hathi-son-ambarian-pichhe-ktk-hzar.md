@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ ہاتھی سون امباریاں، پیچھے کٹک ہزار"
+title_en: "Farida Hathi Son Ambariyan, Pichhe Katak Hazar"
 verses:
   - text: "فریدہ ہاتھی سون امباریاں، پیچھے کٹک ہزار ۔۔\nجاں سر آوی اپنے تاں کو میت ن یار ۔۔"
 source:

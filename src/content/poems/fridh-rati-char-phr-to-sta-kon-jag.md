@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ راتی چار پہر تو ستا کوں جاگ"
+title_en: "Farida Raati Char Pahar Tu Sutta Kyon Jag"
 verses:
   - text: "فریدہ راتی چار پہر تو ستا کوں جاگ ۔۔\nگھنا سووسی گور مہہ لہسیا ایہہ وراگُ ۔۔"
 source:

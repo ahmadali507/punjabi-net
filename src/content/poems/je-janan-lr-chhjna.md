@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جے جاناں لڑ چھِجنا"
+title_en: "Je Janan Larr Chhijna"
 verses:
   - text: "فریدا!\nجے جاناں لڑ چھِجنا\nپیڑھی پائیں گنڈھ\nتَیں جے وڈ میں نہ کو\nسبھ جگ ڈِٹھا ہنڈھ"
 source:

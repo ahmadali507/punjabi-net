@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "چُپ کرکے کریں گُزارے نُوں"
+featured: true
+title_en: "Chup Kar Ke Karin Guzare Nu"
 verses:
   - text: "چُپ کرکے کریں گُزارے نُوں"
     refrain: true
@@ -25,3 +27,5 @@ work:
   id: kafian-bulleh-shah
   n: 25
 ---
+
+A kafi by Bulleh Shah with the refrain "Chup kar ke karin guzare nu", "keep quiet and just get by". It is ironic advice: people cannot bear to hear the truth, they grab you by the throat when you speak it and never sit near a truthful person again. Yet truth is sweet to the true lover. Bulleh Shah sets the outward law (sharia) and the Sufi path (tariqa) against the higher truth that lies beyond them, and says a lover cannot keep silent once the truth has come. The last verse admits that Bulleh's Lord now speaks the truth and opens the matter of the fourth stage, beyond law and path, so silence was never really an option.

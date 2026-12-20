@@ -2,6 +2,7 @@
 poet: bhai-vir-singh
 form: nazm
 title: "مہندی"
+title_en: "Mehndi"
 verses:
   - text: "(سجن دے ہتھ لگی ہوئی)"
   - text: "آپے نی اج رات سجن نے\nسانوں پھڑ گھٹ رکھیا،\n'وصل ماہی دا، مہر ماہی دی'\nاج اساں نے لکھیا،-"

@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "اکھیاں"
+title_en: "Akhiyan"
 verses:
   - text: "اکھیاں بری بلا، وے لوکو !\nاکھیاں بری بلا۔"
   - text: "لمی لگن،\nانوکھے سپنے،\nانہونے جہے چا،\nوے لوکو ! اکھیاں……"

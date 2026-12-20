@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: kafi
 title: "خے-خوشی جمعے دی چھٹی"
+title_en: "Khay-Khushi Jumme Di Chhutti"
 verses:
   - text: "خے-خوشی جمعے دی چھٹی\nکم اخیر اساں کرنا ۔\nاوس بیلی نال بیلے اندر\nاج سیر اساں کرنا ۔\nسر پیر اساں کرنا\nسر پر اساں کرنا ۔\nکر اس دا بہانہ حیدر\nناہیں غیر اساں کرنا ۔4۔"
 source:

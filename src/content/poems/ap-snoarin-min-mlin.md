@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "آپ سنواریں میں ملِیں"
+title_en: "Aap Sanvaarin Main Milin"
 verses:
   - text: "آپ سنواریں میں ملِیں\nمیں ملیاں سُکھ ہوءِ\nجے تُوں میرا ہورہیں\nسبھ جگ میرا ہوءِ"
 source:

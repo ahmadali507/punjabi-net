@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ صاحب لوڑہِ ہبھّ"
+title_en: "Farida Sahib Lorrahi Habh"
 verses:
   - text: "فریدہ صاحب لوڑہِ ہبھّ ۔۔\nتاں تھیؤں پواہے دبھّ ۔۔\nہک چھجہِ بیا لتاڑیئہِ ۔۔\nتا صاحب دے در واڑیئہِ ۔۔"
 source:

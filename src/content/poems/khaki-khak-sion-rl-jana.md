@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "خاکی خاک سیوں رل جانا"
+featured: true
+title_en: "Khaki Khak Siyon Ral Jana"
 verses:
   - text: "خاکی خاک سوں (سیوں) رل جانا\nکچھ نہیں زور دھنانا ۔"
   - text: "گئے سو گئے پھیر نہیں آئے، میرے جانی میت پیارے،\nمیرے باجھوں رہندے ناہیں، ہن کیوں اساں وسارے،\nخاکی خاک سوں (سیوں) رل جانا ۔"
@@ -16,3 +18,5 @@ work:
   id: kafian-bulleh-shah
   n: 67
 ---
+
+A kafi by Bulleh Shah with the refrain "Khaki khak siyon ral jana", "what is made of dust will mix with dust", followed by "no force or wealth will help". It is a poem about death and parting. Dear friends who left have never returned, and the poet asks why they have forgotten us. He says we sit among the living but already belong to the far shore of the dead. Messengers chased us out of there, so we came here, yet we are not allowed to stay here either. The last verse says everyone leaves this world weeping, and the only provision for the road is His single name, with no other coin in the purse.

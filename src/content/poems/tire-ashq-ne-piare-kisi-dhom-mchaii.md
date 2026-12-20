@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "تیرے عشقَ نے پیارے کیسی دھوم مچائی"
+title_en: "Tere Ishq Ne Pyare Kaisi Dhoom Machai"
 verses:
   - text: "تیرے عشقَ نے پیارے کیسی دھوم مچائی،\nجیسے پون جل آگ لگائی ۔"
   - text: "پریم پون جو پرگٹ ہوئی،\nانش ملائک کھلمل ہوئی،\nواہ پیاریا تیرے نین نظارے،\nچمکے وہدت دے نظارے،\nمچ گئی چوداں طبق میں دہائی ۔"

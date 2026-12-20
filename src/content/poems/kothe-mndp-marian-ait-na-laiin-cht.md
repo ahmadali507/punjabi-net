@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کوٹھے منڈپ ماڑیاں ایت نا لائیں چِت"
+title_en: "Kothe Mandap Maarriyan Ait Na Laayin Chit"
 verses:
   - text: "کوٹھے منڈپ ماڑیاں\nایت نا لائیں چِت\nمِٹی پئی اتولویں\nکوئی نا ہوسی مِت"
 source:

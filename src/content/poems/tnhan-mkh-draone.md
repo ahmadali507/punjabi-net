@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "تِنہاں مُکھ ڈراونے"
+title_en: "Tinhan Mukh Ddaraune"
 verses:
   - text: "تِنہاں مُکھ ڈراونے\nجِنہاں وساریو ناوں\nایتھے دُکھ گھنیرے آ\nاگّے ٹھور نہ ٹھاوں"
 source:

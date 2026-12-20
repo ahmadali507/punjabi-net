@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "ساڈے ولّ مکھڑا موڑ وے پیاریا"
+title_en: "Saade Vall Mukhra Mor Ve Pyareya"
 verses:
   - text: "ساڈے ولّ مکھڑا موڑ وے پیاریا،\nساڈے ولّ مکھڑا موڑ ۔"
   - text: "آپے لائیاں کنڈیاں تیں، تے آپے کھچدا ہیں ڈور ۔\nساڈے ولّ مکھڑا موڑ ۔"

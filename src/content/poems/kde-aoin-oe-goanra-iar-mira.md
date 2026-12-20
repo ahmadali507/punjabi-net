@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "کدے آویں وے گوانڑا یار میرا"
+title_en: "Kade Aaven Ve Gawanda Yaar Mera"
 verses:
   - text: "کدے آویں وے گوانڑا یار میرا،\nترس رہی جند تیرے ویکھن نوں ۔"
   - text: "رات دنے تیرا پندھ اڈیکاں،\nعشقَ تیرے نے لائیاں لیکاں،\nآن لئیں میری سار وے، گوانڑا یار ۔"

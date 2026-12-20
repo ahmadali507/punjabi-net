@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "کرن شہید مشتاقاں نوں"
+title_en: "Karan Shaheed Mushtaqan Nu"
 verses:
   - text: "کرن شہید مشتاقاں نوں ایہہ چشماں دیاں شمشیریاں\nسر تے دردمنداں دے یارو واہ بڑیاں سرسیریاں\nلاف غزاف والیاں دیاں 'سچل' تنھاں تے فوجاں پھیریاں"
 source:

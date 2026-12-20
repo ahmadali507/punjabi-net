@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "بریاں بریاں بریاں وے"
+title_en: "Buriyan Buriyan Buriyan Ve"
 verses:
   - text: "بریاں بریاں بریاں وے،\nاسیں بریاں وے لوکا ۔"
   - text: "بریاں کول ن بہو وے ۔\nتیراں تے تلواراں کولوں،\nتکھیاں برہں دیاں چھریاں وے لوکا ۔1۔رہاؤ۔"

@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "حسن محبت سبھ ذاتاں تھیں اچی ذات نیاری"
+title_en: "Husn Mohabbat Sabh Zaatan Thin Uchi Zaat Nyari"
 verses:
   - text: "حسن محبت سبھ ذاتاں تھیں اچی ذات نیاری\nنہ ایہہ آبی نہ ایہہ بادی نہ خاکی نہ ناری"
   - text: "حسن محبت ذات الٰہی کیا چبّ کیا چمیاری\nعشقَ بے-شرم محمد بخشا پچھِ نہ لاندا یاری"

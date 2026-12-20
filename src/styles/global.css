@@ -340,3 +340,59 @@ html[lang='pnb'] .menu__links { font-size: 1.1rem; }
   main { padding: 0; }
   .wrap, .column { max-width: none; padding: 0; }
 }
+
+/* ---------- Engagement (2026-12-20): reading list, random poem, poem of the day, best known, Q&A ---------- */
+.bar-saved { position: relative; }
+.bar-saved__n {
+  position: absolute; inset-block-start: -0.4rem; inset-inline-end: -0.4rem;
+  min-width: 1.2rem; height: 1.2rem; padding: 0 0.25rem; border-radius: 999px;
+  background: var(--accent); color: var(--paper); font: 600 0.7rem/1.2rem var(--font-sans, system-ui); text-align: center;
+}
+.tool--save[aria-pressed='true'] { color: var(--accent); border-color: var(--accent); }
+.tool--save[aria-pressed='true'] .icon { fill: currentColor; }
+.tool--save .icon { width: 1rem; height: 1rem; vertical-align: -0.15em; }
+.button .icon { width: 1.05rem; height: 1.05rem; vertical-align: -0.2em; }
+.poem__next { margin-block: 2rem 1rem; gap: 0.75rem; }
+
+.potd__card {
+  border: 1px solid var(--rule); border-radius: var(--radius);
+  padding: clamp(1.25rem, 1rem + 2vw, 2.25rem); text-align: center;
+  background: color-mix(in oklab, var(--accent) 4%, var(--paper));
+  animation: potd-in 0.6s ease-out both;
+}
+@keyframes potd-in { from { opacity: 0; translate: 0 6px; } to { opacity: 1; translate: 0 0; } }
+@media (prefers-reduced-motion: reduce) { .potd__card { animation: none; } }
+.potd__title { display: block; font-family: var(--font-sm); font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem); line-height: 2; color: var(--accent); text-decoration: none; }
+.potd__title:hover { text-decoration: underline; }
+.potd__roman { margin: 0; font-style: italic; color: var(--muted); }
+.potd__poet { margin: 0.25rem 0 1rem; font-weight: 500; }
+.potd__lines { margin: 0 0 1.25rem; font-family: var(--font-sm); font-size: clamp(1.15rem, 1rem + 0.6vw, 1.45rem); line-height: 2.3; }
+.potd__lines .line { display: block; }
+
+.famous-list { list-style: none; padding: 0; display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.famous-card {
+  display: flex; flex-direction: column; gap: 0.15rem; padding: 0.9rem 1rem;
+  border: 1px solid var(--rule); border-radius: var(--radius);
+  transition: border-color 0.2s, translate 0.2s;
+}
+.famous-card:hover { border-color: var(--accent); translate: 0 -2px; }
+@media (prefers-reduced-motion: reduce) { .famous-card, .famous-card:hover { transition: none; translate: none; } }
+.famous-card__title { font-family: var(--font-sm); font-size: 1.3rem; line-height: 2; text-decoration: none; color: var(--ink); }
+.famous-card__title::after { content: ''; position: absolute; inset: 0; } /* whole card clickable */
+.famous-card { position: relative; }
+.famous-card__roman { font-style: italic; color: var(--accent); font-size: 0.95rem; }
+.famous-card__line { color: var(--muted); font-size: 1rem; line-height: 2; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+
+.faq__item { border-bottom: 1px solid var(--rule); padding: 0.6rem 0; }
+.faq__item summary { cursor: pointer; font-weight: 600; list-style: none; padding-inline-end: 1.5rem; position: relative; }
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary::after { content: '+'; position: absolute; inset-inline-end: 0; color: var(--accent); font-weight: 400; }
+.faq__item[open] summary::after { content: '−'; }
+.faq__item p { margin: 0.5rem 0 0.25rem; color: var(--muted); }
+
+.saved-page { padding-block: 2rem 3rem; }
+.saved-list { list-style: none; padding: 0; margin: 1.5rem 0; }
+.saved-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1rem; padding: 0.6rem 0; border-bottom: 1px solid var(--rule); }
+.saved-row__title { font-family: var(--font-sm); font-size: 1.3rem; line-height: 2; text-decoration: none; }
+.saved-row__meta { flex: 1; }
+@media print { .bar-random, .bar-saved, .poem__next { display: none !important; } }

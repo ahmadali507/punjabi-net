@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "مسافر نوں"
+title_en: "Musafir Nu"
 verses:
   - text: "مسافر ! جاگ ہوئی پربھات-ٹیکات"
   - text: "پورب پچھم روشن ہو گئے،\nمک گئی کالی رات ۔\nمسافر ! جاگ ہوئی پربھات ۔"

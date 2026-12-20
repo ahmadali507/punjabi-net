@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ راتیں اتے ڈیہ وننجنِ وداع کریدیاں"
+title_en: "Farida Raatin Ate Dih Vannjan Vida Karendiyan"
 verses:
   - text: "فریدہ راتیں اتے ڈیہ وننجنِ وداع کریدیاں ۔۔\nایہہ بھ کوڑا نیہُ، رب جاگہِ توں پے سوہں ۔۔"
 source:

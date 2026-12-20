@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میں عشقَ تیرے نے جالی"
+title_en: "Main Ishq Tere Ne Jaali"
 verses:
   - text: "میں عشقَ تیرے نے جالی،\nوے سجنا سار لئیں ۔"
   - text: "روز اضل دا توں ہیں سائیں،\nدو جگ دے وچّ دوجا ناہیں،\nسر ساڈے دا والی،\nوے سجنا سار لئیں ۔"

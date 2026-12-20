@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "سداما کو دھن دیا بپت دکھال کر"
+title_en: "Sudama Ko Dhan Diya Bipat Dikhal Kar"
 verses:
   - text: "سداما کو دھن دیا بپت دکھال کر\nبدھک مکت پٹھایا کھنبھ پرہار کر\nگولہ بدر ادھاریا بھاجی کھائِ کر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

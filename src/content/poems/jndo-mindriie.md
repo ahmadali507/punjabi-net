@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "جندو مینڈڑیئے"
+title_en: "Jindo Maindariye"
 verses:
   - text: "جندو مینڈڑیئے،\nتیرا نلیاں دا وکھت وہانا ۔رہاؤ ۔"
   - text: "راتیں کتیں راتیں اٹیریں،\nگوشے لائیو تانا ۔"

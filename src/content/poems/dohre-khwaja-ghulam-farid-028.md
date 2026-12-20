@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "روہی وٹھڑی تتڑی مٹھڑی ٹر پوساں پیر پیادی"
+title_en: "Rohi Vuthri Tatri Mithri Tur Posan Pair Piyadi"
 verses:
   - text: "روہی وٹھڑی تتڑی مٹھڑی ٹر پوساں پیر پیادی ۔\nاچڑے ٹبڑے ہن کوہ طور تے دل کوں فرحت زیادی ۔"
   - text: "ونج دلبر دے قدمیں ڈھیساں تے بدھی پریت وفادی ۔\nگٹھڑی ازج نیاز فریدہ پریتم جمدی لادی ۔"

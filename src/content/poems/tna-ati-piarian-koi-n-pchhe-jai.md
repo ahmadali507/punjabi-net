@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "تنا اتی پیاریاں کوئِ ن پچھے جائ"
+title_en: "Tina Ati Pyariyan Koe Na Puchhe Jaye"
 verses:
   - text: "تنا اتی پیاریاں کوئِ ن پچھے جائ ۔۔\nکھنئہُ تکھی پرسلات تے کنی ن سنیائ ۔۔\nفریدہ کڑی پوندیئے توں کھڑا ن آپُ مہائِ۔۔"
 source:

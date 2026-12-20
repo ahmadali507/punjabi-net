@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "آ پیا لے سار میری"
+title_en: "Aa Piya Le Saar Meri"
 verses:
   - text: "آ پیا لے سار میری،\nسینے نال لگاکے،\nہن توں ساتوں کاہنوں لکدا،\nپہلے دامن لاکے ۔"
   - text: "جاں میں ملک آدم نوں آئی،\nتیری طرف میں تانگھ لائی،\nسخن اقرب آپے دسے،\nبیٹھا مکھ چھپا کے ۔"

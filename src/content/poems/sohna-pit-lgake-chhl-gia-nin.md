@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سوہنا پیت لگاکے چھل گیا نیں"
+title_en: "Sohna Peet Laake Chhal Gaya Ni"
 verses:
   - text: "سوہنا پیت لگاکے چھل گیا نیں،\nسیج ستی نینن جاگ نہ آئی،\nنال ہوتاں دے رل گیا نیں ۔"
   - text: "جاؤ نیں کوئی موڑ لیاؤ،\nجا قدماں تے سیس نواؤ،\nکہڑی گلوں ساتھوں ٹل گیا نیں ۔"

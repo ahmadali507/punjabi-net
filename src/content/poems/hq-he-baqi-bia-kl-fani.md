@@ -2,6 +2,7 @@
 poet: aqil-muhammad-jogi
 form: kafi
 title: "حق ہے باقی، بیا کُل فانی"
+title_en: "Haq Hai Baqi, Bya Kul Fani"
 verses:
   - text: "حق ہے باقی، بیا کُل فانی\nغیر جو دل وچ وہم نہ آنی"
   - text: "ہکڑو ہے موجود یقینی\nبیا کُل ہے موہوم گمانی"

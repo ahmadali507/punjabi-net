@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کھاکاں وچِ گڑی سنھی پانی پیون پنے"
+title_en: "Khakan Vich Garri Sanhi Pani Piyon Pane"
 verses:
   - text: "کھاکاں وچِ گڑی سنھی پانی پیون پنے ۔۔\nلکھی مہلتِ چلنا فریدہ جیوں جیوں پئے سنے ۔۔"
 source:

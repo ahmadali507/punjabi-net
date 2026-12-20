@@ -2,6 +2,7 @@
 poet: firoz-din-sharaf
 form: nazm
 title: "پنجابی ماتا نوں"
+title_en: "Punjabi Mata Nu"
 verses:
   - text: "مینوں ملی ہے دولت کویشری دی،\nتیرے واسطے ساری لٹا دیاںگا ۔\nلکھ لکھ قدرتی بھاوَ پریم ایسا،\nتیری شان میں نویں دکھا دیاںگا ۔"
 source:

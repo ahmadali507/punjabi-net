@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "تتّی توءِ نہ پَلوے"
+title_en: "Tatti Toe Na Palve"
 verses:
   - text: "تتّی توءِ نہ پَلوے\nجے جل ٹُبھی دے\nجو ڈوہاگن رب دی\nجُھوریندری جُھورے"
 source:

@@ -2,6 +2,8 @@
 poet: shah-hussain
 form: kafi
 title: "گُھم چرخڑیا  تیری کتن والی جیوے"
+featured: true
+title_en: "Ghoom Charkhariya Ghoom"
 verses:
   - text: "گُھم چرخڑیا ! تیری کتن والی جیوے\nنلیاں وٹن والی جیوے"
   - text: "بُڈھا ہویوں شاہ حُسینا, دندیں جھمیراں پیاں\nاُٹھ سویرے ڈھونڈن لگوں، سنجھ دیاں جوگیاں\nہر دم نام سنبھال سائیں دا تاں توں استھر تھیویں\nچرخہ بولے سائیں سائیں، بائیر بولے تُوں\nکہے فقیر سائیں دا، میں ناہیں سبھ تُوں"
@@ -16,3 +18,5 @@ work:
   id: kafian-shah-hussain
   n: 151
 ---
+
+A kafi by Shah Hussain addressed to a spinning wheel: "Ghoom charkhariya, teri kattan wali jeeve", "turn, little spinning wheel; long live the one who spins you, long live the one who winds the bobbins". The charkha is a favourite image of this life, where the soul spins its thread before marriage, meaning meeting God. Hussain tells himself he has grown old, his teeth are loosening, yet only now he goes looking for jogis at dusk. Keep the Lord's name in every breath, he says, and you will be steady. The wheel itself says "Sain, Sain", Lord, Lord, and the last line reads: "I am not, all is You".

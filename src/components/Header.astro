@@ -48,6 +48,13 @@ const contributeHref = localePath(locale, '/about#contribute');
 
     <div class="bar-actions">
       <a class="button button--sm bar-contribute" href={contributeHref}><T k="nav.contribute" /></a>
+      <a class="icon-btn bar-random" href={localePath(locale, '/poems')} data-random aria-label={t(locale, 'engage.random')} title={t(locale, 'engage.random')}>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3" /><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor" /><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor" /><circle cx="12" cy="12" r="1.1" fill="currentColor" /></svg>
+      </a>
+      <a class="icon-btn bar-saved" href={localePath(locale, '/saved')} aria-label={t(locale, 'engage.saved')} title={t(locale, 'engage.saved')}>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z" /></svg>
+        <span class="bar-saved__n" data-saved-count hidden></span>
+      </a>
       <a class="icon-btn" href={searchHref} data-search-open aria-label={t(locale, 'search.open')}>
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg>
       </a>
@@ -66,6 +73,7 @@ const contributeHref = localePath(locale, '/about#contribute');
               <li><a href={localePath(locale, item.path)} aria-current={current(item.path)}><T k={item.key} /></a></li>
             ))}
             <li><a href={contributeHref}><T k="nav.contribute" /></a></li>
+            <li><a href={localePath(locale, '/saved')}><T k="engage.saved" /></a></li>
           </ul>
           <div class="lang-toggle" role="group" aria-label={t(locale, 'lang.label')}>
             <a href={alternatePath(Astro.url.pathname, 'en')} hreflang="en" lang="en" dir="ltr" aria-current={locale === 'en' ? 'true' : undefined}>EN</a>
@@ -78,6 +86,8 @@ const contributeHref = localePath(locale, '/about#contribute');
 </header>
 
 <script>
+  import { initEngage } from '~/scripts/engage';
+  initEngage();
   // Search opens in the bar. Without JavaScript the icon simply links to /search.
   const header = document.querySelector<HTMLElement>('[data-header]');
   const form = header?.querySelector<HTMLFormElement>('[data-bar-search]');

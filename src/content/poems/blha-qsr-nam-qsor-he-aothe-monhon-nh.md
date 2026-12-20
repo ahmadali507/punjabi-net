@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھا قصر نام قصور ہے، اوتھے مونہوں نہ سکن بول"
+title_en: "Bulleya Qasar Naam Qasoor Hai, Othe Moonhon Na Sakan Bol"
 verses:
   - text: "بلھا قصر نام قصور ہے، اوتھے مونہوں نہ سکن بول ۔\nاوتھے سچے گردن ماریئے، اوتھے جھوٹھے کرن کلول ۔"
 source:

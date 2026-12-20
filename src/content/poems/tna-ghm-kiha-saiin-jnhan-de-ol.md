@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "تنا غم کیہا سائیں جنہاں دے ولِ"
+title_en: "Tinna Gham Keha Sain Jinhan De Val"
 verses:
   - text: "تنا غم کیہا سائیں جنہاں دے ولِ ۔رہاؤ۔"
   - text: "سوہنی صورتِ دلبر والی،\nرہی اکھیں وچِ گلِ ۔1۔"

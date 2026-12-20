@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "ٹوبھے اساڈے دل کوں بھاون کھپ جھوپڑ خوش جائیں"
+title_en: "Tobhe Asade Dil Kun Bhawan Khip Jhopar Khush Jaain"
 verses:
   - text: "ٹوبھے اساڈے دل کوں بھاون کھپ جھوپڑ خوش جائیں ۔\nلانڑی پھوگ کرڑے کنڈا بوئیں کترن عطر ہوائیں ۔"
   - text: "روہی گلزار ڈسیجم دل کوں لکھ لکھ چائیں ۔\nآکھ فرید دل دلبر لٹڑی ن تھیساں دور کڈاہیں ۔"

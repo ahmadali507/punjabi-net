@@ -54,7 +54,7 @@ export default defineConfig({
       // Only pages meant to rank: not search results, the 404 page or the form's thank-you/error pages (all noindex).
       filter: (page) => {
         const p = new URL(page).pathname;
-        if (/\/(search|404|contribute\/(thanks|error))$/.test(p) || p.startsWith('/pa/poems/')) return false;
+        if (/\/(search|saved|404|contribute\/(thanks|error))$/.test(p) || p.startsWith('/pa/poems/')) return false;
         const m = /^\/poems\/([^/]+)$/.exec(p);
         return !(m && narrativeParts.has(m[1]));
       },

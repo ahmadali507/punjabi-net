@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "پریم سندیش"
+title_en: "Prem Sandesh"
 verses:
   - text: "ہس ہس سماں لنگھا او مترا ! ہس ہس سماں لنگھا"
   - text: "سٹ دے فکر اندیشے جی دے،\nسبھ نوں دے سندیش خوشی دے،\nپریم ستار سنا، او سجنا !\nہس ہس سماں لنگھا۔"

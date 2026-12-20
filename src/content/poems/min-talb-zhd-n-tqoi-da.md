@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "میں طالب زہد ن تقویٰ دا"
+title_en: "Main Talib Zuhd Na Taqwa Da"
 verses:
   - text: "میں طالب زہد ن تقویٰ دا، ہک منگاں محبت مستی ۔\nڈتی ہن استاد اضل دے، ہتھ طلب دی تختی ۔\nسچل مستی مول ن تھیوے، جاں جاں ہووے ہستی ۔"
 source:

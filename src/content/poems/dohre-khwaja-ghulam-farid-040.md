@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "سرخی کجلا ہار شنگار تے بٹھّ پئی سیج پھلاں دی"
+title_en: "Surkhi Kajla Haar Shingar Te Bhatth Pai Sej Phulan Di"
 verses:
   - text: "سرخی کجلا ہار شنگار تے بٹھّ پئی سیج پھلاں دی ۔\nلگن کنڈڑے ڈھے ڈھے پواں درد دی بانہہ سراندی ۔"
   - text: "بحر غماں وچّ لڑھدی بڈھدی سے سے غوطے کھاندی ۔\nغلام فریدہ درد کوکیساں ن سل کنوں تھیئم واندی ۔"

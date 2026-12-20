@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "کوٹ شریف ہے نور خدائی فخر روشن جمیرے کامل پیرے"
+title_en: "Kot Sharif Hai Noor Khudai Fakhr Roshan Jamire Kamil Peere"
 verses:
   - text: "کوٹ شریف ہے نور خدائی فخر روشن جمیرے کامل پیرے ۔\nقسم خدا دی مرشد ہادی نظر جیندی اکیرے کامل پیرے ۔"
   - text: "واقف راج رموز ربانی صاحب فیض مینرے کامل پیرے ۔\nیار فرید ن لہم سنبھال تھیا صدقوں دلگیرے کامل پیرے ۔"

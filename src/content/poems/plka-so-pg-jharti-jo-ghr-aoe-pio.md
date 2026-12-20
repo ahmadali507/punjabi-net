@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "پلکا سو پگ جھارتی جو گھر آوے پیؤُ"
+title_en: "Palka So Pag Jharti Jo Ghar Aave Piyo"
 verses:
   - text: "پلکا سو پگ جھارتی جو گھر آوے پیؤُ ۔۔\nاؤر بدھاوا کیا کرو میں پل پل وارے جیؤ ۔۔"
 source:

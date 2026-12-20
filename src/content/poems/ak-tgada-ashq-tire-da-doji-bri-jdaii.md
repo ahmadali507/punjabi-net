@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "اک تگادا عشقَ تیرے دا دوجی بری جدائی"
+title_en: "Ik Tagada Ishq Tere Da Dooji Buri Judai"
 verses:
   - text: "اک تگادا عشقَ تیرے دا دوجی بری جدائی\nدور وسنیاں سجناں مینوں سخت مصیبت آئی"
   - text: "وس نہیں ہن رہا جیؤڑا درداں ہوش بھلائی\nہتھوں چھٹی ڈور محمد گڈی واؤ اڈائی"

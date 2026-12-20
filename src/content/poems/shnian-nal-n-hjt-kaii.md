@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "سہنیاں نال ن ہجت کائی"
+title_en: "Sohniyan Naal Na Hujjat Kai"
 verses:
   - text: "سہنیاں نال ن ہجت کائی، پا پلؤ کر زاری ۔\nروبرو کھڑ بانہاں بدھ کے، گھت گچی وچ گاری ۔\nسچل شال نباہ نویجے، نال یاراں دی یاری ۔"
 source:

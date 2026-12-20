@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "عشقَ حقیقی نے مٹھی کڑے"
+title_en: "Ishq Haqiqi Ne Mutthi Kurre"
 verses:
   - text: "عشقَ حقیقی نے مٹھی کڑے،\nمینوں دسو پیا دا دیس ۔"
   - text: "ماپیاں دے گھر بال انجانی، پیت لگا لٹی کڑے،\nمینوں دسو پیا دا دیس ۔"

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ ایس جہان وچ، تنے ٹول کرینِ"
+title_en: "Farida Is Jahan Vich, Tine Tol Karin"
 verses:
   - text: "فریدہ ایس جہان وچ، تنے ٹول کرینِ ۔۔\nمٹھا بولن، نو چلن، ہتھہں بھ کجھُ دیئن ۔۔"
 source:

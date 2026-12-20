@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "ساجن تمرے روسڑے"
+title_en: "Sajan Tumre Rosre"
 verses:
   - text: "ساجن تمرے روسڑے،\nموہُ آدرُ کرے ن کوئِ ۔\nدرِ درِ کرنِ سہیلیاں،\nمیں تر تر تاکؤ توہِ ۔1۔رہاؤ۔"
 source:

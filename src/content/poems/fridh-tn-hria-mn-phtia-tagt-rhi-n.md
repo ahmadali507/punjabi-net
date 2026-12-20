@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ تن ہریا من پھٹیا، تاگتِ رہی ن کائ"
+title_en: "Farida Tan Harya Man Phattya, Taagat Rahi Na Kai"
 verses:
   - text: "فریدہ تن ہریا من پھٹیا، تاگتِ رہی ن کائ ۔۔\nاٹھ پری طبیب تھیؤ، کاری داروئے لائِ ۔۔"
 source:

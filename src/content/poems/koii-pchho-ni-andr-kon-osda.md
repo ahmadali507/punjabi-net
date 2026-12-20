@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "کوئی پچھو نی اندر کون وسدا"
+title_en: "Koi Puchho Ni Andar Kaun Vasda"
 verses:
   - text: "کوئی پچھو نی اندر کون وسدا،\nکھولھ گھنگٹ سانوں پیت نہ دسدا ۔"
   - text: "اندر باہر سبھی اسدا،\nکس گلّ توں ایہہ ساتوں لکدا،\nدل میرا کاس نوں کھسدا ۔"

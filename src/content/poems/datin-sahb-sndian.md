@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "داتیں صاحب سندِیاں"
+title_en: "Daatin Sahib Sandiyan"
 verses:
   - text: "داتیں صاحب سندِیاں\nکیا چلے تِس نال\nایک جاگندے نہ لہن\nاِک سُتّیاں دے اُٹھال"
 source:

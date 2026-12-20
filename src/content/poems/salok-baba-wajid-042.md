@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "پر ناری کو دیکھ چتُ نہ لائیٔے"
+title_en: "Par Naari Ko Dekh Chit Na Laiye"
 verses:
   - text: "پر ناری کو دیکھ چتُ نہ لائیٔے ۔\nجے لگا ہووے چتُ تاں نتُ نہ جائیئ ۔\nجے جانا ہووے نتُ تاں رین نہ سوئیٔے ۔\nوجیدا الغرض جو ماریا جائ بہڑِ کیوں روئیٔے ۔"
 source:

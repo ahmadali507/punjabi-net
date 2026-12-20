@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "توئے-طور دی آتش نکھل کنوں"
+title_en: "Toye-Toor Di Aatish Nikhal Kanon"
 verses:
   - text: "توئے-طور دی آتش نکھل کنوں،\nیاں گاہل دسیوے زلف کنوں ۔\nیا وت آسا موسیٰ دا\nتمثیل کچیوے زلف کنوں ۔\nیا بسملا لال ورق تے\nمثل رکھیوے زلف کنوں ۔\nحیدر دور تسلسل مصلے\nسبق پڑھیوے زلف کنوں ۔16۔"
 source:

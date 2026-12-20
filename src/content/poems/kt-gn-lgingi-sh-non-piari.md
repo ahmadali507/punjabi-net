@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "کت گن لگینگی سہُ نوں پیاری"
+title_en: "Kit Gun Lagengi Sahu Nu Pyari"
 verses:
   - text: "کت گن لگینگی سہُ نوں پیاری ۔رہاؤ۔"
   - text: "اندرِ تیرے کوڑا وتِ گیئو ہی،\nمول ن دتؤ بہاری ۔1۔"

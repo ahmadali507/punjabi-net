@@ -2,6 +2,8 @@
 poet: sultan-bahu
 form: bait
 title: "جے ربّ نہاتیاں دھوتیاں مِلدا"
+featured: true
+title_en: "Je Rabb Nhatiyan Dhotiyan Milda"
 verses:
   - text: "جے ربّ نہاتیاں دھوتیاں مِلدا، مِلدا ڈڈواں مچِھیاں ہُو\nجے رب مِلدا مون مُنایاں مِلدا بھیڈاں سسّیاں ہُو"
   - text: "جے ربّ جَتیاں سَتیاں مِلدا، مِلدا ڈان٘ڈاں خصّیاں ہُو\nرب اوہناں نوں مِلدا باہُو، نَیّتاں جنّہاں اَچّھیاں ہُو"
@@ -13,3 +15,5 @@ work:
   id: abyat-sultan-bahu
   n: 112
 ---
+
+A bait by Sultan Bahu with a sharp, almost comic edge, every line ending in "Hu" (He, God). It opens "Je Rabb nhatiyan dhotiyan milda, milda daddwan machhiyan Hu", "if God were found by bathing and washing, frogs and fish would find Him". If shaving the head were enough, sheep would find Him; if staying celibate were enough, oxen and eunuchs would. The final line gives the point: God is found, Bahu says, by those whose intentions are pure. Outward ritual and self-denial on their own prove nothing; what counts in Sufi teaching is niyyat, the sincerity of the heart.

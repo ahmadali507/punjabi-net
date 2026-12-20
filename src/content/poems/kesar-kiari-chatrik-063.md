@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "دوہڑا"
+title_en: "Dohra"
 verses:
   - text: "پچھا رہا پچھانہ،\nاگیتا دور بڑی ہے،\nہن دی کر سنبھال،\nکم دی ایہو گھڑی ہے ۔"
 source:

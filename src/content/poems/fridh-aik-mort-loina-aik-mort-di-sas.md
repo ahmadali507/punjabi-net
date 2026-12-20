@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ ایک مورتِ لوئنا ایک مورتِ دئِ ساس"
+title_en: "Farida Ek Moorat Loina Ek Moorat Dai Saas"
 verses:
   - text: "فریدہ ایک مورتِ لوئنا ایک مورتِ دئِ ساس ۔۔\nایک مورتِ گھٹ دوئ ہے دو مورتِ اک آس ۔۔"
 source:

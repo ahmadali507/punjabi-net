@@ -2,6 +2,8 @@
 poet: sultan-bahu
 form: bait
 title: "دِل دریا سمندروں ڈُونگھے"
+featured: true
+title_en: "Dil Darya Samundron Doonghe"
 verses:
   - text: "دِل دریا سمندروں ڈُونگھے کون دِلاں دیاں جانے ہُو\nوِچّے بیڑے وِچّے جھیڑے وِچّے ونجھ مُہانے ہُو"
   - text: "چوداں طبق دِلے دے اندر تنبُو وانگن تانے ہُو\nجوئی دِل دا محرم ہووے سوئی ربّ پِچھانے ہُو"
@@ -15,3 +17,5 @@ work:
   id: abyat-sultan-bahu
   n: 63
 ---
+
+A famous bait by Sultan Bahu, each line closing with "Hu", a Sufi cry meaning "He", God. It opens "Dil darya samundron doonghe, kaun dilan diyan jaane Hu", "hearts are rivers deeper than oceans; who can know what is in them?". Inside the heart are boats and storms, oars and boatmen, the whole drama of life. All fourteen layers of creation, earth and heaven in old cosmology, are pitched inside the heart like a tent. The last line gives the key idea: whoever becomes a confidant of his own heart recognises God. For Bahu, as for many Sufis, the heart is where God is found.

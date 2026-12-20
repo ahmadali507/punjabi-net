@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میں نہیں مڑدی"
+title_en: "Main Nahin Muddi"
 verses:
   - text: "میں نہیں مڑدی،\nملنا ماہی ضرور ۔"
   - text: "ماہی ساڈا رنگ رنگیلا،\nدوہیں جہانی خاص وسیلہ،\nرہے دلاں دے حضور ۔"

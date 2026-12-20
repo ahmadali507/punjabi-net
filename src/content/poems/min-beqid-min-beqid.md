@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "میں بے-قید میں بے-قید"
+title_en: "Main Be Qaid Main Be Qaid"
 verses:
   - text: "میں بے-قید میں بے-قید ۔\nنہ روگی نہ وید ۔"
   - text: "نہ میں مومن نہ میں کافر،\nنہ سئییید نہ سید ۔"

@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "اِک رانجھا مینُوں لوڑِیدا"
+title_en: "Ik Ranjha Mainu Lorida"
 verses:
   - text: "اِک رانجھا مینُوں لوڑِیدا"
     refrain: true

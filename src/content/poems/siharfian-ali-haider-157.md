@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "ہے-ہیاتی جلدیاں گزری"
+title_en: "Hay-Hayati Jaldiyan Guzri"
 verses:
   - text: "ہے-ہیاتی جلدیاں گزری،\nتینوں پر پرواہ نہ وے ۔\nچھکیں ڈور گڈی ہو اڈاں،\nخود ہوواں پروانہ وے ۔\nیا خاک راہے دی ہوئے اڈاں،\nمشکاں کی پروانہ وے ۔\nہن پوساں حیدر شمع دے گل،\nہوساں میں پروانہ وے ۔6۔"
 source:

@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "آویں تخت ہزارے دیا سائیناں"
+title_en: "Aaven Takht Hazare Diya Saiyan"
 verses:
   - text: "آویں تخت ہزارے دیا سائیناں،\nوے نت ترسے ہیر سیالی ۔"
   - text: "آ سیالیں ناد وجایا،\nمینوں ستڑی آن جگایا،\nجند عشقَ نے جالی،\nوے نت ترسے ہیر سیالی ۔"

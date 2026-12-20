@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "موہے پیا بن پلک پرط نہ چین"
+title_en: "Mohe Piya Bin Palak Parat Na Chain"
 verses:
   - text: "موہے پیا بن پلک پرط نہ چین،\nسخی کون سنے من کے بین ۔"
   - text: "پریتم ناہے لگے کوؤ پتیا،\nجا کہو سخی ہمری بتیا،\nترست ہے درشن کو نین ۔"

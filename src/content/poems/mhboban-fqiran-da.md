@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "محبوباں فقیراں دا"
+title_en: "Mehbooban Faqiran Da"
 verses:
   - text: "محبوباں فقیراں دا\nسانئیں نگہوان،\nظاہر باطن اک کرِ جاننِ،\nسبھ مشکل تھیا اسان ۔1۔رہاؤ۔"
   - text: "شادی غمی ن دل تے آننِ،\nسدا رہن مستان ۔1۔"

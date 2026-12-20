@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ اج کہ کلھ کہ چہُ دنی اوڑک دنی دسیں"
+title_en: "Farida Aj Ke Kal Ke Chahu Dini Orak Dini Disin"
 verses:
   - text: "فریدہ اج کہ کلھ کہ چہُ دنی اوڑک دنی دسیں ۔۔\nایس سہاوڑے دیسڑے نہ ہووہگے اسیں ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "چڑھ چلنِ سکھواس نی، اپرِ چؤر جھلنِ"
+title_en: "Charh Chalan Sukhvas Ni, Upar Chaur Jhulan"
 verses:
   - text: "چڑھ چلنِ سکھواس نی، اپرِ چؤر جھلنِ ۔۔\nسیج وچھاون پاہرو، جتھے جائ سونِ ۔۔\nتناں جناں دیاں ڈھیریاں، دورہں پئیاں دسنِ ۔۔"
 source:

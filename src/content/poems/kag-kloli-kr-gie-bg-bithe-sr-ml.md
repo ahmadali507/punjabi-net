@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کاگ کلولی کرِ گئے بگ بیٹھے سر ملِ"
+title_en: "Kaag Kaloli Kar Gaye Bag Baithe Sar Mal"
 verses:
   - text: "کاگ کلولی کرِ گئے بگ بیٹھے سر ملِ ۔۔\nسمبھلِ گھنُ فرید توں وننجنُ اج کہ کلِ ۔۔"
 source:

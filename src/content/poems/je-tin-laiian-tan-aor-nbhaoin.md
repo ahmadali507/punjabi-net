@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "جے تیں لائیاں تاں اوڑ نبھاویں"
+title_en: "Je Tain Laiyan Tan Odd Nibhaven"
 verses:
   - text: "جے تیں لائیاں تاں اوڑ نبھاویں،\nمیں کچجڑی نوں لے گل لاویں ۔"
   - text: "آپے نین نیناں نال جوڑے،\nہن کیوں کردا توڑ وچھوڑے،\nمیں تتڑی نوں نہ ترساویں،\nپیا جی تیں لائیاں تاں اوڑ نبھاویں ۔"

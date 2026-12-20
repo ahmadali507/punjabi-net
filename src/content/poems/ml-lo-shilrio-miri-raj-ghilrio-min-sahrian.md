@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "مل لؤ سہیلڑیؤ میری راج گہیلڑیؤ، میں ساہریاں گھر جانا"
+title_en: "Mil Lao Sahelriyo Meri Raj Gahelriyo, Main Sahuriyan Ghar Jana"
 verses:
   - text: "مل لؤ سہیلڑیؤ میری راج گہیلڑیؤ، میں ساہریاں گھر جانا ۔\nتساں بھی ہوسی اﷲ بھانا، میں ساہریاں گھر جانا ۔"
     refrain: true

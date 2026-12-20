@@ -2,6 +2,7 @@
 poet: sain-maula-shah
 form: kafi
 title: "تینوں ڈر کاہدا کھڑی نظارے مار"
+title_en: "Tainu Dar Kahda Khari Nazare Maar"
 verses:
   - text: "تینوں ڈر کاہدا کھڑی نظارے مار ۔"
   - text: "خوف خطر سبھ دور ہٹاویں،\nلیکھا پتہ پاڑ گواویں،\nننگ ناموس اتار ۔"

@@ -2,6 +2,7 @@
 poet: sain-maula-shah
 form: kafi
 title: "تیرے نت دے نہورے چنگے نہ وے لگدے"
+title_en: "Tere Nit De Nihore Change Na Ve Lagde"
 verses:
   - text: "تیرے نت دے نہورے چنگے نہ وے لگدے ۔"
   - text: "تیری میری ویکھ محبت دنیاں کلھ دی،\nتیری خاطر پیاریا میں سر تے جھلدی،\nلکھاں کروڑاں طعنے مارے جگ دے ۔"

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ ستا ہے ت جاگ، گھنا سوسیں گور مہں"
+title_en: "Farida Sutta Hai Ta Jag, Ghana Sosin Gor Mahin"
 verses:
   - text: "فریدہ ستا ہے ت جاگ، گھنا سوسیں گور مہں ۔۔\nبن عملاں سوہاگ گلیں ربّ نہ پائیٔہہ ۔۔"
 source:

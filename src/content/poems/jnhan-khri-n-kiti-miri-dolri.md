@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "جنہاں کھڑی ن کیتی میری ڈولڑی"
+title_en: "Jinhan Khari Na Keeti Meri Dolri"
 verses:
   - text: "جنہاں کھڑی ن کیتی میری ڈولڑی،\nانی ہو ماں دوس کہاراں نوں ۔رہاؤ۔"
   - text: "کولوں تینڈے واہی لڈِ لڈِ چلے،\nتیں اجے ن بدھا بھاراں نوں ۔1۔"

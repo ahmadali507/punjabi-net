@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "پریم-جھرناٹاں"
+title_en: "Prem-Jharnatan"
 verses:
   - text: "مسمسیاں جھرناٹاں،\nسخیؤ ! پریم دیاں ۔ (ٹیک)"
   - text: "روز اضل دیاں قلماں وگیاں،\nدلبر نال پریتاں لگیاں،\nجگن جگر وچ لاٹاں،\nسخیؤ ! پریم دیاں ۔"

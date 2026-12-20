@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "سبھناں من مانک"
+title_en: "Sabhnan Man Manak"
 verses:
   - text: "سبھناں من مانک\nٹھاہن مُول مچانگوا\nجے تَو پِریا دی سِک\nہیاو نہ ٹھاہیں کہیں دا"
 source:

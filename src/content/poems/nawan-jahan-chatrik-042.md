@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "ربّ ایجنسی"
+title_en: "Rab Agency"
 verses:
   - text: "جے ربّ ہندا دھن دا بھکھا،\nتاں میں سونا چاندی ڈھیری لاندا۔"
   - text: "جے اوہ چاہندا روٹی کپڑا،\n(تاں میں) سبھ کجھ ہتھ پھڑاندا۔"

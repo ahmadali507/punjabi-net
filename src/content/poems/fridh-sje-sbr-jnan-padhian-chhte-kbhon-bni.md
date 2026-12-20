@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ سجے صبر جناں پادھیاں، چھٹے کبہوں بنی"
+title_en: "Farida Saje Sabr Janan Padhiyan, Chhute Kabahun Bani"
 verses:
   - text: "فریدہ سجے صبر جناں پادھیاں، چھٹے کبہوں بنی ۔۔\nجنہاں سر پرِ وننجنا تناں کوڑ منی ۔۔"
 source:

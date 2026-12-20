@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "سوہنا یار ہمیش ساڈے نال بھی"
+title_en: "Sohna Yaar Hamesh Saade Naal Bhi"
 verses:
   - text: "سوہنا یار ہمیش ساڈے نال بھی، کھلدا ہسدا ۔\nہک دم دور ن تھیوے ساتھوں، وچ اکھیں دے وسدا ۔\nبیا کوئی کم نہ جانے ہرگز، کھل کھل دلڑی کھسدا ۔\nنینہں نباہ اساں نال سچل، گالھِ اہائی ڈسدا ۔"
 source:

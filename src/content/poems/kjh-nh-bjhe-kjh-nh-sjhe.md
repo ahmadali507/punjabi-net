@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کُجھ نہ بُجھے، کُجھ نہ سُجھے"
+title_en: "Kujh Na Bujhe, Kujh Na Sujhe"
 verses:
   - text: "فریدا!\nکُجھ نہ بُجھے کُجھ نہ سُجھے\nدُنیا گُجھی بھاہ\nسائیں میرے چنگا کیتا\nنئیں تاں ہنبھی دجّھاں ہا"
 source:

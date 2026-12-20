@@ -2,6 +2,8 @@
 poet: sultan-bahu
 form: bait
 title: "تَسبی پِھری تے دِل نہ پِھریا"
+featured: true
+title_en: "Tasbi Phiri Te Dil Na Phirya"
 verses:
   - text: "تَسبی پِھری تے دِل نہ پِھریا لینا تَسبی پھڑ کے ہُو؟\nعِلم پڑھیا تے ادب نہ سِکھیا لینا علم نوں پڑھ کے ہُو؟\nچِلے کَٹّے تے کجھ نہ کَھٹیا لینا چِلّیاں وَڑ کے ہُو؟\nجَاگ بِنا دُدّھ جمدے نہ باہُو لال ہوون بھانویں کَڑھ کے ہُو"
 source:
@@ -12,3 +14,5 @@ work:
   id: abyat-sultan-bahu
   n: 197
 ---
+
+A bait by Sultan Bahu, each line ending in "Hu" (He, God). It opens "Tasbi phiri te dil na phirya, laina tasbi phar ke Hu", "the rosary turned, but the heart did not; what did you gain by holding the beads?". You studied, but never learned adab (respect and good manners); you sat out forty-day retreats (chilla), but gained nothing. The closing image is homely and memorable: without a starter culture, milk will not set into yogurt however red you boil it. The starter is the murshid's touch, which brings inner change. The verse is often quoted to make the point that ritual alone cannot change the heart.

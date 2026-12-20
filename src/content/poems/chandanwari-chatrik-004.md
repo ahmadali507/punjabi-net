@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "پرارتھنا"
+title_en: "Prarthna"
 verses:
   - text: "انگریزی پرارتھنا دا انوواد"
   - text: "ربّ جی ! رہُ میرے نال توں، ربّ جی :\nوس کول میرے ہر حالَ توں، ربّ جی :"

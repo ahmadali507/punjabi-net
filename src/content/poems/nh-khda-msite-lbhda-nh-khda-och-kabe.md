@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "نہ خدا مسیتے لبھدا، نہ خدا وچ کعبے"
+title_en: "Na Khuda Maseete Labhda, Na Khuda Vich Kaabe"
 verses:
   - text: "نہ خدا مسیتے لبھدا، نہ خدا وچ کعبے ۔\nنہ خدا قرآن کتاباں، نہ خدا نمازے ۔"
 source:

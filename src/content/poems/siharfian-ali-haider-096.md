@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "پھے-فکر تصور پھہم سخن مینوں"
+title_en: "Fay-Fikr Tasawwur Fehm Sukhan Mainu"
 verses:
   - text: "پھے-فکر تصور پھہم سخن مینوں،\nسبھا مطالعہ یار دا اے ۔\nعاشق تے معشوقاں دا لکھیا،\nزید عمر نوں ماردا اے ۔\nنہ وت مار توں زید عمر نوں،\nایویں ملاں نحو سواردا اے ۔\nعلی حیدر ایویں ہاسے،\nتار مگس دلدار دا اے ۔20۔"
 source:

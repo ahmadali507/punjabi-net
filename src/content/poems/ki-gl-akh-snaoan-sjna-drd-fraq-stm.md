@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "کی گل آکھِ سناواں سجنا ! درد فراقَ ستم دی"
+title_en: "Ki Gal Aakh Sunavan Sajna! Dard Firaq Sitam Di"
 verses:
   - text: "کی گل آکھِ سناواں سجنا ! درد فراقَ ستم دی\nآیا حرف لباں پر جس دم پھٹ گئی جیبھ قلم دی"
   - text: "چٹا کاغذ داغی ہویا پھری سیاہی غم دی\nدکھاں کیتا زور محمد لئیں خبر اس دم دی"

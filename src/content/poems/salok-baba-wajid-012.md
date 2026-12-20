@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "چور جو کردے چوری لیاون لٹّ گھر"
+title_en: "Chor Jo Karde Chori Liavan Lutt Ghar"
 verses:
   - text: "چور جو کردے چوری لیاون لٹّ گھر\nکھاندے دودھ ملائیا ملیدے کٹّ کر\nجو رہندے تیری آس، سو جاندے بھکھے مر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "عدل بدل"
+title_en: "Adal Badal"
 verses:
   - text: "ساقی !\nاج،\nکدھے اشارے نے-\nبدلائی چال زمانے دی ؟"
   - text: "صورتَ وٹ گئی-\nصراحی دی،\nرنگت پھر گئی پیمانے دی۔"

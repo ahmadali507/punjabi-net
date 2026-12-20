@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "ہجر کیا ہی کروں، کت جا کہوں"
+title_en: "Hijr Kya Hi Karun, Kit Ja Kahun"
 verses:
   - text: "ہجر کیا ہی کروں، کت جا کہوں،\nشام بن بیتی جات بہار،\nسخی رے پھاگن بن چاؤ ۔"
   - text: "جن کے سخی گھر شام وسط ہے،\nہسّ ہسّ رنگ سے ہوری کھیلت ہے،\nسوئی سہاگن نعر،\nشام بن بیتی جات بہار ۔"

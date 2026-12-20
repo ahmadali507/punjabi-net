@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا ہر مندر میں آئکے، کہو لیکھا دیو بتا"
+title_en: "Bulleya Har Mandir Mein Aake, Kaho Lekha Deo Bata"
 verses:
   - text: "بلھیا ہر مندر میں آئکے، کہو لیکھا دیو بتا ۔\nپڑھے پنڈت پاندھے دور کیئے، احمق لیئے بلا ۔"
 source:

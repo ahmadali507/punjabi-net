@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "حسن مہمان نہیں گھر باری کی اس دا کر ماناں"
+title_en: "Husn Mehman Nahin Ghar Baari Ki Is Da Kar Manan"
 verses:
   - text: "حسن مہمان نہیں گھر باری کی اس دا کر ماناں\nراتیں لتھا آن ستھوئی فجری کوچ بلاناں"
   - text: "سنگ دے ساتھی لدی جاندے اساں بھی ساتھ لداناں\nہتھ نہ آوے پھیر محمد جاں ایہہ وقت وہاناں"

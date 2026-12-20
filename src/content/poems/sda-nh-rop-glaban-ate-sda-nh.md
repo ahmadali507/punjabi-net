@@ -2,6 +2,8 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "سدا نہ روپ گلاباں اتے سدا نہ باغ بہاراں"
+featured: true
+title_en: "Sada Na Roop Gulaban Utte"
 verses:
   - text: "سدا نہ روپ گلاباں اتے سدا نہ باغ بہاراں\nسدا نہ بھج بھجِ پھیرے کرسن طوطے بھور ہزاراں"
   - text: "چار دہاڑے حسن جوانی مان کیا دلداراں\nسکدے اسیں محمد بخشا کیوں پرواہ نہ یاراں"
@@ -13,3 +15,5 @@ work:
   id: dohre-mian-muhammad-bakhsh
   n: 4
 ---
+
+A dohra by Mian Muhammad Bakhsh, the poet of Saif-ul-Malook, in the long couplets he made famous. It opens "Sada na roop gulaban utte, sada na bagh baharan", "the rose does not keep its beauty forever, nor the garden its spring". Nor will thousands of parrots and bumblebees keep circling it for ever. Beauty and youth last only four days, so why should the beloved be proud? The last line is the lover's sigh: we keep longing, Muhammad Bakhsh, so why do the friends not care? Verses on the theme "sada na", "nothing lasts", are among his most quoted, and they are widely recited and sung across Punjab and Kashmir.

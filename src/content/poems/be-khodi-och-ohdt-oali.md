@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "بے خودی وچ وحدت والی"
+title_en: "Be Khudi Vich Wahdat Wali"
 verses:
   - text: "بے خودی وچ وحدت والی، جداں اچانک آندے ۔\nآوَ دریائے حیرت دے اندر، ٹپ ٹپ غوطے کھاندے ۔\n'سبحانی ما آئزمُ شانی'، سچل ایہو حرف الاندے ۔"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "در بھیڑا گھرُ سنگڑا گور نمانی واسُ"
+title_en: "Dar Bhirra Ghar Sangarra Gor Nimani Vaas"
 verses:
   - text: "در بھیڑا گھرُ سنگڑا گور نمانی واسُ ۔۔\nدیکھُ فریدہ جو تھییا آڑونجِ کریاسُ ۔۔"
 source:

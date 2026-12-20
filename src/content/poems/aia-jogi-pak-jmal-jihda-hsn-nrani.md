@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "آیا جوگی پاک جمال، جیہدا حسن نرانی"
+title_en: "Aaya Jogi Pak Jamal, Jehda Husn Nurani"
 verses:
   - text: "آیا جوگی پاک جمال، جیہدا حسن نرانی ۔"
   - text: "سر صدقے جند اس توں گھولی، عرشوں چند پیا میری جھولی،\nمیں ڈٹھڑا دو جگ بھال، نیں اسدا ہور نہ ثانی ۔"

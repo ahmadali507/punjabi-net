@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ سکھاں کوں ڈھونڈھیدیاں ڈکھ ن باری ڈینھِ"
+title_en: "Farida Sukhan Kun Dhoondhidiyan Dukh Na Baari Dinh"
 verses:
   - text: "فریدہ سکھاں کوں ڈھونڈھیدیاں ڈکھ ن باری ڈینھِ ۔۔\nاک بھرِ بھرِ پور لنگھائنِ بیا پتن آئِ کھلینھِ ۔۔"
 source:

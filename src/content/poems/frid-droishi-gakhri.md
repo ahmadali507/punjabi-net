@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فرید درویشی گاکِھڑی"
+title_en: "Farid Darveshi Gaakhri"
 verses:
   - text: "فرید درویشی گاکِھڑی\nچوپڑی پریت\nاِکن کنھے چالی اے\nدرویشاوی رِیت"
 source:

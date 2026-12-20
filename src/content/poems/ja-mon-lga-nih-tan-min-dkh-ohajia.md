@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جا موں لگا نیہُ، تاں میں ڈکھ وہاجیا"
+title_en: "Ja Moon Laga Neh, Tan Main Dukh Vihajya"
 verses:
   - text: "جا موں لگا نیہُ، تاں میں ڈکھ وہاجیا ۔۔\nجھراں ہبھو ہی ڈیہ، کارنِ سچے ما پئری ۔۔"
 source:

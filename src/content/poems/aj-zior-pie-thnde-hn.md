@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: kafi
 title: "اج زیور پئے ٹہندے ہن"
+title_en: "Aj Zewar Paye Tehnde Hin"
 verses:
   - text: "اج زیور پئے ٹہندے ہن ۔\nمتاں ڈینہ سہاگ دے آندے ہن ۔"
   - text: "کجلا مارو دیداں بھالے ۔\nسرخی مسک مسک غم ٹالے ۔\nبولے بینے تے کٹمالے ۔\nسہجوں لچکے کھاندے ہن ۔"

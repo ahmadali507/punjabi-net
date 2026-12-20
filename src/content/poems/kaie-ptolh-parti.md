@@ -2,6 +2,7 @@
 poet: guru-amar-das
 form: shalok
 title: "کائے پٹولہ پاڑتی"
+title_en: "Kaaye Patola Paarrti"
 verses:
   - text: "کائے پٹولہ پاڑتی\nکمبلڑی پہرے\nنانک گھر ہی بیٹھیاں\nشوہ مِلے\nجے نیّت راس کرے"
 source:

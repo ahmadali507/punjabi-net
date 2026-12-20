@@ -2,6 +2,7 @@
 poet: pir-mehr-ali-shah
 form: nazm
 title: "ساربانا! مہربانا! راہیا"
+title_en: "Sarbana! Meharbana! Raahiya"
 verses:
   - text: "ساربانا! مہربانا! راہیا!\nشالا جیویں خیر تھیوی ماہیا"
   - text: "آکھِیں جا اُنہاں پیاریاں دل جانیاں\nگُوڑھے نیناں والیاں مستانیاں"

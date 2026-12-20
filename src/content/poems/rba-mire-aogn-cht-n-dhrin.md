@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "ربا میرے اؤگن چتِ ن دھریں"
+title_en: "Rabba Mere Augan Chit Na Dharin"
 verses:
   - text: "ربا میرے اؤگن چتِ ن دھریں ۔رہاؤ۔"
   - text: "اؤگنیاری نوں کو گن ناہیں،\nلوں لوں عیب بھری ۔1۔"

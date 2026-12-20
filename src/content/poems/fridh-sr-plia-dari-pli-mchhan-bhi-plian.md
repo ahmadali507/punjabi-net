@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ سر پلیا داڑی پلی مچھاں بھی پلیاں"
+title_en: "Farida Sir Palya Daarri Pali Muchhan Bhi Paliyan"
 verses:
   - text: "فریدہ سر پلیا داڑی پلی مچھاں بھی پلیاں ۔۔\nرے من گہلے باولے مانہہ کیا رلیاں ۔۔"
 source:

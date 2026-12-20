@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا آؤندا ساجن ویکھ کے، جاندا مول نہ ویکھ"
+title_en: "Bulleya Aaunda Sajan Vekh Ke, Janda Mool Na Vekh"
 verses:
   - text: "بلھیا آؤندا ساجن ویکھ کے، جاندا مول نہ ویکھ ۔\nمارے درد فراق دے، بن بیٹھے باہمن شیخ ۔"
 source:

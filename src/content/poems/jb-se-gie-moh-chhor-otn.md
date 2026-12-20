@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "جب سے گئے موہِ چھوڑ وطن"
+title_en: "Jab Se Gaye Mohe Chhod Watan"
 verses:
   - text: "جب سے گئے موہِ چھوڑ وطن،\nسخی صابریہ نہیں آئے ۔"
   - text: "ساس نند موہے کرت ٹھٹھولی،\nلاج کے مارے میں تو نہ بولی،\nایسی لگی ہے رے دل کو لگن ۔"

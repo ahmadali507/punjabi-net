@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "پتیاں لکھونگی میں شام نوں، پیا مینوں نظر نہ آوے"
+title_en: "Patiyan Likhungi Main Shaam Nu, Piya Mainu Nazar Na Aave"
 verses:
   - text: "پتیاں لکھونگی میں شام نوں، پیا مینوں نظر نہ آوے ۔\nآنگن بنا ڈراؤنا، کت بدھ رین وہاوے ۔"
     refrain: true

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "دہوں لتھا ہی ہرٹ ن گیڑ نیں"
+title_en: "Dahon Lattha Hi Harat Na Gerh Ni"
 verses:
   - text: "دہوں لتھا ہی ہرٹ ن گیڑ نیں ۔1۔رہاؤ۔"
   - text: "سئیاں نالِ گھرِ وننج سویرے،\nکوڑے جھیڑُ ن جھیڑِ نیں ۔1۔"

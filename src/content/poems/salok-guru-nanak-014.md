@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "گٔو براہمن کؤ کرُ لاوہُ گوبرِ ترنُ ن جائی"
+title_en: "Gau Brahman Kau Kar Laavhu Gobar Taran Na Jai"
 verses:
   - text: "گٔو براہمن کؤ کرُ لاوہُ گوبرِ ترنُ ن جائی ۔۔\nدھوتی ٹکا تے جپمالی دھانُ ملیچھاں کھائی ۔۔\nانتر پوجا پڑہِ کتیبا سنجمُ ترکا بھائی ۔۔\nچھوڈیلے پاکھنڈا ۔۔\nنامُ لئیٔے جاہِ ترندا ۔۔"
 source:

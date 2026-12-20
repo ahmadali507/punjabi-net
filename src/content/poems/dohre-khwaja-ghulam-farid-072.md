@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "عشقَ تے باہِ بروبر، عشقَ دا تا تکھیرا"
+title_en: "Ishq Te Bhah Barobar Ishq Da Ta Tikhera"
 verses:
   - text: "عشقَ تے باہِ بروبر، عشقَ دا تا تکھیرا ۔\nباہِ سڑیندی ککھّ کانے نوں عشقَ سڑیندا جیئڑا ۔"
   - text: "باہر سامے نال پانی دے،عشقَ دا دارو کہڑا ۔\nیار میڈے اتھے چاہِ نہ رکھیں، جتھے عشقَ لائندا ڈیرہ ۔"

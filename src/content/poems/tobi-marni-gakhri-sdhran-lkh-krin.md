@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "ٹوبی مارنی گاکھڑی سدھراں لکھ کرین"
+title_en: "Tobi Maarni Gaakhri Sadhran Lakh Karin"
 verses:
   - text: "ٹوبی مارنی گاکھڑی سدھراں لکھ کرین ۔۔\nجناں دا منُ دھاپیا سوئی مانک لڈین ۔۔"
 source:

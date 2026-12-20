@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "جیتی جیتی دنیاں رام جی"
+title_en: "Jeeti Jeeti Duniyan Ram Ji"
 verses:
   - text: "جیتی جیتی دنیاں رام جی،\n- تیرے کولوں منگدی ۔رہاؤ۔"
   - text: "کونڈا دیئیں سوٹا دیئیں،\nکوٹھی دیئیں بھنگ دی ۔"

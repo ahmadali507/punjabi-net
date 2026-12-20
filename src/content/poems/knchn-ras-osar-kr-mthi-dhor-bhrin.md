@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کنچن راس وسارِ کر، مٹھی دھوڑ بھرینِ"
+title_en: "Kanchan Raas Visar Kar, Mutthi Dhoorr Bharin"
 verses:
   - text: "کنچن راس وسارِ کر، مٹھی دھوڑ بھرینِ ۔۔\nفریدہ توں توں کریدے جو موئے بھی توں توں کرینِ ۔۔"
 source:

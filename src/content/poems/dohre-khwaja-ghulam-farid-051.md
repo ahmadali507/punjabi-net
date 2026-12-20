@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "ونجاں مٹھڑی روہی وٹھڑی ٹوبھا تار متاراں"
+title_en: "Vanjan Mithri Rohi Vuthri Tobha Taar Mataran"
 verses:
   - text: "ونجاں مٹھڑی روہی وٹھڑی ٹوبھا تار متاراں ۔\nڈیکھاں ونج کر مال دے لانگھے گھنڈ گھنڈ وچّ تواراں ۔"
   - text: "بھیڈاں بکریاں گائیں ڈیکھاں سہجوں انگن بہاراں ۔\nیار فرید متاں گل لاوم ایتھے میلے ویس اتاراں ۔"

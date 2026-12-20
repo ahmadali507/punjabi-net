@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ کاری کامبری اور کاری نس"
+title_en: "Farida Kaari Kaambri Aur Kaari Nis"
 verses:
   - text: "فریدہ کاری کامبری اور کاری نس ۔۔\nآپہے ہی مر جائینگے چور باگھا بس ۔۔"
 source:

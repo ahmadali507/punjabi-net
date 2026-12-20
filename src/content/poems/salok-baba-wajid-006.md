@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "اتپت سبھے پیدائس اکسے رب دی"
+title_en: "Utpat Sabhe Paidaish Ikse Rab Di"
 verses:
   - text: "اتپت سبھے پیدائس اکسے رب دی ۔\nاک صاحب دئِ رچی روح سبھ دی ۔\nاکنا راہ سریئت اکنا رام ہرِ ۔\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

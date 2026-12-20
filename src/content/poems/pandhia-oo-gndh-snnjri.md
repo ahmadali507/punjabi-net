@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "پاندھیا وو گنڈھ سننجڑی"
+title_en: "Pandhiya Vo Gandh Sananjri"
 verses:
   - text: "پاندھیا وو گنڈھ سننجڑی،\nچھڈِ کے ن سؤں ۔1۔رہاؤ۔"
   - text: "پنڈ سبھوئی چوریں بھریا،\nچھٹے چیر ن چنڑی ۔1۔"

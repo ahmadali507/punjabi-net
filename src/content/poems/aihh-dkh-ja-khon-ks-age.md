@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "ایہہ دکھ جا کہوں کس آگے"
+title_en: "Eh Dukh Ja Kahun Kis Aage"
 verses:
   - text: "ایہہ دکھ جا کہوں کس آگے،\nروم روم گھا پریم کے لاگے ۔"
     refrain: true

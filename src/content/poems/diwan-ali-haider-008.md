@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: kafi
 title: "الف-احمد وچ میم دا گھنگھٹ"
+title_en: "Alif-Ahmad Vich Meem Da Ghunghat"
 verses:
   - text: "الف-احمد وچ میم دا گھنگھٹ\nچھپن چھوت دراز تھیا ۔\nہکو نقطہ وحدت والا\nجمبش کھا دراز تھیا ۔\nاساں راگ پریم دا سنیاں\nسوزندا ہن ساز تھیا ۔\nوحدت دے دریا دے اندر،\nعلی حیدر میم جہاز تھیا ۔6۔"
 source:

@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "کیسے کھیلونگی پھاگ بن شام مورے"
+title_en: "Kaise Khelungi Phaag Bin Shaam More"
 verses:
   - text: "کیسے کھیلونگی پھاگ بن شام مورے ۔"
   - text: "سنو رے سخی تن بھڑکن بھاہیں،\nآئی بسنت پیا گھر ناہی،\nکمینے ہمرے بھاگ ۔"

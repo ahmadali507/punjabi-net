@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "عشقَ اولڑے دے سانگ اولڑے"
+title_en: "Ishq Awalde De Saang Awalde"
 verses:
   - text: "عشقَ اولڑے دے سانگ اولڑے،\nجس تن لاگے سو تن جانے ۔"
   - text: "پیت عشقَ دی عاشق سہندے،\nبن سر دتیاں مول نہ رہندے،\nسولی چڑھدے ہوگ نتانے ۔"

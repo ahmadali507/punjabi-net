@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "تھیو پواہی دَبھ"
+title_en: "Thio Pavahi Dabh"
 verses:
   - text: "تھیو پواہی دَبھ\nجے سائیں لوڑی سبھ\nاِک چھجّے بیا لتاڑئیے\nتاں سائیں دے دروارئیے"
 source:

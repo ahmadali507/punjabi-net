@@ -2,6 +2,7 @@
 poet: bhai-vir-singh
 form: nazm
 title: "بیج بہاڑے دے بڈھے چنار نوں"
+title_en: "Bij Bihare De Budhe Chinar Nu"
 verses:
   - text: "صدیاں دے ہے بڈھے بابے !\nکتنے گود کھڈائے ؟\nکتنے آئے چھاویں بیٹھے ؟\nکتنے پور لنگھائے ؟"
 source:

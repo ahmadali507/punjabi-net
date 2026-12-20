@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جوبن جاندے نہ ڈراں"
+title_en: "Joban Jande Na Ddaran"
 verses:
   - text: "جوبن جاندے نہ ڈراں\nجے شوہ پریت نہ جاءِ\nکِتّی جوبن پریت بن\nسُک گئے کملاءِ"
 source:

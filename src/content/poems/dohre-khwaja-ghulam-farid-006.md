@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "عشقَ تینڈے دی نہر وگے کئی طریاں کرماں والڑیاں"
+title_en: "Ishq Tainde Di Nehar Vage Kai Tariyan Karman Walriyan"
 verses:
   - text: "عشقَ تینڈے دی نہر وگے کئی طریاں کرماں والڑیاں ۔\nکئی کوجھیاں لنگھ پار گئیاں تے روون شکلاں والڑیاں ۔"
   - text: "شکلاں ڈیکھ ن بھلیں باہروں چٹیاں تے اندروں کالڑیاں ۔\nیار فرید چا بھال بھالے عیباں والیاں دے متھے لالڑیاں ۔"

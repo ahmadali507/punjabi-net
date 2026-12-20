@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "منہ دکھلاوے اور چھپے، چھل بل ہے جگ دیس"
+title_en: "Munh Dikhlave Aur Chhupe, Chhal Bal Hai Jag Des"
 verses:
   - text: "منہ دکھلاوے اور چھپے، چھل بل ہے جگ دیس ۔\nپاس رہے اور نہ ملے، اس کے بسوے بھیس ۔"
 source:

@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "مفت خرید کرے کوئی ساکں"
+title_en: "Muft Khareed Kare Koi Sakun"
 verses:
   - text: "مفت خرید کرے کوئی ساکں،\nجہڑا حالَ ڈوے سجناں دا ۔"
   - text: "جیں ڈیہندے لنگھ سجن سدھانیں،\nویندا جوف جگر نوں کھاندا ۔"

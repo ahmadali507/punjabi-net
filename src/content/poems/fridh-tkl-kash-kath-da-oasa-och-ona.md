@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ تکل کاسہ کاٹھ دا واسا وچ ونا"
+title_en: "Farida Takal Kasa Kaath Da Vaasa Vich Vana"
 verses:
   - text: "فریدہ تکل کاسہ کاٹھ دا واسا وچ ونا ۔۔\nباری اندر جالنا درویشا ہرنا ۔۔"
 source:

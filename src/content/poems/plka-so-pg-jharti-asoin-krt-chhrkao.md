@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "پلکا سو پگ جھارتی اسوئن کرت چھرکاؤ"
+title_en: "Palka So Pag Jharti Asvin Karat Chhirkao"
 verses:
   - text: "پلکا سو پگ جھارتی اسوئن کرت چھرکاؤ ۔۔\nبھؤہاں اوپرِ پاؤں دھرِ سیام سلونے آؤ ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "دیکھ تماسا عجب کانی لگی پٹھان نوں"
+title_en: "Dekh Tamasha Ajab Kani Lagi Pathan Nun"
 verses:
   - text: "دیکھ تماسا عجب کانی لگی پٹھان نوں ۔\nہویا کھڑا نہنگ پکڑ گیان نوں ۔\nکھڑیا کھڑیا لٹائی اپنی سبھ جر ۔\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

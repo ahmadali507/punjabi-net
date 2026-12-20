@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کنھ مُصلّا صُوف گل"
+title_en: "Kanh Musalla Soof Gal"
 verses:
   - text: "کنھ مُصلّا صُوف گل\nدِل کاتی گُڑ وات\nباہر دِسّے چاننا\nدِل اندھیاری رات"
 source:

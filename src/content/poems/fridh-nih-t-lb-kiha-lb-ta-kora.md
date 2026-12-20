@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ نیہُ ت لب کیہا لب تا کوڑا نیہُ"
+title_en: "Farida Neh Ta Lab Keha Lab Ta Koorra Neh"
 verses:
   - text: "فریدہ نیہُ ت لب کیہا لب تا کوڑا نیہُ ۔۔\nکچر تانئیں رکھیئے تٹے جھومبر میہُ ۔۔"
 source:

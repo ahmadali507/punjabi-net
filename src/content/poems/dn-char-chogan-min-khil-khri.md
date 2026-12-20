@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "دن چارِ چؤگان میں کھیل، کھڑی"
+title_en: "Din Chaar Chaugan Mein Khel, Khari"
 verses:
   - text: "دن چارِ چؤگان میں کھیل، کھڑی،\nدیکھاں کؤن جیتے باجی کؤن ہارے ۔"
   - text: "گھوڑا کؤن کا چاکِ چالاکِ چالے،\nدیکھاں ہاتھ ہمتِ کرِ کؤن ڈارے ۔رہاؤ۔"

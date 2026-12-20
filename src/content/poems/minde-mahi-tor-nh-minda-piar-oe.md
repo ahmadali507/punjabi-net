@@ -2,6 +2,7 @@
 poet: sain-maula-shah
 form: kafi
 title: "مینڈے ماہی توڑ نہ مینڈا پیار وے"
+title_en: "Mainde Mahi Tor Na Mainda Pyar Ve"
 verses:
   - text: "مینڈے ماہی توڑ نہ مینڈا پیار وے ۔"
   - text: "بلا قیامت تیرے ناز توں گھولیا،\nنہ کر میرے نال رول توں رولیا،\nچیرے بیٹھی نرد نہ مار وے ۔"

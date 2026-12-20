@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "نورجہاں بادشاہ بیگم"
+title_en: "Noorjahan Badshah Begum"
 verses:
   - text: "دھارنا مرزا صاحباں"
   - text: "شاعر دی عرض"

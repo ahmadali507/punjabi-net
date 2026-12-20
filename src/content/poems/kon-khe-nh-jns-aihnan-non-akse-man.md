@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "کون کہے نہ جنس ایہناں نوں ؟ اکسے ماں پیو-جائے"
+title_en: "Kaun Kahe Na Jins Ehnan Nu? Ikse Maan Pyo Jaye"
 verses:
   - text: "کون کہے نہ جنس ایہناں نوں ؟ اکسے ماں پیو-جائے\nاکو ذات ایہناں دی توڑوں اگوں رنگ وٹائے"
   - text: "اک کالے اک سبز کبوتر اک چٹے بنِ آئے\nچٹے کالے ملن محمد نہ بنِ بہن پرائے"

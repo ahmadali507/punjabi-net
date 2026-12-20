@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا جیسی صورتَ این دی، تیسی صورتَ غین"
+title_en: "Bulleya Jaisi Soorat Ain Di, Taisi Soorat Ghain"
 verses:
   - text: "بلھیا جیسی صورتَ این دی، تیسی صورتَ غین۔\nاک نکتے دا پھیر ہے ، بھلا پھرے جہان ۔"
 source:

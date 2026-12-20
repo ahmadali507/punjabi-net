@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: kafi
 title: "الف-اوہناں نیناں وچ نگاہ کچہری"
+title_en: "Alif-Ohnan Nainan Vich Nigah Kachehri"
 verses:
   - text: "الف-اوہناں نیناں وچ نگاہ کچہری،\nلائی ن دسے دسدیاں ۔\nکرے عدالت ستھّ چکائی،\nلائی ن دسے دسدیاں ۔\nچوباں پلکاں کھڑے پیادے،\nچائی ن دسے دسدیاں ۔\nجگّ وچّ حیدر ذات خدائی،\nآئی ن دسے دسدیاں ۔44"
 source:

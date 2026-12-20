@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "زندگی دا وساہ نہیں سمجھ فریدہ توں"
+title_en: "Zindagi Da Vasah Nahin Samajh Farida Toon"
 verses:
   - text: "زندگی دا وساہ نہیں سمجھ فریدہ توں ۔۔\nکر لے اچھے عمل توں ہو جا سرنگوں ۔۔"
 source:

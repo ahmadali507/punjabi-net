@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "بانکے نین سجن دے غالب"
+title_en: "Banke Nain Sajan De Ghalib"
 verses:
   - text: "بانکے نین سجن دے غالب مار دیندے مشتاقاں\nدلیاں لٹ نیوں ہک واری کردے کم قزاقاں\nباہاں بدھ کھڑدے اگوں سفاں صف اشاکاں\nعشقَ والیاں دیاں ہر دم 'سچل' ونجھ چمیئن خاکاں"
 source:

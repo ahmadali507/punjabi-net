@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ اندر بھریا سانملی باہرِ کی سنگیار"
+title_en: "Farida Andar Bharya Sanmli Bahar Ki Singar"
 verses:
   - text: "فریدہ اندر بھریا سانملی باہرِ کی سنگیار ۔۔\nپاج تدھائیں اگھڑے جتھے ملنھِ قندھار ۔۔"
 source:

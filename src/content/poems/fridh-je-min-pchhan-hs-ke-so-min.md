@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ جے میں پچھاں ہس کے، سو میں پوچھن روئِ"
+title_en: "Farida Je Main Puchhan Has Ke, So Main Puchhan Roe"
 verses:
   - text: "فریدہ جے میں پچھاں ہس کے، سو میں پوچھن روئِ ۔۔\nجگ سبھوئی ڈھونڈیاں، ڈکھاں باجھ ن کوئِ ۔۔"
 source:

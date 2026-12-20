@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ سو در سچا دیہہ جت من لبُ جاہِ"
+title_en: "Farida So Dar Sacha Deh Jit Man Lab Jahe"
 verses:
   - text: "فریدہ سو در سچا دیہہ جت من لبُ جاہِ ۔۔\nراج مال کہہ کھؤ امالن وچ لکھاہِ ۔۔"
 source:

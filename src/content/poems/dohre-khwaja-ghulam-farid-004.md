@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "یار رجھاون سکھ وے ملاں بیاں سٹّ گھت سب دلیلاں"
+title_en: "Yaar Rijhawan Sikh Ve Mullan Biyan Satt Ghat Sab Daleelan"
 verses:
   - text: "یار رجھاون سکھ وے ملاں بیاں سٹّ گھت سب دلیلاں ۔\nعشقَ مزازی تے مشکل بازی کم نہیں بخیلاں ۔"
   - text: "سر تے بھڑکے ڈھانڈ ہجر دا او وی سمجھی ٹھنڈیاں ہیناں ۔\nیار فرید جتھاں اکھیاں لگیاں اتھ حاجت نہیں وکیلاں ۔"

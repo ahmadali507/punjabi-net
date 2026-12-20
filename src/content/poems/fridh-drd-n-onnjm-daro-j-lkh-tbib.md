@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ درد ن وننجمِ دارو جِ لکھ طبیب لگنّ"
+title_en: "Farida Dard Na Vannjam Daru Je Lakh Tabib Lagann"
 verses:
   - text: "فریدہ درد ن وننجمِ دارو جِ لکھ طبیب لگنّ ۔۔\nچنگی بھلی تھی بہاں، جو موں پری ملنِ ۔۔"
 source:

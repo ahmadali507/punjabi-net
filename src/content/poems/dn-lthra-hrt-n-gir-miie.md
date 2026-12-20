@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "دن لتھڑا ہرٹ ن گیڑ مئیے"
+title_en: "Din Lathra Harat Na Gerh Maiye"
 verses:
   - text: "دن لتھڑا ہرٹ ن گیڑ مئیے ۔"
   - text: "اک بھر آئیاں اک بھر چلیاں ۔\nاکنا لائی ڈیر مئیے ۔"

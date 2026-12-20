@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "آیا کارن ہیر سیالی"
+title_en: "Aaya Karan Heer Siali"
 verses:
   - text: "آیا کارن ہیر سیالی،\nنیں جوگی رمزاں والا ۔"
   - text: "جس راہوں ایہہ جوگی آیا،\nاس راہوں سر گھول گھمایا،\nمینوں ہردم اسدی بھال،\nنیں جوگی رمزاں والا ۔"

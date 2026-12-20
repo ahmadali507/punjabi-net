@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جِنہیں کمّیں ناہیں گُن"
+title_en: "Jinhin Kammin Nahin Gun"
 verses:
   - text: "جِنہیں کمّیں ناہیں گُن\nتے کمڑے وِسار\nمت شرمندہ تھیوَہیں\nسائیں دے دربار"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ وچھوڑا بریارُ جتِ وچھڑے جگ دبلا"
+title_en: "Farida Vichhorra Bariyar Jit Vichhrre Jag Dubla"
 verses:
   - text: "فریدہ وچھوڑا بریارُ جتِ وچھڑے جگ دبلا ۔۔\nتے ماہنُ ہیسیار وچھڑِ کے موٹے تھیون ۔۔"
 source:

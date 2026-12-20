@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "دوہڑا"
+title_en: "Dohra"
 verses:
   - text: "تانگھ وصل دی،\nجد دی چمبڑی،\n(مینوں) ٹھنڈھ ن پئی کلیجے ۔"
   - text: "آؤندے جاندے\nراہیاں ہتھیں،\n(میں) کئی سنیہے بھیجے ۔"

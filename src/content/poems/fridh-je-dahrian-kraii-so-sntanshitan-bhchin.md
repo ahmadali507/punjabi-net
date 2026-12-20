@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ جے داہڑیاں کڑائی سو سنتان(شیطان) بھچین"
+title_en: "Farida Je Daahrriyan Karrai So Santan(Shaitan) Bhachin"
 verses:
   - text: "فریدہ جے داہڑیاں کڑائی سو سنتان(شیطان) بھچین ۔۔\nاہرن طلے وداڑ جو دوجک کھڑے دھریئین ۔۔"
 source:

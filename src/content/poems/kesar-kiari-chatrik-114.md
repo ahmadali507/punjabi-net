@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "دوہڑا"
+title_en: "Dohra"
 verses:
   - text: "جس راہ تے،\nتوں ترن لگا ہیں،\nجم جم قدم اٹھا لے،"
   - text: "پر، پینڈے نوں\nمن سکینگا ؟\nایہہ تخمینہ لا لے ۔"

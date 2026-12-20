@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ کھیتی اجڑی سچے سیؤ لو لائِ"
+title_en: "Farida Kheti Ujrri Sache Siyo Liv Laa"
 verses:
   - text: "فریدہ کھیتی اجڑی سچے سیؤ لو لائِ ۔۔\nجے ادھکھادھی ابرہِ تاں پھل بہتیرا پائِ ۔۔"
 source:

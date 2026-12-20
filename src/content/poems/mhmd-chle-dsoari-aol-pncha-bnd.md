@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "محمد چلے دسواری اول پنچا بند"
+title_en: "Muhammad Chale Daswari Aval Pancha Band"
 verses:
   - text: "محمد چلے دسواری اول پنچا بند ۔۔\nسانپ چور باگھ بھیڑیا چارو رستے بند ۔۔"
 source:

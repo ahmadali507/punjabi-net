@@ -2,6 +2,8 @@
 poet: baba-farid
 form: shalok
 title: "کاگا کرنگ ڈھنڈولیا"
+featured: true
+title_en: "Kaga Karang Dhandholiya"
 verses:
   - text: "کاگا کرنگ ڈھنڈولیا\nسگلا کھایا ماس\nایہہ دو نیناں مت چُھوہیو\nپِر دیکھن کی آس"
 source:
@@ -12,3 +14,5 @@ work:
   id: shalok-baba-farid
   n: 91
 ---
+
+One of Baba Farid's most famous shaloks: "Kaga karang dhandholiya, sagla khaya maas", "the crow has searched my skeleton and eaten all my flesh". Then the plea: please do not touch these two eyes, for I still hope to see my Beloved. The image is stark: a lover so wasted by longing that only bones and eyes remain, yet the hope of seeing God lives on to the end. Crows in Punjabi folk poetry are also messengers who announce the coming of a loved one. This shalok is often read together with a companion verse that begins "Kaga chond na pinjra", and both are preserved in the Guru Granth Sahib.

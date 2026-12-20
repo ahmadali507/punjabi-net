@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جاں کواری تاں چاو"
+title_en: "Jan Kuari Tan Chao"
 verses:
   - text: "جاں کواری تاں چاؤ\nوِواہی تاں ماملے\nفریدا ایہو پچھتاؤ\nوت کنواری نہ تھیے"
 source:

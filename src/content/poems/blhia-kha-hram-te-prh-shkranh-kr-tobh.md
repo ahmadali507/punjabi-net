@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا کھا حرام تے پڑھ شکرانہ، کر طوبہ ترک سوابوں"
+title_en: "Bulleya Kha Haram Te Parh Shukrana, Kar Tauba Tark Sawabon"
 verses:
   - text: "بلھیا کھا حرام تے پڑھ شکرانہ، کر طوبہ ترک سوابوں ۔\nچھوڑ مسیت تے پکڑ کنارہ ، تیری چھٹسی جان عذابوں ۔"
   - text: "اوہ حرف نہ پڑھیئے مت ، رہسی جان جوابوں ۔\nبلہے شاہ چل اوتھے چلیئے، جتھے منع نہ کرن شرابوں ۔"

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "بھنّی گھڑی سَوَنّوِی (۱)"
+title_en: "Bhanni Ghari Savanavi (1)"
 verses:
   - text: "بھنّی گھڑی سَوَنّوِی\nٹُٹّی ناگر لجّ\nعزرائیل فریشتہ کَیں\nگھر ناٹھی اجّ"
 source:

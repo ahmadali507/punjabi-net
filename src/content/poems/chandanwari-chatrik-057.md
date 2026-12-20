@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "ورکھا رتّ"
+title_en: "Varkha Rutt"
 verses:
   - text: "ورکھا رتّ آئی پیاری پیاری،\nتپت گرمی دی ہرن ہاری ۔"
   - text: "ٹھنڈھ لیائی تے شاتِ لیائی،\nسوچھتا تے اکانت لیائی ۔"

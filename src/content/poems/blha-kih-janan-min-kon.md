@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "بُلھا کیہ جاناں میں کون"
+title_en: "Bulleya Ki Jaana Main Kaun"
 verses:
   - text: "بُلھا کیہ جاناں میں کون"
     refrain: true
@@ -36,3 +37,5 @@ work:
   id: kafian-bulleh-shah
   n: 21
 ---
+
+This is Bulleh Shah's best-known kafi, built on the refrain "Bulleya ki jaana main kaun", "Bulleh, what do I know of who I am?". Verse after verse he refuses every label: not the believer in the mosque nor the unbeliever, not pure nor impure, not Moses nor Pharaoh, not Arab nor Lahori, not Hindu nor Turk, not water, earth, fire or air. Stripping away religion, place, caste and even the elements points toward the Sufi idea that the true self cannot be boxed in, because only One really exists. The closing verse says he knows only himself from first to last and sees no second. It is among the most widely sung and quoted Punjabi poems.

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ جے توں وننجے ہجُ حج ہبھو ہی جیا میں"
+title_en: "Farida Je Tun Vannje Hajj Hajj Habho Hi Jiya Main"
 verses:
   - text: "فریدہ جے توں وننجے ہجُ حج ہبھو ہی جیا میں ۔۔\nلاہِ دلے دی لج سچا حاجی تاں تھیویں ۔۔"
 source:

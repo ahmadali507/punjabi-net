@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "دلبر سانوں ایویں آکھیا"
+title_en: "Dilbar Sanu Aiven Aakhya"
 verses:
   - text: "دلبر سانوں ایویں آکھیا، ن چھوڑ خلق دی خواریں ۔\nہک نام اساڈا یاد کریں، بئے ڈونہیں جہان وساریں ۔\nوچ دنییا دے جو دم جیویں، نال توحید گزاریں ۔"
 source:

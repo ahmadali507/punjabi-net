@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "قابل بہتا میوہ مغلاں کھاونا"
+title_en: "Kabul Bahta Meva Mughlan Khavna"
 verses:
   - text: "قابل بہتا میوہ مغلاں کھاونا\nسونا تے چوتارا انگ ہنڈھاونا\nبندرابن وچّ پینجھو، جتھے آپ ہرِ\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "عرب شریف دا ملک اجائب جتھاں عربی ڈھول پیا وسدا"
+title_en: "Arab Sharif Da Mulk Ajaib Jithan Arabi Dhol Paya Wasda"
 verses:
   - text: "عرب شریف دا ملک اجائب جتھاں عربی ڈھول پیا وسدا ۔\nدلڑی عربی یار پکارے جویں آواز جرس دا ۔"
   - text: "رہندا دلبر میم دے اولے لک چھپ بھیت ن ڈسدا ۔\nیار فریدہ عرض منظور کرے چا ایں عاجز بیکسدا ۔"

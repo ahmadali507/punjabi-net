@@ -2,6 +2,8 @@
 poet: shah-hussain
 form: kafi
 title: "عاشق ہوویں تاں عِشق کماویں"
+featured: true
+title_en: "Aashiq Hoven Taan Ishq Kamaven"
 verses:
   - text: "عاشق ہوویں تاں عِشق کماویں"
   - text: "راہ عِشق سُوئی دا نَکّا\nدھاگا ہوویں تاں جاویں\nباہر پاک، اندر آلودہ\nکیا توں شیخ کہاویں"
@@ -16,3 +18,5 @@ work:
   id: kafian-shah-hussain
   n: 7
 ---
+
+A short kafi by Shah Hussain with the opening "Aashiq hoven taan ishq kamaven", "if you would be a lover, then earn love by practising it". The road of ishq is as narrow as the eye of a needle: you can pass only if you become as thin as a thread, meaning only when the ego is gone. Clean on the outside and stained within, how can you call yourself a shaikh? Hussain ends saying that if you become free of everything else, you will reach true muraqaba, Sufi contemplation. The needle-and-thread image is one of the most memorable in his poetry.

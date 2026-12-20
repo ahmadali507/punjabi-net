@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "سکر کھنڈ نوات گڑ ماکھیوں ماجھا ددھ"
+title_en: "Shakar Khand Nivat Gur Makhiyon Maajha Dudh"
 verses:
   - text: "سکر کھنڈ نوات گڑ ماکھیوں ماجھا ددھ ۔۔\nمٹھڑیاں ہبھے وستواں سانئی ن پجن تدھ ۔۔"
 source:

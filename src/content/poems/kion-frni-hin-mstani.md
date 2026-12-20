@@ -2,6 +2,7 @@
 poet: sain-maula-shah
 form: kafi
 title: "کیوں فرنی ہیں مستانی"
+title_en: "Kyun Phirni Hain Mastani"
 verses:
   - text: "کیوں فرنی ہیں مستانی،\nسدا نہ رہوگی جوانی ۔"
   - text: "خمر پیالے پی کے پیاری،\nبھل گئی تینوں ساڈی یاری،\nازلی پریت پرانی ۔"

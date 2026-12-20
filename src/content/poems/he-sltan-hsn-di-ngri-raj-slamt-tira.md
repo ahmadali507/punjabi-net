@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "ہے سلطان حسن دی نگری راج سلامت تیرا"
+title_en: "Hai Sultan Husn Di Nagri Raj Salamat Tera"
 verses:
   - text: "ہے سلطان حسن دی نگری راج سلامت تیرا\nمیں پردیسی ہاں فریادی عدل کریں کجھ میرا"
   - text: "تدھ بن جان لباں پر آئی جھلیا درد بتیرا\nدے دیدار اج وقت محمد جگّ پر ہکو پھیرا"

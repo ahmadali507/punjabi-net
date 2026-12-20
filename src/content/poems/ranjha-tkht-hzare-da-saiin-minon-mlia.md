@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "رانجھا تخت ہزارے دا سائیں، مینوں ملیا"
+title_en: "Ranjha Takht Hazare Da Sain, Mainu Milya"
 verses:
   - text: "رانجھا تخت ہزارے دا سائیں، مینوں ملیا ۔\nکیتا تن من گھول گھمائیں، مینوں ملیا ۔"
   - text: "جاں ایہہ چاک میرے گھر آیا،\nدکھ گیا سکھ نظریں آیا،\nابلیاں پاگل باہیں، مینوں ملیا ۔"

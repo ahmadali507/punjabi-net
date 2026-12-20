@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "ہن میں موہیاں وے ناز تیرے نے"
+title_en: "Hun Main Mohiyan Ve Naz Tere Ne"
 verses:
   - text: "ہن میں موہیاں وے ناز تیرے نے ۔"
   - text: "ایسا ناز نیاز دکھایا،\nکر اوہلا مکھ دل بھرمایا،\nپائے پریم بکھیڑے،\nہن میں موہیاں وے ناز تیرے نے ۔"

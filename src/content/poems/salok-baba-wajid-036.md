@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "سمجھ دیکھِ من موڑ دھوڑ ہوئِ جاہگا"
+title_en: "Samajh Dekh Man Morr Dhoorr Hoe Jahga"
 verses:
   - text: "سمجھ دیکھِ من موڑ دھوڑ ہوئِ جاہگا ۔\nکیا لپٹاوہِ جھوٹھ انت پچھتاہگا ۔\nایہہ جگ بنسِ جائگا دیکھہُ نین سیؤ ۔\nوجیدا چار دنسُ مجمان وگاڑہُ کؤن سیؤ ۔"
 source:

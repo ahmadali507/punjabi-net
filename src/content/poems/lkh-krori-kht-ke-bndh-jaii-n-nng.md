@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "لکھ کروڑی کھٹِ کے بندہ جائی نِ ننگُ"
+title_en: "Lakh Karorri Khatt Ke Banda Jai Ni Nang"
 verses:
   - text: "لکھ کروڑی کھٹِ کے بندہ جائی نِ ننگُ ۔۔\nفریدہ جندڑی ن چھڈدا اجرائیلُ ملنگ ۔۔"
 source:

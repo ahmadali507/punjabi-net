@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: nazm
 title: "دال-دل دا گھنگھٹ مشکل کھلھدا"
+title_en: "Daal-Dil Da Ghunghat Mushkil Khulhda"
 verses:
   - text: "دال-دل دا گھنگھٹ مشکل کھلھدا،\nمدد باہج ن کھلھدا ای ۔\nلکھ ہزاراں وجن سٹاں،\nدل دا راز ن کھلھدا ای ۔\nچھپن لکن دے وچ آوے،\nشیشہ عینک کل دا ای ۔\nحیدر یار گلے وچّ لے کے،\nدرشن دیندا ملّ دا ای ۔8۔"
 source:

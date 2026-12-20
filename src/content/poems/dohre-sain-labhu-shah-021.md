@@ -2,6 +2,7 @@
 poet: sain-labhu-shah
 form: dohra
 title: "حرص دے نال نفس توں پالیں، توں کرنا ایں غلطی بھاری"
+title_en: "Hirs De Naal Nafs Toon Paalen, Toon Karna Ain Ghalti Bhari"
 verses:
   - text: "حرص دے نال نفس توں پالیں، توں کرنا ایں غلطی بھاری ۔\nایہہ تیرے کسے کم نہ آوے، جدوں وجیا بگل تیاری ۔"
   - text: "بنھ لے اس نوں کر صاف جھگے نوں، ہتھ نفی دی پکڑ بہاری ۔\nلبھو شاہ جے توں کر لیا قابو، پھر توں ڈاڈھا بل-دھاری ۔"

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کِھنتڑ میکھاں اگلیاں"
+title_en: "Khintarr Mekhan Agliyan"
 verses:
   - text: "کِھنتڑ میکھاں اگلیاں\nجِند نہ کائی میکھ\nواری آپو آپنی\nچلے مشائخ شیخ"
 source:

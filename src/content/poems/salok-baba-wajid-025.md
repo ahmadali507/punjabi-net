@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "زکریئے آپ چرایا سر سر کلوت دھر"
+title_en: "Zakriye Aap Chiraya Sir Sir Karvat Dhar"
 verses:
   - text: "زکریئے آپ چرایا سر سر کلوت دھر\nسلیمان ملیہُ اٹھایا، اپنے سیس پر\nحضرت دا داماد، رلایا خاک پر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

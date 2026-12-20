@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ چلے پردیس کؤ قطب جو کے بھانؤ"
+title_en: "Farida Chale Pardes Kau Qutb Jo Ke Bhanau"
 verses:
   - text: "فریدہ چلے پردیس کؤ قطب جو کے بھانؤ ۔۔\nسانپاں جودھاں ناہراں تناں دانت بندھاؤ ۔۔"
 source:

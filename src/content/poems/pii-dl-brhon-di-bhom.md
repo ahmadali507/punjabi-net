@@ -2,6 +2,7 @@
 poet: aqil-muhammad-jogi
 form: kafi
 title: "پئی دل برہوں دی بُھوم"
+title_en: "Payi Dil Birhon Di Bhoom"
 verses:
   - text: "پئی دل برہوں دی بُھوم\nبُھلے درس ہنر دے\nدردیں لائی دُھوم\nوِسرے وِرد سحر دے"
   - text: "تھئی تحقیق مسائل ذوقی\nگذرے علم علوم\nپیارے فکر نظر دے"

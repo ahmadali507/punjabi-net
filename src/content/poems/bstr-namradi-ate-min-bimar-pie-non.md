@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "بستر نامرادی اتے میں بیمار پئے نوں"
+title_en: "Bistar Namuradi Ute Main Bimar Paye Nu"
 verses:
   - text: "بستر نامرادی اتے میں بیمار پئے نوں\nدارو درد تساڈا سجنا! لے آزار پئے نوں"
   - text: "ذکر خیال تیرا ہر ویلے درداں مار لئے نوں\nہے غمخار ہکلی جائی بیغمخار پئے نوں"

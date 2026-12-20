@@ -2,6 +2,8 @@
 poet: shah-hussain
 form: kafi
 title: "سجّن دے ہتھ بانہہ اساڈی"
+featured: true
+title_en: "Sajjan De Hath Banh Asadi"
 verses:
   - text: "سجّن دے ہتھ بانہہ اساڈی کیونکر آکھاں چھڈ وے اڑیا"
   - text: "رات اندھیری، بدّل کنِیاں، باہجھ وکیلاں مُشکل بنیاں\nڈاہڈے کیتا سڈ وے اڑیا\nعشق محبت سو ای جانن، پئی جیہناں دے ہڈ وے اڑیا\nکلر کھٹن کھوہڑی چینا ریت نہ گڈ وے اڑیا\nنِت بھرناں چُٹھیاں، اک دن جاسیں چھڈ وے اڑیا\nکہے حُسین فقیر نمانا نین نیناں نال گڈ وے اڑیا"
@@ -21,3 +23,5 @@ work:
   id: kafian-shah-hussain
   n: 122
 ---
+
+A kafi by Shah Hussain with the opening "Sajjan de hath banh asadi, kyunkar aakhan chhad ve ariya", "my arm is in the hand of the beloved; how could I ask him to let go?". The night is dark, clouds are pouring rain, and without anyone to plead for us things have become hard, for the Mighty One has called us. Only those whose bones are steeped in love truly understand ishq. He warns against digging a well in salty soil or planting in sand, and says what you gather every day you will one day leave behind. The last line gives the lover's answer: keep your eyes fixed on the Beloved's eyes.

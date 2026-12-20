@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "پریئے ! خوف خدا توں ڈریئے کریئے مان نہ ماسہ"
+title_en: "Pariye! Khauf Khuda Ton Dariye Kariye Maan Na Masa"
 verses:
   - text: "پریئے ! خوف خدا توں ڈریئے کریئے مان نہ ماسہ\nجوبن حسن نہ توڑ نباہو کی اس دا بھرواسا"
   - text: "ایہناں مونہاں تے مٹی پوسی خاک نمانی واسا\nمیں مر چکا تیرے بھانے اجے محمد ہاسہ"

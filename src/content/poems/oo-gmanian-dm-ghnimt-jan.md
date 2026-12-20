@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "وو گمانیاں، دم غنیمت جان"
+title_en: "Vo Gumaniyan, Dam Ghanimat Jaan"
 verses:
   - text: "وو گمانیاں، دم غنیمت جان ۔رہاؤ۔"
   - text: "کیا لے آیا کیا لے جاسیں،\nفانی کل جہان ۔1۔"

@@ -2,6 +2,7 @@
 poet: sain-maula-shah
 form: kafi
 title: "دن رات مترا وے سانوں تانگھاں تیریاں"
+title_en: "Din Raat Mittra Ve Sanu Taanghan Teriyan"
 verses:
   - text: "دن رات مترا وے سانوں تانگھاں تیریاں ۔"
   - text: "بلہار میں بلہار گئیاں لکھ کروڑاں،\nجہڑا آئینہ کلی مار سنگ تے توڑاں،\nچڑھ امبراں تے اڈیاں پتنگاں تیریاں ۔"

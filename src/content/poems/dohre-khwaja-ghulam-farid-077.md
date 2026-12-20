@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "دعا سلام ڈواہئے چا مینڈا"
+title_en: "Dua Salam Duwaiye Cha Menda"
 verses:
   - text: "دعا سلام ڈواہئے چا مینڈا،\nسانول یار پنن نوں ۔"
   - text: "ڈہاں رات میں اویں تکاں\nجوں لوک تکیندے چن نوں ۔"

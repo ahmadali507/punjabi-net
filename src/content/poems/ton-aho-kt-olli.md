@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "توں آہو کتّ وللی"
+title_en: "Toon Aaho Katt Valli"
 verses:
   - text: "توں آہو کتّ وللی،\nنی کڑیئے توں آہو کتّ وللی ۔رہاؤ۔"
   - text: "ساری عمر گوائیا ایویں،\nپچھی ن گھتیا چھلی ۔1۔"

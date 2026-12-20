@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ اندر تے جے معاملے باہر کیا سیگار"
+title_en: "Farida Andar Te Je Maamle Bahar Kya Singar"
 verses:
   - text: "فریدہ اندر تے جے معاملے باہر کیا سیگار ۔۔\nپاج تتھاؤ اگھڑے جتھے ملے قندھار ۔۔"
 source:

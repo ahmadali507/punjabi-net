@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "عشقَ نکھٹی آں میں صورتَ مٹھیاں"
+title_en: "Ishq Nikhatti Aan Main Soorat Muthiyan"
 verses:
   - text: "عشقَ نکھٹی آں میں صورتَ مٹھیاں،\nآ مل یار گمانی چیرے والڑیا ۔"
   - text: "حضر تیرے وچ جلیاں بلیاں،\nگلیاں میریاں برہوں ملیاں،\nبسر گیا گھر باہر، گمانی چیرے والڑیا ۔"

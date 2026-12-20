@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "عشقَ دی نویؤں نویں بہار"
+featured: true
+title_en: "Ishq Di Naviyon Navin Bahar"
 verses:
   - text: "جاں میں سبق عشقَ دا پڑھیا، مسجد کولوں جیؤڑا ڈریا،\nڈیرے جا ٹھاکر دے وڑیا، جتھے وجدے ناد ہزار ۔\nعشقَ دی نویؤں نویں بہار ۔"
   - text: "جاں میں رمز عشقَ دی پائی، مینا طوطا مار گوائی،\nاندر باہر ہوئی صفائی، جت ولّ ویکھاں یارو یار ۔\nعشقَ دی نویؤں نویں بہار ۔"
@@ -18,3 +20,5 @@ work:
   id: kafian-bulleh-shah
   n: 51
 ---
+
+A kafi by Bulleh Shah with the refrain "Ishq di naviyon navin bahar", "love's spring is ever new". When he learned the lesson of ishq, divine love, the mosque frightened him and he went where a thousand temple bells ring. Inside and out became clean, and wherever he looked there was only the Beloved. Heer and Ranjha are united, and Ranjha plays inside her shawl. People wore themselves out reading the Vedas and the Quran and rubbing their foreheads in prostration, yet God is found neither at the place of pilgrimage nor in Mecca: whoever finds him finds light upon light. He mocks a life wasted in the mosque with an impure heart.

@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "اکنا نوں ربّ دولت دتی اگلی"
+title_en: "Ikna Nun Rabb Daulat Ditti Agli"
 verses:
   - text: "اکنا نوں ربّ دولت دتی اگلی\nاک مونہوں جو آکھن سچ ہردے نہیں لگدی\nاک مونہوں آکھن جھوٹھ جو مندے سچ کر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

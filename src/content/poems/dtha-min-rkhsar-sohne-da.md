@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "ڈٹھا میں رخسار سوہنے دا"
+title_en: "Dittha Main Rukhsar Sohne Da"
 verses:
   - text: "ڈٹھا میں رخسار سوہنے دا خوش کھرشیدی خوبی\nاکھیاں قاتل تھیون قہاری مسئل منہ مہبوبی\nاشاکاں کوں آ کرے اسیری عشقَ والی اسلوبی\nن مخلوق اکھیجے 'سچل' سارا رنگ ربوبی"
 source:

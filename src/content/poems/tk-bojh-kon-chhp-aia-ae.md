@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "ٹکّ بوجھ کون چھپ آیا اے"
+featured: true
+title_en: "Tuk Boojh Kaun Chhup Aaya Ae"
 verses:
   - text: "ٹکّ بوجھ کون چھپ آیا اے ۔\nکسے بھیکھی بھیکھ وٹایا اے ۔"
   - text: "جس نہ درد کی بات کہی، اس پریم نگر نہ جھات پئی،\nاوہ ڈبّ موئی سبھ گھات گئی، اوہ کیوں چندری نے جایا اے ۔\nٹکّ بوجھ کون چھپ آیا اے ۔"
@@ -24,3 +26,5 @@ work:
   id: kafian-bulleh-shah
   n: 144
 ---
+
+A kafi by Bulleh Shah with the refrain "Tuk boojh kaun chhup aaya ae, kise bhekhi bhekh vataya ae", "just guess who has come in hiding; some master of disguise has changed his dress". The hidden guest is God, present in every heart. Bulleh Shah says put away duality: this Turk and this Hindu are no one else, God has entered every body. He lists the stages of the Sufi path, sharia as nurse, tariqa as mother, then haqiqa and marifa, truth and inner knowledge. He returns to the letters ain and ghain, which differ by one dot: remove that point from the heart and the two are the same.

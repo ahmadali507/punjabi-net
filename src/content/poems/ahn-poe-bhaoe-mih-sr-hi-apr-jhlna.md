@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "اہن پوے بھاوے میہُ سر ہی اپر جھلنا"
+title_en: "Ihan Pave Bhave Meeh Sir Hi Upar Jhalna"
 verses:
   - text: "اہن پوے بھاوے میہُ سر ہی اپر جھلنا ۔۔\nتکن کاسہ کاٹھ دا واسا وچ ونا ۔۔\nفریدہ باری اندر جالنا درویسا ہرنا ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "بے-بابت مشق ستم کی کردے"
+title_en: "Bay-Babat Mashq Sitam Ki Karde"
 verses:
   - text: "بے-بابت مشق ستم کی کردے،\nظالم لکھن والڑے نے ۔\nخط اتے سروپا سنہری،\nکنّ سونے دے والڑے نے ۔\nزلف وچوں چن بجلی وانگوں،\nگھنگٹ گھتّ وکھالڑے نے ۔\nحیدر مشکی والاں والڑے،\nغیر دی رکھن والڑے نے ۔2۔"
 source:

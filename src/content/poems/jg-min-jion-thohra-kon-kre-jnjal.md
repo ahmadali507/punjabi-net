@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "جگِ میں جیون تھوہڑا کؤن کرے جنجال"
+title_en: "Jag Mein Jeevan Thora Kaun Kare Janjal"
 verses:
   - text: "جگِ میں جیون تھوہڑا کؤن کرے جنجال ۔رہاؤ۔"
   - text: "کیندے گھوڑے ہستی مندر،\nکیندا ہے دھن مال ۔1۔"

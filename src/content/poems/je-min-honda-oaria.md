@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جے میں ہوندا واریا"
+title_en: "Je Main Honda Vaarya"
 verses:
   - text: "جے میں ہوندا واریا\nمِتّاں آیڑیاں\nہئیڑیا جلے مجِیٹھ\nجِئیوں اُپر انگاراں"
 source:

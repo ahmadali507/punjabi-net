@@ -2,6 +2,7 @@
 poet: sain-maula-shah
 form: kafi
 title: "آ وے ماہی لگ جا چھاتی"
+title_en: "Aa Ve Mahi Lag Ja Chhati"
 verses:
   - text: "آ وے ماہی لگ جا چھاتی،\nبانکیاں نیناں والیا ۔"
   - text: "آپ چھڑ نال مہیاں دے جاویں،\nسانوں کیوں نہ نال لے جاویں ۔\nحالَ میرے دی خبر نہ تینوں،\nکینہ دے دیا رکھوالیا ۔"

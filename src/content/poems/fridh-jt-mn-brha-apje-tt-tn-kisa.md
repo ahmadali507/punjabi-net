@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ جتُ منِ برہا اپجے تت تن کیسا ماسُ"
+title_en: "Farida Jit Man Birha Upje Tat Tan Kaisa Maas"
 verses:
   - text: "فریدہ جتُ منِ برہا اپجے تت تن کیسا ماسُ ۔۔\nاتُ تنِ ایہہ وی بہت ہے ہانڈہ چاگ ارُ ماسُ ۔۔"
 source:

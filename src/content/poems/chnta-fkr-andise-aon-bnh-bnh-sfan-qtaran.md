@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "چنتا فکر اندیسے آون بنھ بنھ صفاں قطاراں"
+title_en: "Chinta Fikar Andese Aavan Banh Banh Safan Qataran"
 verses:
   - text: "چنتا فکر اندیسے آون بنھ بنھ صفاں قطاراں\nوسّ نہیں کجھ چلدا میرا قسمت ہتھ مہاراں"
   - text: "پاسے پاسے چلی جوانی پاس نہ سدیا یاراں\nساتھی کون محمد بخشا درد ونڈے غمخاراں"

@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "یار دیاں جھوکاں قبلہ کعبہ ساڈا عشقَ امامے"
+title_en: "Yaar Diyan Jhokan Qibla Kaaba Sada Ishq Imame"
 verses:
   - text: "یار دیاں جھوکاں قبلہ کعبہ ساڈا عشقَ امامے ۔\nدل وچّ ہردم یار دے دیرے کیا صبح کیا شامے ۔"
   - text: "باجھ دیدار وسال دلبر دے نینا نندر ہرامے ۔\nدر دلبر دی باندی بردی تھیا فرید گلامے ۔"

@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "چوراں دے گھر وگ جو مانس گھائدے"
+title_en: "Choran De Ghar Vag Jo Maanas Ghainde"
 verses:
   - text: "چوراں دے گھر وگ جو مانس گھائدے\nکھسیاں مانن ٹھگ جو پھاہے پائدے\nایہہ قدرت ورتے تیری ربا تدھّ گھر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

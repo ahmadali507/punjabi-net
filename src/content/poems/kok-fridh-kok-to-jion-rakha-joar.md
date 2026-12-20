@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کوک فریدہ کوک تو، جیوں راکھا جوار"
+title_en: "Kook Farida Kook Tu, Jiyon Raakha Juar"
 verses:
   - text: "کوک فریدہ کوک تو، جیوں راکھا جوار ۔۔\nجب لگ ٹانڈا ن گرے تب لگِ کوک پکار ۔۔"
 source:

@@ -2,6 +2,8 @@
 poet: shah-hussain
 form: kafi
 title: "میں بھی جھوک رانجھن دی جانا"
+featured: true
+title_en: "Main Bhi Jhok Ranjhan Di Jana"
 verses:
   - text: "میں بھی جھوک رانجھن دی جانا،\nنالِ میرے کوئی چلے ۔رہاؤ۔"
   - text: "پیریاں پؤندی منتاں کردی،\nجانا تاں پیا اکلے ۔1۔"
@@ -18,3 +20,5 @@ work:
   id: kafian-shah-hussain
   n: 70
 ---
+
+A kafi by Shah Hussain with the refrain "Main bhi jhok Ranjhan di jana, naal mere koi chale", "I too must go to Ranjha's camp; will anyone come with me?". A jhok is a herdsman's settlement, and Ranjha, the beloved of the Heer Ranjha story, stands for God. She begs at everyone's feet for company, but the journey must be made alone. The river is deep, the raft is old, and lions wait at the crossing. She would give her rings to anyone who brought news of her friends. Pain by night and helplessness by day: Ranjha is the healer and she the sick one. Finally the Lord sends a message.

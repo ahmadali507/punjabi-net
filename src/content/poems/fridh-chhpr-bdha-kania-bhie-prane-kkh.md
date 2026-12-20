@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ چھپر بدھا کانیا، بھئے پرانے ککھّ"
+title_en: "Farida Chhappar Baddha Kaaniya, Bhaye Purane Kakh"
 verses:
   - text: "فریدہ چھپر بدھا کانیا، بھئے پرانے ککھّ ۔۔\nسے سجن کیوں ویسراہِ، گن جناں دے لکھ ۔۔"
 source:

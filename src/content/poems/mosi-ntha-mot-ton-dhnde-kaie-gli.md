@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "موسیٰ نٹھا موت توں ڈھنڈے کائے گلی"
+title_en: "Moosa Nattha Maut Toon Dhunde Kaaye Gali"
 verses:
   - text: "موسیٰ نٹھا موت توں ڈھنڈے کائے گلی ۔\nچارے کونٹاں ڈھونڈیاں اگے موت کھلی ۔۔"
 source:

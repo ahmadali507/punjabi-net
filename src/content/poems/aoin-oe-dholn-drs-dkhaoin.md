@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "آویں وے ڈھولن درس دکھاویں"
+title_en: "Aaven Ve Dholan Daras Dikhaven"
 verses:
   - text: "آویں وے ڈھولن درس دکھاویں،\nجم جم آویں سانوں لے گل لاویں ۔"
   - text: "تیرے نظارے دی نت سک رہندی،\nپاندھیاں جوتسیاں پندھ پچھیندی،\nنام اﷲ دے ساڈی اوڑ نبھاویں ۔"

@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "ایہہ اچرج سادھو کون کہاوے"
+title_en: "Eh Achraj Sadhu Kaun Kahave"
 verses:
   - text: "ایہہ اچرج سادھو کون کہاوے ۔\nچھن چھن روپ کتوں بن آوے ۔"
     refrain: true

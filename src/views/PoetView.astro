@@ -65,10 +65,24 @@ const showPoems = !inCopyright && poems.length > 0;
 const hasPoetry = works.length > 0 || showPoems;
 const pageTitle = en ? `${d.name.en} (${d.name.pa})${hasPoetry ? ': Punjabi poetry and biography' : ''}` : d.name.pa;
 
+// Best known: the poems the editors mark as featured (famous kalams), with their opening lines.
+const famous = inCopyright ? [] : (await poemsByPoet(poet.id)).filter((p) => p.data.featured && p.data.verses.length > 0);
+const firstLineOf = (p: (typeof famous)[number]) => p.data.verses[0].text.split('\n')[0];
+// Questions people ask about a poet, answered from the page's own facts (English page; FAQPage JSON-LD for answer engines).
+const allPoems = await poemsByPoet(poet.id);
+const formNames = [...new Set(allPoems.map((p) => p.data.form.id))];
+const faq: { q: string; a: string }[] = en && !inCopyright ? [
+  { q: `Who was ${d.name.en}?`, a: `${d.name.en} (${d.name.pa}${dates ? `, ${dates}` : ''}) — ${d.bio_short.replace(/\.$/, '')}.${d.region ? ` Region: ${d.region}.` : ''}` },
+  ...(famous.length ? [{ q: `What are ${d.name.en}'s most famous poems?`, a: `Among the best known are ${famous.slice(0, 8).map((p) => (p.data.title_en ? `“${p.data.title_en}” (${p.data.title})` : p.data.title)).join(', ')}. Each is on punjabii.net in full, in Shahmukhi, with word meanings.` }] : []),
+  ...(works.length || allPoems.length ? [{ q: `What did ${d.name.en} write?`, a: `${works.length ? `${works.map((w) => w.data.title_en).join(', ')}${works.length === 1 ? ' is' : ' are'} on punjabii.net as complete ${works.length === 1 ? 'work' : 'works'}. ` : ''}The archive holds ${allPoems.length} ${allPoems.length === 1 ? 'text' : 'texts'} by ${d.name.en}${formNames.length ? `, in the ${formNames.length === 1 ? 'form' : 'forms'}: ${formNames.join(', ').replace(/-/g, ' ')}` : ''}.` }] : []),
+  ...(allPoems.length ? [{ q: `Where can I read ${d.name.en}'s poetry in Shahmukhi?`, a: `On this page of punjabii.net, a free, non-commercial archive. Every text names the printed edition or public-domain transcription it comes from, and difficult words open a meaning when tapped.` }] : []),
+] : [];
+const faqLd = faq.length ? { '@type': 'FAQPage', '@id': `${abs(site, localePath(locale, `/poets/${poet.id}`))}#faq`, mainEntity: faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) } : undefined;
+
 // First letter of the Shahmukhi name, for the no-portrait tile.
 const initial = new Intl.Segmenter().segment(d.name.pa)[Symbol.iterator]().next().value?.segment ?? '';
 ---
-<Base title={pageTitle} description={description} type="profile" jsonLd={jsonLd} crumbs={crumbs} pageType="ProfilePage">
+<Base title={pageTitle} description={description} type="profile" jsonLd={faqLd ? [jsonLd, faqLd] : jsonLd} crumbs={crumbs} pageType="ProfilePage">
   <article class="column poet" data-pagefind-body={en || undefined} data-pagefind-filter="type:poet" data-pagefind-meta={`title:${en ? `${d.name.en} · ${d.name.pa}` : d.name.pa}`}>
     {en && <meta data-pagefind-meta="pa[content]" content={d.name.pa} />}
     <header class="poet__head">
@@ -141,6 +155,21 @@ const initial = new Intl.Segmenter().segment(d.name.pa)[Symbol.iterator]().next(
       </div>
     </header>
 
+    {famous.length > 0 && (
+      <section class="section-block famous" aria-labelledby="poet-famous">
+        <h2 id="poet-famous"><T k="engage.famousPoet" /></h2>
+        <ul class="famous-list">
+          {famous.map((p) => (
+            <li class="famous-card">
+              <a class="famous-card__title" href={localePath(locale, `/poems/${p.id}`)}><Pa t={p.data.title} /></a>
+              {en && p.data.title_en && <span class="famous-card__roman" lang="en">{p.data.title_en}</span>}
+              <span class="famous-card__line"><Pa t={firstLineOf(p)} /></span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
     {en ? (
       <div class="prose" lang="en" dir="ltr"><Content /></div>
     ) : (
@@ -204,6 +233,18 @@ const initial = new Intl.Segmenter().segment(d.name.pa)[Symbol.iterator]().next(
             )
           ))}
         </ul>
+      </section>
+    )}
+
+    {faq.length > 0 && (
+      <section class="section-block faq" aria-labelledby="poet-faq">
+        <h2 id="poet-faq"><T k="engage.faq" /></h2>
+        {faq.map((x, i) => (
+          <details class="faq__item" open={i === 0}>
+            <summary lang="en" dir="ltr">{x.q}</summary>
+            <p lang="en" dir="ltr">{x.a}</p>
+          </details>
+        ))}
       </section>
     )}
 

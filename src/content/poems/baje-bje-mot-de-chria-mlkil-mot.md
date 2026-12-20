@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "باجے بجے موتِ دے چڑیا ملکئل موتُ"
+title_en: "Baje Baje Maut De Charrya Malkul Maut"
 verses:
   - text: "باجے بجے موتِ دے چڑیا ملکئل موتُ ۔۔\nگھنن واہیں جیندڑی ڈھاہن واہیں کوٹ ۔۔"
 source:

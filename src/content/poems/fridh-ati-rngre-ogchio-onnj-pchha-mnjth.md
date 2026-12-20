@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ اتی رنگڑے وگچیو وننجِ پچھا منجٹھ"
+title_en: "Farida Ati Rangrre Vagchiyo Vannj Puchha Manjith"
 verses:
   - text: "فریدہ اتی رنگڑے وگچیو وننجِ پچھا منجٹھ ۔۔\nٹکے تول بکانودی سو گولی رلندی دٹھّ ۔۔"
 source:

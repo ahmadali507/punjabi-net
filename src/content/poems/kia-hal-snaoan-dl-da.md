@@ -2,6 +2,8 @@
 poet: khwaja-ghulam-farid
 form: kafi
 title: "کیا حال سُناواں دل دا"
+featured: true
+title_en: "Kya Haal Sunawan Dil Da"
 verses:
   - text: "کیا حال سُناواں دل دا\nکوئی محرم راز نہ مِلدا"
   - text: "مونہہ دھوڑ مٹی سرپایم\nسارا ننگ نموز ونجایم\nکوئی پُچھن نہ ویڑھے آیم\nہتھوں اُلٹا عالم کِھلدا"
@@ -16,3 +18,5 @@ source:
   url: "https://wikisource.org/wiki/%DA%A9%DB%8C%D8%A7_%D8%AD%D8%A7%D9%84_%D8%B3%D9%8F%D9%86%D8%A7%D9%88%D8%A7%DA%BA_%D8%AF%D9%84_%D8%AF%D8%A7"
 verification_note: "Transcribed from Wikisource, where the text is marked public domain (PD-old). Not yet checked against a printed edition."
 ---
+
+A kafi by Khwaja Ghulam Farid with the refrain "Kya haal sunawan dil da, koi mehram raaz na milda", "how can I tell what my heart is going through? I find no one to share the secret". A mehram is a trusted confidant. She has put dust on her head and lost all honour, no one comes to ask after her, and the world laughs. Thousands of healers bring their medicines but none understands her heart. He recalls Sassi left alone when Punnun went to Kech, and Majnun begging Laila to lift the curtain of her litter just once. The heart longs for the city of love, but the road there is very hard.

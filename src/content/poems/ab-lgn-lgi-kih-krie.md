@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "اب لگن لگی کیہ کریے"
+title_en: "Ab Lagan Lagi Kih Kariye"
 verses:
   - text: "اب لگن لگی کیہ کریے، نہ جی سکیے نہ مریے"
     refrain: true

@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا چیری مسلمان دی، ہندو توں قربان"
+title_en: "Bulleya Cheri Musalman Di, Hindu Ton Qurban"
 verses:
   - text: "بلھیا چیری مسلمان دی، ہندو توں قربان ۔\nدوہاں توں پانی وار پی، جو کرے بھگوان ۔"
 source:

@@ -2,6 +2,8 @@
 poet: baba-farid
 form: shalok
 title: "کاگا چونڈ نہ پنجرہ"
+featured: true
+title_en: "Kaga Chond Na Pinjra"
 verses:
   - text: "کاگا چونڈ نہ پنجرہ\nبس اے تاں اُڈ جا\nجِت پنجرے میرا شَوہ\nوسّے ماس نہ تِدوں کھا"
 source:
@@ -12,3 +14,5 @@ work:
   id: shalok-baba-farid
   n: 92
 ---
+
+A shalok by Baba Farid that is the companion to his famous "Kaga karang dhandholiya". It reads "Kaga chond na pinjra, bas ae taan ud ja", "crow, do not peck at this cage of bones; if you can, fly away". The body is a pinjra, a cage, and the crow picking at it is death or decay. The second half gives the reason: in the cage where my Lord lives, do not eat that flesh. Farid sees the body, however wasted, as sacred because God dwells in it. The two crow shaloks are among the most quoted of all Farid's verses, and both are in the Guru Granth Sahib.

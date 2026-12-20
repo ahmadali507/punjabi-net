@@ -2,6 +2,7 @@
 poet: sain-maula-shah
 form: kafi
 title: "وے مترا چھڈ وینی"
+title_en: "Ve Mittra Chhad Veeni"
 verses:
   - text: "بھج گئیاں میریاں ونگاں،\nوے مترا چھڈ وینی ۔"
   - text: "کر اقرار نہ جوگی بہڑے،\nسندراں رانی رہی لیندی ہوڑے،\nکوڑے قول ملنگاں،\nوے مترا چھڈ وینی ۔"

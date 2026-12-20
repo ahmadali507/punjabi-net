@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "مینوں چھڈّ گئے آپ لدّ گئے میں وچ کی تقصیر"
+title_en: "Mainu Chhad Gaye Aap Ladd Gaye Main Vich Ki Taqseer"
 verses:
   - text: "مینوں چھڈّ گئے آپ لدّ گئے میں وچ کی تقصیر ۔\nراتیں نیند نہ دن سکھ ستی اکھیں پلٹیا نیر ۔"
   - text: "چھویاں (توپاں) تے تلواراں کولوں عشقَ دے تکھے تیر ۔\nعشقے جیڈ نہ ظالم کوئی ایہہ زحمت بے پیر ۔"

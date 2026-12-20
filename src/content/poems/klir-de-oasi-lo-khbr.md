@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "کلیر دے واسی لؤ خبر"
+title_en: "Kalyar De Vasi Lao Khabar"
 verses:
   - text: "کلیر دے واسی لؤ خبر ۔"
   - text: "مجھ برہنیا کی پتّ راکھو،\nنرت سرت کا مت ڈر لاگو،\nتم صاحب ہم داسے ۔"

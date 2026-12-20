@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جاں لوبھ تاں نیہنہ کیا"
+title_en: "Jan Lobh Tan Nehnh Kya"
 verses:
   - text: "جاں لوبھ تاں نیہنہ کیا\nلُب تاں کُوڑا نینہہ\nکِچر جھٹ لنگھائیے\nچھپر ٹُٹے مینہہ"
 source:

@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "نانک دنیا بھسُ رنگُ بھسو ہو بھسُ کھیہہ"
+title_en: "Nanak Duniya Bhas Rang Bhaso Hu Bhas Kheh"
 verses:
   - text: "نانک دنیا بھسُ رنگُ بھسو ہو بھسُ کھیہہ ۔۔\nبھسو بھسُ کماونی بھی بھسُ بھریئے دیہہ ۔۔\nجا جیؤ وچہہ کڈھیئے بھسو بھریا جائ ۔۔\nاگے لیکھے منگیئے ہور دسونی پائِ ۔۔1240)۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "مینڈی دل رانجھن راون منگے"
+title_en: "Maindi Dil Ranjhan Ravan Mange"
 verses:
   - text: "مینڈی دل رانجھن راون منگے ۔1۔رہاؤ۔"
   - text: "جنگل بیلے پھراں ڈھونڈھیندی،\nرانجھن میرے سنگے ۔1۔"

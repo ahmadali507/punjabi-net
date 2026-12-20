@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ سائیا سکا ویکھ کے، لوک جانے درویس"
+title_en: "Farida Saiya Sakka Vekh Ke, Lok Jane Darves"
 verses:
   - text: "فریدہ سائیا سکا ویکھ کے، لوک جانے درویس ۔۔\nاندر بھریا مانسلی، باہرِ کوڑا ویس ۔۔"
 source:

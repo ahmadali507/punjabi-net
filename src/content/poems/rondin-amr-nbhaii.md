@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: kafi
 title: "روندیں عمر نبھائی"
+title_en: "Rondin Umar Nibhai"
 verses:
   - text: "روندیں عمر نبھائی\nیار دی خبر نہ کائی"
   - text: "بھاگ سہاگ سنگار ونجایم\nدِلوں وساریا ماہی\nدُور گیا ول آیا ناہیں\nمرساں کھا کر پھاہی"

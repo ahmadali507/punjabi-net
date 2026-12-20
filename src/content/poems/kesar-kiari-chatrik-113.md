@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "دوہڑا"
+title_en: "Dohra"
 verses:
   - text: "نظر-فریب\nپریتم بن گیا،\nنہ لبھا، نہ ڈٹھا ۔"
   - text: "جس نوں پچھیا،\nاوہو آکھے،\nمٹھا،\nمٹھیوں مٹھا ۔"

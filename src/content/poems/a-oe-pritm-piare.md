@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "آ وے پریتم پیارے"
+title_en: "Aa Ve Pritam Pyare"
 verses:
   - text: "آ وے پریتم پیارے،\nایڈا کیوں چر لایا ۔"
   - text: "توڑی پریت پرانی سانوں چاہے بھلایا،\nکھولھے وال سرے دے تن ببھوت رمایا،\nتیرے درشن کارن میں تاں جوگ کمایا ۔"

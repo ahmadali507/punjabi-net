@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "کیا کیتو ایتھے آئِ کے"
+title_en: "Kya Keeto Ethe Aa Ke"
 verses:
   - text: "کیا کیتو ایتھے آئِ کے،\nکیا کرسیں اتھے جائ کے ۔1۔رہاؤ۔"
   - text: "نہ تیں تمبن تمبیا،\nنہ تیں پننجن پننجیا،\nنہ لیتو سوت کتائ کے ۔1۔"

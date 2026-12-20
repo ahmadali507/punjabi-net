@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا اچھے دن تے پچھے گئے، جب ہر سے کیا نہ ہیت"
+title_en: "Bulleya Achhe Din Te Pichhe Gaye, Jab Har Se Kiya Na Heet"
 verses:
   - text: "بلھیا اچھے دن تے پچھے گئے، جب ہر سے کیا نہ ہیت ۔\nاب پچھتاوا کیا کرے، جب چڑیاں چگ گئی کھیت ۔"
 source:

@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "ماہی کارن ہیر سیال"
+title_en: "Mahi Karan Heer Sial"
 verses:
   - text: "ماہی کارن ہیر سیال،\nروپ وٹا کے آیا ہے ۔\nشکل نورانی حسن کمال،\nاج لٹکیندا آیا ہے ۔"
   - text: "صاحب تخت ہزارے دا،\nمالک عالم سارے دا،\nہویا شوق نظارے دا،\nلئے مکھ ناد وجایا ہے ۔"

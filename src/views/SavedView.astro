@@ -1,0 +1,17 @@
+---
+/** /saved and /pa/saved: the reader's own reading list, kept in their browser (src/scripts/engage.ts). Not indexed. */
+import Base from '~/layouts/Base.astro';
+import T from '~/components/T.astro';
+import { asLocale, localePath, t } from '~/i18n';
+
+const locale = asLocale(Astro.currentLocale);
+---
+<Base title={t(locale, 'engage.saved')} noindex noAlternates>
+  <section class="column saved-page">
+    <h1><T k="engage.saved" /></h1>
+    <p class="muted"><T k="engage.savedLede" /></p>
+    <ul class="saved-list" data-saved-list data-remove={t(locale, 'engage.remove')}></ul>
+    <p class="saved-empty" data-saved-empty><T k="engage.savedEmpty" /></p>
+    <p class="button-row"><a class="button" href={localePath(locale, '/poems')} data-random><T k="engage.randomCta" /></a></p>
+  </section>
+</Base>

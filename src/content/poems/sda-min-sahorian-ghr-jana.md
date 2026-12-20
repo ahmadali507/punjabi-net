@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "سدا میں ساہوریاں گھر جانا"
+title_en: "Sada Main Sahuriyan Ghar Jana"
 verses:
   - text: "سدا میں ساہوریاں گھر جانا،\nنی مل لؤ سہیلڑیؤ ۔"
     refrain: true

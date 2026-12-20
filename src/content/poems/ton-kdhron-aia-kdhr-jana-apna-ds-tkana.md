@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "توں کدھروں آیا کدھر جانا، اپنا دسّ ٹکانا"
+title_en: "Toon Kidhron Aaya Kidhar Jana, Apna Dass Tikana"
 verses:
   - text: "توں کدھروں آیا کدھر جانا، اپنا دسّ ٹکانا ۔\nجس ٹھانے دا توں مان کریں، تیرے نال نہ جاسی ٹھانا ۔"
     refrain: true

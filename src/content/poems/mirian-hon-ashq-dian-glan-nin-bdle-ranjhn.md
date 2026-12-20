@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میریاں ہون عشقَ دیاں گلاں، نیں بدلے رانجھن دے"
+title_en: "Meriyan Hon Ishq Diyan Gallan, Ni Badle Ranjhan De"
 verses:
   - text: "میریاں ہون عشقَ دیاں گلاں، نیں بدلے رانجھن دے ۔"
   - text: "ایس عشقَ دے کٹھن پواڑے، بڈّ بڈیرے سولی چاڑھے،\nہور لہائیاں کھلاں، نیں بدلے رانجھن دے ۔"

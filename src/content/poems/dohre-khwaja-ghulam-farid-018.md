@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "کجلے سرخی مار مکایا چا دلبر دلڑی لٹی"
+title_en: "Kajle Surkhi Maar Mukaya Cha Dilbar Dilri Lutti"
 verses:
   - text: "کجلے سرخی مار مکایا چا دلبر دلڑی لٹی ۔\nنین اویڑے جادوگر ہن پئی نازاں دی کٹھی ۔"
   - text: "آرام تمام گیا کائی ایجھیں برچھی عشقَ دی چھٹی ۔\nیار فرید آ سمبھالے کرے ہار سنگار ول مٹھی ۔"

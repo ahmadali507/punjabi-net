@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ اکنا متِ خدائِ دی اکنا منگ لئی"
+title_en: "Farida Ikna Mat Khudai Di Ikna Mang Lai"
 verses:
   - text: "فریدہ اکنا متِ خدائِ دی اکنا منگ لئی ۔۔\nاک دتی مول ن دھندے، جیوں پتھر بوند پئی ۔۔"
 source:

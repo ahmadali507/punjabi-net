@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "آکھ نیں مائی آکھ نیں"
+title_en: "Aakh Ni Mai Aakh Ni"
 verses:
   - text: "آکھ نیں مائی آکھ نیں،\nمیرا حالَ سائیں اگے آکھُ نیں ۔1۔رہاؤ۔"
   - text: "پریم دے دھاگے انتر لاگے،\nسولاں سیتی ماس نیں ۔1۔"

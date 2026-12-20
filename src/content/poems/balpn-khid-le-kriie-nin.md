@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "بالپن کھیڈ لے کڑیئے نیں"
+title_en: "Baalpan Khed Le Kuriye Ni"
 verses:
   - text: "بالپن کھیڈ لے کڑیئے نیں،\nتیرا اج کہ کلھ مکلاوا ۔رہاؤ۔"
   - text: "کھینوڑا کھڈندیئے کڑیئے،\nکنُ سوئنے دا والا،\nساہرڑے گھرِ البت جانا،\nپیئیے کوڑا دعویٰ ۔1۔"

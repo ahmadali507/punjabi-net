@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "گھڑی گھڑی گھڑیال کہ واجے قحط ہے"
+title_en: "Ghari Ghari Gharyal Ke Vaje Qahat Hai"
 verses:
   - text: "گھڑی گھڑی گھڑیال کہ واجے قحط ہے\nبہتی گئی وہائِ کہ تھوڑی رہت ہے\nسائی بیگِ سمال کہ جم کی رار ہے\nوجیدا جم کے ہاتھ غلیل پٹاکا پار ہے ۔"
 source:

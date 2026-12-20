@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "پردہ کس توں راکھیدا"
+title_en: "Parda Kis Ton Rakhida"
 verses:
   - text: "پردہ کس توں راکھیدا ۔\nکیوں اوہلے بہہ بہہ جھاکی دا ۔"
     refrain: true

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "ٹک بوجھ من میں کؤن ہے"
+title_en: "Tuk Boojh Man Mein Kaun Hai"
 verses:
   - text: "ٹک بوجھ من میں کؤن ہے،\nسبھ دیکھُ آواگؤن ہے ۔"
   - text: "من اؤر ہے تن اؤر ہے،\nمن کا وسیلہ پؤن ہے ۔رہاؤ۔"

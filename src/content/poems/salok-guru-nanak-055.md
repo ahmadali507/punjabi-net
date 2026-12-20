@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "مٹی مسلمان کی پیڑے پئی کمہیار"
+title_en: "Mitti Musalman Ki Perre Pai Kumhiar"
 verses:
   - text: "مٹی مسلمان کی پیڑے پئی کمہیار ۔۔\nگھڑِ بھانڈے اٹا کیا جلدی کرے پکار ۔۔\nجلِ جلِ رووے بپڑی جھڑِ جھڑِ پوہِ انگیار ۔۔\nنانک جنِ کرتے کارنُ کیا سو جانے کرتارُ ۔۔"
 source:

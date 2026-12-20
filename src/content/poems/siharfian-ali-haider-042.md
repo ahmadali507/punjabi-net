@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "کاف-کوک مینڈی سن صاحب مینڈے"
+title_en: "Kaaf-Kook Maindi Sun Sahib Mainde"
 verses:
   - text: "کاف-کوک مینڈی سن صاحب مینڈے،\nکوکاں اس کوکاک دیاں ۔\nایس نمانی کٹھی آجز،\nگلیاں وچّ رلاک دیاں ۔\nپاک شکار دی ہڈی آں میں بھی،\nپالی تینڈڑی لاک دیاں ۔\nجے اصحاباں کہپھ دی تھیون،\nحیدر صاحب پاک دیاں ۔22۔"
 source:

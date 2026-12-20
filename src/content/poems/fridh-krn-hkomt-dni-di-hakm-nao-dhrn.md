@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ کرن حکومت دنی دی حاکم ناؤ دھرنّ"
+title_en: "Farida Karan Hukumat Duni Di Hakim Naon Dharann"
 verses:
   - text: "فریدہ کرن حکومت دنی دی حاکم ناؤ دھرنّ ۔۔\nاگے دھاؤل پیادیاں پچھے کوت چلنّ ۔۔\nچڑھ چلن سکھ واہنی اپر چور جھلنّ ۔۔\nسیج وچھاون پاہرو جتھے جائ سونّ ۔۔\nتناں جناں دیاں ڈھیریاں دوروں پئیاں دسنّ ۔۔"
 source:

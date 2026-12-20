@@ -279,3 +279,14 @@ export function chaptersOf(parts: Poem[]): { title: string; from: number; to: nu
   }
   return out;
 }
+
+/**
+ * A stanza of a continuous narrative (a qissa, var, jangnama or baran maah): read on its work's page, which holds
+ * the whole text, so the stanza page is not indexed (SEO audit 2026-12-20). Poems in collections are indexed.
+ */
+export async function isNarrativePart(poem: Poem): Promise<boolean> {
+  if (!poem.data.work) return false;
+  const works = await getWorks();
+  const w = works.find((x) => x.id === poem.data.work!.id.id);
+  return Boolean(w && (w.data.kind === 'qissa' || ['var', 'jangnama', 'baran-maah'].includes(w.data.form?.id ?? '')));
+}

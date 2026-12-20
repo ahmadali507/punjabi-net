@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "کوڑُ بولِ مردارُ کھائِ"
+title_en: "Koorr Bol Murdar Khaye"
 verses:
   - text: "کوڑُ بولِ مردارُ کھائِ ۔۔\nاوری نو سمجھاونِ جائ ۔۔\nمٹھا آپِ مہائے ساتھے ۔۔\nنانک ایسا آگوُ جاپے ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "سائیں سائیں کریندیاں ماں پیو ہڑیندیاں"
+title_en: "Sain Sain Karendiyan Maan Pyo Harendiyan"
 verses:
   - text: "سائیں سائیں کریندیاں ماں پیو ہڑیندیاں،\nکوئی نیہڑا لائیو ۔\nول گھرِ وننجن کیہا وے ماہیا ۔رہاؤ۔"
   - text: "ہیرے نوں عشقَ چروکا آہا،\nجاں آہی ددھِ واتی ۔"

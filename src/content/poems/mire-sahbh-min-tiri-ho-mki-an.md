@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "میرے صاحبہ میں تیری ہو مکی آں"
+title_en: "Mere Sahiba Main Teri Ho Mukki Aan"
 verses:
   - text: "میرے صاحبہ میں تیری ہو مکی آں ۔رہاؤ ۔"
   - text: "منہُ نہ وساریں توں مینوں میرے صاحبہ،\nہرِ گلوں میں چکی آں ۔1۔"

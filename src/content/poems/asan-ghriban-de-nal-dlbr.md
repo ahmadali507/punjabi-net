@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "اساں غریباں دے نال دلبر"
+title_en: "Asan Gharibaan De Naal Dilbar"
 verses:
   - text: "اساں غریباں دے نال دلبر چنڑی کیتوئی ۔\nاگے پچھے ہے گل تسانڈے، جیویں ونیئی تیویں پال ۔\n'ننہنُ اکربُ' اہا اشارت، ورق ہجر دا وال ۔\nسچل کون ہے امر سبھائی، جو شان دے وچ جال ۔"
 source:

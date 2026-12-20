@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میں غلام تیری سدا"
+title_en: "Main Ghulam Teri Sada"
 verses:
   - text: "میں غلام تیری سدا،\nسائیں جاندا پیاریا،\nبھاویں جان نہ جان ۔"
   - text: "میریاں تیرے نال بہاراں،\nرلمل طعنے دین ہزاراں،\nمیرا دین ایمان ۔"

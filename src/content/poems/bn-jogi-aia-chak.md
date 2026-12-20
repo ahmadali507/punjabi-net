@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "بن جوگی آیا چاک"
+title_en: "Ban Jogi Aaya Chaak"
 verses:
   - text: "بن جوگی آیا چاک،\nمینڈی سکدی جند نت درس نوں،\nپھیر سلیٹی دے بھاگ ۔"
   - text: "دیکھو اسدی خاص نشانی،\nببھوت رمایا اﷲ نشانی،\nسر پر تاج لولاک ۔"

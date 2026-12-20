@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "میں ویساں جوگی دے نال، متھے تلک لگا کے"
+featured: true
+title_en: "Main Vesan Jogi De Naal"
 verses:
   - text: "میں ویساں نہ رہساں ہوڑے، کون کوئی میں جاندی نوں موڑے،\nمینوں مڑنا ہویا محال، سر تے مہنا چا کے،\nمیں ویساں جوگی دے نال، متھے تلک لگا کے ۔"
   - text: "جوگی نہیں ایہہ دل دا میتا، بھلّ گئی میں پیار کیوں کیتا،\nمینوں رہی نہ کجھ سنبھال، اس دے درشن پا کے،\nمیں ویساں جوگی دے نال، متھے تلک لگا کے ۔"
@@ -27,3 +29,5 @@ work:
   id: kafian-bulleh-shah
   n: 96
 ---
+
+In this long kafi by Bulleh Shah the refrain is "Main vesan jogi de naal, mathe tilak laga ke", "I will go with the jogi, a tilak on my forehead". It draws on the part of the Heer Ranjha story where Ranjha returns disguised as a jogi, a wandering ascetic with rings in his ears, and comes begging at Heer's door. Heer says nobody can turn her back; people call her mad, but she has recognised the jogi. Bulleh Shah makes the meaning plain: this beloved is no ordinary man but divine light, who plays the flute of the unstruck sound (anhad). Heer, the soul, says she is married to the jogi, whatever the qazis and the world may say.

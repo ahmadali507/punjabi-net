@@ -2,6 +2,7 @@
 poet: sain-labhu-shah
 form: dohra
 title: "بن کرسان حلّ جوڑ عشقَ دا، واہ گھسا بھرم دا پاڑا"
+title_en: "Ban Kirsan Hal Jor Ishq Da, Vaah Ghasa Bharam Da Paara"
 verses:
   - text: "بن کرسان حلّ جوڑ عشقَ دا، واہ گھسا بھرم دا پاڑا ۔\nاتے بیج محبت دا پھیر بیجیں؛ ٹٹے موہ ہنکار دا جاڑا ۔"
   - text: "تصور پیر دا پانی دیویں، تیرا فصل نہ ہووے ماڑا ۔\nوڈھّ حرص دی کھیتی لبھو، پھر گاہ نفس کھلواڑا ۔"

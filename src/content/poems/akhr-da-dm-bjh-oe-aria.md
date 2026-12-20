@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "آخر دا دم بجھ، وے اڑیا"
+title_en: "Aakhir Da Dam Bujh, Ve Arya"
 verses:
   - text: "آخر دا دم بجھ، وے اڑیا ۔رہاؤ۔"
   - text: "ساری عمر وننجایا ایویں،\nباقی رہیا نہ کجھ وے اڑیا ۔1۔"

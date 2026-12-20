@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "رُت پھری ون کنبیا"
+title_en: "Rut Phiri Van Kanbya"
 verses:
   - text: "رُت پھری ون کنبیا\nپت جھڑیں جھڑ پائیں\nچارے کُنڈاں ڈُھونڈیاں\nرہن کتھاوں ناہیں"
 source:

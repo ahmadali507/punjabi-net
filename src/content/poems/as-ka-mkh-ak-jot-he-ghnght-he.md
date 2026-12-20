@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "اس کا مکھ اک جوت ہے، گھنگھٹ ہے سنسار"
+title_en: "Us Ka Mukh Ik Jot Hai, Ghunghat Hai Sansar"
 verses:
   - text: "اس کا مکھ اک جوت ہے، گھنگھٹ ہے سنسار ۔\nگھنگھٹ میں وہ چھپّ گیا، مکھ پر آنچل ڈار ۔"
 source:

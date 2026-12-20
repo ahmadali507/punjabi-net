@@ -2,6 +2,7 @@
 poet: sain-labhu-shah
 form: dohra
 title: "سبھ جنساں دا بی گھر تیرے، نالے موسم ہے بیائی"
+title_en: "Sabh Jinsan Da Bee Ghar Tere, Naale Mausam Hai Biyai"
 verses:
   - text: "سبھ جنساں دا بی گھر تیرے، نالے موسم ہے بیائی ۔\nبیج فصل کم آوے تیرے، کیوں ڈھلّ بیجن وچ لائی ۔"
   - text: "حلّ چھڈّ توں وہلا بیٹھوں، تینوں غفلت پئی سیاہی ۔\nپئی بھوں دا جدوں پے گیا ہالہ، لبھو رو رو دیں دہائی ۔"

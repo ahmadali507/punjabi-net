@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میں تو پائن پرط مناؤں"
+title_en: "Main To Payin Parat Manaun"
 verses:
   - text: "میں تو پائن پرط مناؤں،\nپیارے رسو نہ ۔"
   - text: "اب کی بار پیا جے مانے،\nمجھ برہن کو چیری جانے،\nتن من گھول گھماؤں،\nپیارے رسو نہ ۔"

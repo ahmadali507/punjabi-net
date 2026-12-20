@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "مرویساں ایہہ درد کوکیندی کیوں دلبر دلڑی چاتی"
+title_en: "Marvesan Eh Dard Kukendi Kyun Dilbar Dilri Chati"
 verses:
   - text: "مرویساں ایہہ درد کوکیندی کیوں دلبر دلڑی چاتی ۔\nنیر ہزاراں ٹھنڈے ساہ ہن نت ہجر دی کاتی ۔"
   - text: "توڑے سے سے منتاں کیتم آ پائی یار ن جھاتی ۔\nیار فرید آئم ویڑے ہن ساڈی ختم حیاتی ۔"

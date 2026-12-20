@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "پاوینگا دیدارُ صاحبُ دا"
+title_en: "Paavenga Deedar Sahib Da"
 verses:
   - text: "پاوینگا دیدارُ صاحبُ دا،\nفقیرا ہور بھی نیواں ہوئِ ۔1۔رہاؤ۔"
   - text: "ٹوپی میلی سابنُ تھوڑا،\nبہہ کنارے دھوئ ۔1۔"

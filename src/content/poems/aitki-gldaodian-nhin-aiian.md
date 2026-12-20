@@ -2,6 +2,7 @@
 poet: bhai-vir-singh
 form: nazm
 title: "ایتکی گلداؤدیاں نہیں آئیاں"
+title_en: "Aitki Guldaudiyan Nahin Aaiyan"
 verses:
   - text: "پرشن-"
   - text: "چھت-بگیچے ایس سال ہن\nسننجاں کیوں ورتائیاں ؟\nگلداؤدیاں اگے وانگو\nکیوں ایتھے نہیں آئیاں ؟"

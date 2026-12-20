@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "تن سمند منسا لہرُ ارُ تارو ترہِ انیک"
+title_en: "Tan Samund Mansa Lahar Ar Taaro Trah Anek"
 verses:
   - text: "تن سمند منسا لہرُ ارُ تارو ترہِ انیک ۔۔\nتے برہی کیوں جیوتے جِ آہے ن کرتے ایک ۔۔"
 source:

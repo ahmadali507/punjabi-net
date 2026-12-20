@@ -2,6 +2,7 @@
 poet: sultan-bahu
 form: bait
 title: "دَلیلاں چھوڑ وجُودوں ہو ہُشیار فقیرا ہُو"
+title_en: "Daleelan Chhod Wajoodon Ho Hushiyar Faqira Hu"
 verses:
   - text: "دَلیلاں چھوڑ وجُودوں ہو ہُشیار فقیرا ہُو\nبنھ توکّل پنچھی اُڈدے پَلّے خرچ نہ زیرا ہُو\nروزی روز اُڈ کھان ہمیشہ کردے نہیں ذخیرہ ہُو\nمَولا خرچ پُچاوے باہُو جو پتھر وچ کِیڑا ہُو"
 source:

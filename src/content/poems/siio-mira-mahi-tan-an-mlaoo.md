@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "سئیؤ میرا ماہی تاں آنِ ملاوو"
+title_en: "Saiyo Mera Mahi Taan Aan Milavo"
 verses:
   - text: "سئیؤ میرا ماہی تاں آنِ ملاوو،\nکاہلِ ہوئیاں گھنی ۔1۔رہاؤ۔"
   - text: "بابل کولوں داج نہ منگدی،\nماؤں ن منگدی مالوں ۔\nاکو رانجھنِ پلِ پلِ منگدی،\nچھٹے ہیر جنجالوں ۔1۔"

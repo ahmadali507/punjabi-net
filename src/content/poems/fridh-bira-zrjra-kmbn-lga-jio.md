@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ بیڑا زرجرا، کمبن لگا جیؤ"
+title_en: "Farida Berra Zarjara, Kamban Laga Jio"
 verses:
   - text: "فریدہ بیڑا زرجرا، کمبن لگا جیؤ ۔۔\nجے تجھ پار لنگھاونا، تاں آپِ مہانا تھیؤ ۔۔"
 source:

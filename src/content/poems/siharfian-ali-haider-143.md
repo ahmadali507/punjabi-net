@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "توئے-طوبیٰ قد تے کھد گلستاں"
+title_en: "Toye-Tooba Qad Te Khad Gulistan"
 verses:
   - text: "توئے-طوبیٰ قد تے کھد گلستاں،\nباغ بہشت جمال تھیا ۔\nسنبل زلفاں ؤ لب کوسر\nکھال سیاح بلال تھیا ۔\nنین جھروکھڑے، پلکاں چھجے،\nمومن نور مثال تھیا ۔\nرمزاں گمزے حوراں رزواں،\nحیدر ویکھ نہال تھیا ۔16۔"
 source:

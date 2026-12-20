@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "اِکناں اٹا اگلا"
+title_en: "Ikna Atta Agla"
 verses:
   - text: "اِکناں اٹا اگلا\nاِکناں ناہیں لُون\nاگّے گئے سِنجاپسن\nچوٹا کھاسی کون"
 source:

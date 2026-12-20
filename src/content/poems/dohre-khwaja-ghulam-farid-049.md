@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "قاصدا منّ نام خدا دا ونج مینڈے یار دی خدمت"
+title_en: "Qasida Mann Naam Khuda Da Vanj Mende Yaar Di Khidmat"
 verses:
   - text: "قاصدا منّ نام خدا دا ونج مینڈے یار دی خدمت ۔\nبے پرواہ پور ناز دلبر ہے ونج مینڈے دلدار دی خدمت ۔"
   - text: "عجز نیاز تے حالَ حقیقت ڈے غم دھوار دی خدمت ۔\nرہاں غلام فرید دل چانہدی گل رخسار دی خدمت ۔"

@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "الف-اکھیں دا حمزہ گمزا"
+title_en: "Alif-Akhin Da Hamza Ghamza"
 verses:
   - text: "الف-اکھیں دا حمزہ گمزا،\nبرکنداز تپھنگ دا اے ۔\nگوڑے کوہڑے دے تیر چلیندا،\nبڑا بہادر جنگ دا اے ۔\nوچ رکو' سجود مراکب،\nفتح نیناں دی منگدا اے ۔\nحیدر ڈھولن بانہہ پکڑی،\nڈگڑا ٹوٹڑا ونگ دا اے ۔29۔"
 source:

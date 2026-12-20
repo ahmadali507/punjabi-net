@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "من میں لاگی سانگ صابر پیا"
+title_en: "Man Mein Laagi Saang Sabir Piya"
 verses:
   - text: "من میں لاگی سانگ صابر پیا،\nمن میں لاگی سانگ ۔\nکیا کروں کت جا کہوں،\nمورے من میں لاگی سانگ ۔"
   - text: "پیتم گوکل کوؤ جا سناوے،\nبن پیتم موہے چین نہ آوے،\nکر جوڑوں پگ سیس دھروں،\nمورے من میں لاگی سانگ ۔"

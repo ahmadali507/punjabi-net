@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "مت ہوندی ہوئے ایانا"
+title_en: "Mat Hondi Hoye Ayana"
 verses:
   - text: "مت ہوندی ہوئے ایانا\nتان ہوندے ہوئے نِتانا\nاَن ہوندے آپ ونڈائے\nکوئی ایسا بھگت سدائے"
 source:

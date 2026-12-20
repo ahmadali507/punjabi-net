@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "لؤبالی درگاہِ انت حساب ہے"
+title_en: "Laubali Dargah Ant Hisab Hai"
 verses:
   - text: "لؤبالی درگاہِ انت حساب ہے\nجنِ جنِ اوڑک سادھیا تیئی خراب ہے\nکیتی گئی وجائِ ن آئیو وتِ پھر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

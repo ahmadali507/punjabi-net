@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا عاشق ہوئیوں ربّ دا، ملامت ہوئی لاکھ"
+title_en: "Bulleya Aashiq Hoyon Rabb Da, Malamat Hoyi Lakh"
 verses:
   - text: "بلھیا عاشق ہوئیوں ربّ دا، ملامت ہوئی لاکھ ۔\nلوک کافر کافر آکھدے، توں آہو آہو آکھ ۔"
 source:

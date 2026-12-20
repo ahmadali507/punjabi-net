@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ جنگل دتا سوونا، ارُ اندھیاری گور"
+title_en: "Farida Jangal Ditta Soovna, Ar Andhiari Gor"
 verses:
   - text: "فریدہ جنگل دتا سوونا، ارُ اندھیاری گور ۔۔\nمٹی مٹی رل گئی اتے پؤسی ہور ۔۔"
 source:

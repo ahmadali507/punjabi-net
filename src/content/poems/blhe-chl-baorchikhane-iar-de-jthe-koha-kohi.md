@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلہے چل باورچیخانے یار دے، جتھے کوہا کوہی ہو"
+title_en: "Bulleh Chal Bawarchikhane Yaar De, Jitthe Koha Kohi Ho"
 verses:
   - text: "بلہے چل باورچیخانے یار دے، جتھے کوہا کوہی ہو ۔\nاوتھے موٹے کسن بکرے، توں لسا ملے نہ ڈھو ۔"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "بھنی گھڑی سونوی ٹٹی ناگر لجّ"
+title_en: "Bhanni Ghari Savanavi Tuti Naagar Laj"
 verses:
   - text: "بھنی گھڑی سونوی ٹٹی ناگر لجّ ۔۔\nعزرائیل فریستا کے گھرِ ناٹھی اج ۔۔\nگھنن آیا جند کوُ اکا کریسی پج ۔۔"
 source:

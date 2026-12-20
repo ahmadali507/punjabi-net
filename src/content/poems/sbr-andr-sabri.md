@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "صبر اندر صابری"
+title_en: "Sabr Andar Sabri"
 verses:
   - text: "صبر اندر صابری\nتن اندر جالیں\nہون نجیک خداءِ دے\nبھیت نہ کِسے دین"
 source:

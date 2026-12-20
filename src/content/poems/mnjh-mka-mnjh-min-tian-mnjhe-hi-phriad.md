@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "منجھِ مکا منجھِ میں تیاں منجھے ہی پھریاد"
+title_en: "Manjh Makka Manjh Main Tiyan Manjhe Hi Phariyad"
 verses:
   - text: "منجھِ مکا منجھِ میں تیاں منجھے ہی پھریاد ۔۔\nنیاو منجھاؤ نکلے منجھے پاونج دادِ ۔۔"
 source:

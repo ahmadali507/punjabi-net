@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "دوہڑا"
+title_en: "Dohra"
 verses:
   - text: "دل چندرے نوں،\nکیہا بتیرا،\n(وے توں) نہ منگ نین نلجے،"
   - text: "ساری دنیاں\n(جنہاں) تک تک جھپ لئی،\n(پر) اڈنے اجے ن رجے،"

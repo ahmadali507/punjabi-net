@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "کسنوں میں آکھاں سئیؤ جند گئی"
+title_en: "Kisnu Main Aakhan Saiyo Jind Gayi"
 verses:
   - text: "کسنوں میں آکھاں سئیؤ جند گئی،\nنیں نت دے وچھوڑے نے مار لئی ۔"
   - text: "عشقَ دی بھاہ سینے وچ بھڑکے،\nسانگ حضر دی جگر وچ رڑکے،\nجو کجھ بیتی سوئی سر صحیح نیں ۔"

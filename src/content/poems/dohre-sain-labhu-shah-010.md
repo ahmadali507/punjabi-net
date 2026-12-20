@@ -2,6 +2,7 @@
 poet: sain-labhu-shah
 form: dohra
 title: "اے دل ڈول نہ رہو کھلوتا، اوہ پل وچ سبھ کجھ کردا"
+title_en: "Ae Dil Dol Na Raho Khalota, Oh Pal Vich Sabh Kujh Karda"
 verses:
   - text: "اے دل ڈول نہ رہو کھلوتا، اوہ پل وچ سبھ کجھ کردا ۔\nندیاں ٹبے اتے ٹبے ندیاں، ایہہ کم اوہدے سبھ گھر دا ۔"
   - text: "پھل والا پل وچ سکاوے، کرے گنا کانا سر دا ۔\nلبھو شاہ اوہدی بیپرواہیؤں، میرا ہر ویلے دل ڈردا ۔"

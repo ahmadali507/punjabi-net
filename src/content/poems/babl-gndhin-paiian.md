@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "بابل گنڈھیں پائیاں"
+title_en: "Babul Gandhin Paiyan"
 verses:
   - text: "بابل گنڈھیں پائیاں،\nدن تھوڑے، پائے،\nداج وہونی میں چلی،\nمکلاؤڑے آئے ۔1۔"
   - text: "یا مؤلا یا مؤلا،\nپھر ہے بھی مؤلا ۔1۔رہاؤ۔"

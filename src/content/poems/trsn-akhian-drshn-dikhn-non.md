@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "ترسن اکھیاں درشن دیکھن نوں"
+title_en: "Tarsan Akhiyan Darshan Dekhan Nu"
 verses:
   - text: "ترسن اکھیاں درشن دیکھن نوں،\nآن دیویں دیدار ۔"
   - text: "جے پیاریا میں بریاں مندیاں،\nاوڑک میں تیری بندیاں،\nدل توں نہ بسار ۔"

@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "ناز نہوڑے عشقَ دے غمزے ڈسّ کیں استاد سکھائے"
+title_en: "Naz Nihore Ishq De Ghamze Dass Kain Ustad Sikhaye"
 verses:
   - text: "ناز نہوڑے عشقَ دے غمزے ڈسّ کیں استاد سکھائے ۔\nبے پرواہی تریڑھی متھے کی اے جینہ سبق پڑھائے ۔"
   - text: "سرخی خون جگر دا پیندی چا کجلا فوج چڑھائے ۔\nسمجھ فرید کوں خاک قدماں دی اہا دلڑی مہز فدا اے ۔"

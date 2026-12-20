@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "ایویں گزری راتِ"
+title_en: "Aiven Guzri Raat"
 verses:
   - text: "ایویں گزری راتِ،\nکھیڈنِ نہ تھیا ۔رہاؤ۔"
   - text: "سبھے جاتی وڈیاں،\nنمانی فقیراں دی جاتِ ۔1۔"

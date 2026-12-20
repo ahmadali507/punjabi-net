@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "مینوں درد اولڑے دی پیڑ"
+title_en: "Mainu Dard Awalre Di Peerh"
 verses:
   - text: "مینوں درد اولڑے دی پیڑ ۔\nمینوں درد اولڑے دی پیڑ ۔"
   - text: "آ میاں رانجھا دے دے نظارہ معاف کریں تقصیر ۔\nمینوں درد اولڑے دی پیڑ ۔"

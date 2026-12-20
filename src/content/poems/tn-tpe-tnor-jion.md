@@ -2,6 +2,8 @@
 poet: baba-farid
 form: shalok
 title: "تن تپّے تنّور جئیوں"
+featured: true
+title_en: "Tan Tape Tanoor Jiyon"
 verses:
   - text: "تن تپّے تنّور جئیوں\nبالن ہڈ بلن"
   - text: "پیرِیں تھکاں سِرے جُلّاں\nجے مُو پِری مِلن"
@@ -13,3 +15,5 @@ work:
   id: shalok-baba-farid
   n: 119
 ---
+
+A shalok by Baba Farid about the burning of love: "Tan tape tanoor jiyon, baalan hadd balan", "the body burns like a clay oven, with bones for firewood". A tandoor is the clay oven used to bake bread in Punjabi homes, and the picture is of longing that consumes the lover from within. The second half shows how far love is willing to go: I would walk until my feet are worn out, and then walk on my head, if only I could meet my Beloved. The verse is a vivid picture of ishq, love for God, as total, burning devotion.

@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "پیا سانوں مندڑے بول نہ بول"
+title_en: "Piya Sanu Mandde Bol Na Bol"
 verses:
   - text: "پیا سانوں مندڑے بول نہ بول،\nمیں جان کراں بلہار،\nپیا سانوں مندڑے بول نہ بول ۔"
   - text: "اؤگنہاری نپٹ کمینی،\nجان سدکڑے میں تیں پر کینی،\nور پایا جگ ٹول،\nپیا سانوں مندڑے بول نہ بول ۔"

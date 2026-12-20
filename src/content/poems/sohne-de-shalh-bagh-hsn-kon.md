@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "سوہنے دے شالہ باغ ہسن کوں"
+title_en: "Sohne De Shala Baagh Husn Kon"
 verses:
   - text: "سوہنے دے شالہ باغ ہسن کوں، کوسا واؤ نہ لگے !\nہن دے عاشق اساں بھی نسے، عشقَ لاتوسے اگے ۔\nصورتَ سوہنی ویکھن نالے، تن سچل دا تگے !"
 source:

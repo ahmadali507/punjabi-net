@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "میں ول اکھیاں مول ن بھالیں تینڈے نین مریندے کاتی"
+title_en: "Main Wal Akhiyan Mool Na Bhalen Tainde Nain Marende Kati"
 verses:
   - text: "میں ول اکھیاں مول ن بھالیں تینڈے نین مریندے کاتی ۔\nہک ڈینہ بھل بھلیکے لائم اتے چیر سٹیو نے چھاتی ۔"
   - text: "پچھاں حکیم جراہ سیانے پٹیاں بدھاں ڈینہ راتی ۔\nصدقہ پیر فرید دا سائیں کڈاں رانجھن پیسی جھاتی ۔"

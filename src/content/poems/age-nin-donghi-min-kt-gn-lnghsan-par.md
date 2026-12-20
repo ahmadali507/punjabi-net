@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "آگے نیں ڈونگھی، میں کت گن لنگھساں پارِ"
+title_en: "Aage Nain Doonghi, Main Kit Gun Langhsan Paar"
 verses:
   - text: "آگے نیں ڈونگھی، میں کت گن لنگھساں پارِ ۔رہاؤ۔"
   - text: "راتِ انیری پندھِ دراڈا،\nساتھی نہیؤں نالِ ۔1۔"

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "کؤن کسے نال رسے"
+title_en: "Kaun Kise Naal Russe"
 verses:
   - text: "کؤن کسے نال رسے ۔رہاؤ۔"
   - text: "جہ ولّ ونجاں مؤت تتے ولّ،\nجیون کوئی ن دسے ۔1۔"

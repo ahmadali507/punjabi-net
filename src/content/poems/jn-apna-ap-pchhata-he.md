@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "جن اپنا آپ پچھاتا ہے"
+title_en: "Jin Apna Aap Pachhata Hai"
 verses:
   - text: "جن اپنا آپ پچھاتا ہے،\nسکھ چین سدا بدھ پاتا ہے ۔"
   - text: "چھڈّ کسرت جو کھرسند ہویا،\nوچ وہدت جا انند ہویا،\nاوہ گر کی نظر پسند ہویا،\nاس دنیاں نال کی ناطہ ہے ۔"

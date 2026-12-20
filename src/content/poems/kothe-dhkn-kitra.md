@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کوٹھے دُھکن کیتڑا"
+title_en: "Kothe Dhukan Ketrra"
 verses:
   - text: "کوٹھے دُھکن کیتڑا؟\nپر نِندڑی نِواڑ\nجو دینیہہ لدھے گانویں\nگئے دِلاڑ وِلاڑ"
 source:

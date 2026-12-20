@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "سرتِ کا تانا نرت کا بانا"
+title_en: "Surat Ka Tana Nirat Ka Bana"
 verses:
   - text: "سرتِ کا تانا نرت کا بانا،\nسچ کا کپڑا ون جندے نی ۔"
   - text: "کاہے کوں جھریں تے جھکھ ماریں،\nرام نام بن باجی ہاریں،\nجو بیجیا سو لن جندے نی ۔"

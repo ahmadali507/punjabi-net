@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "زلفاں کالیاں حسن اجائب کیتا عشقَ خریدے"
+title_en: "Zulfan Kaliyan Husn Ajaib Keeta Ishq Khareede"
 verses:
   - text: "زلفاں کالیاں حسن اجائب کیتا عشقَ خریدے ۔\nقاتل چشماں سرخی کجلا کیتم دید سہیدے ۔"
   - text: "نازک ٹورے ناز نہوڑے لٹری دل فریدے ۔\nباندا بردا تیں دلبر دا تھیا غلام فریدے ۔"

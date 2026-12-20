@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "کدی توں آ وے، پیا چند چلی"
+title_en: "Kadi Toon Aa Ve, Piya Chand Chali"
 verses:
   - text: "کدی توں آ وے، پیا چند چلی ۔"
   - text: "پیا نت رہندی نظارے دی تانگھ،\nملن دی آس ۔"

@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "جمدیں لادی عشقَ دی گٹھڑی شوق پیالے پیتے"
+title_en: "Jamdin Ladi Ishq Di Gathri Shauq Piyale Peete"
 verses:
   - text: "جمدیں لادی عشقَ دی گٹھڑی شوق پیالے پیتے ۔\nجیندی موئیں ہکّ یار دے رہسوں سچی پیت پریتے ۔"
   - text: "در دلبر دا چھوڑ ن ویسوں عشقَ سکھائی ریتے ۔\nآکھ فرید دل دلبر لٹڑی وسرے چاچڑ صدقے کیتے ۔"

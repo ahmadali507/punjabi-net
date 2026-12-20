@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "سو بیراگی جِ الٹے برہمُ"
+title_en: "So Bairagi Je Ulte Braham"
 verses:
   - text: "سو بیراگی جِ الٹے برہمُ ۔۔\nگگن منڈل مہہ روپے تھمُ ۔۔\nایہنسِ انتر رہے دھیانِ ۔۔\nتے بیراگی ست سمانِ ۔۔\nبولے بھرتھرِ ست سروپُ ۔۔\nپرم تنت مہہ ریکھ ن روپُ ۔۔953)۔۔"
 source:

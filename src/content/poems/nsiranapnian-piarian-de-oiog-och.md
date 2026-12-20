@@ -2,6 +2,7 @@
 poet: bhai-vir-singh
 form: nazm
 title: "نسیراں-آپنیاں پیاریاں دے ویوگ وچ"
+title_en: "Nasiran-Apniyan Pyariyan De Viyog Vich"
 verses:
   - text: "پھلّ کھڑے پھلواڑی سہیو !\nامب شگوفے نال بھرے ۔\nبلبل بھورے آن جڑے ہن،\nکوئل کوُ کوُ کوک کرے ۔\nدوویں لال اکھ دے تارے\nنظر ن آون سننج پئی،\nامیں جایا ویر ن دسے،\nنینوں نیر اثار جھرے ۔"
 source:

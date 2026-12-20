@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "رانجھا رانجھا کردی نی میں آپے رانجھا ہوئی"
+featured: true
+title_en: "Ranjha Ranjha Kardi"
 verses:
   - text: "رانجھا رانجھا کردی نی میں آپے رانجھا ہوئی\nسدّو نی مینُوں دھیدو رانجھا، ہِیر نہ آکھو کوئی"
   - text: "رانجھا میں وِچ، میں رانجھے وِچ، مینوں ہور خیال نہ کوئی\nمیں نہیں اوہ آپ ہے اپنی، آپ کرے دلجوئی\nجو کوئی ساڈے اندر وسّے، ذات اساڈی سو ای\nہَتّھ کُھونڈی میرے اگے مَنگُو، موڈھے بُھورا لوئی\nبُلّھا ہیر سَلیٹی ویکھو، کِتّھے جا کھلوئی\nجس دے نال میں نیونہہ لگایا، اوہو جیہی ہوئی\nتخت ہزارے لے چل بُلھیا، سیالِیں ملے نہ ڈھوئی"
@@ -15,3 +17,5 @@ work:
   id: kafian-bulleh-shah
   n: 128
 ---
+
+This famous kafi opens "Ranjha Ranjha kardi ni main aape Ranjha hoi", "calling out Ranjha, Ranjha, I have become Ranjha myself". It borrows the Punjabi love story of Heer and Ranjha: Heer stands for the seeking soul and Ranjha, also called Dhido, for the Beloved, God. Repeating the name is like Sufi zikr, the remembrance of God, and it ends in union: "Ranjha is in me and I am in Ranjha", call me Dhido Ranjha, not Heer. This is the Sufi idea of fana, losing the self in the Beloved. The poem also pictures Ranjha with his herdsman's staff and blanket, and ends with the wish to go to his home, Takht Hazara.

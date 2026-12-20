@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "وجیدا پوت پٹھان کے دیتے دلاں کؤ موڑ"
+title_en: "Wajida Poot Pathan Ke Dete Dilan Kau Morr"
 verses:
   - text: "وجیدا پوت پٹھان کے دیتے دلاں کؤ موڑ ۔\nاب سرنِ پرے گوپال کی سکے نہ تنکا توڑ ۔"
 source:

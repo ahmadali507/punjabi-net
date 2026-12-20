@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ چڑیلی سیوں رتیا دنیا کوڑا بھیت"
+title_en: "Farida Charrili Siyon Rattiya Duniya Koorra Bheet"
 verses:
   - text: "فریدہ چڑیلی سیوں رتیا دنیا کوڑا بھیت ۔۔\nاینی اکھیں دیکھدیاں، اجڑ وننجہہ کوڑا کھیت ۔۔"
 source:

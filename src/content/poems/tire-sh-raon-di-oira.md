@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "تیرے سہُ راون دی ویرا"
+title_en: "Tere Sahu Ravan Di Vera"
 verses:
   - text: "تیرے سہُ راون دی ویرا،\nستی ہیں تاں جاگ،\nموڈھے تیرے دوئ جنے،\nلکھدے نی آب صواب ۔1۔رہاؤ۔"
   - text: "ایہہ ویلا ن لہسیں کڑیئے،\nتھیسیں توں بہت خراب ۔1۔"

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "اٹھ فریدہ ستیا دنیاں ویکھن جاہ"
+title_en: "Uth Farida Suttiya Duniya Vekhan Jah"
 verses:
   - text: "اٹھ فریدہ ستیا دنیاں ویکھن جاہ ۔۔\nمت کوئی بخشیا ہووئی توں وی بخشیا جاہ ۔۔"
 source:

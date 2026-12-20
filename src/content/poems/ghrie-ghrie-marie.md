@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "گھڑیے گھڑیے ماریے"
+title_en: "Ghariye Ghariye Mariye"
 verses:
   - text: "گھڑیے گھڑیے ماریے\nپہریں لہے سزاءِ\nسو ہیئڑا گھڑیال جئیوں\nڈُکھی رَین وِہاءِ"
 source:

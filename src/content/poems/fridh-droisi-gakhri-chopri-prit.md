@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ درویسی گاکھڑی چوپڑی پریت"
+title_en: "Farida Darvesi Gaakhri Choprri Preet"
 verses:
   - text: "فریدہ درویسی گاکھڑی چوپڑی پریت ۔۔\nاک ن کنے چلیئے درویشیں دی ریت ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "مورے لاگے پیا سیوں نین"
+title_en: "More Laage Piya Seon Nain"
 verses:
   - text: "مورے لاگے پیا سیوں نین ۔"
   - text: "عشقَ پیا دے گھائل کیتی،\nبھل گئی سکھ چین مورے ۔"

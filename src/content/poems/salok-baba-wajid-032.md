@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "دو دو دیوے بال محل مہہ سووتے"
+title_en: "Do Do Deeve Baal Mahal Mah Sovte"
 verses:
   - text: "دو دو دیوے بال محل مہہ سووتے ۔\nپر ناری کا سنگ پلک نہیں مووتے ۔\nچوآ چندن لائکے دیہی چام کی ۔\nوجیدا گرد مرد ہوئِ جارُ دہائی رام کی ۔"
 source:

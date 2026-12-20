@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ جیتے اوگن مجھ میں چمی اندر وار"
+title_en: "Farida Jitte Augan Mujh Main Chammi Andar Vaar"
 verses:
   - text: "فریدہ جیتے اوگن مجھ میں چمی اندر وار ۔۔\nگھنی خواری ہو رہے جے آنن باہروار ۔۔"
 source:

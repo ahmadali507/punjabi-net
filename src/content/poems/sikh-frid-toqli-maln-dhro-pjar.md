@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "سیکھ فرید توقلی مالن دھرو پجار"
+title_en: "Sheikh Farid Tauqli Maalan Dharo Pujar"
 verses:
   - text: "سیکھ فرید توقلی مالن دھرو پجار ۔۔\nطلے بچھاوے کنکرے سیوے سالک دوار ۔۔"
 source:

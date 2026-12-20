@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "جواہر لال نہرو"
+title_en: "Jawahar Lal Nehru"
 verses:
   - text: "جس جودھے نے جتیا، دنیاں دا سنمان،\nنہرو ہیرا ہند دا، سچ مچ دا انسان ۔"
   - text: "نربھی تے نرویر جن، نیتی دا بھنڈار،\nگاندھی جی دے مرم دا، سچا پیروکار ۔"

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "صبر اندر سُآو"
+title_en: "Sabr Andar Suao"
 verses:
   - text: "صبر اندر سُآو\nجے تُوں بندہ دِڑ کریں\nودھ تھیویں دریاو\nٹُٹ نہ تھیویں واہڑا"
 source:

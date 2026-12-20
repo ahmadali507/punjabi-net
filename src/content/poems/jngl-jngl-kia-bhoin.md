@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جنگل جنگل کیا بھویں"
+title_en: "Jangal Jangal Kya Bhavin"
 verses:
   - text: "جنگل جنگل کیا بھویں؟\nون کنڈا موڑیں\nوسّی رب ہیا لیے\nجنگل کیا ڈُھونڈیں"
 source:

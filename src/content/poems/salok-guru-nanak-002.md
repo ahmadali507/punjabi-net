@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "آپے بھانڈے ساجئنُ آپے پورنُ دیئ"
+title_en: "Aape Bhande Saajian Aape Pooran Dei"
 verses:
   - text: "آپے بھانڈے ساجئنُ آپے پورنُ دیئ ۔۔\nاکنھی ددھُ سمائیٔے اکِ چلھے رہنھِ چڑے ۔۔\nاکِ نہالی پے سونھِ اکِ اپرِ رہنِ کھڑے ۔۔\nتنھا سوارے نانکا جنھ کؤ ندرِ کرے ۔۔"
 source:

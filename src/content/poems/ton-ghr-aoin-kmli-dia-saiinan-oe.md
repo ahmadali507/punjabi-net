@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "توں گھر آویں کملی دیا سائیناں وے"
+title_en: "Toon Ghar Aaven Kamli Diya Saiyan Ve"
 verses:
   - text: "توں گھر آویں کملی دیا سائیناں وے،\nمار سٹی تیرے نت دے وچھوڑے ۔"
   - text: "رات دنے تیرا پندھ میں اڈیکاں،\nرل مل سئیاں لاون لیکاں،\nپریم تیرے نے جد دھماں پائیاں وے ۔"

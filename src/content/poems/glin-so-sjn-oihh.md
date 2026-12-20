@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "گلّیں سو سجّن ویہہ"
+title_en: "Gallin So Sajjan Veeh"
 verses:
   - text: "گلّیں سو سجّن ویہہ\nاِک ڈھوڈیندی نہ لہاں\nدُھکّھاں جیوں مالیہہ\nکارن تِنہاں ما پِری"
 source:

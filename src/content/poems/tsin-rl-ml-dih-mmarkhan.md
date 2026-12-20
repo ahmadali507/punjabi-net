@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "تسیں رل ملِ دیہُ ممارکھاں"
+title_en: "Tusin Ral Mil Deho Mubarakan"
 verses:
   - text: "تسیں رل ملِ دیہُ ممارکھاں،\nمیرا سوہنا سجن گھرِ آیا ہی ۔1۔رہاؤ۔"
   - text: "جس سجن نوں میں ڈھونڈھیدی وتاں،\nسو سجن میں پایا ہی ۔1۔"

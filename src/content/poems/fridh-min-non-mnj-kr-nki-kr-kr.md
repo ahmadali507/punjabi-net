@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ میں نوں منج کرِ، نکی کرِ کرِ کٹِ"
+title_en: "Farida Main Nun Munj Kar, Nikki Kar Kar Kut"
 verses:
   - text: "فریدہ میں نوں منج کرِ، نکی کرِ کرِ کٹِ ۔۔\nبھرے خزانے ربّ دے جو بھاوہِ سو لٹِ ۔۔"
 source:

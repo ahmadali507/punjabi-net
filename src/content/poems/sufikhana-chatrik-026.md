@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "پریم پروان"
+title_en: "Prem Parwan"
 verses:
   - text: "دھارنا :-\nتینوں وے میں آکھ وے رہی، بیبا ؟\nنوکر لگّ جا میرا ۔"
   - text: "پریم دیاں پیڑاں گجھیاں،\nسئیؤ ! ہل گیا بند بند سارا ۔"

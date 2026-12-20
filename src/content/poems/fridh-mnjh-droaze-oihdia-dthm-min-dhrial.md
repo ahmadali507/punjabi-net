@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ منجھ دروازے ویہدیا ڈٹھم میں ڈھڑیال"
+title_en: "Farida Manjh Darvaze Vehdiya Dittham Main Dharryal"
 verses:
   - text: "فریدہ منجھ دروازے ویہدیا ڈٹھم میں ڈھڑیال ۔۔\nگلہُ زنجیر ن اترے چوٹ سہے کپال ۔۔\nبے گناہاں ایہہ ماریئے گناہا دا کیا حالَ ۔۔"
 source:

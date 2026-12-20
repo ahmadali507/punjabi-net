@@ -2,6 +2,8 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "لمی رات وچھوڑے والی عاشق دکھیئے بھانے"
+featured: true
+title_en: "Lammi Raat Vichhore Wali"
 verses:
   - text: "لمی رات وچھوڑے والی عاشق دکھیئے بھانے\nقیمت جانن نین اساڈے سکھیا قدر نہ جانے"
   - text: "جے ہن دلبر نظریں آوے دھمیں سبہُ دھننانے\nوچھڑے یار محمد بخشا ربّ کویں اج آنے"
@@ -13,3 +15,5 @@ work:
   id: dohre-mian-muhammad-bakhsh
   n: 11
 ---
+
+A dohra by Mian Muhammad Bakhsh: "Lammi raat vichhore wali aashiq dukhiye bhane", "the night of separation is long for the suffering lover". Our eyes know what it is worth, he says; the one who lives in comfort cannot know. If the beloved were to appear now, there would be rejoicing everywhere. The last line is a prayer: Muhammad Bakhsh, may God somehow bring the parted friend back today. Vichhora, separation, is a central idea of Punjabi Sufi poetry: the soul is parted from God, its source, and the long night stands for life lived in longing for reunion.

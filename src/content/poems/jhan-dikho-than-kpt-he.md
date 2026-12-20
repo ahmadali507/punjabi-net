@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "جہاں دیکھو تہاں کپٹ ہے"
+title_en: "Jahan Dekho Tahan Kapat Hai"
 verses:
   - text: "جہاں دیکھو تہاں کپٹ ہے،\nکہوں ن پئیو چین ۔"
   - text: "دغاباز سنسار تے،\nگوشہ پکڑِ حسین ۔رہاؤ۔"

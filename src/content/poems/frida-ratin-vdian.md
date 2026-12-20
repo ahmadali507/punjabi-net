@@ -2,6 +2,8 @@
 poet: baba-farid
 form: shalok
 title: "فریدا راتِیں وڈّیاں"
+featured: true
+title_en: "Farida Raatin Vaddiyan"
 verses:
   - text: "فریدا راتِیں وڈّیاں\nدُھکھ دُھکھ اُٹھن پاس"
   - text: "دِھرگ تِنھاں دا جِیوَیا\nجِنھاں وِڈانی آس"
@@ -13,3 +15,5 @@ work:
   id: shalok-baba-farid
   n: 21
 ---
+
+A shalok by Baba Farid: "Farida raatin vaddiyan, dhukh dhukh uthan paas", "Farid, the nights are long, and my sides ache from lying awake". The long night is a picture of waiting and longing, or of sleepless worry. The second half gives the judgment: shame on the life of those who place their hope in others. Farid means that true hope should rest only on God, not on people or worldly support. The shalok is short and direct, like the others in his collection, which come from the earliest period of Punjabi poetry and are preserved in the Guru Granth Sahib.

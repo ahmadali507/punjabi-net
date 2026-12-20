@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "جیسی بولہُ بانی تیسی بہڑ ہو"
+title_en: "Jaisi Bolahu Bani Taisi Bahurr Ho"
 verses:
   - text: "جیسی بولہُ بانی تیسی بہڑ ہو ۔\nانتر وسے کپٹ کہ مہُ سے کیا کہو ۔\nکہی سنائی بات جو بولہُ پیا کی ۔\nوجیدا کہنے کو ایہہ بات پھلیگی جیا کی ۔"
 source:

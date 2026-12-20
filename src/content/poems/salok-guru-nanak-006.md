@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "بھؤ بھئے پوتُ پانی ستُ سنتوکھُ بلید"
+title_en: "Bhau Bhaye Pot Pani Sat Santokh Baleed"
 verses:
   - text: "بھؤ بھئے پوتُ پانی ستُ سنتوکھُ بلید ۔۔\nہلُ ہلیمی ہالی چتُ چیتا وتر وکھت سنجوگُ ۔۔\nناؤ بیجُ بخسیس بوہل دنیا سگل دروغ ۔۔\nنانک ندری کرمُ ہوئِ جاوہِ سگل وجوگ ۔۔955)۔۔"
 source:

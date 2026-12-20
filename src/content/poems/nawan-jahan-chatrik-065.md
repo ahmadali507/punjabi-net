@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "مات بھومی"
+title_en: "Maat Bhumi"
 verses:
   - text: "غزل"
   - text: "غلام جنتا دی مات بھومی !\nنراس ن ہو ن کمب تھر تھر۔\nلہو پیا کے ن پال چنتا،\nن نین بھر بھر کے جی برا کر۔"

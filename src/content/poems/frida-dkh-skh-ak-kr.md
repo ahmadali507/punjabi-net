@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدا دُکھ سُکھ اِکُ کر"
+title_en: "Farida Dukh Sukh Ik Kar"
 verses:
   - text: "فریدا دُکھ سُکھ اِکُ کر\nدِل تھیں لاہ وِکار\nاللہ بھلاوے سو بھلا\nتاں لبّھی دربار"
 source:

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "ٹک بوجھ سمجھ دل کون ہے"
+title_en: "Tuk Boojh Samajh Dil Kaun Hai"
 verses:
   - text: "ٹک بوجھ سمجھ دل کون ہے ۔\nمن کا وسیلہ پون ہے ۔"
   - text: "بندہ بنایا جاپ کو ۔\nتوں کیا بھلاویں پاپ کو ۔"

@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "قبلہ خواجہ نور مہمد صاحب شہر مہاراں"
+title_en: "Qibla Khwaja Noor Muhammad Sahib Shehar Maharan"
 verses:
   - text: "قبلہ خواجہ نور مہمد صاحب شہر مہاراں ۔\nہند سندھ پنجاب دے وچّ چا کیتو فیض ہزاراں ۔"
   - text: "چشت بہشت گلزار اجائب چلائیاں فیض دیاں نہراں ۔\nغلام فرید ہم دوست دلیندا سر صدقہ جندڑی واراں ۔"

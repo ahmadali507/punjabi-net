@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "من اٹکیا بے پرواہ دے نال"
+title_en: "Man Atkeya Be Parwah De Naal"
 verses:
   - text: "من اٹکیا بے پرواہ دے نال\nاوہ دین دُنی شاہ دے نال"
   - text: "قاضی مُلّاں متیں دیندے\nکھرے سیانے راہ دسیندے"

@@ -2,6 +2,8 @@
 poet: baba-farid
 form: shalok
 title: "اُٹھ فریدا وضو ساز"
+featured: true
+title_en: "Uth Farida Wuzu Saaz"
 verses:
   - text: "اُٹھ فریدا وضو ساز\nصبح نماز گُزار"
   - text: "جو سِر سائیں نہ نِوے\nسو سِر کپ اُتار"
@@ -13,3 +15,5 @@ work:
   id: shalok-baba-farid
   n: 71
 ---
+
+A shalok by Baba Farid that calls the sleeper to prayer: "Uth Farida wuzu saaz, subah namaz guzaar", "get up, Farid, make your ablutions and offer the dawn prayer". Wuzu is the washing before Muslim prayer, and the dawn prayer is said before sunrise. The second half is famously harsh: a head that does not bow before the Lord, cut it off and remove it. The image is a way of saying that a life without devotion has lost its point. Farid's shaloks often address himself by name, as here, which gives them the tone of a teacher speaking to his own soul.

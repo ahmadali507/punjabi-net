@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "بنا گر نس دن پھراں نی مائی، پر کے ہاوے"
+title_en: "Bina Gur Nis Din Phiran Ni Mai, Par Ke Haave"
 verses:
   - text: "بنا گر نس دن پھراں نی مائی، پر کے ہاوے ۔۔\nاؤگنیاری نوں کیوں کر کنت وساوے ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ در بھیڑا گھر سنکڑا گور نباہو نتُ"
+title_en: "Farida Dar Bhirra Ghar Sankarra Gor Nibaho Nit"
 verses:
   - text: "فریدہ در بھیڑا گھر سنکڑا گور نباہو نتُ ۔۔\nدیکھ فریدہ جو تھیا سو کلِ چلے متُ ۔۔"
 source:

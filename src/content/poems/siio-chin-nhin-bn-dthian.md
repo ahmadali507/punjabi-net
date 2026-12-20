@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سئیؤ چین نہیں بن ڈٹھیاں"
+title_en: "Saiyo Chain Nahin Bin Dittiyan"
 verses:
   - text: "سئیؤ چین نہیں بن ڈٹھیاں،\nکدے آوے دلبر پیارا ۔\nکوئی جا سناوے اسنوں،\nسانوں دیوے پاک نظارہ ۔"
   - text: "نت فعال نزوم کھلھاواں،\nکہنوں دل دا حالَ سناواں،\nکوئی اس دا انت نہ پاواں،\nجہنوں لبھدا عالم سارا ۔"

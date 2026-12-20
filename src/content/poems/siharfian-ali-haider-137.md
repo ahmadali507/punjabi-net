@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "رے-رکو سجود اساڈڑا سبھ کچھ"
+title_en: "Ray-Rukoo Sujood Asadra Sabh Kuchh"
 verses:
   - text: "رے-رکو سجود اساڈڑا سبھ کچھ،\nرانجھن یار داؤں ۔\nمنہ مقابل قبلے دے ہووے،\nدل وتّ اس دے پار داؤں ۔\nاوہ منہ مکہ صورتَ کعبہ،\nحج اوسے دربار داؤں ۔\nعلی حیدر اکبر حج تھیا،\nمیں وچ مینا بازار داؤں ۔10۔"
 source:

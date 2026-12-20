@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "نہ خدا میں تیرتھ ڈٹھا، ایویں پینڈے جھاگے"
+title_en: "Na Khuda Main Teerath Dittha, Aiven Painde Jhaage"
 verses:
   - text: "نہ خدا میں تیرتھ ڈٹھا، ایویں پینڈے جھاگے ۔\nبلھا شہہ جد مرشد مل گیا، ٹٹے سبھ تگادے ۔"
 source:

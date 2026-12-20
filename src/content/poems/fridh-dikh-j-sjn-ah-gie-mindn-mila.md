@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ دیکھِ جِ سجن آہُ گئے، مینڈنِ میلا ویسُ"
+title_en: "Farida Dekh Je Sajan Aahu Gaye, Mainddan Maila Ves"
 verses:
   - text: "فریدہ دیکھِ جِ سجن آہُ گئے، مینڈنِ میلا ویسُ ۔۔\nنسو آونُ ن ملن، وننج لتھے وہ دیس ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: bhai-vir-singh
 form: nazm
 title: "کشمیر تے سندرتا"
+title_en: "Kashmir Te Sundarta"
 verses:
   - text: "جکر رلدے سیب تے نشپاتیاں\nوچّ گراں کشمیر تیکر رل رہی\nسندرتا وچ خاک لیراں پاٹیاں،\nجکر پھلّ گلاب ٹٹا ڈھیہہ پوے\nمٹی گھٹے وچ ہوئے نمانڑا ۔"
 source:

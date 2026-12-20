@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کر کمپے لکھنی گرے روم روم اکلائ"
+title_en: "Kar Kampe Likhni Gire Rom Rom Aklai"
 verses:
   - text: "کر کمپے لکھنی گرے روم روم اکلائ ۔۔\nسگھِ آئے چھاتیں جلے پتیا لکھی ن جائ ۔۔"
 source:

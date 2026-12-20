@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "روضے حج نماز نی مائی"
+featured: true
+title_en: "Roze Hajj Namaz Ni Mai"
 verses:
   - text: "روضے حج نماز نی مائی،\nمینوں پیا نے آن بھلائے ۔"
   - text: "جاں پیا دیاں خبراں آئیاں، منتک نحو سبھے بھلّ گئیاں،\nاس انحد تار وجائے، روضے حج نماز نی مائی ۔"
@@ -14,3 +16,5 @@ work:
   id: kafian-bulleh-shah
   n: 129
 ---
+
+A short kafi by Bulleh Shah that begins "Roze, hajj, namaz ni mai, mainu piya ne aan bhulaye", "mother, my beloved has made me forget fasting, pilgrimage and prayer". When news of the beloved came, logic and grammar were all forgotten as he struck the unstruck string (anhad). When the beloved came home, even the outward letter of the law slipped away, because now he sees Him in every form, his glory inside and outside. The poem is not a call to drop worship but a picture of the lover's state, where direct experience of God overwhelms everything learned by rote, and people around have no idea what has happened.

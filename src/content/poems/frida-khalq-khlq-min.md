@@ -2,6 +2,7 @@
 poet: guru-arjan
 form: shalok
 title: "فریدا خالق خلق میں"
+title_en: "Farida Khaliq Khalq Main"
 verses:
   - text: "فریدا خالق خلق میں\nخلق وسّے رب مانہہ\nمندا کِس نُوں آکھیے\nجاں تِس بن کوئی نہ"
 source:

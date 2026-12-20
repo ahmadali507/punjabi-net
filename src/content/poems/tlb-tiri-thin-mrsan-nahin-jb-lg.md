@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "طلب تیری تھیں مڑساں ناہیں جب لگ مطلب ہوندا"
+title_en: "Talab Teri Thin Mursan Nahin Jab Lag Matlab Honda"
 verses:
   - text: "طلب تیری تھیں مڑساں ناہیں جب لگ مطلب ہوندا\nیا تن نال تساڈے ملسی یا روح ٹرسی روندا"
   - text: "قبر میری پٹِ دیکھیں سجنا جاں مر چکو سو بھوندا\nکولے ہوسی کفن محمد عشقَ ہوسی اگ ڈھوندا"

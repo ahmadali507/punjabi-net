@@ -2,6 +2,7 @@
 poet: sain-labhu-shah
 form: dohra
 title: "پانی بند ڈبی دے اندر، جیوں وچ سمندر تردا"
+title_en: "Pani Band Dabbi De Andar, Jiyon Vich Samundar Tarda"
 verses:
   - text: "پانی بند ڈبی دے اندر، جیوں وچ سمندر تردا ۔\nڈبی نے اوہنوں کیتا وکھرا، ہے پانی اسے سر دا ۔"
   - text: "اس نال تیرا فرق نہ کوئی، وچ ہے ہستی دا پردہ ۔\nلبھو شاہ جد مٹ گئی ہستی، پھر ہرِ تیرا توں ہرِ دا ۔"

@@ -2,6 +2,7 @@
 poet: guru-arjan
 form: shalok
 title: "دِل رتّا اس دُنی سیوں"
+title_en: "Dil Ratta Is Duni Siyon"
 verses:
   - text: "دِل رتّا اس دُنی سیوں\nدُنی نہ کیتے کم\nمثل فقیراں گاکھڑی\nسو پائیے پُور کرم"
 source:

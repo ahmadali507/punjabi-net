@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "حمد الٰہی صفت محمد"
+title_en: "Hamd Ilahi Sifat Muhammad"
 verses:
   - text: "حمد الٰہی صفت محمد،\nدل دے وچکار میرے ۔\nتن من خاک دے بل بل جاواں،\nحامی چاروں یار میرے ۔"
   - text: "چشتی خاص طریق بہشتی،\nروشن قرب کمال ہویا ۔\nگنج شکر تیرا درشن پاون،\nمیں آئی دربار تیرے ۔"

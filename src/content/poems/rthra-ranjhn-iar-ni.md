@@ -2,6 +2,7 @@
 poet: aqil-muhammad-jogi
 form: kafi
 title: "رُٹھڑا رانجھن یار نی"
+title_en: "Rutthra Ranjhan Yaar Ni"
 verses:
   - text: "رُٹھڑا رانجھن یار نی\nمُٹھڑا ہار سنگھار نی"
   - text: "چُوڑا چپوڑ تھیا وچ باہیں\nترڑا چندن ہار نی"

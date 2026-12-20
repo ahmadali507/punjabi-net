@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "جنس-کو-جنس محبت میلے نہیں سیانپ کردی"
+title_en: "Jins Ko Jins Mohabbat Mele Nahin Siyanap Kardi"
 verses:
   - text: "جنس-کو-جنس محبت میلے نہیں سیانپ کردی\nسورج نال لگائے یاری کت گن نیلوفر دی"
   - text: "بلبل نال گلے اشنائی خاروں مول نہ ڈردی\nجنس-کو-جنس محمد کتھے عاشق تے دلبر دی"

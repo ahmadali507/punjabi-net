@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "سدا نہ رست بازاریں وکسی سدا نہ رونق شہراں"
+title_en: "Sada Na Rast Bazarin Viksi Sada Na Raunaq Shehran"
 verses:
   - text: "سدا نہ رست بازاریں وکسی سدا نہ رونق شہراں\nسدا نہ موج جوانی والی سدا نہ ندیئے لہراں"
   - text: "سدا نہ تابش سورج والی جیوں کر وقت دپہراں\nبے وفائی رسم محمد سدا ایہو وچّ دہراں"

@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "گھڑیالی دیو نکال نی"
+featured: true
+title_en: "Ghariyali Deo Nikal Ni"
 verses:
   - text: "گھڑیالی دیو نکال نی\nاج پی گھر آیا لال نی"
     refrain: true
@@ -31,3 +33,5 @@ work:
   id: kafian-bulleh-shah
   n: 32
 ---
+
+A joyful kafi by Bulleh Shah with the refrain "Ghariyali deo nikal ni, aj pi ghar aaya laal ni", "send the gong-keeper away, friends; today my beloved has come home". The ghariyali struck a gong to mark the hours, and every stroke shortens the night of union, so the bride wants him gone. Sweet music of the anhad, the unstruck inner sound, is playing; she has forgotten fasts and prayers as the wine-seller pours the cup. Seeing the beloved's face, all sorrow has gone, and she no longer knows where she lost herself. In Sufi terms this is wisal, union with God after long separation, described through a bride's wedding night.

@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "پھری رتّ شگوپھیاں والی، چڑیاں چگن نوں آئیاں"
+title_en: "Phiri Rutt Shagoofiyan Wali, Chiriyan Chugan Nu Aaiyan"
 verses:
   - text: "پھری رتّ شگوپھیاں والی، چڑیاں چگن نوں آئیاں ۔\nاکنا نوں جریاں لے کھادھا، اکنا نوں پھاہیاں لائیاں ۔"
   - text: "اکنا نوں آس مڑن دی آہی، اک سیخ کباب چڑھائیاں ۔\nبلہے شاہ کی وسّ اوہناں دے، اوہ قسمت مار وسائیاں ۔"

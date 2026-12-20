@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "پیاریا ہوئیاں وے"
+title_en: "Pyareya Hoiyan Ve"
 verses:
   - text: "پیاریا ہوئیاں وے\nتیرے نیناں توں نثار ۔"
   - text: "جاں تیں لایا پریم نظارہ،\nپرگٹ ہویا عالم سارا،\nکھل گئے سبھ اسرار ۔"

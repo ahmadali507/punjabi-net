@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا وارے جائیے اوہناں توں،جہڑے مارن گپّ سڑپّ"
+title_en: "Bulleya Vaare Jaiye Ohnan Ton, Jehre Maran Gapp Sarapp"
 verses:
   - text: "بلھیا وارے جائیے اوہناں توں،جہڑے مارن گپّ سڑپّ ۔\nکؤڈی لبھی دین چا ، تے بغچا گھؤ-گھپّ ۔"
 source:

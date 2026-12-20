@@ -2,6 +2,7 @@
 poet: sain-labhu-shah
 form: dohra
 title: "تساں قرار ملن دے کیتے، پھر ڈھلّ کیوں اتنی لائی"
+title_en: "Tusan Qarar Milan De Keete, Phir Dhill Kyun Itni Layi"
 verses:
   - text: "تساں قرار ملن دے کیتے، پھر ڈھلّ کیوں اتنی لائی ؟\nاسیں ہجر وچ کملے ہوئے، نالے آکھن لوک شدائی ۔"
   - text: "راتیں نیند آرام نہ دل نوں، تساں کیتی بے پرواہی ۔\nلبھو شاہ کی حج جیؤن دا، بری موتوں سخت جدائی ۔"

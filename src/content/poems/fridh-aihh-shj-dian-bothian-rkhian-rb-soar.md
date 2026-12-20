@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ ایہہ سہج دیاں بوتھیاں رکھیاں رب سوار"
+title_en: "Farida Ehh Sahaj Diyan Bothiyan Rakhiyan Rab Savaar"
 verses:
   - text: "فریدہ ایہہ سہج دیاں بوتھیاں رکھیاں رب سوار ۔۔\nجاں جاں اس جہان مہہ تاں تاں دیکھہہ جار ۔۔"
 source:

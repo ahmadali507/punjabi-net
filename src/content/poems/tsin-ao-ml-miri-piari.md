@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "تسیں آؤ مل میری پیاری"
+title_en: "Tusin Aao Mil Meri Pyari"
 verses:
   - text: "تسیں آؤ مل میری پیاری ۔\nمیرے ٹرنے دی ہوئی تیاری ۔"
     refrain: true

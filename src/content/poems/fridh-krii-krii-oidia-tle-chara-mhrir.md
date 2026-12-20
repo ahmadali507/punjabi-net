@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ کریئ کریئ ویدیا طلے چاڑا مہریرُ"
+title_en: "Farida Kariye Kariye Vediya Tale Charra Mahrir"
 verses:
   - text: "فریدہ کریئ کریئ ویدیا طلے چاڑا مہریرُ ۔۔\nدیکھے چھٹ چھٹ تھیودا متُ کھسیئی پیرُ ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "در درویشی گا کھڑی"
+title_en: "Dar Darveshi Gaa Khari"
 verses:
   - text: "فریدا!\nدر درویشی گا کھڑی،\nچلّاں دُنیا بھت\nبنھ اُٹھائی پوٹلی،\nکتھے ونجاں گھت"
 source:

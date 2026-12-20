@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "سو ای سرور ڈھونڈ لیہہ"
+title_en: "So Ee Sarvar Dhoond Leh"
 verses:
   - text: "سو ای سرور ڈھونڈ لیہہ\nجتھوں لبھی وتھ\nچھپڑ ڈھونڈے کیا ہوئے؟\nچِکّڑ ڈُبّے ہتھ"
 source:

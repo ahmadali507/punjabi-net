@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "ہنس اُڈر کودھرے"
+title_en: "Hans Uddar Kodhre"
 verses:
   - text: "ہنس اُڈر کودھرے\nپیا لوک وِڈارن جاءِ\nگیہلا لوک نہ جاندا\nہنس نہ کودھرا کھاءِ"
 source:

@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "کی جاناں میں کوئی"
+featured: true
+title_en: "Ki Jaana Main Koi"
 verses:
   - text: "کی جاناں میں کوئی،\nوے اڑیا،\nکی جاناں میں کوئی ۔"
   - text: "جو کوئی اندر بولے چالے ذات اساڈی ہوئی،\nجس دے نال میں نیہں لگایا اوہو جہی ہوئی ۔\nکی جاناں میں کوئی ۔"
@@ -19,3 +21,5 @@ work:
   id: kafian-bulleh-shah
   n: 71
 ---
+
+A kafi by Bulleh Shah with the refrain "Ki jaana main koi, ve ariya", "what do I know, friend, who I am?". Whoever speaks and moves inside me has become my very self; I have become like the one I loved. He tells the girl to take off the white sheet, which stains easily, and wear the faqir's rough blanket, which shows no stain. Two sharp images teach the loss of ego: the dove, whose cry of "ku ku" (where, where) ends only in death, and the goat that keeps bleating "main, main" (me, me) under the butcher's knife. The lover is the goat and the Beloved the butcher. He ends grateful to Shah Inayat.

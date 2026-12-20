@@ -2,6 +2,7 @@
 poet: sain-labhu-shah
 form: dohra
 title: "جس نوں توں جنگل وچ لبھیں، اوہ گھر تیرے وچ وسدا"
+title_en: "Jis Nu Toon Jangal Vich Labhen, Oh Ghar Tere Vich Vasda"
 verses:
   - text: "جس نوں توں جنگل وچ لبھیں، اوہ گھر تیرے وچ وسدا ۔\nتوں کجھ اس دا پتہ نہ پاویں، کئی شکلاں بن بن دسدا ۔"
   - text: "کدی گنگا، کدی مکے جاویں، توں کھپ گیوں بھجدا نسدا ۔\nلبھو شاہ توں چھڈّ دے ہستی، تینوں یار ملے گھر ہسدا ۔"

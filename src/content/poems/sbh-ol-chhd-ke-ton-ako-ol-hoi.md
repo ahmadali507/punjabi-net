@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "سبھ ول چھڈ کے توں اکو ول ہوئِ"
+title_en: "Sabh Val Chhad Ke Toon Ikko Val Ho"
 verses:
   - text: "سبھ ول چھڈ کے توں اکو ول ہوئِ ۔"
   - text: "ول ول دے وچ کئی ول پیندے،\nاک دن دیسیں روئِ ۔رہاؤ۔"

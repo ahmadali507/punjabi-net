@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "مورکھ نوں اسواری ہاتھی گھوڑیاں"
+title_en: "Moorakh Nun Asvari Hathi Ghoriyan"
 verses:
   - text: "مورکھ نوں اسواری ہاتھی گھوڑیاں\nپنڈت پیر پیادے پاٹے جوڑیاں\nکردے سگھڑ مجوری مورکھ دے جائ گھر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

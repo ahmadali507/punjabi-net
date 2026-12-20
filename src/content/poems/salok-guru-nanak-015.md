@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "گھڑیا سبھے گوپیا پہر کنھ گوپال"
+title_en: "Gharia Sabhe Gopia Pahar Kanh Gopal"
 verses:
   - text: "گھڑیا سبھے گوپیا پہر کنھ گوپال ۔۔\nگہنے پؤنُ پانی بیسنترُ چندُ سورجُ اوتار ۔۔\nسگلی دھرتی مالُ دھنُ ورتنِ سرب جنجال ۔۔\nنانک مسے گیان وہونی کھائِ گیا جمکالُ ۔۔"
 source:

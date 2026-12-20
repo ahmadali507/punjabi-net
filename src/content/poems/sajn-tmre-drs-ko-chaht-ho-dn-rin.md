@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "ساجن تمرے درسِ کؤ چاہت ہو دن رین"
+title_en: "Saajan Tumre Daras Kau Chahat Ho Din Rain"
 verses:
   - text: "ساجن تمرے درسِ کؤ چاہت ہو دن رین ۔۔\nکورا کاگد ہاتھ دے مکھ سیوں کریہہ بین ۔۔"
 source:

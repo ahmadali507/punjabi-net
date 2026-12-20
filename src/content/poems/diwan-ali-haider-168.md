@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: kafi
 title: "میم-منہ چوری گھتّ کے بھانڈا بھناں"
+title_en: "Meem-Munh Chori Ghatt Ke Bhanda Bhanan"
 verses:
   - text: "میم-منہ چوری گھتّ کے بھانڈا بھناں\nسو پناں گھاگا گل پیا ۔\nقوت دے کارن ترلا کیتو سو\nآن کامنگا گل پیا ۔\nاس دیگ وچوں ہک کاکل ہووے\nاس دا بھانگا گل پیا ۔\nحیدر نال فضول کیا ہؤمیں\nصرفہ ساہنگا گل پیا ۔21۔"
 source:

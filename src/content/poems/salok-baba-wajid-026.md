@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "بھج لے ہرِ کا نام سوآ تاک مے"
+title_en: "Bhaj Le Har Ka Naam Sua Taak Mai"
 verses:
   - text: "بھج لے ہرِ کا نام سوآ تاک مے ۔\nتیرا دنس چار مو رنگ ملیگا خاک مے ۔\nسائی بیگ سمال کہ جم سو رار ہے ۔\nوجیدا جم کے ہاتھ غلیل پٹاکا پار ہے ۔"
 source:

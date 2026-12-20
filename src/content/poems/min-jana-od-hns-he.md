@@ -2,6 +2,7 @@
 poet: guru-amar-das
 form: shalok
 title: "میں جانا وڈ ہنس ہے"
+title_en: "Main Jana Vadd Hans Hai"
 verses:
   - text: "میں جانا وڈ ہنس ہے\nتاں مَیں کِیتا سنگ\nجے جانا بگ بُپڑا\nجنم نہ بھیڑی انگ"
 source:

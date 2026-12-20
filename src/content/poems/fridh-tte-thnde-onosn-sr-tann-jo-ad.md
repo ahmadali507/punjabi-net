@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ تتے ٹھنڈے ونوسنِ، سر تانن جو اڈِ"
+title_en: "Farida Tatte Thande Vinosan, Sir Taanan Jo Ud"
 verses:
   - text: "فریدہ تتے ٹھنڈے ونوسنِ، سر تانن جو اڈِ ۔۔\nجے لوڑہں دیدار نو تاں تن دھر تل گڈِ ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "اتھے رہنا ناہیں"
+title_en: "Itthe Rehna Nahin"
 verses:
   - text: "اتھے رہنا ناہیں،\nکوئی بات چلنُ دی کرُ وو ۔رہاؤ۔"
   - text: "وڈے اچے محل اساریو،\nگور نمانی گھرُ وو ۔1۔"

@@ -2,6 +2,7 @@
 poet: guru-arjan
 form: shalok
 title: "فریدا عُمر سہاوڑی"
+title_en: "Farida Umar Suhavrri"
 verses:
   - text: "فریدا عُمر سہاوڑی\nسنگ سَو نڑی دیہہ\nوِرلے کوئی پایئیَن\nجنھاں پیاری نیہہ"
 source:

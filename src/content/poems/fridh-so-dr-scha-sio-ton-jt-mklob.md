@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ سو در سچا سیوَ توں جتُ مکلوب نی جاہِ"
+title_en: "Farida So Dar Sacha Seo Tun Jit Maklob Ni Jahe"
 verses:
   - text: "فریدہ سو در سچا سیوَ توں جتُ مکلوب نی جاہِ ۔۔\nرج مستک ہڈ کھؤ عمل ن وکن کھاہِ ۔۔"
 source:

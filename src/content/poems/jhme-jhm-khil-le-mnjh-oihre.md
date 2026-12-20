@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "جھمے جھم کھیلِ لے منجھ ویہڑے"
+title_en: "Jhumme Jhum Khel Le Manjh Vehre"
 verses:
   - text: "جھمے جھم کھیلِ لے منجھ ویہڑے،\nجپدیاں نوں ہرِ نیڑے ۔1۔رہاؤ۔"
   - text: "ویہڑے دے وچ ندیاں وگنِ،\nبیڑے لکھ ہزار،\nکیتی اس وچ ڈبدی ڈٹھی،\nکیتی لنگھی پارِ ۔1۔"

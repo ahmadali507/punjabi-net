@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ دیکھِ جو سجن اہُ گئے چڑِ چندن کی ناؤں"
+title_en: "Farida Dekh Jo Sajan Aahu Gaye Charr Chandan Ki Naaon"
 verses:
   - text: "فریدہ دیکھِ جو سجن اہُ گئے چڑِ چندن کی ناؤں ۔۔\nمنِ پچھتاوا رہ گیا، دؤڑِ ن چمے پاؤں ۔۔"
 source:

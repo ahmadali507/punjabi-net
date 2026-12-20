@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "اساں بہڑِ نہ دنیاں آونا"
+title_en: "Asan Bahur Na Duniyan Aavna"
 verses:
   - text: "اساں بہڑِ نہ دنیاں آونا ۔رہاؤ۔"
   - text: "سدا نہ پھلنِ توریاں\nسدا نہ لگدے نی ساونا ۔1۔"

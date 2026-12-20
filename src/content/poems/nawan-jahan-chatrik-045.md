@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "سورگ نرک"
+title_en: "Swarg Narak"
 verses:
   - text: "سرگ نرک دے سوہلے سنا،\nلٹ لٹ خانا ایں کاہنوں ؟"
   - text: "نرک دا نقشہ دکھا،\nروز ڈرانا ایں کاہنوں ؟"

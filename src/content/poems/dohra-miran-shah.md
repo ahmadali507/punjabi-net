@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: dohra
 title: "دوہڑا میراں شاہ"
+title_en: "Dohra Miran Shah"
 verses:
   - text: "یا خاجا چشتی اجمیری،\nپریم تیرے نے گھیری ہاں ۔"
   - text: "شان تیری ہے ربّ رسولی،\nتجھ در دی میں چیری ہاں ۔"

@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "جے رتُ لگے کپڑے جامہ ہوئِ پلیتُ"
+title_en: "Je Rat Lage Kaprre Jama Hoe Paleet"
 verses:
   - text: "جے رتُ لگے کپڑے جامہ ہوئِ پلیتُ ۔۔\nجو رتُ پیوہِ مانسا تن کیؤ نرملُ چیتُ ۔۔\nنانک ناؤ خدائِ کا دلِ ہچھے مکھ لیہُ ۔۔\nاورِ دواجے دنی کے جھوٹھے عمل کریہُ ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "اساں طلب سائیں دے نام دی"
+title_en: "Asan Talab Sain De Naam Di"
 verses:
   - text: "چور کرن نِت چوریاں\nعملی نُوں عملاں دی گھوڑیاں\nکامی نُوں چِنتا کام دی"
   - text: "اساں طلب سائیں دے نام دی"

@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "آ سجن من نام خدا دا"
+title_en: "Aa Sajjan Mann Naam Khuda Da"
 verses:
   - text: "آ سجن من نام خدا دا\nکھلی موسم چیتر بہاراں ۔"
   - text: "سنگیاں سئیاں در گل لائے\nمیں کھلھی کراں پکاراں ۔"

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "دنیاں توں مر جاونا، وت ن آونا"
+title_en: "Duniyan Ton Mar Javna, Vat Na Aavna"
 verses:
   - text: "دنیاں توں مر جاونا، وت ن آونا،\nجو کچھ کیتو برا بھلا وو،\nکیتا اپنا پاونا ۔رہاؤ۔"
   - text: "آدمیوں پھر مردہ کیتا،\nمتر پیاریا تیرا چولا سیتا،\nگور منزل پہنچاونا ۔1۔"

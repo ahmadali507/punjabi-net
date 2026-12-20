@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "ساڈی لگی پیت نہ توڑیں"
+title_en: "Sadi Laggi Peet Na Todin"
 verses:
   - text: "ساڈی لگی پیت نہ توڑیں،\nوے غلام تیری آں ۔"
   - text: "توں حاکم اسیں رعیت تیری،\nسکھ گئے دکھ پئے گھنیری،\nپکڑی بانہہ نہ چھوڑیں،\nوے غلام تیری آں ۔"

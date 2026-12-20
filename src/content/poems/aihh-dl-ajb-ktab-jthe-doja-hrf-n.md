@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "ایہہ دل عجب کتاب، جتھے دوجا حرف ن لکھیئے"
+title_en: "Ehh Dil Ajab Kitab, Jithe Dooja Haraf Na Likhiye"
 verses:
   - text: "ایہہ دل عجب کتاب، جتھے دوجا حرف ن لکھیئے ۔۔\nفریدہ سو دم کت حساب، جو دم سائیں وسارہِ ۔۔"
 source:

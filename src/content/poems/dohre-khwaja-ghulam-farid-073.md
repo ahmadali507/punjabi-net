@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "رتوں والیاں، ربّ لائے نیں ساون"
+title_en: "Ruttan Waliyan Rabb Laye Nen Sawan"
 verses:
   - text: "رتوں والیاں، ربّ لائے نیں ساون،\nکائی مینہہ میہر دے وسّ گئے ۔"
   - text: "ٹر گئے یار دناں دے،\nن کوئی پتہ نشانی دسّ گئے ۔"

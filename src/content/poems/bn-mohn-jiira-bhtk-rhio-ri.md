@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "بن موہن جیئرا بھٹک رہیو ری"
+title_en: "Bin Mohan Jiyara Bhatak Rahyo Ri"
 verses:
   - text: "بن موہن جیئرا بھٹک رہیو ری ۔"
   - text: "من موہن من بس کر لینا،\nمن بس کر موہِ درشن دینا،\nچتوا مہہ چوروا کٹک رہیو ری ۔"

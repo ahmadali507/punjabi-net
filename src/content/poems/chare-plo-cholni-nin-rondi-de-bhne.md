@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "چارے پلو چولنی، نین روندی دے بھنے"
+title_en: "Chare Pallu Cholni, Nain Raundi De Bhinne"
 verses:
   - text: "چارے پلو چولنی،\nنین روندی دے بھنے ۔رہاؤ۔"
   - text: "کتِ ن جانا پونیاں،\nدوش دینیاں منے ۔1۔"

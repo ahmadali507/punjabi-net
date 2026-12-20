@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ جنگھی نکئی تھل گر بھرمیوم"
+title_en: "Farida Janghi Nikki Thal Gir Bharmiyom"
 verses:
   - text: "فریدہ جنگھی نکئی تھل گر بھرمیوم ۔۔\nمجھ سسیتی کوجڑا سے کوہا تھیؤم ۔۔"
 source:

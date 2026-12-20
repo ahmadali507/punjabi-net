@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "دُکھاں سِیتی دینہہُ گیا"
+title_en: "Dukhan Seeti Dinh Gaya"
 verses:
   - text: "دُکھاں سِیتی دینہہُ گیا\nسولاں سیتِی رات\nکھڑا پکارے پاتنی\nبیڑا کپّر وات"
 source:

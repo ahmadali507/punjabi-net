@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جی جی جیوے دنی تے کھریئے کہی ن لائِ"
+title_en: "Ji Ji Jive Duni Te Khariye Kahi Na Laaye"
 verses:
   - text: "جی جی جیوے دنی تے کھریئے کہی ن لائِ ۔۔\nاکو کھرنُ رکھ کے ہور سبھے دیئ لٹائ ۔۔"
 source:

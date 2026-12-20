@@ -2,6 +2,7 @@
 poet: aqil-muhammad-jogi
 form: kafi
 title: "عشق دِتا اعلام"
+title_en: "Ishq Ditta Ilam"
 verses:
   - text: "عشق دِتا اعلام\nچھڈ گفتار عقل جی\nعاشق مست مدام\nبُھل گئی بات اصل جی"
   - text: "ٹھٹھہ، بھنبھور، ندروہ\nپُنن میندھی، جام\nصورت حسن ازل جی"

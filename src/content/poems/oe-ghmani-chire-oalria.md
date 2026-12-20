@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "وے غمانی چیرے والڑیا"
+title_en: "Ve Ghumani Chire Walleya"
 verses:
   - text: "وے غمانی چیرے والڑیا،\nوطناں نوں موڑ مہاراں ۔"
   - text: "تیرے چیرے دے واری وے لٹک چنگیری،\nجاں میں دیکھاں وے سر واراں،\nوے غمانی چیرے والڑیا ۔"

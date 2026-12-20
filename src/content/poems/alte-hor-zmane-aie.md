@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "اُلٹے ہور زمانے آئے"
+featured: true
+title_en: "Ulte Hor Zamane Aaye"
 verses:
   - text: "اُلٹے ہور زمانے آئے"
     refrain: true
@@ -37,3 +39,5 @@ work:
   id: kafian-bulleh-shah
   n: 147
 ---
+
+A kafi by Bulleh Shah with the refrain "Ulte hor zamane aaye", "the times have turned upside down". He lists strange reversals: crows attack hawks and sparrows eat falcons; fine Arab horses are whipped while donkeys wear armour; there is no love among kin, no harmony between fathers and sons, nor between mothers and daughters. The poem is often read as a picture of the troubled Punjab of Bulleh Shah's own century, when the Mughal order was breaking down, and also as a timeless complaint about a world where worth goes unrecognised. It ends calmly: this order has come from the Lord, and who can turn it back?

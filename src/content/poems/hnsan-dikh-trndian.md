@@ -2,6 +2,7 @@
 poet: guru-amar-das
 form: shalok
 title: "ہنساں دیکھ ترندیاں"
+title_en: "Hansan Dekh Tarandiyan"
 verses:
   - text: "ہنساں دیکھ ترندیاں\nبگاں آیا چاو\nڈُب موئے بگ بُپڑے\nسِر تل اُپر پاو"
 source:

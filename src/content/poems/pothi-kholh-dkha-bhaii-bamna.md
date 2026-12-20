@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "پوتھی کھولھِ دکھا بھائی بامنا"
+title_en: "Pothi Khol Dikha Bhai Bahmana"
 verses:
   - text: "پوتھی کھولھِ دکھا بھائی بامنا،\nپیارا کد وو ملسی سامنا ۔1۔رہاؤ۔"
   - text: "بن کاہے بیلا سبھ پھلیا،\nدرد ماہی دا درِ درِ ہلیا،\nجھکِ رہیاں نی عشقَ پلامنا ۔1۔"

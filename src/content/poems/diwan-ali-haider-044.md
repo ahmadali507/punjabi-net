@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: kafi
 title: "الف-اکلا حمزہ آہا"
+title_en: "Alif-Akla Hamza Aaha"
 verses:
   - text: "الف-اکلا حمزہ آہا\nاتے رتّ سریر دی سکّ رہیا ۔\nیار دا نقطہ دل مینڈے تے\nاتے این دی ڈالی جھک رہیا ۔2۔"
 source:

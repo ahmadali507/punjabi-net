@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "تیرے عشقَ نے پیاریا ماریاں"
+title_en: "Tere Ishq Ne Pyareya Mariyan"
 verses:
   - text: "تیرے عشقَ نے پیاریا ماریاں،\nکدے آویں تیں پر واریاں ۔"
   - text: "لگی پریت قدیمی پالی اے،\nکاہنوں مویاں دی جند جالی اے،\nکہڑی گلّ توں منو وساریاں،\nتیرے عشقَ نے پیاریا ماریاں ۔"

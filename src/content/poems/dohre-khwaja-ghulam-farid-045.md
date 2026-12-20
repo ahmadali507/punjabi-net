@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "میں رساں تاں کیں در وساں جے یار رٹھا مرویساں"
+title_en: "Main Rusan Tan Kain Dar Wasan Je Yaar Rutha Marvesan"
 verses:
   - text: "میں رساں تاں کیں در وساں جے یار رٹھا مرویساں ۔\nقسم خدا دی جند دلبر وچّ میں قدماں وچّ جلیساں ۔"
   - text: "رسن مول ن ڈیساں ہرگز پیر پے منیساں ۔\nغلام فریدہ عشقَ دلبر وچّ میں پوری توڑ نبھیساں ۔"

@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "شام چکّ گھنڈڑا درس دکھا"
+title_en: "Shaam Chukk Ghundda Daras Dikha"
 verses:
   - text: "شام چکّ گھنڈڑا درس دکھا ۔"
   - text: "اکنا نال توں ہسدا رسدا،\nاکنا ویکھ پچھاہاں نسدا،\nشام پیا نہ سانوں ترسا ۔"

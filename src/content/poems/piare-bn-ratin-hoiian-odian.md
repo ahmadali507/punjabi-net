@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "پیارے بن راتیں ہوئیاں وڈیاں"
+title_en: "Pyare Bin Raatin Hoiyan Vaddiyan"
 verses:
   - text: "پیارے بن راتیں ہوئیاں وڈیاں ۔\nرانجھا جوغی میں جگیانی،\nکملی کرِ کرِ سڈیاں ۔رہاؤ۔"
   - text: "ماس جھرے جھرِ پنجرُ ہویا،\nکرکن لگیاں ہڈیاں ۔1۔"

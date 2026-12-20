@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "بولی ہے پنجابی ساڈی"
+title_en: "Boli Hai Punjabi Sadi"
 verses:
   - text: "اساں نہیں بھلاؤنی، بولی ہے پنجابی ساڈی"
   - text: "ایہو جند جان ساڈی،\nموتیاں دی خان ساڈی،\nہتھوں نہیں گواؤنی، بولی ہے پنجابی ساڈی ۔"

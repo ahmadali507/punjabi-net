@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میرا من موہیا نیں"
+title_en: "Mera Man Mohya Ni"
 verses:
   - text: "میرا من موہیا نیں،\nمرلی چاک بجائی ۔"
   - text: "دیکھو نیں اس مرلی دے کارے،\nخاکی نوری ناری سارے،\nتن من دھنک سمائی،\nمیرا من موہیا مرلی چاک بجائی ۔"

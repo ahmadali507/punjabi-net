@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "ابھڑ-ونجے اٹھ کے، لگہِ دھئے جائے"
+title_en: "Abhar Vanje Uth Ke, Lagg Dhaye Jaye"
 verses:
   - text: "ابھڑ-ونجے اٹھ کے، لگہِ دھئے جائے ۔۔\nدیکھ فریدہ جِ تھیا، جھرنا گیا وہائِ ۔۔"
 source:

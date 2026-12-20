@@ -2,6 +2,7 @@
 poet: aqil-muhammad-jogi
 form: kafi
 title: "ہر ویلے لکھ لکھ وار میری توبہ"
+title_en: "Har Vele Lakh Lakh Vaar Meri Tauba"
 verses:
   - text: "ہر ویلے لکھ لکھ وار میری توبہ"
   - text: "فعلوں، وصفوں، اسموں توبہ\nنفسوں، روحوں، جسموں توبہ\nتوبہ دی ہر قسموں میری توبہ"

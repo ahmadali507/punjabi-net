@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "کی کردا نی کی کردا نی"
+title_en: "Ki Karda Ni Ki Karda Ni"
 verses:
   - text: "کی کردا نی کی کردا نی،\nکوئی پچھو خاں دلبر کی کردا ۔"
   - text: "اکسے گھر وچ وسدیا رسدیاں، نہیں ہندا وچ پردہ ۔\nکوئی پچھو خاں دلبر کی کردا ۔"

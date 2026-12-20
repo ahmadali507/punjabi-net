@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "پرانوایو نوں"
+title_en: "Pranvayu Nu"
 verses:
   - text: "تیرا میرا ساتھ سی دھر دا،\nکٹھے گئے اتارے،"
   - text: "رل مل کے رہے کرم کماندے،\nچنگے مندے سارے ۔"

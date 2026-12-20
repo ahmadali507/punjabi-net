@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: kafi
 title: "پردیس ڈہوں دیداں اڑیاں وے یار"
+title_en: "Pardes Dahun Didan Ariyan Ve Yaar"
 verses:
   - text: "پردیس ڈہوں دیداں اڑیاں وے یار\nساڈیاں وطن کنوں دِلیں سڑیاں وے یار"
   - text: "خبر نہیں ایہناں کملیاں لوکاں\nتیغاں تیز برہوں دیاں نوکاں\nدرد منداں سر کھڑیاں وے یار"

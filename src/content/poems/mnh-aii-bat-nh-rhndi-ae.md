@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "منہ آئی بات نہ رہندی اے"
+featured: true
+title_en: "Munh Aayi Baat Na Rehndi Ae"
 verses:
   - text: "جھوٹھ آکھاں تے کجھ بچدا اے، سچ آکھیاں بھامبڑ مچدا اے،\nجی دوہاں گلاں توں جچدا اے، جچ جچ کے جہوا کہندی اے ۔\nمنہ آئی بات نہ رہندی اے ۔"
   - text: "جس پایا بھیت قلندر دا، راہ کھوجیا اپنے اندر دا،\nاوہ واسی ہے سکھ مندر دا، جتھے کوئی نہ چڑھدی لیہندی اے ۔\nمنہ آئی بات نہ رہندی اے ۔"
@@ -24,3 +26,5 @@ work:
   id: kafian-bulleh-shah
   n: 107
 ---
+
+A kafi by Bulleh Shah with the refrain "Munh aayi baat na rehndi ae", "a word that has reached the lips will not stay unsaid". He admits the danger of truth: tell a lie and you are spared, tell the truth and a fire breaks out. Still he speaks: God's form is in everything, sometimes seen and sometimes hidden, so look inside yourself instead of searching outside. He recalls the light that burned Mount Sinai and Mansur on the gallows. If he revealed the secret, people would beat him too, so a hidden word suits this world better. He ends: Bulleh's Lord is not separate from us, but we lack the eye to see.

@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "پاندھیا دسّ جا وے"
+title_en: "Pandhiya Dass Ja Ve"
 verses:
   - text: "پاندھیا دسّ جا وے،\nپیا دا وطن ضرور ۔"
   - text: "جے توں چلیا شہہ دے دوارے،\nظاہر کریں دکھ ظاہر سارے،\nکتّ گن چھڈیا دور ۔"

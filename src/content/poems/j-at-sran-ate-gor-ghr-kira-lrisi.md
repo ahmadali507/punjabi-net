@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جِ اٹ سران اتے گور گھر کیڑا لڑئسی ماس"
+title_en: "Je It Siran Ate Gor Ghar Keera Larrsi Maas"
 verses:
   - text: "جِ اٹ سران اتے گور گھر کیڑا لڑئسی ماس ۔۔\nکیتڑیاں جگ جانگے جِ پیا اکتے پاس ۔۔"
 source:

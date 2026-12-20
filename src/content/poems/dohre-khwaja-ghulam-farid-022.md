@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "بٹھّ پیا سرمہ سرخی کجلا بٹھّ پیا ہار سنگارے"
+title_en: "Bhatth Paya Surma Surkhi Kajla Bhatth Paya Haar Singare"
 verses:
   - text: "بٹھّ پیا سرمہ سرخی کجلا بٹھّ پیا ہار سنگارے ۔\nسنگیاں سئیاں نت ستاون ما پیو ویرن مارے ۔"
   - text: "سے سے منتاں زاریاں کیتم رہندا یار بیزارے ۔\nآکھ فرید یار نے رولیا ہن رونوں نال وپارے ۔"

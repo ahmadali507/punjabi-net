@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ نکڑی جیہیئ جننڑیئ ہبھے جگ بھویوم"
+title_en: "Farida Nikrri Jehiye Jannarriye Habhe Jag Bhaviyom"
 verses:
   - text: "فریدہ نکڑی جیہیئ جننڑیئ ہبھے جگ بھویوم ۔۔\nوچ مسیتی کوجڑا سؤ کوہا تھیؤم ۔۔"
 source:

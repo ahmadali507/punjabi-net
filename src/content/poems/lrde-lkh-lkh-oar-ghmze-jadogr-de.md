@@ -2,6 +2,7 @@
 poet: aqil-muhammad-jogi
 form: kafi
 title: "لڑدے لکھ لکھ وار، غمزے جادوگر دے"
+title_en: "Larde Lakh Lakh Vaar, Ghamze Jadugar De"
 verses:
   - text: "لڑدے لکھ لکھ وار، غمزے جادوگر دے\nبانکی تیغ کٹار، عشوہ ناز نظر دے"
   - text: "سک سانول دی سانگ لگائے\nسینہ سخت آزار، سَے سَے سول نجردے"

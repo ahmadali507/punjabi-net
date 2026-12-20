@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلہے شاہ چل اوتھے چلیئے، جتھے سارے ہوون انھے"
+title_en: "Bulleh Shah Chal Othe Chaliye, Jitthe Sare Hovan Anne"
 verses:
   - text: "بلہے شاہ چل اوتھے چلیئے، جتھے سارے ہوون انھے ۔\nنہ کوئی ساڈی قدر (ذات) پچھانے، نہ کوئی سانوں منے ۔"
 source:

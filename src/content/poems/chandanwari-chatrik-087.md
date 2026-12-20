@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "پنجابی ماتا دی دہائی"
+title_en: "Punjabi Mata Di Duhai"
 verses:
   - text: "دھارنا-مترنا پوچھ میرا احوال (بھیروی)"
   - text: "جاگو وے میریو شیرو وے ! کیوں دیر لگائی وے ؟\nمیں لٹّ لئی دن دیویں وے، کوئی سنو دہائی وے ۔"

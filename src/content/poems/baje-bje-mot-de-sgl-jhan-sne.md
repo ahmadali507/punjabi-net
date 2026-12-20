@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "باجے بجے مؤت دے سگل جہان سنے"
+title_en: "Baje Baje Maut De Sagal Jahan Sune"
 verses:
   - text: "باجے بجے مؤت دے سگل جہان سنے ۔۔\nپیر پکمبر اؤلیئے سے بھی مؤت چنے ۔۔\nکھاکاں وچ گھڑیسنی، پانی پین پنے ۔۔\nلکھی مہلتِ چلنا، فریدہ جیوں جیوں پئے گنے ۔۔"
 source:

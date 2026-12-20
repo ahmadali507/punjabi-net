@@ -2,6 +2,7 @@
 poet: guru-arjan
 form: shalok
 title: "فریدہ دکھ سکھ اکُ کرِ (ن) دل تے لاہِ وکارُ"
+title_en: "Farida Dukh Sukh Ik Kar (Na) Dil Te Laah Vikar"
 verses:
   - text: "فریدہ دکھ سکھ اکُ کرِ (ن) دل تے لاہِ وکارُ ۔۔\nالہُ بھاوے سو بھلا تاں لبھی دربار ۔۔"
 source:

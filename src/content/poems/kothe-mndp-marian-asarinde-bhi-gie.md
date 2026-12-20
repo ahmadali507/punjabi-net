@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کوٹھے منڈپ ماڑیاں اُساریندے بھی گئے"
+title_en: "Kothe Mandap Maarriyan Usaarende Bhi Gaye"
 verses:
   - text: "کوٹھے منڈپ ماڑیاں\nاُساریندے بھی گئے\nکُوڑا سودا کر گئے\nگورِیں آئے پئے"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "پری وسارنُ نہ کرنُ جے موہ بھاگین"
+title_en: "Pari Visaran Na Karan Je Moh Bhagin"
 verses:
   - text: "پری وسارنُ نہ کرنُ جے موہ بھاگین ۔۔\nفریدہ پری وسارے نائتے بیا رون کبدھی روینِ ۔۔"
 source:

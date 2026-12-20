@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "اک نکتے وچ گلّ مکدی اے"
+featured: true
+title_en: "Ik Nukte Vich Gal Mukdi Ae"
 verses:
   - text: "پھڑ نکتا چھوڑ حساباں نوں، کر دور کفر دیاں باباں نوں،\nلاہ دوزخ گور عذاباں نوں، کر صاف دلے دیاں خواباں نوں،\nگلّ ایسے گھر وچ ڈھکدی اے، اک نکتے وچ گلّ مکدی اے ۔"
   - text: "ایویں متھا زمیں گھسائیدا، لما پا محراب دکھائی دا،\nپڑھ کلمہ لوک ہسائی دا، دل اندر سمجھ نہ لیائی دا،\nکدی بات سچی وی لکدی اے ؟ اک نکتے وچ گلّ مکدی اے ۔"
@@ -16,3 +18,5 @@ work:
   id: kafian-bulleh-shah
   n: 47
 ---
+
+This kafi of Bulleh Shah ends each verse with "Ik nukte vich gal mukdi ae", "the whole matter ends in a single point". He tells the reader to grasp that point and drop the accounts, the fears of hell and the grave, and to clean the heart. He mocks show without substance: rubbing the forehead on the ground, a long mark of prayer, pilgrims in fine robes who sell their hajj for coins, and ascetics who starve in the forest and wear the body out. Truth, he says, cannot stay hidden. The answer is to hold on to a murshid (guide), live free of care and want, and keep the heart pure.

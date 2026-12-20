@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "کس کارن توں آیا پیارے"
+title_en: "Kis Karan Toon Aaya Pyare"
 verses:
   - text: "کس کارن توں آیا پیارے،\nویلا یاد نہیں ۔"
   - text: "اتھے پلک جھلک دا میلہ،\nبھرم بھلایا پھریں اکیلا،"

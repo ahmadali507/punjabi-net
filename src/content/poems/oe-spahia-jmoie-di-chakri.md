@@ -2,6 +2,7 @@
 poet: sain-maula-shah
 form: kafi
 title: "وے سپاہیا جموئے دی چاکری"
+title_en: "Ve Sipahiya Jammuye Di Chakri"
 verses:
   - text: "وے توں جا نہ\nوے سپاہیا جموئے دی چاکری ۔"
   - text: "برفاں پیندیاں پربت دھاراں بیبا،\nکوئی نہ پچھدا پردیس وچ ساراں وے ۔\nہاڑے گھتاں میں مڑ گھر آ جا\nوے سپاہیا جموئے دی چاکری ۔"

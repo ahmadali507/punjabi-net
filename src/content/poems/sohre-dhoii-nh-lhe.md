@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "سوہرے ڈھوئی نہ لہے"
+title_en: "Sohre Dhoi Na Lahe"
 verses:
   - text: "سوہرے پئیے کنت کی،\nکنت اَگن اَتھاہ\nنانک سو سوہاگنی\nجو بھاوے بے پرواہ"
 source:

@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "حالَ مینڈا اﷲ پاک جانیں"
+title_en: "Haal Menda Allah Pak Janen"
 verses:
   - text: "حالَ مینڈا اﷲ پاک جانیں،\nتے مینوں لوک کہن پرمیہے ۔"
   - text: "آکھ گئے تے ول ن آئے،\nساڈے یار وی ایہو جیہے ۔"

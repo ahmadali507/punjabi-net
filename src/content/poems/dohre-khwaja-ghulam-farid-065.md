@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "لکھ شکرانہ پڑھاں دوگانا عربی میں گھر آیا بخت سوایا"
+title_en: "Lakh Shukrana Parhan Dogana Arabi Mein Ghar Aaya Bakht Sawaya"
 verses:
   - text: "لکھ شکرانہ پڑھاں دوگانا عربی میں گھر آیا بخت سوایا ۔\nصدقے ویندی قدم چمیندی ربّ دیدار ڈکھایا بخت سوایا ۔"
   - text: "ڈوہیں جہان قربان کراں جےَ تاج لولاکی پایا بخت سوایا ۔\nبے شک یار فرید سوہنا ہے آیا نہیں ولایا بخت سوایا ۔"

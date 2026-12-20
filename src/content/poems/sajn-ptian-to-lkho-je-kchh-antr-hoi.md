@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "ساجن پتیاں تؤ لکھو جے کچھ انتر ہوئِ"
+title_en: "Saajan Patiyan Tau Likho Je Kuchh Antar Hoe"
 verses:
   - text: "ساجن پتیاں تؤ لکھو جے کچھ انتر ہوئِ ۔۔\nہم تم جیئرا ایکو ہے دیکھنِ کؤں ہے دوئ ۔۔"
 source:

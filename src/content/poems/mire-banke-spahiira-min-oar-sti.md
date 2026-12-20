@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میرے بانکے سپاہیئڑا میں وار سٹی"
+title_en: "Mere Banke Sipahiyda Main Vaar Sutti"
 verses:
   - text: "میرے بانکے سپاہیئڑا میں وار سٹی،\nکدے واگ اساں ولّ موڑیں ۔"
   - text: "الست کیہا تاں اکھیاں لائیاں،\nہن نہیں سہندی جان جدائیاں،\nتوں نین نیناں نال جوڑیں ۔"

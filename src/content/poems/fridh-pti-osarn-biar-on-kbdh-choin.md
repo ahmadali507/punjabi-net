@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ پتی وسارن بیار ون کبدھ چوینِ"
+title_en: "Farida Patti Visaran Biyar Van Kabadh Chovin"
 verses:
   - text: "فریدہ پتی وسارن بیار ون کبدھ چوینِ ۔۔\nکنچنّ راس وسار کر مٹھی دھوڑ بھرینِ ۔۔"
 source:

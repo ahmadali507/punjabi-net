@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ ایسا ہوئِ رہُ جیسا ککھ مسیتِ"
+title_en: "Farida Aisa Hoe Rahu Jaisa Kakh Masit"
 verses:
   - text: "فریدہ ایسا ہوئِ رہُ جیسا ککھ مسیتِ ۔۔\nپیراں طلے لتاڑیاں، توں کدے ن چھوڈیں پریت ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "ایہنسِ وسِ رہی دل میرے"
+title_en: "Ehns Vas Rahi Dil Mere"
 verses:
   - text: "ایہنسِ وسِ رہی دل میرے،\nصورتِ یارُ پیارے دی ۔"
   - text: "باغ تیرا بغیچا تیرا،\nمیں بلبلِ باغ تہارے دی ۔رہاؤ۔"

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "سیخ فرید کہے کلِ مے مٹھا پیو"
+title_en: "Sheikh Farid Kahe Kal Me Mittha Piyo"
 verses:
   - text: "سیخ فرید کہے کلِ مے مٹھا پیو ۔۔\nاک موا ارُ جالِ مے کو نوں رکھاں جیو ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "اکنا دے دھن پلے شاہ سدائندے"
+title_en: "Ikna De Dhan Palle Shah Sadainde"
 verses:
   - text: "اکنا دے دھن پلے شاہ سدائندے\nپہرن ململ خاصہ مشک ہنڈھائندے\nاکنا بھیکھ نہ پیندی پھردے در بدر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

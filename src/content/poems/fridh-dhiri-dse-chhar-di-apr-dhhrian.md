@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ ڈھیری دسے چھار دی اپرِ ڈھہریاں"
+title_en: "Farida Dheri Dise Chhar Di Upar Dhahriyan"
 verses:
   - text: "فریدہ ڈھیری دسے چھار دی اپرِ ڈھہریاں ۔۔\nبھی ہودے مانویں ماندے رلیاں ۔۔"
 source:

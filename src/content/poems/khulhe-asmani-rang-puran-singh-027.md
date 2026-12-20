@@ -2,6 +2,7 @@
 poet: puran-singh
 form: nazm
 title: "بابا جی دی پراہنچاری"
+title_en: "Baba Ji Di Parahunchari"
 verses:
   - text: "اٹھ نی سخی،\nچل ویکھن چلیئے،\nعجب مورتاں آئیاں نی ۔"
   - text: "تھاں-تھاں چھتر لگے ہن بھارے،\nاک توں اک سوائیاں نی ۔"

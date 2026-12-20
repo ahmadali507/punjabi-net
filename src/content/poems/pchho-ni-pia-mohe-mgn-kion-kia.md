@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "پچھو نی پیا موہے مگن کیوں کیا"
+title_en: "Puchho Ni Piya Mohe Magan Kyon Kiya"
 verses:
   - text: "پچھو نی پیا موہے مگن کیوں کیا،\nسیس چرن دھر تن من دیا ۔"
   - text: "من موہن نے من ہر لینا،\nکت اوگن موہِ درس نہ دینا،\nپیت کرت من بس کر لیا ۔"

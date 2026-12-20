@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "پہلے پہرے پُھلڑا"
+title_en: "Pahle Pahre Phullrra"
 verses:
   - text: "پہلے پہرے پُھلڑا\nپَھل بھی پِچھا رات\nجو جاگن لہن سَے\nسائیں کنّوں دات"
 source:

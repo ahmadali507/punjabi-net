@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "سرو برابر کد تیرے دے مول کھلو نہ سکدا"
+title_en: "Saru Barabar Qad Tere De Mool Khalo Na Sakda"
 verses:
   - text: "سرو برابر کد تیرے دے مول کھلو نہ سکدا\nپھل گلاب تے باغ-ارم دا صورتَ تک تکِ جھکدا"
   - text: "یاسمین ہووے شرمندہ بدن-صفائی تکدا\nارغوان ڈبا وچ لہو چہرہ ویکھ چمکدا"

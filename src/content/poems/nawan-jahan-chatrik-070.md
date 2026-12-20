@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "بناندا کیوں نہیں"
+title_en: "Banada Kyon Nahin"
 verses:
   - text: "پنجرے وچ پرچے ہوئے پنچھی !\nربّ دا شکر مناندا کیوں نہیں ؟"
   - text: "کھلی ہوئی کھڑکی تک کے بھی،\nگردن اتانہ اٹھاندا کیوں نہیں ؟"

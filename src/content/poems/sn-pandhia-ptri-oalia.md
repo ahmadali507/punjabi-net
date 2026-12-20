@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سن پاندھیا پتری والیا"
+title_en: "Sun Pandhiya Patri Waleya"
 verses:
   - text: "سن پاندھیا پتری والیا،\nکتے ماہی ساڈا دسّ وے ۔"
   - text: "کڈھ پتری دیکھ ستارہ،\nکدوں آوے چاک پیارا،\nکر رہیاں یتن ہزار وے،\nنہیں چلدا ساڈا وس وے ۔"

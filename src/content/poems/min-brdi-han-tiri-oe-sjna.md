@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میں بردی ہاں تیری وے سجنا"
+title_en: "Main Bardi Haan Teri Ve Sajna"
 verses:
   - text: "میں بردی ہاں تیری وے سجنا،\nدرس دکھا اک ویری ۔"
   - text: "طلب دیکھن دی ہردم رہندی،\nچوٹ جدائیاں دی جند سہندی،\nمیں ہوئی آں خاک دی ڈھیری ۔"

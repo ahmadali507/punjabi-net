@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "کوٹ مٹھن ہے قبلہ کعبہ ظاہر نور عرفان آیا"
+title_en: "Kot Mithan Hai Qibla Kaaba Zahir Noor Irfan Aaya"
 verses:
   - text: "کوٹ مٹھن ہے قبلہ کعبہ ظاہر نور عرفان آیا ۔\nقطبی گوسیا خاص مدارج معرفت دا سامان آیا ۔"
   - text: "چشت بہشت ہے نور مہمدی عجب مظہر زیشاں آیا ۔\nغلام فریدہ دل لٹن کیتے بن کر فخر جہاں آیا ۔"

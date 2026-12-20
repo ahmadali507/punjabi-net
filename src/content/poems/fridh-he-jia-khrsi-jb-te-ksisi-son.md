@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ ہے جیا کھڑسی جبِ تے کسیسی سونّ جیوں"
+title_en: "Farida Hai Jiya Kharsi Jab Te Kasisi Sonn Jiyon"
 verses:
   - text: "فریدہ ہے جیا کھڑسی جبِ تے کسیسی سونّ جیوں ۔۔\nکیا دوسی تر جگُ ریہی کوڑا تھیا ۔۔"
 source:

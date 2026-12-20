@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "من مورکھ کجھ سمجھ وچار"
+title_en: "Man Moorakh Kujh Samajh Vichar"
 verses:
   - text: "من مورکھ کجھ سمجھ وچار،\nہر کا نام بھلایا کیوں ۔\nجھوٹھے وعدے کرکے یار،\nآپنا آپ گوایا کیوں ۔"
   - text: "مرنا تینوں یاد نہیں،\nکچھ دم دی بنیاد نہیں،\nکون ہے جو برباد نہیں\nتیں وچ دنیاں چت لایا کیوں ۔"

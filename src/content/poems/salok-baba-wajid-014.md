@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "نبیاں دا سردار رسول خدائ دا"
+title_en: "Nabiyan Da Sardar Rasool Khudai Da"
 verses:
   - text: "نبیاں دا سردار رسول خدائ دا\nسبھنا دا مقبول تھم درگاہِ دا\nامت دے پتر جیون، اس دے جان مر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

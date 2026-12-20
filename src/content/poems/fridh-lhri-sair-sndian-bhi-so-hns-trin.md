@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ لہری سائر سندیاں، بھی سو ہنس ترینِ"
+title_en: "Farida Lahri Sair Sandiyan, Bhi So Hans Tarin"
 verses:
   - text: "فریدہ لہری سائر سندیاں، بھی سو ہنس ترینِ ۔۔\nکیا ترینِ بگبپڑے جِ پہلی لہر ڈبنِ(ڈبینِ) ۔۔"
 source:

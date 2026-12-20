@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ مؤتے دا بنا ایوے دسے جیو دریاوے ڈھاہا"
+title_en: "Farida Maute Da Banna Aive Dise Jio Dariyave Dhaha"
 verses:
   - text: "فریدہ مؤتے دا بنا ایوے دسے جیو دریاوے ڈھاہا ۔۔\nاگے دوجکُ تپیا سنیئے ہول پوے کاہاہا ۔۔\nاکنا نو سبھ سوجھی آئی اکِ پھردے ویپرواہا ۔۔\nعمل جِ کیتیا دنی وچِ سے درگہ اوگاہا ۔۔"
 source:

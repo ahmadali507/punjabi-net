@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "عشقَ ماہی دے کیہا شور مچایا"
+title_en: "Ishq Mahi De Keha Shor Machaya"
 verses:
   - text: "عشقَ ماہی دے کیہا شور مچایا ۔"
   - text: "جاں اس کاہن دی مرلی واہی،\nستڑی آن جگایا،\nکالی زلف سوہے کنّ والا،\nمکھ پر نور سوایا ۔"

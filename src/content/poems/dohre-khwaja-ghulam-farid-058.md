@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "رات ڈیہاں فریاد ہمیشہ ایہا دلڑی درد پکارے"
+title_en: "Raat Dihan Faryad Hamesha Eha Dilri Dard Pukare"
 verses:
   - text: "رات ڈیہاں فریاد ہمیشہ ایہا دلڑی درد پکارے ۔\nدرد فراق ہجر کنوں ہن ہر دم سوز دے نعرے ۔"
   - text: "سیج سولاں دی نندر ن آندی ربّ ڈیوے سکھ دے وارے ۔\nیار غلام فرید باجھوں جگ ڈسدا دھواں اندھارے ۔"

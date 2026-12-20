@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا سبھ مجازی پوڑیاں، توں حالَ حقیقت ویکھ"
+title_en: "Bulleya Sabh Majazi Pauriyan, Toon Haal Haqiqat Vekh"
 verses:
   - text: "بلھیا سبھ مجازی پوڑیاں، توں حالَ حقیقت ویکھ ۔\nجو کوئی اوتھے پہنچیا چاہے، بھلّ جائے سلامئلیک ۔"
 source:

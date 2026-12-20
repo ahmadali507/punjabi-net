@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "میں بُھلاوا پگ دا"
+title_en: "Main Bhulava Pagg Da"
 verses:
   - text: "میں بُھلاوا پگ دا\nمت میلی ہو جاءِ\nگیہلا روح نہ جان ای\nسِر بھی مِٹی کھاءِ"
 source:

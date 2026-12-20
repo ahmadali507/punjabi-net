@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "رہُ رہُ اوئے اشکا ماریا ای"
+featured: true
+title_en: "Reh Reh Oye Ishqa Mariya Ee"
 verses:
   - text: "رہُ رہُ اوئے اشکا ماریا ای ۔\nکہُ کس نوں پار اتاریا ای ۔"
   - text: "آدم کنکوں منع کرایا، آپے مگر شیطان دڑایا،\nکڈھ بہشتوں زمین رلایا، کیڈ پسار پساریا ای ۔\nرہُ رہُ اوئے اشکا ماریا ای ۔"
@@ -33,3 +35,5 @@ work:
   id: kafian-bulleh-shah
   n: 125
 ---
+
+A long kafi by Bulleh Shah addressed to Love itself: "Reh reh oye ishqa mariya ee, kahu kis nu paar utariya ee", "stop, O Love, you have slain us; tell me whom you ever carried safely across?". He goes through the stories of prophets and saints tested by ishq: Adam sent down from paradise, Noah and the flood, Moses on Mount Sinai, Joseph thrown into the well, Jonah swallowed by the fish, Abraham placed in the fire, Mansur on the gallows, Sarmad beheaded, Shams of Tabriz. Each suffered, and each was raised in rank through that trial. The poem is a lover's mock complaint, showing that in Sufi thought the pain of love is the very road to God.

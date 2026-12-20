@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "کیا ہنس کیا بگلا"
+title_en: "Kya Hans Kya Bagla"
 verses:
   - text: "کیا ہنس کیا بگلا\nجا کو نظر دھرے\nجے تِس بھاوے نانکا\nکاگوں ہنس کرے"
 source:

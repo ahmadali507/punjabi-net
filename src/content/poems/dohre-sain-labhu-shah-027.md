@@ -2,6 +2,7 @@
 poet: sain-labhu-shah
 form: dohra
 title: "دند چٹے بھروٹے کالے، اتے سر تے خونی چھتے"
+title_en: "Dand Chitte Bharote Kaale, Ute Sar Te Khooni Chhatte"
 verses:
   - text: "دند چٹے بھروٹے کالے، اتے سر تے خونی چھتے ۔\nتن من جان کراں قربانی، جے سوہنا میں ولّ وتے ۔"
   - text: "دلبر وچ کلاوے ناہیں، دسے ہر ہر ڈالی پتے ۔\nلبھو شاہ ہووے مٹیؤں سونا، اک جھات کرم دی گھتے ۔"

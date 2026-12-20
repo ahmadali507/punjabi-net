@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "میاں گل سنی نہ جاندی سچی"
+title_en: "Mian Gal Suni Na Jandi Sachchi"
 verses:
   - text: "میاں گل سنی نہ جاندی سچی ۔\nسچی گلِ سنیوے کیونکرِ\nکچی ہڈاں وچِ رچی ۔1۔رہاؤ۔"
   - text: "سچی گلِ سنی تناہاں،\nچنگ جنہاں تنِ مچی ۔\nپڑدا پاڑ ڈٹھونے پریتم،\nدوت موئے سبھ پچی ۔1۔"

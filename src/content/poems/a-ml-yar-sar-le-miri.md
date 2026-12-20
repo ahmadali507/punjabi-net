@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "آ مِل یار سار لے میری"
+title_en: "Aa Mil Yaar Saar Le Meri"
 verses:
   - text: "آ مِل یار سار لے میری\nمیری جان دُکھاں نے گھیری"
     refrain: true

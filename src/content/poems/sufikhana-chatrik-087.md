@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "کسے دا"
+title_en: "Kise Da"
 verses:
   - text: "اے کی ہو گیا ہے اشارہ کسے دا ؟\nکہ من سہکدا ہے سہارا کسے دا ۔"
   - text: "میرے کناں وچ گونجے درشن دا وعدہ،\nپتہ کی کدوں تک ہے لارا کسے دا ۔"

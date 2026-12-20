@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "سو گرہی جو نگرہُ کرے"
+title_en: "So Girhi Jo Nigrah Kare"
 verses:
   - text: "سو گرہی جو نگرہُ کرے ۔۔\nجپُ تپُ سنجمُ بھیکھیا کرے ۔۔\nپنّ دان کا کرے سریرُ ۔۔\nسو گرہی گنگا کا نیرُ ۔۔\nبولے ایسرُ ست سروپُ ۔۔\nپرم تنت مہہ ریکھ ن روپُ ۔۔952)۔۔"
 source:

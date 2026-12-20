@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "پیر وسارنِ بیا رون کبدھی چوینِ"
+title_en: "Peer Visaran Biya Ron Kabadhi Chovin"
 verses:
   - text: "پیر وسارنِ بیا رون کبدھی چوینِ ۔۔\nکنچن رام وسار کے مٹھی دھوڑ بھؤئین ۔۔"
 source:

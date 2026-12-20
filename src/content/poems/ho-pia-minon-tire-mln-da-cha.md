@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "ہو پیا مینوں تیرے ملن دا چاء"
+title_en: "Ho Piya Mainu Tere Milan Da Chaa"
 verses:
   - text: "ہو پیا مینوں تیرے ملن دا چاء ۔\nکی کراں مینڈی جند نہ رہندی،\nکدی تاں درس دکھا ۔"
   - text: "ساس نند بیپت کر کھیری،\nدیکھن کارن جند ترسے میری،\nرووت رین بہا ۔"

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ روٹی تیری کاٹھ کی لاون تیڈی بھکھ"
+title_en: "Farida Roti Teri Kaath Ki Laavan Teddi Bhukh"
 verses:
   - text: "فریدہ روٹی تیری کاٹھ کی لاون تیڈی بھکھ ۔۔\nجو کھاوسنِ چوپڑی گھنے لہسنِ ڈکھ ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ جنگل ڈھونڈھے سنگھنا لمے لڑیا ن وتِ"
+title_en: "Farida Jangal Dhoondhe Singhna Lamme Larrya Na Vat"
 verses:
   - text: "فریدہ جنگل ڈھونڈھے سنگھنا لمے لڑیا ن وتِ ۔۔\nتنُ حجرہ درگاہِ دا تس وچ جھاتی گھتِ ۔۔"
 source:

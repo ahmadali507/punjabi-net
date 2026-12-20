@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سئیؤ نی میں ڈھونڈ پھری"
+title_en: "Saiyo Ni Main Dhoond Phiri"
 verses:
   - text: "سئیؤ نی میں ڈھونڈ پھری،\nمینوں ماہی نظر نہ آوے ۔"
   - text: "سبھ کر رہیاں یتن بتیرے،\nاؤگنہاری وسّ نہ میرے،\nقادر آپ ملاوے،\nسئیؤ نی میں ڈھونڈ پھری،\nمینوں ماہی نظر نہ آوے ۔"

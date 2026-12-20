@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سئیؤ لگ رہیاں"
+title_en: "Saiyo Lag Rahiyan"
 verses:
   - text: "سئیؤ لگ رہیاں\nدل میرے تانگھاں یار دیاں ۔"
   - text: "دلبر دل دا بھید نہ دسدا،\nپیت لگاکے ہن کیوں نسدا،\nساڈے کرو نبیڑے ۔"

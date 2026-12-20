@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "نی مینوں لگڑا عشقَ اولّ دا"
+title_en: "Ni Mainu Lagra Ishq Awal Da"
 verses:
   - text: "نی مینوں لگڑا عشقَ اولّ دا ۔\nاولّ دا روز ازلّ دا ۔"
   - text: "وچ کڑاہی تل تل جاوے، تلیاں نوں چا تلدا،\nنی مینوں لگڑا عشقَ اولّ دا ۔"

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "اوتھے ہور ن کائ قبول میاں"
+title_en: "Othe Hor Na Kai Qabool Mian"
 verses:
   - text: "اوتھے ہور ن کائ قبول میاں،\nگلِ نینہُ دی ۔1۔رہاؤ۔"
   - text: "اک لائِ ببھوت بہن لائِ تاڑی،\nاک ننگے پھردے وچ اجاڑیں،\nکوئی درد ن چھاتی تینہ دی ۔1۔"

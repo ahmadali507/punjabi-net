@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "کچھ نیک عمل کر بیٹھ کڑے"
+title_en: "Kuchh Nek Amal Kar Baith Kude"
 verses:
   - text: "کچھ نیک عمل کر بیٹھ کڑے،\nتیں دیس پرائے جانا اے ۔"
   - text: "جاں لاگی در پر آونگے،\nسبھ گھر دے کاج رچاونگے،\nجد پا ڈولی لے جاونگے،\nمڑ ایتھے پھیر نہ آؤنا اے ۔"

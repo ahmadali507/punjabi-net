@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "غریب دا گرپرب"
+title_en: "Gareeb Da Gurpurab"
 verses:
   - text: "بابا ! میرے ٹھرکن نکے نکے بال ۔ ٹیک-"
   - text: "کوئی ننگا، ادھ کجیا کوئی،\nکسے دی پجامی پاٹی ہوئی،\nاتوں نسا نسا آوے سیال۔\nبابا ! میرے ٹھرکن نکے نکے بال ۔"

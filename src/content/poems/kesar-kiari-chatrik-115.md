@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "دوہڑا"
+title_en: "Dohra"
 verses:
   - text: "جو آیا،\nایتھے ہی آیا،\nایتھوں ای ڈٹھا، جاندا،"
   - text: "ایسے کھیت،\nرہا ہر کوئی،\nبیج بیج، پھل کھاندا،"

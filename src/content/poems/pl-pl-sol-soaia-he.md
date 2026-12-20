@@ -2,6 +2,8 @@
 poet: khwaja-ghulam-farid
 form: kafi
 title: "پل پل سُول سوایا ہے"
+featured: true
+title_en: "Pal Pal Sool Savaya Hai"
 verses:
   - text: "پل پل سُول سوایا ہے\nجی مفت ڈکھاں وچ آیا ہے"
   - text: "دُور گیا منظور دلیں دا\nتن من دھن ہے مال جہیں دا\nشالا ڈھولن ملم چہیندا\nدرداں سخت ستایا ہے"
@@ -16,3 +18,5 @@ source:
   url: "https://wikisource.org/wiki/%D9%BE%D9%84_%D9%BE%D9%84_%D8%B3%D9%8F%D9%88%D9%84_%D8%B3%D9%88%D8%A7%DB%8C%D8%A7_%DB%81%DB%92"
 verification_note: "Transcribed from Wikisource, where the text is marked public domain (PD-old). Not yet checked against a printed edition."
 ---
+
+A kafi by Khwaja Ghulam Farid with the refrain "Pal pal sool savaya hai, ji muft dukhan vich aaya hai", "moment by moment the pain grows; my heart has fallen into sorrow for nothing". The beloved of the heart has gone far away. Desert and wilderness are now her home, grief her way of life. Speaking as Heer, she says Ranjha the herdsman tore her heart, and only union can heal it; the Kheras, the family she was married into, are false. Ranjha is a jogi and she is his jogan, sold on his road without a price. Farid ends hoping God will bring the meeting, since longing has taken away all rest.

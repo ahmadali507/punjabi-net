@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "لمّی لمّی ندی وہے"
+title_en: "Lammi Lammi Nadi Vahe"
 verses:
   - text: "لمّی لمّی ندی وہے\nکندھی کیرے ہیت\nبیڑے نُوں کپّر کیا کرے\nجے پاتن رہے سُچیت"
 source:

@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "مہاراجہ رنجیت سنگھ نوں"
+title_en: "Maharaja Ranjit Singh Nu"
 verses:
   - text: "اس دی شتابدی (18-6 1939) پر"
   - text: "میں مندا تینوں دانش دا بھنڈارا،\nپرجا پالک، جرنیل، سورما بھارا ۔"

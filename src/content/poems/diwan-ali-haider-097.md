@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: kafi
 title: "بے-بلاک رنگیل سنہری"
+title_en: "Bay-Balak Rangeel Sunehri"
 verses:
   - text: "بے-بلاک رنگیل سنہری\nلٹک رہی مرجان اتے ۔\nیا کسے کاتب رکوء' پایا\nصورتَ ال رحمن اتے ۔\nیا سیاد لگائی پھاہی\nمیں جیہے مرگ پھنسان اتے ۔\nپر حیدر رقم قتل دا سی لکھیا،\nعاشق بے-فرمان اتے ۔20۔"
 source:

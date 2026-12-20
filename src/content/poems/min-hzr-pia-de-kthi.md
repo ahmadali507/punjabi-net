@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میں حضر پیا دے کٹھی"
+title_en: "Main Hizr Piya De Kutthi"
 verses:
   - text: "میں حضر پیا دے کٹھی،\nکڑے کوئی دسے پیا دا دیس ۔"
   - text: "بے خود ستیاں خواب عدم دے،\nمرلی واہی چاک اگمّ دے،\nمیں جاں جاگی تاں لٹی،\nکڑے کوئی دسے پیا دا دیس ۔"

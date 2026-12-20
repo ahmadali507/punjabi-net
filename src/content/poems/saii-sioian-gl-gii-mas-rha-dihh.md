@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "سائی سیویاں گل گئی ماس رہا دیہہ"
+title_en: "Sai Seviyan Gal Gayi Maas Raha Deh"
 verses:
   - text: "سائی سیویاں گل گئی ماس رہا دیہہ ۔۔\nتب لگ سائیں سیوساں جب لگ ہوسی کھیہہ ۔۔"
 source:

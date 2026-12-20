@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "بے حدّ رمزاں دسدا نیں، ڈھولن ماہی"
+title_en: "Be Hadd Ramzan Dasda Nain, Dholan Mahi"
 verses:
   - text: "بے حدّ رمزاں دسدا نیں، ڈھولن ماہی ۔\nمیم دے اہلے وسدا نیں، ڈھولن ماہی ۔"
     refrain: true

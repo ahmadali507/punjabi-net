@@ -2,6 +2,7 @@
 poet: bhai-vir-singh
 form: nazm
 title: "وچھڑی روح"
+title_en: "Vichhdi Rooh"
 verses:
   - text: "وے ماہیا ! گلے تیرے گانیاں\nڈھوواں پانی نوں\n! کملانی جانی آں"
 source:

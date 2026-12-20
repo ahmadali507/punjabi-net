@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جنی توں توں کیا تنی سواتو تنِ"
+title_en: "Jani Tun Tun Kya Tani Savato Tan"
 verses:
   - text: "جنی توں توں کیا تنی سواتو تنِ ۔۔\nرب ن پنٹھے کھوریا دھندے فقیرن ۔۔"
 source:

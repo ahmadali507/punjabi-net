@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ اچا ن کر صدو رب دلاں دیاں جاندا"
+title_en: "Farida Ucha Na Kar Sado Rab Dilan Diyan Janda"
 verses:
   - text: "فریدہ اچا ن کر صدو رب دلاں دیاں جاندا ۔۔\nجو تدھ وچ قلب سو منجھاہو دور کرِ ۔۔"
 source:

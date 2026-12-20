@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "ننڈھی کنت نہ راویو"
+title_en: "Nandhi Kant Na Raavyo"
 verses:
   - text: "ننڈھی کنت نہ راویو\nوڈّی تھی موئیاس\nدھن کوکیندی گور میں\nتَیں شوہ نہ مِلیاس"
 source:

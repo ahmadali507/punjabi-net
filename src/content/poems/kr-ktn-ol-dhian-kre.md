@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "کر کتن ولّ دھیان کڑے"
+featured: true
+title_en: "Kar Kattan Wal Dhiyan Kuray"
 verses:
   - text: "نت متیں دیندی ماں دھیا، کیوں فرنی ایں ایویں آ دھیا،\nنی شرم حیا نہ گوا دھیا، توں کدی تاں سمجھ ندان کڑے ۔\nکر کتن ولّ دھیان کڑے ۔"
   - text: "چرخہ مفت تیرے ہتھ آیا، پلیوں نہیوں کھولھ گوایا،\nنہیوں قدر محنت دا پایا، جد ہویا کم آسان کڑے ۔\nکر کتن ولّ دھیان کڑے ۔"
@@ -35,3 +37,5 @@ work:
   id: kafian-bulleh-shah
   n: 63
 ---
+
+This long kafi by Bulleh Shah repeats "Kar kattan wal dhiyan kuray", "girl, pay attention to your spinning". A mother keeps warning her careless daughter that the spinning wheel came to her free, that it is beautifully painted and priceless, and that no carpenter will ever make another like it. The charkha (spinning wheel) is a well-loved image in Punjabi Sufi poetry: it stands for this life and body, and the thread spun is the good work and remembrance of God that the bride must carry to her in-laws' home, the next world. The poem warns against pride in beauty and youth and ends trusting Bulleh's Lord to carry the soul across.

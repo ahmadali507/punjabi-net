@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "کھلے دروازے"
+title_en: "Khulle Darwaze"
 verses:
   - text: "غزل"
   - text: "پرانا بھید ظاہر ہو چکا ہے،\nاٹھ، دلیری کر۔\nتیرے کھڑکان دی ہے لوڑ،\nکھل جانا ہے آپے در۔"

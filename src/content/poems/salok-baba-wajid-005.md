@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "کیؤسُ میرُ مدھانا، باسک ڈال کر"
+title_en: "Kiyos Mer Madhana, Basak Daal Kar"
 verses:
   - text: "کیؤسُ میرُ مدھانا، باسک ڈال کر\nکھارا کیؤ سمندر، رتن نکال کر\nچند کلنک لگایا، سیاہی وچ دھر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

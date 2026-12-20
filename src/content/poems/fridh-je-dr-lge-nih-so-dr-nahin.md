@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ جے در لگے نیہُ، سو در ناہیں چھڈنا"
+title_en: "Farida Je Dar Lage Neh, So Dar Nahin Chhaddna"
 verses:
   - text: "فریدہ جے در لگے نیہُ، سو در ناہیں چھڈنا ۔۔\nآہن پوہِ بھاویں میہُ، سر ہی اپر جھلنا ۔۔"
 source:

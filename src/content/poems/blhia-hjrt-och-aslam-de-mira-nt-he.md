@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا ہجرت وچ اسلام دے، میرا نت ہے خاص آرام"
+title_en: "Bulleya Hijrat Vich Islam De, Mera Nit Hai Khaas Aaram"
 verses:
   - text: "بلھیا ہجرت وچ اسلام دے، میرا نت ہے خاص آرام ۔\nنت نت مراں تے نت نت جیواں، میرا نت نت کوچ مقام ۔"
 source:

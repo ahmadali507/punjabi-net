@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "شکاری"
+title_en: "Shikari"
 verses:
   - text: "اگے بلب جگے\nبجلی دا،\nپچھے گھپّ ہنیرا۔"
   - text: "اس پڑدے دے ہیٹھ\nشکاری،\nپائی بیٹھے ڈیرہ۔"

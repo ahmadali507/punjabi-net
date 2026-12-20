@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "چل چل گئیاں پنکھیاں"
+title_en: "Chal Chal Gaiyan Pankhiyan"
 verses:
   - text: "چل چل گئیاں پنکھیاں\nجنہیں وسائے تِل\nسر بھریا بھی چلسی\nتھکے کنول اِکل"
 source:

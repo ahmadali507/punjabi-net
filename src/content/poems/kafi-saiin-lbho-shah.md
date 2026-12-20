@@ -2,6 +2,7 @@
 poet: sain-labhu-shah
 form: kafi
 title: "کافی سائیں لبھو شاہ"
+title_en: "Kafi Sain Labhu Shah"
 verses:
   - text: "تیرے کھیت وچ جمیا ای جاڑا،\nدلدریا گھوک ستوں ۔"
   - text: "توحید دی لے لے حل پنجالی،\nذکر فکر توں لا دے ہالی؛\nواہ گھسا بھرم دا پاڑا،\nدلدریا گھوک ستوں… ۔"

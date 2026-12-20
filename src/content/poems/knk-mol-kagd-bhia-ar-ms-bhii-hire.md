@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کنک مول کاگد بھیا ارُ مسُ بھئی ہیرے مول"
+title_en: "Kanak Mol Kaagad Bhaya Ar Mas Bhai Heere Mol"
 verses:
   - text: "کنک مول کاگد بھیا ارُ مسُ بھئی ہیرے مول ۔۔\nلکھنی بھئی جو لکھ تھکے اے دوؤ پیئہ کے بول ۔۔"
 source:

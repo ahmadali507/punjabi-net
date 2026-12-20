@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "سنیئے ایکو وکھانیئے سرگِ مرتِ پیالِ"
+title_en: "Suniye Eko Vakhaniye Surag Mirat Pyaal"
 verses:
   - text: "سنیئے ایکو وکھانیئے سرگِ مرتِ پیالِ ۔۔\nحکمُ ن جائی میٹیا جو لکھیا سو نالِ ۔۔\nکؤنُ موآ کؤنُ مارسی کؤنُ آوے کؤنُ جائ ۔۔\nکؤنُ رہسی نانکا کس کی سرتِ سمائِ ۔۔1091)۔۔"
 source:

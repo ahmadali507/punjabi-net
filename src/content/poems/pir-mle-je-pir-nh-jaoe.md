@@ -2,6 +2,8 @@
 poet: sultan-bahu
 form: bait
 title: "پِیر ملے جے پِیڑ نہ جاوے"
+featured: true
+title_en: "Peer Mile Je Peerh Na Jaave"
 verses:
   - text: "پِیر ملے جے پِیڑ نہ جاوے اس نوں پِیر کِیہ٘ دھرنا ہُو\nمرشد ملے اِرشاد نہ مَن نوں اوہ مرشد کِیہ٘ کرنا ہُو\nہادی کُنوں ہدایت ناہیں اوہ ہادی کیہ پھڑنا ہُو\nسِر دتیاں حق حاصل باہُو اس موتوں کیہ ڈرنا ہُو"
 source:
@@ -12,3 +14,5 @@ work:
   id: abyat-sultan-bahu
   n: 162
 ---
+
+A bait by Sultan Bahu built on a pun between pir, a spiritual master, and peerh, pain, every line ending in "Hu" (He, God). It opens "Peer mile je peerh na jaave, us nu peer ki dharna Hu", "if you meet a pir and your pain does not go, why keep such a pir?". If a murshid gives no guidance to the mind, what use is he? If a guide offers no guidance, why hold his hand? The last line asks for full commitment: truth is won by giving one's head, so why fear that death? The verse sets out what a true spiritual guide should do.

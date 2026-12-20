@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "میں سنجی میری قسمت سنجی"
+title_en: "Main Sanji Meri Qismat Sanji"
 verses:
   - text: "میں سنجی میری قسمت سنجی،\nتوں تارہ ہیں فظر دا ۔"
   - text: "تینوں مان حسن دا جیویں،\nمیں کوں مان سبر دا ۔"

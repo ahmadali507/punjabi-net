@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سانوں بھلّ گئیاں تدبیراں"
+title_en: "Sanu Bhull Gaiyan Tadbeeran"
 verses:
   - text: "سانوں بھلّ گئیاں تدبیراں،\nپیا وے لگ رہیاں عشقَ دیاں پیڑاں ۔"
   - text: "نال اساڈے لارا لایا،\nچکّ مکھڑا نہ درس دکھایا،\nکیوں کردا تقدیراں ۔"

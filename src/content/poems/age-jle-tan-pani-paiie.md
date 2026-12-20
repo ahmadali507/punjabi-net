@@ -2,6 +2,7 @@
 poet: shah-sharaf
 form: kafi
 title: "اگے جلے تاں پانی پائیے"
+title_en: "Agge Jale Taan Pani Paiye"
 verses:
   - text: "اگے جلے تاں پانی پائیے\nپانی جلے تاں کائ بجھائیے\nمیں تتی نوں جتن بتائیئ"
   - text: "متِ ان-ملیاں مر جائیئ\nایہہ اؤسر بہڑ ن پائیٔے"

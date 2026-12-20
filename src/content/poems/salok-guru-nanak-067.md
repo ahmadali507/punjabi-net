@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "نانک پھکے بولیئے تنُ منُ پھکا ہوئِ"
+title_en: "Nanak Phike Boliye Tan Man Phika Hoe"
 verses:
   - text: "نانک پھکے بولیئے تنُ منُ پھکا ہوئِ ۔۔\nپھکو پھکا سدیئے پھکے پھکی سوئِ ۔۔\nپھکا درگہ سٹیئے موہِ تھکا پھکے پائِ ۔۔\nپھکا مورکھ آکھیئے پانا لہہ سجائِ ۔۔"
 source:

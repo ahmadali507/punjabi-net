@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "ساہ سکندر ڈھونڈے آب ہیات نوں"
+title_en: "Shah Sikandar Dhoonde Aab Hayat Nun"
 verses:
   - text: "ساہ سکندر ڈھونڈے آب ہیات نوں ۔\nوچِ پہاڑاں پھردا دن تے رات نوں ۔\nپیتوسُ ناہں پیالا اپنے دست بھر ۔\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

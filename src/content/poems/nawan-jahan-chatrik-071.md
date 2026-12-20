@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "لاچاری"
+title_en: "Lachari"
 verses:
   - text: "یار کہن:-\nدھرتی دیاں گلاں-\nاکّ گئے پڑھ پڑھ کے۔"
   - text: "قدرت دی میں تھاہ ن لبھی،\nاسماناں تے چڑھ کے۔"

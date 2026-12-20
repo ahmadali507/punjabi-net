@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "ساون ماہ سوہیلا آیا تے ونجارے گھمے پئے ڈیون مساگ دے ہوکے"
+title_en: "Sawan Mah Suhela Aaya Te Vanjare Ghumme Paye Devan Masag De Hoke"
 verses:
   - text: "ساون ماہ سوہیلا آیا تے ونجارے گھمے پئے ڈیون مساگ دے ہوکے ۔\nاوہ مساگ خرید کرن جنہاں دے پلے رقم روکے ۔"
   - text: "اوہ کی ملن مساگ کرماں دیاں ماریاں جہڑیاں سیج تے ستیاں رو کے ۔\nیار فریدہ چل وطن چلاہیں کیوں لائی پردیس وچّ جھوکے ۔"

@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "روداس بھگت ارادھیا کیول کرسن ہرِ"
+title_en: "Ravidas Bhagat Aradhya Keval Krishan Har"
 verses:
   - text: "روداس بھگت ارادھیا کیول کرسن ہرِ\nوا کی دمڑی لینی گنگا بھجا پسار کرِ\nنائی سین دھیایا سنتا سیوَ کرِ\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

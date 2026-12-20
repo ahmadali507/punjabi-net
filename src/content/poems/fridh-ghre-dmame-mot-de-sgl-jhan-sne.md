@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ گھرے دمامے مؤت دے سگلِ جہان سنے"
+title_en: "Farida Ghure Damame Maut De Sagal Jahan Sune"
 verses:
   - text: "فریدہ گھرے دمامے مؤت دے سگلِ جہان سنے ۔۔\nجگُ چھتیہ وپارے، گھاہے واگُ لنے ۔۔\nنیجی بدھے دھانودے، سے بھ ملک چنے ۔۔\nچیری آئی چلنا جیوں جیوں پونِ چنے ۔۔"
 source:

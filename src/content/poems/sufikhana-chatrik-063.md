@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "ہار کے"
+title_en: "Haar Ke"
 verses:
   - text: "لک رہے ہو خوب، کھیڈ کھلار کے،\nمیں بھی آ بیٹھا ہاں، دھرنا مار کے ۔"
   - text: "آپ دے چرناں 'چ ساں چنگا بھلا،\nہتھ کی اُایؤ جے ؟ ہیٹھ اتار کے ۔"

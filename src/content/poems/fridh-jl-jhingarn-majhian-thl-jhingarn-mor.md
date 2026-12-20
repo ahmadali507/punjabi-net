@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ جل جھینگارن ماجھیاں، تھلِ جھینگارن مور"
+title_en: "Farida Jal Jhingaran Maajhiyan, Thal Jhingaran Mor"
 verses:
   - text: "فریدہ جل جھینگارن ماجھیاں، تھلِ جھینگارن مور ۔۔\nودھن راتی آئیاں، تتِ نمانی گورِ ۔۔"
 source:

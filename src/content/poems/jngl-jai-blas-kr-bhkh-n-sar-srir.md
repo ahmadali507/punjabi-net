@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جنگل جائ بلاس کر، بھکھ ن ساڑِ سریر"
+title_en: "Jangal Jaye Bilas Kar, Bhukh Na Saarr Sareer"
 verses:
   - text: "جنگل جائ بلاس کر، بھکھ ن ساڑِ سریر ۔۔\nبھوجن شیخ فرید دا، جالی جنڈ کریر ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کاگاں نین نکاس دوں، پی کے دکھ لے جائ"
+title_en: "Kaagan Nain Nikas Don, Pi Ke Dukh Le Jaye"
 verses:
   - text: "کاگاں نین نکاس دوں، پی کے دکھ لے جائ ۔۔\nفریدہ پہلے درس دکھائے کے تا کے پاچھے کھائِ ۔۔"
 source:

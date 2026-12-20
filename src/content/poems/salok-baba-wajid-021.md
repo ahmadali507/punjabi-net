@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "بھگت پئی پروان سنگھاسن آیا"
+title_en: "Bhagat Pai Parvan Singhasan Aaya"
 verses:
   - text: "بھگت پئی پروان سنگھاسن آیا\nہریچند سنے کٹنب سرگ سدھایا\nمن وچِ کیا گمان ادھواٹے رہیا اڑ\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

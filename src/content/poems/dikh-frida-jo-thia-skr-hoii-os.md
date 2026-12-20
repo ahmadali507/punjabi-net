@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "دیکھ فریدا جو تھیا سکّر ہوئی وِس"
+title_en: "Dekh Farida Jo Thiya Shakar Hoi Vis"
 verses:
   - text: "دیکھ فریدا جو تھیا\nسکّر ہوئی وِس\nسائیں باجھوں آپنے\nویدن کہیئے کِس"
 source:

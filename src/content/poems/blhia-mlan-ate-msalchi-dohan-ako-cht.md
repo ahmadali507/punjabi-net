@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا ملاں اتے مثعلچی، دوہاں اکو چتّ"
+title_en: "Bulleya Mullan Ate Mashalchi, Dohan Ikko Chitt"
 verses:
   - text: "بلھیا ملاں اتے مثعلچی، دوہاں اکو چتّ ۔\nلوکاں کردے چاننا، آپ ہنیرے وچ ۔"
 source:

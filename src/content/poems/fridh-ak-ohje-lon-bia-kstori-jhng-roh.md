@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ اک وہجے لون بیا کستوری جھنگ روہِ"
+title_en: "Farida Ik Vihje Lon Biya Kastoori Jhang Rohe"
 verses:
   - text: "فریدہ اک وہجے لون بیا کستوری جھنگ روہِ ۔۔\nباہرِ لائِ سبون اندرِ ہچھا ن تھیوہِ ۔۔"
 source:

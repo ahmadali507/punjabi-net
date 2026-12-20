@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "اکھیں دے نال اکھیاں رلیاں"
+title_en: "Akhin De Naal Akhiyan Raliyan"
 verses:
   - text: "اکھیں دے نال اکھیاں رلیاں،\nونجھ عشقَ دی موج نوں وڑیاں ۔"
   - text: "پانی دے وچ جال جنہاں دی،\nآکھن سڑیاں سڑیاں ۔"

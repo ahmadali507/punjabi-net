@@ -2,6 +2,8 @@
 poet: baba-farid
 form: shalok
 title: "روٹی میری کاٹھ دی"
+featured: true
+title_en: "Farida Roti Meri Kaath Di"
 verses:
   - text: "روٹی میری کاٹھ دی\nلاون میری بُکھ"
   - text: "جنہاں کھادی چوپڑی\nگھنے سہن گے دُکھ"
@@ -13,3 +15,5 @@ work:
   id: shalok-baba-farid
   n: 28
 ---
+
+A shalok by Baba Farid: "Roti meri kaath di, laavan meri bhukh", "my bread is made of wood, and hunger is my relish". Farid, known for his austere life, says his food is as plain as it gets and his hunger is all the seasoning it needs. The second half turns to warning: those who eat bread buttered with ghee will suffer much pain. Buttered bread stands for comfort and worldly greed, which tie the soul to the world. The verse is often paired with another well-known shalok, "Rukhi sukhi khaa ke thanda pani pee", eat your plain bread and drink cool water.

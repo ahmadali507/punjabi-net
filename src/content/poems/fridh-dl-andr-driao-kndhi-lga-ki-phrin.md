@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ دل اندر دریاؤ کندھی لگا کی پھریں"
+title_en: "Farida Dil Andar Dariyao Kandhi Laga Ki Phirin"
 verses:
   - text: "فریدہ دل اندر دریاؤ کندھی لگا کی پھریں ۔۔\nٹبی مار منجھاہی ریجھوں ہی مانک لہیں ۔۔"
 source:

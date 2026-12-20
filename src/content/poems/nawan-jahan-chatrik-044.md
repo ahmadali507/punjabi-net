@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "نیند"
+title_en: "Neend"
 verses:
   - text: "نیند نکھتی نوں کی آکھاں،\n(جہڑی) ویر پئی ہتھ دھو کے۔"
   - text: "ساری رات اڈیکیا ڈھولن،\nبوہے وچّ کھلو کے۔"

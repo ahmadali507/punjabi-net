@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "آویں دلبر پیارے نہ ترسا"
+title_en: "Aaven Dilbar Pyare Na Tarsa"
 verses:
   - text: "آویں دلبر پیارے نہ ترسا ۔"
   - text: "جاں توں تخت ہزاریوں آیا،\nجھنگ سیالی ناد بجایا،\nلائے پریم نظارے ۔"

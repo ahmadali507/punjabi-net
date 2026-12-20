@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فرید کڈے آہِ ڈھنڈھولیاں پائے مٹھِ کو ہڈ"
+title_en: "Farid Kadde Aah Dhandholiyan Paye Muth Ko Hadd"
 verses:
   - text: "فرید کڈے آہِ ڈھنڈھولیاں پائے مٹھِ کو ہڈ ۔۔\nجتُ پنجرِ برہا بسے ماس کہاں تے رڈ ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "راتیں سویں دہیں پھردی توں وتے"
+title_en: "Raatin Saven Dahin Phirdi Toon Vatte"
 verses:
   - text: "راتیں سویں دہیں پھردی توں وتے،\nتیرا کھیڈنِ نال بپار، جندو،\nکدی اٹھ رام رام سمار، جندو ۔رہاؤ۔"
   - text: "ساہرڑے گھر البت جانا،\nپیئیڑے دن چار، جندو ۔1۔"

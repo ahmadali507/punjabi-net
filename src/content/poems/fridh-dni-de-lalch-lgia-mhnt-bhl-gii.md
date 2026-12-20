@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ دنی دے لالچ لگیا محنت بھل گئی"
+title_en: "Farida Duni De Lalach Lagya Mehnat Bhul Gayi"
 verses:
   - text: "فریدہ دنی دے لالچ لگیا محنت بھل گئی ۔۔\nجا سر آئی اپنے تاں سبھو وسر گئی ۔۔"
 source:

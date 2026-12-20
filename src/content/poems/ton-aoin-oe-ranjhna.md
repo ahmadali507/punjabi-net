@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "توں آویں وے رانجھنا"
+title_en: "Toon Aaven Ve Ranjhna"
 verses:
   - text: "توں آویں وے رانجھنا ۔"
   - text: "اچے چڑھکے ماراں چانگاں،\nہجر تیرے دیاں سینے سانگاں،\nدرس دکھاویں وے رانجھنا ۔"

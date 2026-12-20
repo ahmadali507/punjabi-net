@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "تسیں بئی ن بھلو"
+title_en: "Tusin Bayi Na Bhullo"
 verses:
   - text: "تسیں بئی ن بھلو،\nکائ جے میں بھلیاں ۔"
   - text: "پریم پیالہ ستگور والا،\nپیوتِ ہی میں جھلیاں ۔1۔رہاؤ۔"

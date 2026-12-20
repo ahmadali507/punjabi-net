@@ -2,6 +2,7 @@
 poet: sultan-bahu
 form: bait
 title: "کاف-کل قابیل کویشر کہندے"
+title_en: "Kaaf Kul Qabeel Kaveeshar Kehnde"
 verses:
   - text: "کاف-کل قابیل کویشر کہندے،\nکارن درد بہر دے ہو ۔\nشش زمیں تے شش فلک تے،\nشش پانی تے تردے ہو ۔\nچھیاں حرفاں وچ سخن اٹھاراں،\nدو دو مانی دھردے ہو ۔\nباہو حق پچھانن ناہیں،\nپہلے حرف سطر دے ہو ۔"
 source:

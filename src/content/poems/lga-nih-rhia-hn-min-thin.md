@@ -2,6 +2,7 @@
 poet: shah-murad
 form: kafi
 title: "لگا نیہُ رہیا ہن میں تھیں"
+title_en: "Laga Neh Reha Hun Main Thin"
 verses:
   - text: "لگا نیہُ رہیا ہن میں تھیں،\nسرمہ مؤلی مہندی ۔1۔رہاؤ۔"
   - text: "سئیاں دیکھ دوانی آکھن،\nکول ن کائی بہندی ۔1۔"

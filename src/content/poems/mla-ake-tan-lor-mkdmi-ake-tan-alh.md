@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "ملا اکے تاں لوڑِ مکدمی اکے تاں الہُ لوڑِ"
+title_en: "Mulla Ike Tan Lorr Muqaddami Ike Tan Allah Lorr"
 verses:
   - text: "ملا اکے تاں لوڑِ مکدمی اکے تاں الہُ لوڑِ ۔۔\nڈو بیڑی نہ لط دھرِ مت وننجیں وکھر بوڑِ ۔۔"
 source:

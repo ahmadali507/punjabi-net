@@ -2,6 +2,7 @@
 poet: aqil-muhammad-jogi
 form: kafi
 title: "دن رین دل مخمور وے"
+title_en: "Din Rain Dil Makhmoor Ve"
 verses:
   - text: "دن رین دل مخمور وے\nہر آن ذوق سرور وے"
   - text: "واہ فقر دے دستور وے\nواہ بے خودی دا پُور وے"

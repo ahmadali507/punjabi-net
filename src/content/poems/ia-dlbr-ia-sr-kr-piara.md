@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "یا دلبر یا سر کر پیارا"
+title_en: "Ya Dilbar Ya Sar Kar Pyara"
 verses:
   - text: "یا دلبر یا سر کر پیارا ۔"
   - text: "جے توں ہیں مشتاق یگانہ ۔\nسر دیون دا چھوڈ بہانہ ۔"

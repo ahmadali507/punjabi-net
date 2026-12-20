@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "کھے-خبر دیؤ نی یار نوں"
+title_en: "Khay-Khabar Deyo Ni Yaar Nu"
 verses:
   - text: "کھے-خبر دیؤ نی یار نوں،\nسی-مرگی دتا آنا وے ۔\nآکھ کے ایویں آساں دل نوں،\nکس آ گیا ای آنا وے ۔\nناہیں کملا دیوانہ میں،\nآہ یار دا مستانہ وے ۔\nلے میں ایہہ جند گھولی حیدر،\nاوسے دا دیوانہ وے ۔7۔"
 source:

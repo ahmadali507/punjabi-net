@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "ویئی وگِ وہی والِ پوی ہو ن تھیئے"
+title_en: "Vayi Vag Vahi Vaal Pavi Ho Na Thiye"
 verses:
   - text: "ویئی وگِ وہی والِ پوی ہو ن تھیئے ۔۔\nسکر کرِ سمع تدھُ ادھار تھیوے ۔۔"
 source:

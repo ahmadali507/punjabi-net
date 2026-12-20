@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "بار پرائے بیسنا"
+title_en: "Baar Paraye Baisna"
 verses:
   - text: "بار پرائے بیسنا\nسائیں مجھے نہ دیہہ\nجے تُوں ایویں رکھسی\nجِیو سریروں لیہہ"
 source:

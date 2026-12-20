@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "ہرفُ حلالُ ہیکڑو"
+title_en: "Harf Halal Hekro"
 verses:
   - text: "ہرفُ حلالُ ہیکڑو، بیا سبھ حرف حرامُ ۔\nآشکنِ انزامُ، ایہو آئِ عجیب ساں ۔"
 source:

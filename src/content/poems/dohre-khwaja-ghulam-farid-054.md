@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "ونج وے قاصد یار دی خدمت ساڈا رو رو حالَ سناویں"
+title_en: "Vanj Ve Qasid Yaar Di Khidmat Sada Ro Ro Haal Sunaven"
 verses:
   - text: "ونج وے قاصد یار دی خدمت ساڈا رو رو حالَ سناویں ۔\nساڈی کہیں قصورے مان بھریا آ روندی کوں گل لانویں ۔"
   - text: "کوجھا حالَ اساڈا تے بن چا قدم مبارک پانویں ۔\nغلام فرید متاں مر ونجاں چا دیدار ڈکھاویں ۔"

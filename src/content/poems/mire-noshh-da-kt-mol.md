@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "میرے نوشہُ دا کت مول"
+title_en: "Mere Naushah Da Kit Mool"
 verses:
   - text: "میرے نوشہُ دا کت مول ۔\nمیرے نوشہُ دا کت مول ۔"
     refrain: true

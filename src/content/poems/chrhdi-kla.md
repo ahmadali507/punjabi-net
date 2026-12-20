@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "چڑھدی کلا"
+title_en: "Chardi Kala"
 verses:
   - text: "آ گئی نوری جھلک اک آ گئی،\nدین-دنیاں میری نوں چمکا گئی ۔"
   - text: "پھر گئی تن من تے رحمت دی نگاہ،\nخاک نوں اکسیر ترت بنا گئی ۔"

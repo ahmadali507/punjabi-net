@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "لام-لک لک وانگوں دوتیاں ویکھن"
+title_en: "Laam-Lak Lak Wangon Dootiyan Vekhan"
 verses:
   - text: "لام-لک لک وانگوں دوتیاں ویکھن،\nکڑیاں ایہہ ادا ولے ۔\nہسّ ہسّ وانگوں ہسدیاں مینوں،\nگل نہ بانہہ ولا ولے ۔\nکڑا اساڈڑا توڑ ن ڈھولن،\nنیور ن چھنکا ولے ۔\nآپ ن بیڑا کھڑکاؤ وے حیدر،\nلوکاں کنوں چھپا ولے ۔28۔"
 source:

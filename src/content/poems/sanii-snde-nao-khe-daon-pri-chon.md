@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "سانئی سندے ناوَ کھے، داونِ پری چونِ"
+title_en: "Sanyi Sande Naav Khe, Daavan Pari Chon"
 verses:
   - text: "سانئی سندے ناوَ کھے، داونِ پری چونِ ۔۔\nربّ ن بھنے پوریا، سندے پھکیرنّ ۔۔"
 source:

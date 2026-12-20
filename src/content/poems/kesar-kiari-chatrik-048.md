@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "دوہڑا"
+title_en: "Dohra"
 verses:
   - text: "دل دریا وچ\nلوہڑ لیاندا،\nلہراں وانگ، امنگاں،"
   - text: "پاگل کیتا،\nاس پاپی جیؤڑے،\nنت نویاں کر کر منگاں،"

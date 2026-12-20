@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میریاں لگیاں نوں نہ موڑ"
+title_en: "Meriyan Laggiyan Nu Na Mod"
 verses:
   - text: "میریاں لگیاں نوں نہ موڑ ۔"
   - text: "سن بائی گلّ پریم نگر دی،\nسر دتیاں گلّ(بن) مول نہ سردی،\nایہو عشقَ دا زور،\nمیریاں لگیاں نوں نہ موڑ ۔"

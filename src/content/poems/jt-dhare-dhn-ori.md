@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جِت دہاڑے دھن وری"
+title_en: "Jit Dihaarre Dhan Vari"
 verses:
   - text: "جِت دہاڑے دھن وری\nساہے لئے لکھاءِ"
   - text: "مَلَک جے کنّی سُنیندا\nمُونھ دکھالے آءِ"

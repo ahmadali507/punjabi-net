@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ داڑھیاں لکھ وتنّ ہبھ نہ ہکے جیہیاں"
+title_en: "Farida Darhiyan Lakh Vatann Habh Na Hike Jehiyan"
 verses:
   - text: "فریدہ داڑھیاں لکھ وتنّ ہبھ نہ ہکے جیہیاں ۔۔\nاک در لکھ لہن ہکُ ککھوں کنؤ ہؤلیاں ۔۔"
 source:

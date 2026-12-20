@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "رل مل چلو سہیلیؤ میرے نال ضرور"
+title_en: "Ral Mil Chalo Saheliyo Mere Naal Zaroor"
 verses:
   - text: "رل مل چلو سہیلیؤ میرے نال ضرور،\nڈھونڈ لیائیے ڈھول نوں جسدا سبھ ظہور ۔"
   - text: "عشقَ انوکھے ڈھول نے کیتی چکنا چور،\nمیں اوہدے ہجر فراقَ نے جالی وانگ کوہ طور ۔"

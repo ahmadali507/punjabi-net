@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "کنک کوڈی کامنی، تینوں ہی تلوار"
+title_en: "Kanak Kodi Kamni, Teenon Hi Talwar"
 verses:
   - text: "کنک کوڈی کامنی، تینوں ہی تلوار ۔\nآیا سیں جس بات کو، بھول گئی وہ بات ۔"
 source:

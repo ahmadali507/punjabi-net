@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "ربا کس نوں پھولِ سناواں درد دلے دا سارا"
+title_en: "Rabba Kis Nu Phol Sunavan Dard Dile Da Sara"
 verses:
   - text: "ربا کس نوں پھولِ سناواں درد دلے دا سارا\nکون ہووے اج ساتھی میرا دکھ ونڈاون-ہاراون"
   - text: "جس دے نال محبت لائی چا لیا غم-کھارا\nسو منہ دسدا نہیں محمد کی میرا ہن چارہ ؟"

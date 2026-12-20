@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "اُٹھ جاگ گُھراڑے مار نہیں"
+featured: true
+title_en: "Uth Jaag Ghurarey Maar Nahin"
 verses:
   - text: "اُٹھ جاگ گُھراڑے مار نہیں\nایہہ سَون تیرے درکار نہیں"
     refrain: true
@@ -77,3 +79,5 @@ work:
   id: kafian-bulleh-shah
   n: 150
 ---
+
+This long kafi by Bulleh Shah is a wake-up call, repeating "Uth jaag ghurarey maar nahin, eh saun tere darkaar nahin", "get up, wake, stop snoring; this sleep is no use to you". Sleep stands for ghaflat, the heedlessness that makes us forget God and death. He reminds the sleeper that one day we leave this world for the grave, where worms will eat the flesh. Using the picture of a bride, he asks whether she has dyed her wedding clothes or spun any thread for her dowry, now that her wedding day, death, is near. The poem ends saying there is no one but the Beloved, here or there, so step carefully: there is no second chance.

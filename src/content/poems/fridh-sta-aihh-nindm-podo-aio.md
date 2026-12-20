@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ ستا ایہہ نیندم پودو ایو"
+title_en: "Farida Sutta Ehh Nindam Podo Aio"
 verses:
   - text: "فریدہ ستا ایہہ نیندم پودو ایو ۔۔\nجنی نین نیداولے سے دھنی ملندے کیو ۔۔"
 source:

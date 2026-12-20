@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "کیا کرسی باب نمانی دے"
+title_en: "Kya Karsi Baab Nimani De"
 verses:
   - text: "کیا کرسی باب نمانی دے ۔\nن اساں کتیا ن اساں تمبیا،\nکیہا بکھرا تانی دے ۔رہاؤ۔"
   - text: "جمدیاں تل روون لگے،\nیاد پئیو نے دن گھانی دے ۔1۔"

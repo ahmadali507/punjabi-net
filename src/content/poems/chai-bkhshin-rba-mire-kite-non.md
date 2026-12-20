@@ -2,6 +2,7 @@
 poet: shah-sharaf
 form: kafi
 title: "چائ بخشیں ربا میرے کیتے نوں"
+title_en: "Chai Bakhshin Rabba Mere Keete Nu"
 verses:
   - text: "چائ بخشیں ربا میرے کیتے نوں ۔1۔رہاؤ۔"
   - text: "اؤگنیاری نوں کو گن ناہی\nلاج پئی تؤ میتے نوں ۔1۔"

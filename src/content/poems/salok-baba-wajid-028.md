@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "شاہاں دے پتّ فقیر فقیراں دے دنیدار"
+title_en: "Shahan De Putt Faqir Faqiran De Duniyadar"
 verses:
   - text: "شاہاں دے پتّ فقیر فقیراں دے دنیدار ۔\nمغل پٹھاناں رییت کھتری فوجدار ۔\nکنچن کیچے وسِ لیہ سنگِ توڑیئ ۔\nوجیدا قلم ربانی وگی کنے نہِ موڑیئے ۔"
 source:

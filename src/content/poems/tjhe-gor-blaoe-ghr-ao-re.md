@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "تجھے گورِ بلاوے گھرِ آؤ رے"
+title_en: "Tujhe Gor Bulave Ghar Aao Re"
 verses:
   - text: "تجھے گورِ بلاوے گھرِ آؤ رے ۔\nجو آوے سو رہن ن پاوے،\nکیا میر ملکُ امراؤ رے ۔رہاؤ۔"
   - text: "ہر دم نامُ سمالِ سائیں دا،\nایہہ اؤسر ایہہ داؤ رے ۔1۔"

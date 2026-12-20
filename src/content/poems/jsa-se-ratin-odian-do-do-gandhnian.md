@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جسا سے راتیں وڈیاں ڈو ڈو گانڈھنیاں"
+title_en: "Jisa Se Raatin Vaddiyan Ddo Ddo Gaandhniyan"
 verses:
   - text: "جسا سے راتیں وڈیاں ڈو ڈو گانڈھنیاں ۔۔\nتم اک جالُ ن سنگھیا اساں سبھے جالنیاں ۔۔"
 source:

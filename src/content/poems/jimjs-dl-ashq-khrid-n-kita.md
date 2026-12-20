@@ -2,6 +2,7 @@
 poet: sultan-bahu
 form: bait
 title: "جیم-جس دل عشقَ خرید ن کیتا"
+title_en: "Jeem Jis Dil Ishq Khareed Na Keeta"
 verses:
   - text: "جیم-جس دل عشقَ خرید ن کیتا،\nسو دل بخت نبختی ہو ۔\nاستاد اضل دے سبق پڑھایا،\nہتھ دتس دل تختی ہو ۔\nبرسر آیا دمّ ن ماریں،\nجاں سر آوے سختی ہو ۔\nپڑھ توحید ہو واصل باہو،\nسبق پڑھیوے وقتی ہو ۔"
 source:

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "ویلا سمرن دا نی، اٹھی رامُ دھیائ"
+title_en: "Vela Simran Da Ni, Uthi Ram Dhyai"
 verses:
   - text: "ویلا سمرن دا نی،\nاٹھی رامُ دھیائ ۔رہاؤ۔"
   - text: "ہتھ ملے مل پچھوتاسیں،\nجدُ ویسیا وکھت وہائِ ۔1۔"

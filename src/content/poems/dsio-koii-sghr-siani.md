@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "دسیو کوئی سگھڑ سیانی"
+title_en: "Dasyo Koi Sughad Siyani"
 verses:
   - text: "دسیو کوئی سگھڑ سیانی،\nکب گھر آویگا یار میرا ۔"
   - text: "تانگھ پیا دی مینوں ہردم رہندی،\nسانگ وچھوڑے دی میں دل وچ سہندی،\nبن دیکھے میں ہوئی آں دیوانی،\nکب گھر آویگا یار میرا ۔"

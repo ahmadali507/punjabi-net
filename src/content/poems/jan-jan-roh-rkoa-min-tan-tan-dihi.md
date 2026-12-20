@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جاں جاں روح رکوع میں تاں تاں دیہی نورنگ"
+title_en: "Jan Jan Rooh Rukoo Main Tan Tan Dehi Naurang"
 verses:
   - text: "جاں جاں روح رکوع میں تاں تاں دیہی نورنگ ۔۔\nدانہ پانی باودا مستکِ لکھیا انگ ۔۔"
 source:

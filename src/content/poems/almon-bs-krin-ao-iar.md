@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "علموں بسّ کریں او یار"
+featured: true
+title_en: "Ilmon Bas Karin O Yaar"
 verses:
   - text: "علم نہ آوے وچ شمار، اکو علف تیرے درکار،\nجاندی عمر نہیں اعتبار، علموں بسّ کریں او یار ۔\nعلموں بسّ کریں او یار ۔"
   - text: "پڑھ پڑھ علم لگاویں ڈھیر، قرآن کتاباں چار چپھیر،\nگردے چانن وچ انھیر، باجھوں راہ بر خبر نہ سار ۔\nعلموں بسّ کریں او یار ۔"
@@ -25,3 +27,5 @@ work:
   id: kafian-bulleh-shah
   n: 49
 ---
+
+This kafi by Bulleh Shah has the refrain "Ilmon bas karin o yaar", "enough of learning, my friend". He says one alif, the first letter and a sign of the One God, is all you need. Verse after verse he lists people who read and read: the shaikh who sleeps on a full stomach, the mulla turned qazi whose greed grows, the preacher shouting from the pulpit, the astrologer counting stars, the maker of charms. Book learning without inner change breeds pride and hypocrisy. Only when he studied the lesson of ishq (divine love) did he enter the river of wahdat, the oneness of being, where his guide Shah Inayat carried him across.

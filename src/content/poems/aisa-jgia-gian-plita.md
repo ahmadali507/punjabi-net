@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "ایسا جگیا گیان پلیتا"
+title_en: "Aisa Jagya Gyan Paleeta"
 verses:
   - text: "ایسا جگیا گیان پلیتا ۔"
   - text: "نہ ہم ہندو نہ ترک ضروری، نام عشقَ دی ہے منظوری،\nعاشق نے ور جیتا، ایسا جگیا گیان پلیتا ۔"

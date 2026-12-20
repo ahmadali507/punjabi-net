@@ -2,6 +2,7 @@
 poet: guru-ram-das
 form: shalok
 title: "ہَوں ڈھونڈیندی سجنا"
+title_en: "Haun Dhoondhendi Sajna"
 verses:
   - text: "ہَوں ڈھونڈیندی سجنا\nسجن میڈے نال\nنانک الکھ نہ لکھیے\nگُر مُکھ دئیے دِکھال"
 source:

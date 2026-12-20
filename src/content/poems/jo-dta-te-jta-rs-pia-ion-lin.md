@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جو دتا تے جتا رس پیا یوں لین"
+title_en: "Jo Ditta Te Jitta Ras Piya Yun Lain"
 verses:
   - text: "جو دتا تے جتا رس پیا یوں لین ۔۔\nواریا تے ہاریا کہُ سیخ فرید پیاریا ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "دل درداں کیتی پوری"
+title_en: "Dil Dardan Keeti Poori"
 verses:
   - text: "دل درداں کیتی پوری،\nدل درداں کیتی پوری ۔رہاؤ۔"
   - text: "لکھ کروڑ جہناں دے جڑیا،\nسو بھی جھوری جھوری ۔1۔"

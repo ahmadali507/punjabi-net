@@ -2,6 +2,7 @@
 poet: aqil-muhammad-jogi
 form: kafi
 title: "ہے باطن آباد سدا، توڑے ظاہر محض خرابی"
+title_en: "Hai Batin Aabad Sada, Tore Zahir Mehz Kharabi"
 verses:
   - text: "ہے باطن آباد سدا، توڑے ظاہر محض خرابی\nصورت جسمی، کثرت وہمی، ڈسدی نقش بر آبی"
   - text: "ہے ہک بحر حقیقت حقی، بیا سبھ صاف سرابی\nاشینیت تے غیریت، وہم، خیال تے خوابی"

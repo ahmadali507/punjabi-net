@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ پاؤ پسار کے اٹھے پہر ہی سؤں"
+title_en: "Farida Pao Pasar Ke Aathe Pahar Hi Saun"
 verses:
   - text: "فریدہ پاؤ پسار کے اٹھے پہر ہی سؤں ۔۔\nلیکھا کوئی ن پچھئی، جے وچہں جاوی ہؤں ۔۔"
 source:

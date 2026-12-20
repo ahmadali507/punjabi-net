@@ -2,6 +2,7 @@
 poet: aqil-muhammad-jogi
 form: kafi
 title: "سدا نال اساڈڑے وس وے"
+title_en: "Sada Naal Asadre Vas Ve"
 verses:
   - text: "سدا نال اساڈڑے وس وے\nدل توں کنوں بے وس وے"
   - text: "زلف زنجیر تیڈا پر سوہنا\nمفت گیوسے پھس وے"

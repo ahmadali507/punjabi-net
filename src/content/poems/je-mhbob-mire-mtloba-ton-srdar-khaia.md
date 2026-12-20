@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "جے مہبوب میرے متلوبا ! توں سردار کہایا"
+title_en: "Je Mehboob Mere Matlooba! Toon Sardar Kahaya"
 verses:
   - text: "جے مہبوب میرے متلوبا ! توں سردار کہایا\nمیں فریادی تیں تے آیا درد فراقَ ستایا"
   - text: "اک دیدار تیرے نوں سکدا روح لباں پر آیا\nآ مل یار محمد بخشا جاندا وقت وہایا"

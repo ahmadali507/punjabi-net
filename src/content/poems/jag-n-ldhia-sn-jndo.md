@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "جاگ ن لدھیا سن جندو"
+title_en: "Jaag Na Ladhya San Jindo"
 verses:
   - text: "جاگ ن لدھیا سن جندو،\nہبھو وہانی رات ۔رہاؤ۔"
   - text: "اس دم دا وو کی بھرواسا،\nرہن سرانئیں رات ۔1۔"

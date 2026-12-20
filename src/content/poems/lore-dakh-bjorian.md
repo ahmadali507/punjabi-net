@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "لوڑے داکھ بجوڑیاں"
+title_en: "Lorre Daakh Bijoriyan"
 verses:
   - text: "لوڑے داکھ بجوڑیاں\nکِکّر بیجے جٹ\nہنڈھے اُن کتائے دا\nپَیدھا لوڑے پٹ"
 source:

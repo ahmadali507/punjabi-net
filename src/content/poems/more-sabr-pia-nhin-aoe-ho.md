@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "مورے صابر پیا نہیں آوے ہو"
+title_en: "More Sabir Piya Nahin Aave Ho"
 verses:
   - text: "مورے صابر پیا نہیں آوے ہو،\nسخی کون یتن کر ڈھونڈ ۔"
   - text: "میرے پیا بہت دن لائے،\nمیں تے پتیاں لکھت کر ہاری،\nواہ توں کون سوتن بھرمائے ۔"

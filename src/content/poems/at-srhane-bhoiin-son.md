@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "اِٹ سرہانے بھوئیں سَونَ"
+title_en: "It Sirhane Bhuin Saun"
 verses:
   - text: "اِٹ سرہانے بھوئیں سَونَ\nکیڑا لڑیو ماس\nکیتڑیاں جُگ واپرے\nاِکتُ پیاں پاس"
 source:

@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "زوئے-ظہور کیتا تینڈی خوبی"
+title_en: "Zoye-Zahoor Keeta Taindi Khoobi"
 verses:
   - text: "زوئے-ظہور کیتا تینڈی خوبی،\nباغ چمن سبھ آرسیاں ۔\nگل گل رنگ بہار گلستاں،\nسرو سخن سبھ آرسیاں ۔\nمنہ مہتاب تے سنبل زلفاں،\nسیم بدن سبھ آرسیاں ۔\nحیدر کون جو حیرت اندر،\nدیکھ سجن سبھ آرسیاں ۔17۔"
 source:

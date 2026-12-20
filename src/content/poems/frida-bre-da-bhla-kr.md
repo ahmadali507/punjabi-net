@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدا بُرے دا بھلا کر"
+title_en: "Farida Bure Da Bhala Kar"
 verses:
   - text: "فریدا بُرے دا بھلا کر\nغصہ من نہ ہنڈھاءِ"
   - text: "دیہی روگ نہ لگ ای\nپلّے سبھ کُجھ پاءِ"
@@ -16,3 +17,5 @@ work:
   id: shalok-baba-farid
   n: 78
 ---
+
+A shalok by Baba Farid with plain, practical wisdom: "Farida bure da bhala kar, ghussa man na handhaye", "Farid, do good to the one who does you harm, and do not let anger take hold of your mind". The second half promises the reward: then no sickness will touch your body and you will have everything in your lap. The verse joins the moral and the physical, as if anger were itself a disease. Returning good for evil is a lesson that runs all through Farid's shaloks, which are among the oldest poems in Punjabi and are preserved in the Guru Granth Sahib.

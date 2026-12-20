@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "گھیؤ تے سکر میدا ملدا کتیاں"
+title_en: "Ghio Te Shakar Maida Milda Kuttiyan"
 verses:
   - text: "گھیؤ تے سکر میدا ملدا کتیاں ۔\nجنا دا پیندے ددھُ سو مردا بھکھیاں ۔\nبیجن گاہن واہن مور بنّ کر ۔\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر ۔"
 source:

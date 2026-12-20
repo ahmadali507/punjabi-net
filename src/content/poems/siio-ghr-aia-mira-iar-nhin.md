@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سئیؤ گھر آیا میرا یار نہیں"
+title_en: "Saiyo Ghar Aaya Mera Yaar Nahin"
 verses:
   - text: "سئیؤ گھر آیا میرا یار نہیں ۔\nکردا بے پرواہیاں لیندا سار نہیں ۔"
   - text: "اوہدے نت دے وچھوڑے میں تاں پھوک جلائی،\nسجھے اسدے باجھوں دوجا دوار نہیں ۔"

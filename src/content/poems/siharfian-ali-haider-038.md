@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "ہے-حرام آرام تھیا مینوں"
+title_en: "Hay-Haraam Aaram Theeya Mainu"
 verses:
   - text: "ہے-حرام آرام تھیا مینوں،\nتدھ بن پلک نہ پلک لگے ۔\nپلک لگی مینوں پلک تساڈڑی،\nبجلی وانگوں جھلک لگے ۔\nپلک زیادہ پلکاں ظالم،\nبجلی اکھیاں ڈھلک لگے ۔\nحیدر ایویں ویکھدیاں گزری،\nاج لگے کہ بھلک لگے ۔6۔"
 source:

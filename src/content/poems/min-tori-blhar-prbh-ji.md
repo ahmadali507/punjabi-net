@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میں توری بلہار پربھ جی"
+title_en: "Main Tori Balihar Prabh Ji"
 verses:
   - text: "میں توری بلہار پربھ جی،\nمیں توری بلہار ۔"
   - text: "تم ٹھاکر ہم داسے تیرے،\nتجھ کرپا بن گت نہیں مورے،\nتیرا نام ادھار ۔"

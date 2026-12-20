@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کندھی اُتّے رُکھڑا"
+title_en: "Kandhi Utte Rukhrra"
 verses:
   - text: "کندھی اُتّے رُکھڑا\nکِچرک بنھے دھیر\nکچّے بھانڈے رکھیے\nکِچر تائیں نِیر"
 source:

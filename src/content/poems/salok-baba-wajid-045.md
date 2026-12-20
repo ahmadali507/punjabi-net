@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "اک کردے جہد مسکت کرن مجوریاں"
+title_en: "Ik Karde Jahd Mashqat Karan Majooriyan"
 verses:
   - text: "اک کردے جہد مسکت کرن مجوریاں ۔\nاک گھرِ ہی بیٹھے کھان کٹ کٹ چوریاں ۔\nتنا غریباں نوں لے آون بنّ کر ۔\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر ۔"
 source:

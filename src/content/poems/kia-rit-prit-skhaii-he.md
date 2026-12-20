@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: kafi
 title: "کیا ریت پریت سکھائی ہے"
+title_en: "Kya Reet Preet Sikhai Hai"
 verses:
   - text: "کیا ریت پریت سکھائی ہے\nسبھ ڈسدا حُسن خدائی ہے"
   - text: "ڈِسدی یار مٹھل دی صورت\nکُل تصویر اتے کُل مورت\nہر ویلے ہے شگن مہورت\nغیر دی خبر نہ کائی ہے"

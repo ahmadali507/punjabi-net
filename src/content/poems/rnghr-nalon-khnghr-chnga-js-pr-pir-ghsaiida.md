@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "رنگھڑ نالوں کھنگھر چنگا، جس پر پیر گھسائیدا"
+title_en: "Ranghar Naalon Khinghar Changa, Jis Par Pair Ghasaida"
 verses:
   - text: "رنگھڑ نالوں کھنگھر چنگا، جس پر پیر گھسائیدا ۔\nبلھا شہہ نوں سوئی پاوے ، جو بکرا بنے قصائی دا ۔"
 source:

@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا غین غرورت ساڑ سٹّ، تے مان کھوہے وچ پا"
+title_en: "Bulleya Ghain Ghuroorat Saar Sutt, Te Maan Khoohe Vich Pa"
 verses:
   - text: "بلھیا غین غرورت ساڑ سٹّ، تے مان کھوہے وچ پا ۔\nتن من دی سرت گوا وے، گھر آپ ملیگا آ ۔"
 source:

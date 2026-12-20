@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "سنجڑی قسمت ن یار آیا تے پئیاں خبراں دل دیاں"
+title_en: "Sanjri Qismat Na Yaar Aaya Te Paiyan Khabran Dil Diyan"
 verses:
   - text: "سنجڑی قسمت ن یار آیا تے پئیاں خبراں دل دیاں ۔\nاکھیاں نیر برسات ساون دی جویں نہراں چلدیاں ۔"
   - text: "درد فراق تے سوز ہجر دے پئی وچّ کٹھالے گلدیاں ۔\nآکھ فرید ربّ خوشیاں ڈیوے اجاں منجھاں ن پئیاں ٹلدیاں ۔"

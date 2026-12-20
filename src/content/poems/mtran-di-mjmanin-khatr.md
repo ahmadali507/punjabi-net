@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "متراں دی مجمانیں خاطر"
+title_en: "Mitran Di Mijmanin Khatir"
 verses:
   - text: "متراں دی مجمانیں خاطر،\nدل دا لہو چھانیدا ۔1۔رہاؤ۔"
   - text: "کڈھِ کلیجہ کیتم بیرے،\nسو بھی لایق ناہیں تیرے،\nہور تؤفیکُ نہیں کچھ میرے،\nپیؤُ کٹورا پانی دا ۔1۔"

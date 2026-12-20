@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سانوں کدے تاں مکھ دکھاویں"
+title_en: "Sanu Kade Tan Mukh Dikhaven"
 verses:
   - text: "سانوں کدے تاں مکھ دکھاویں،\nپیا نت رہندا تیرا چاء ۔"
   - text: "تینوں نبی کریم دا واسطہ ای،\nنہں لائکے اوڑ نبھاء،\nپیا آتش فراقَ میں دل،\nجلا نہ دل جلا ۔"

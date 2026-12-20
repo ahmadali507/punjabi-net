@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میں تیرے بلہار وے پیاریا"
+title_en: "Main Tere Balihar Ve Pyareya"
 verses:
   - text: "میں تیرے بلہار وے پیاریا،\nمیں تیرے بلہار ۔"
   - text: "میں ہاں اوگنہار نتھاویں،\nپر توں سانوں نہ بھلاویں،\nآن دیویں دیدار وے پیاریا،\nمیں تیرے بلہار ۔"

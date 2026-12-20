@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا من منجولا منج دا، کتے گوشے بہکے کٹّ"
+title_en: "Bulleya Man Manjola Munj Da, Kitte Goshe Behke Kutt"
 verses:
   - text: "بلھیا من منجولا منج دا، کتے گوشے بہکے کٹّ ۔\nایہہ خزانہ تینوں عرش دا، توں سمبھل سمبھل کے لٹّ ۔"
 source:

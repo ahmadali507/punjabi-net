@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "سکھا جھوکھاں دھدھلاں تناں دتی جھوک"
+title_en: "Sukha Jhokhan Dhudhlan Tinan Ditti Jhok"
 verses:
   - text: "سکھا جھوکھاں دھدھلاں تناں دتی جھوک ۔۔\nجا سرِ آئی اپنے تاں مجاں کتے ن لوک ۔۔"
 source:

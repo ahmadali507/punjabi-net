@@ -2,6 +2,8 @@
 poet: khwaja-ghulam-farid
 form: kafi
 title: "الف ہکو ہم بس وے میاں جی"
+featured: true
+title_en: "Alif Hikko Ham Bas Ve Mian Ji"
 verses:
   - text: "الف ہکو ہم بس وے میاں جی"
   - text: "ہور کہانی مول نہ بھانی\nالف گیوم دل کھس وے میاں جی\nبے ، تے دی پئی کل نہ کائی\nالف کیتم بے وس وے میاں جی"
@@ -17,3 +19,5 @@ source:
   url: "https://wikisource.org/wiki/%D8%A7%D9%84%D9%81_%DB%81%DA%A9%D9%88_%DB%81%D9%85_%D8%A8%D8%B3_%D9%88%DB%92_%D9%85%DB%8C%D8%A7%DA%BA_%D8%AC%DB%8C"
 verification_note: "Transcribed from Wikisource, where the text is marked public domain (PD-old). Not yet checked against a printed edition."
 ---
+
+A kafi by Khwaja Ghulam Farid with the refrain "Alif hikko ham bas ve mian ji", "one alif is enough for us, teacher". Alif, the first letter and a single stroke, stands for the One God. The alif has stolen his heart, so be and te, the next letters, mean nothing to him. He asks the teacher to set aside questions of law and principle and teach him the chapter of birhon, the pain of love's separation. Living or dead, he says, we belong to one Friend. Ranjha is mine and I am Ranjha's, and dust in the mouths of the Kheras. Farid ends: I will never turn away from love.

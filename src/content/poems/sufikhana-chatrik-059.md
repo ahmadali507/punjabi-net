@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "جے بندیا"
+title_en: "Je Bandeya"
 verses:
   - text: "جے بندیا !\nایمان ترے دا\nپیر کفر ول تھڑکے،"
   - text: "طوبیٰ دا در\nسدا کھلھا ہے،\nآئی جا مڑ گھڑ کے ۔"

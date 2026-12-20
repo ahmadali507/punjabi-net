@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "ہے-ہور نے جنہاں نال محبت لاکے"
+title_en: "Hay-Hor Ne Jinhan Naal Mohabbat Laake"
 verses:
   - text: "ہے-ہور نے جنہاں نال محبت لاکے،\nچھوڑ لاہور ونجن ۔\nسونڑے رنگیاں میسر کرکے،\nدیکھکے نکّ مروڑ ونجن ۔\nنیندر دے وچّ سسی وانگوں،\nسیج تے ستیاں چھوڑ ونجن ۔\nحیدر نال پیارے ویساں،\nجھنگ ونجن بھاویں شور ونجن ۔27۔"
 source:

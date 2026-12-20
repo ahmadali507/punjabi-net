@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "ازلوں ڈاج ڈھیاون امڑی اکھیں نیراں نیراں"
+title_en: "Azlon Daaj Dhiawan Amri Akhin Neeran Neeran"
 verses:
   - text: "ازلوں ڈاج ڈھیاون امڑی اکھیں نیراں نیراں ۔\nزیرا پار لویرا کیتا ایہناں کوٹ مٹھن دیاں تیراں ۔"
   - text: "لوک آکھن ہیر رانجھن دی مے پیر فرید دی حیراں ۔\nباجھوں پیر فریدن یار دے مینڈیاں کون لہم دل دھیراں ۔"

@@ -2,6 +2,7 @@
 poet: shah-sharaf
 form: kafi
 title: "ہتھیں چھلے باہیں چوڑیاں"
+title_en: "Hatthin Chhalle Bahin Chooriyan"
 verses:
   - text: "ہتھیں چھلے باہیں چوڑیاں\nگلِ ہار ہمیلاں جوڑیاں\nسہُ ملے تاں پاؤندیاں پوریاں"
   - text: "نین بھنڑے کجل سانورے\nسہُ ملن نوں کھرے اتاورے"

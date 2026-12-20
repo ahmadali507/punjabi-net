@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کناں دنداں اکھیاں سبھنا دتی ہار"
+title_en: "Kanan Dandan Akhiyan Sabhna Ditti Haar"
 verses:
   - text: "کناں دنداں اکھیاں سبھنا دتی ہار ۔۔\nویکھ فریدہ چھڈ گئے مڈھ قدیمی یار ۔۔"
 source:

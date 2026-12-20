@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "ویکھ کپاہے جو تھیا"
+title_en: "Vekh Kapahe Jo Thiya"
 verses:
   - text: "ویکھ کپاہے جو تھیا\nجو سِر تِھیا تِلاں\nکمادے اَر کاگدے\nکُنّے کوئلیاں\nمندے عمل کریندیاں!\nایہہ سزا تِنہاں"
 source:

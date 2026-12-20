@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "گنکا چڑھی بمان، کمائی کیا کری"
+title_en: "Ganika Charhi Biman, Kamai Kya Kari"
 verses:
   - text: "گنکا چڑھی بمان، کمائی کیا کری\nاجامل کون پنیت، جو گیا سرگپری\nہریچند وکانا جائ چنڈال گھر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

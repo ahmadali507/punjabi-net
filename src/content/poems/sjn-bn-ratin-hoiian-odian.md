@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "سجن بن راتیں ہوئیاں وڈیاں"
+title_en: "Sajan Bin Raatin Hoiyan Vaddiyan"
 verses:
   - text: "سجن بن راتیں ہوئیاں وڈیاں ۔"
   - text: "ماس جھڑے جھڑ پنجر ہویا،\nکن کن ہوئیاں ہڈیاں ۔"

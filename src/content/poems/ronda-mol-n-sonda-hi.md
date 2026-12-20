@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "روندا مول ن سوندا ہی"
+title_en: "Raunda Mool Na Saunda Hi"
 verses:
   - text: "روندا مول ن سوندا ہی ۔\nجس تن درداں دی آہ،\nسوئی تن روندا ہی ۔"
   - text: "کنیاری دی سیجے اپر،\nسکھیا کوئی ن سوندا ہی ۔"

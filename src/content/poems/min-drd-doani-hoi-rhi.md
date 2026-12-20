@@ -2,6 +2,7 @@
 poet: kishan-singh-arif
 form: kafi
 title: "میں درد دوانی ہوئِ رہی"
+title_en: "Main Dard Diwani Hoe Rahi"
 verses:
   - text: "میں درد دوانی ہوئِ رہی ۔\nچھپ چھپ کے اندر روئِ رہی ۔"
   - text: "باجھ پیارے نیند نہ آوے،\nسو سو واری سوئِ رہی ۔\nداغ دلے دا دور نہ ہووے،\nلکھ لکھ واری دھوئ رہی ۔"

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کنتُ نیہُ تنِ گارڑی، ناگاں ہتھِ منائِ"
+title_en: "Kant Neh Tan Gaarri, Nagan Hath Manai"
 verses:
   - text: "کنتُ نیہُ تنِ گارڑی، ناگاں ہتھِ منائِ ۔۔\nوس گندلی مسدہ نگر، ہوریں لہد لہائ ۔۔"
 source:

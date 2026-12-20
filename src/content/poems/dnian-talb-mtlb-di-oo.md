@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "دنیاں طالب مطلب دی وو"
+title_en: "Duniyan Talib Matlab Di Vo"
 verses:
   - text: "دنیاں طالب مطلب دی وو،\nسچُ سن وو فقیرا ۔رہاؤ۔"
   - text: "مطلب آوے مطلب جاوے،\nمطلب پوجے گر پیرا ۔1۔"

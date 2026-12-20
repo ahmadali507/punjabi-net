@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ اساں کیری بھئی سریت"
+title_en: "Farida Asan Keri Bhai Sareet"
 verses:
   - text: "فریدہ اساں کیری بھئی سریت ۔۔\nجاؤں پریتم کی گلی کہ جاؤں مسیت ۔۔"
 source:

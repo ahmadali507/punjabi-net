@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ پہُ پھٹی جھالو تھیاں، ہبھ وہانی راتِ"
+title_en: "Farida Poh Phutti Jhalo Thiyan, Habh Vihani Raat"
 verses:
   - text: "فریدہ پہُ پھٹی جھالو تھیاں، ہبھ وہانی راتِ ۔۔\nایتھے عمل کریندیئے، دیسی کؤن جگاتِ ۔۔"
 source:

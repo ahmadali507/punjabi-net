@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "دوہڑا"
+title_en: "Dohra"
 verses:
   - text: "چنگیاں بھلیاں\nگل لگیاں نوں،\n(تساں) دھر تھلے پٹکایا،"
   - text: "دنیاں ادھروں\nاودھر ہو گئی،\n(تساں) نقشہ ہی پلٹایا ۔"

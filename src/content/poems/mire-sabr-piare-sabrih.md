@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میرے صابر پیارے صابریہ"
+title_en: "Mere Sabir Pyare Sabiriya"
 verses:
   - text: "میرے صابر پیارے صابریہ،\nمجھ برہن کو درس دکھائے ۔"
   - text: "گوکل متھرا ڈھونڈ پھری،\nاب آن پڑی کلیر نگری،\nدئیا کرو مخدوم پیارے،\nبینتی کرت ہوں باوریا ۔"

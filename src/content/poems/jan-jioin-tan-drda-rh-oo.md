@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "جاں جیویں تاں ڈردا رہُ وو"
+title_en: "Jaan Jeeven Taan Darda Reh Vo"
 verses:
   - text: "جاں جیویں تاں ڈردا رہُ وو ۔رہاؤ۔"
   - text: "باندر باجی کرے بازاری،\nسہل نہیں اتھے لاون یاری،\nرہُ وو اڈک وچھیڑ اناڑی،\nکڈھ ن گردن سدھا وہُ وو ۔1۔"

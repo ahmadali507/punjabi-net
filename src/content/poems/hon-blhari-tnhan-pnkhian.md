@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "ہَوں بلہاری تِنہاں پنکھیاں"
+title_en: "Haun Balhari Tinhan Pankhiyan"
 verses:
   - text: "ہَوں بلہاری تِنہاں پنکھیاں\nجنگل جنہاں واس\nکنگر چُگّن تھل وسّن\nرب نہ چھوڈن پاس"
 source:

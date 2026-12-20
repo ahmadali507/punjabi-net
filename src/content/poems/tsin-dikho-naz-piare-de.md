@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "تسیں دیکھو ناز پیارے دے"
+title_en: "Tusin Dekho Naz Pyare De"
 verses:
   - text: "تسیں دیکھو ناز پیارے دے،\nجگ موہیا نال نظارے دے ۔"
   - text: "سانوں تھان مقام نہ دسدا ہے،\nخود ہر ہر جا وچ وسدا ہے،\nکتے ہسدا ہے کتے نسدا ہے،\nسئیؤ دیکھو طور اوارے دے ۔"

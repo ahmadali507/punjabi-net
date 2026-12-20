@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ جت کلما لکھیا، جے میں ہوواں پاسِ"
+title_en: "Farida Jit Kalma Likhya, Je Main Hovan Paas"
 verses:
   - text: "فریدہ جت کلما لکھیا، جے میں ہوواں پاسِ ۔۔\nکر منتِ کر جودڑے، پھری لکھاواں راسِ ۔۔"
 source:

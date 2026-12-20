@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "وے مار نین نیناں دیاں سانگاں وے رانجھنا"
+title_en: "Ve Maar Nain Nainan Diyan Saangan Ve Ranjhna"
 verses:
   - text: "وے مار نین نیناں دیاں سانگاں وے رانجھنا ۔"
   - text: "ادھڑی رات کولڑے ویلے،\nکارن تیرے جنگل بیلے،\nستڑے شیر النگھاں، وے رانجھنا وے ۔"

@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "پیارے چھڈّ دنیاں دا مانا"
+title_en: "Pyare Chhad Duniyan Da Mana"
 verses:
   - text: "پیارے چھڈّ دنیاں دا مانا،\nمیلہ دم دا ای ۔"
   - text: "ایہہ جگ فانی سمجھ پیارے،\nچھڈّ دیویں سبھ کوڑ پسارے،\nاوڑک خاک سمانا،\nمیلہ دم دا ای ۔"

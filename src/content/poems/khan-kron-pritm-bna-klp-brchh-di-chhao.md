@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کہاں کرؤں پریتم بنا کلپ برچھ دی چھاؤ"
+title_en: "Kahan Karaun Pritam Bina Kalap Birchh Di Chhao"
 verses:
   - text: "کہاں کرؤں پریتم بنا کلپ برچھ دی چھاؤ ۔۔\nگریکھم ڈھک سہیلہؤ جو پریتم رل باہُ ۔۔"
 source:

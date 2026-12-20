@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ کوکیندڑا کوکُ کدے تاں رب سنیسیا"
+title_en: "Farida Kokendrra Kook Kade Tan Rab Sunesiya"
 verses:
   - text: "فریدہ کوکیندڑا کوکُ کدے تاں رب سنیسیا ۔۔\nنکل ویسی پھوکُ تاں پھر کوک ن ہوسیا ۔۔"
 source:

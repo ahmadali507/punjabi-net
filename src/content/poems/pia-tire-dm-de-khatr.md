@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "پیا تیرے دم دے خاطر"
+title_en: "Piya Tere Dam De Khatir"
 verses:
   - text: "پیا تیرے دم دے خاطر،\nمیں سارے جگت دی گولی ۔"
   - text: "تیری میری پیت دھرے دی،\nکن-فیکن نوں عشقَ تیرے دی،\nچند پئے وچ جھولی ۔"

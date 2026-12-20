@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "رانجھا ساڈا پیر نیں"
+title_en: "Ranjha Sada Pir Ni"
 verses:
   - text: "رانجھا ساڈا پیر نیں\nکیوں چاک کہیندا ۔"
   - text: "سخیؤ نیں سخیؤ اس رانجھے نوں\nچاک نہ کہیؤ،\nہو رہے دامنگیر نیں،\nکیوں چاک کہیندا ۔"

@@ -2,6 +2,8 @@
 poet: shah-hussain
 form: kafi
 title: "ربا میرے حال دا محرم توں"
+featured: true
+title_en: "Rabba Mere Haal Da Mehram Tu"
 verses:
   - text: "ربا میرے حال دا محرم توں"
   - text: "اندر توں ہیں، باھر توں ہیں، رُوم رُوم وِچ تُوں\nتُوں ہیں تانا، تُوں ہیں بانا، سبھ کجھ میرا تُوں\nکہے حسین فقیر نماناں، میں ناہیں سب تُوں"
@@ -15,3 +17,5 @@ work:
   id: kafian-shah-hussain
   n: 104
 ---
+
+A short and much-loved kafi by Shah Hussain, opening "Rabba mere haal da mehram tu", "O God, you alone know the state I am in". A mehram is a close confidant, someone allowed into the inner rooms of the home. He says: you are inside and you are outside, you are in every pore of my body; you are the warp and you are the weft, you are everything I have. The weaving image fits Hussain, who came from a family of weavers in Lahore. The last line, "main naahin sabh tu", "I am not; all is You", is a clear statement of fana, the self disappearing in God.

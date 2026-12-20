@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "تن رہیا منُ سڑیا پنجاں نوں ہوئی تاکِ"
+title_en: "Tan Rahya Man Sarrya Panjan Nun Hoi Taak"
 verses:
   - text: "تن رہیا منُ سڑیا پنجاں نوں ہوئی تاکِ ۔۔\nڈھیری ہوئی بھسم دی (جیوں) بستی گجراکِ ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "امرتسر، صفتیں دا گھر"
+title_en: "Amritsar, Siftan Da Ghar"
 verses:
   - text: "دھرتیئے دھرمگّ امرتسر دیئے !\nپنّ-پشپاں نال لہہ لہہ کردیئے !"
   - text: "پریم-رس دی ٹہکدی پھلواڑیئے !\nسچ دی درگاہ عرشیں چاڑھیئے !"

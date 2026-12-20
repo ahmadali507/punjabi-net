@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "نی تینوں ربّ ن بھلی"
+title_en: "Ni Tainu Rabb Na Bhulli"
 verses:
   - text: "نی تینوں ربّ ن بھلی،\nدعائِ فقیراں دی ایہا ۔"
   - text: "ربّ ن بھلی ہور سبھ بھلی،\nربّ ن بھلنِ جیہا ۔رہاؤ۔"

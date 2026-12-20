@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "آشاواد"
+title_en: "Ashavad"
 verses:
   - text: "آشا اتے نراشا\nڈٹھیاں،\nاک ہسے،\nاک رووے۔"
   - text: "دن-چانن\nتے رات-ہنیرا،\nسجے کھبے دووے۔"

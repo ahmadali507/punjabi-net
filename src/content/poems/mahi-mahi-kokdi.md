@@ -2,6 +2,8 @@
 poet: shah-hussain
 form: kafi
 title: "ماہی ماہی کوکدی"
+featured: true
+title_en: "Mahi Mahi Kookdi"
 verses:
   - text: "ماہی ماہی کوکدی،\nمیں آپے رانجھن ہوئی ۔1۔رہاؤ۔"
   - text: "رانجھنُ رانجھنُ مینوں سبھ کوئی آکھو،\nہیر ن آکھو کوئی ۔1۔"
@@ -15,3 +17,5 @@ work:
   id: kafian-shah-hussain
   n: 69
 ---
+
+A short kafi by Shah Hussain: "Mahi mahi kookdi, main aape Ranjhan hoi", "crying out 'beloved, beloved', I have become Ranjha myself". Everyone should call me Ranjha now, she says, and no one should call me Heer. The Lord I wandered looking for, I have found Him at last. Repeating the beloved's name is like zikr, the Sufi practice of remembering God by repeating His name, and it ends in union, where the lover and the Beloved are one. Bulleh Shah later wrote a famous kafi on the same idea, "Ranjha Ranjha kardi". Hussain ends saying he met the holy men and his error was undone.

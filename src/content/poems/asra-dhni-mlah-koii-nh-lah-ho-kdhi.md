@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "آسرا دھنی ملاہُ کوئی نہ لاہِ ہو کڈہی"
+title_en: "Aasra Dhani Mallah Koi Na Laahe Ho Kaddahi"
 verses:
   - text: "آسرا دھنی ملاہُ کوئی نہ لاہِ ہو کڈہی ۔۔\nوئیوں داج اتھاہ وریانے سچا دھنی ۔۔"
 source:

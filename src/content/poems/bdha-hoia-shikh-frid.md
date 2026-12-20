@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "بُڈھا ہویا شیخ فرید"
+title_en: "Buddha Hoya Sheikh Farid"
 verses:
   - text: "بُڈھا ہویا شیخ فرید\nکنبن لگی دیہہ\nجے سَو ورھیاں جیونا\nبھی تن ہوسی کھیہہ"
 source:

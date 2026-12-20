@@ -2,6 +2,8 @@
 poet: sachal-sarmast
 form: kafi
 title: "بات برہا دی ایہی ایہی عجب جیہی"
+featured: true
+title_en: "Baat Birha Di"
 verses:
   - text: "کافی"
   - text: "بات برہا دی ایہی ایہی عجب جیہی ۔"
@@ -17,3 +19,5 @@ source:
   url: "https://wikisource.org/wiki/%D8%A8%D8%A7%D8%AA_%D8%A8%D8%B1%DB%81%D8%A7_%D8%AF%DB%8C_%D8%A7%DB%8C%DB%81%DB%8C_%D8%A7%DB%8C%DB%81%DB%8C_%D8%B9%D8%AC%D8%A8_%D8%AC%DB%8C%DB%81%DB%8C"
 verification_note: "Transcribed from Wikisource, where the text is marked public domain (PD-old). Not yet checked against a printed edition."
 ---
+
+A long kafi by Sachal Sarmast with the refrain "Baat birha di ehi ehi ajab jehi", "the tale of separation is like this, strange like this". Birha is the pain of love's separation. In bold, shocking images the beloveds plot to kill the lover; whoever survives is thrown into the waves, then into the fire, and his ashes become kohl for the beloved's eyes. The lover is a deer and the beloved the hunter. In Sufi terms each trial is a stage of fana, the lover passing away in God. At the end Sachal says the beloved, who was ours from the beginning, will come to his home at Daraza.

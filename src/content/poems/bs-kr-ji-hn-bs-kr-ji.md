@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "بس کر جی ہُن بس کر جی"
+featured: true
+title_en: "Bas Kar Ji Hun Bas Kar Ji"
 verses:
   - text: "بس کر جی ہُن بس کر جی\nاک بات اساں نال ہس کر جی"
     refrain: true
@@ -27,3 +29,5 @@ work:
   id: kafian-bulleh-shah
   n: 16
 ---
+
+A playful kafi by Bulleh Shah with the refrain "Bas kar ji hun bas kar ji, ik baat asan naal has kar ji", "enough now, please, enough; just say one word to us with a smile". The lover teases the Beloved, God: you live in my heart, so why run so far away? You steal hearts with magic, never tire of striking the already dead, and beat us like a ball with a stick. But now you are caught in the curls of our hair and cannot escape. The last verse turns tender: Bulleh is your slave, dying to see your face, begging a hundred times a day; now come and settle inside this cage of a body.

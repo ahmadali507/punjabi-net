@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جتُ مکھ کدی ن دیدیاں، تتا بھوجن واتِ"
+title_en: "Jit Mukh Kadi Na Didiyan, Tatta Bhojan Vaat"
 verses:
   - text: "جتُ مکھ کدی ن دیدیاں، تتا بھوجن واتِ ۔۔\nتسہہ اپرِ ڈھنڈھڑی بلسِ سرنگ راتِ ۔۔"
 source:

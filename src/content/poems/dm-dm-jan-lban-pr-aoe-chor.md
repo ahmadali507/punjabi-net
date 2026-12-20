@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "دم دم جان لباں پر آوے چھوڑِ حویلی تن دی"
+title_en: "Dam Dam Jaan Laban Par Aave Chhor Haveli Tan Di"
 verses:
   - text: "دم دم جان لباں پر آوے چھوڑِ حویلی تن دی\nکھلی اڈیکے مت ہن آوے کدھروں وا سجن دی"
   - text: "آویں آویں نہ چر لاویں دسیں جھات حسن دی\nآئے بھور محمد بخشا کر کے آس چمن دی"

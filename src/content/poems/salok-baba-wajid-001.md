@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "دئِ دئِ بھار اٹھائ چلدا سبھنا دے مہُ بھر"
+title_en: "Dai Dai Bhaar Uthaye Chalda Sabhna De Muh Bhar"
 verses:
   - text: "دئِ دئِ بھار اٹھائ چلدا سبھنا دے مہُ بھر ۔\nڈھٹھا ہویا اٹھ نہ چلدا دیہُ دھر ۔\nنکل گیا ای بھور نہ آیا وت گھر ۔\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

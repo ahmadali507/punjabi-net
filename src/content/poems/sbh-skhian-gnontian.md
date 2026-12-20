@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "سبھ سکھیاں گنونتیاں"
+title_en: "Sabh Sakhiyan Gunwantiyan"
 verses:
   - text: "سبھ سکھیاں گنونتیاں،\nوے میں اوگنیاری ۔رہاؤ۔"
   - text: "بھے صاحب دے پربت ڈردے،\nوے میں کون وچاری ۔1۔"

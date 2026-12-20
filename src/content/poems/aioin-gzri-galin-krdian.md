@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "ایویں گزری گالیں کردیاں"
+title_en: "Aiven Guzri Gaalin Kardiyan"
 verses:
   - text: "ایویں گزری گالیں کردیاں،\nکچھُ کیتو ناہیں سردیاں ۔1۔رہاؤ۔"
   - text: "توں ستوں چادر تنِ کے،\nتیں املِ ن کیتیاں جانِ کے،\nرس روسیں لیکھا بھردیاں ۔1۔"

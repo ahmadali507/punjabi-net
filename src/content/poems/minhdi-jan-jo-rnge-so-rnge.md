@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "مینہڈی جان جو رنگے سو رنگے"
+title_en: "Maindi Jaan Jo Range So Range"
 verses:
   - text: "مینہڈی جان جو رنگے سو رنگے ۔رہاؤ۔"
   - text: "مستکِ جنہاں دے پئی فقیری،\nبھاگ تناں دے چنگے ۔1۔"

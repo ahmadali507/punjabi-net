@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "روز اضل استاد اسانوں"
+title_en: "Roz Azal Ustad Asanu"
 verses:
   - text: "روز اضل استاد اسانوں، ہک سطر پریتِ دی پاڑھی ۔\nسا میں دل دی تختی اتے، چاہ وچوں لکھ چاڑھی ۔\nسچل عشقَ بڈھا نہ تھیوے، کیا جو چٹی ڈاڑھی ۔"
 source:

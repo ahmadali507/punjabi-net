@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "اوہ ہادی میرے اندر بولیا، رڑھ پڑھ گئے گناہاں"
+title_en: "Oh Hadi Mere Andar Boleya, Rurh Parh Gaye Gunahan"
 verses:
   - text: "اوہ ہادی میرے اندر بولیا، رڑھ پڑھ گئے گناہاں ۔\nپہاڑیں لگا باجرہ، شہتوت لگے پھرواہاں ۔"
 source:

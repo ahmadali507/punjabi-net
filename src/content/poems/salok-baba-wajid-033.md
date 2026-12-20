@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "کہیؤ ست سلام ہماری رام کؤ"
+title_en: "Kahiyo Sat Salaam Hamari Ram Kau"
 verses:
   - text: "کہیؤ ست سلام ہماری رام کؤ ۔\nرہے نین جھر لائِ تمارے نام سیؤ ۔\nتھوڑی کری ہے ٹہل بہت کرِ جانیئے ۔\nوجیدا بندہ کھجمتگار نفر کر مانیئے ۔"
 source:

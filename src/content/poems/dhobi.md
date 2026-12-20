@@ -2,6 +2,7 @@
 poet: bhai-vir-singh
 form: nazm
 title: "دھوبی"
+title_en: "Dhobi"
 verses:
   - text: "دھوبی کپڑے دھوندیا،\nویرا ہو ہشیار !\nپچھلے پاسیوں آ رہا\nمنہ اڈی سنسار ۔"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جسا راتی وڈیاں دھوکھِ دھوکھِ اڈنِ پاس"
+title_en: "Jisa Raati Vaddiyan Dhukh Dhukh Udan Paas"
 verses:
   - text: "جسا راتی وڈیاں دھوکھِ دھوکھِ اڈنِ پاس ۔۔\nدھرگ تناں دا جیویا جنہاں وڈانی آس ۔۔"
 source:

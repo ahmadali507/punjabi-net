@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "اکھیں لکھ پسنِ روح ن راضی کہیں سیوں"
+title_en: "Akhin Lakh Pasan Rooh Na Razi Kahin Siyon"
 verses:
   - text: "اکھیں لکھ پسنِ روح ن راضی کہیں سیوں ۔۔\nمینڈیاں سکاں سبھ پجنِ جاں مکھ دیکھاں سجنا ۔۔"
 source:

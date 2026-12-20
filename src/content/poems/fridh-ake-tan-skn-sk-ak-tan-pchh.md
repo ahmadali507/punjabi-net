@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ اکے تاں سکن سک، اک تاں پچھ سکندیاں"
+title_en: "Farida Ike Tan Sakan Sak, Ik Tan Puchh Sakandiyan"
 verses:
   - text: "فریدہ اکے تاں سکن سک، اک تاں پچھ سکندیاں ۔۔\nتنہاں پچھے ن مک، جو سکن سار ن جاننی ۔۔"
 source:

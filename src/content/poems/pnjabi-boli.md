@@ -2,6 +2,7 @@
 poet: firoz-din-sharaf
 form: nazm
 title: "پنجابی بولی"
+title_en: "Punjabi Boli"
 verses:
   - text: "مٹھاں میٹ کے نکرے ہاں بیٹھی،\nٹٹی ہوئی ستار ربابیاں دی ۔\nپچھی بات نہ جنہاں نے شرف میری،\nوے میں بولی ہاں، اوہناں پنجابیاں دی ۔"
 source:

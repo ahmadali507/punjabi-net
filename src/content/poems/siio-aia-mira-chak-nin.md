@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سئیؤ آیا میرا چاک نیں"
+title_en: "Saiyo Aaya Mera Chaak Ni"
 verses:
   - text: "سئیؤ آیا میرا چاک نیں،\nمیں گھولی جند جان ۔\nاوہدے دیکھن نوں نت مردے ساں،\nاج کیتا کرم رحمٰن ۔"
   - text: "جد تخت ہزارے وسدا سی،\nکوئی مول پتہ نہ لگدا سی،\nہن دسدا نام نشان ۔"

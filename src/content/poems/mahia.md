@@ -2,6 +2,7 @@
 poet: firoz-din-sharaf
 form: nazm
 title: "ماہیا"
+title_en: "Mahiya"
 verses:
   - text: "بوٹے نے جھاڑاں دے،\nمیرے دلوں آہ نکلے،\nسینے سڑدے پہاڑاں دے ۔"
   - text: "کڑچھے نصیباں دے،\nعاشقاں دی نبض ڈٹھی،\nہتھ سڑ گئے طبیباں دے ۔"

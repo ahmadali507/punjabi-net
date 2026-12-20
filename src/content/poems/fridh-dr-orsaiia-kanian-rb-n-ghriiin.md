@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ در ورسائیا کانیاں رب ن گھڑیئینِ"
+title_en: "Farida Dar Varsaiya Kaaniyan Rab Na Ghariyin"
 verses:
   - text: "فریدہ در ورسائیا کانیاں رب ن گھڑیئینِ ۔۔\nلگن تنا مناپھکاں جو ن قدر جنینِ ۔۔"
 source:

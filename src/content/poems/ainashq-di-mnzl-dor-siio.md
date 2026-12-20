@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: nazm
 title: "این-عشقَ دی منزل دور سئیؤ"
+title_en: "Ain-Ishq Di Manzil Door Saiyo"
 verses:
   - text: "این-عشقَ دی منزل دور سئیؤ،\nپنڈ پہاڑاں پٹیاں دا ۔\nایہہ تاں لکھیا مول ن مٹدا ای،\nکوئی حرف ملانیاں پٹیاں دا ۔\nتیری بے پرواہی تے پھٹیاں میں،\nنیہں زخم میرا لایق پٹیاں دا ۔18۔"
 source:

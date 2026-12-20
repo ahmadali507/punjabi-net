@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "تاریں سائیں ربا وے میں اؤگنیاری"
+title_en: "Taarin Sain Rabba Ve Main Augniyari"
 verses:
   - text: "تاریں سائیں ربا وے میں اؤگنیاری ۔\nسبھ سئیاں گنونتیاں\nتاریں سائیں ربا وے میں اؤگنیاری ۔"
   - text: "بھیجی سی جس بات نو پیاری ری،\nسائی بات وساری ۔"

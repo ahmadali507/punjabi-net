@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "کدی سمجھ میاں مرِ جانا ہی"
+title_en: "Kadi Samajh Mian Mar Jana Hi"
 verses:
   - text: "کدی سمجھ میاں مرِ جانا ہی ۔\nکوڑی سیج سویں دن راتیں،\nکوڑا طول وہانا ہی ۔رہاؤ۔"
   - text: "ہڈاں دا قلبوت بنایا،\nوچ رکھیا بھور ربانا ہی ۔1۔"

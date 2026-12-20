@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سئیؤ نیں، میرے پیارے بہت دن لائے"
+title_en: "Saiyo Ni, Mere Pyare Bahut Din Laaye"
 verses:
   - text: "سئیؤ نیں، میرے پیارے بہت دن لائے ۔\nرووت رووت میں نین گوائے ۔"
   - text: "کہڑے دیس کیتا واسا،\nسانوں دم دا نہیں بھرواسا،\nنال کرم دے آ گل لائے ۔"

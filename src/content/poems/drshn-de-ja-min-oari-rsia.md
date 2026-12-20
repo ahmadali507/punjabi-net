@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "درشن دے جا، میں واری رسیا"
+title_en: "Darshan De Ja, Main Vari Rasiya"
 verses:
   - text: "درشن دے جا، میں واری رسیا ۔"
   - text: "من موہن ہم سنگ کیا کینی،\nانچرا پکڑ چنڑیا چھینی،\nساس نند موہے گالیاں دینی،\nسرت وساری میں واری رسیا ۔"

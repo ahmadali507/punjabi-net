@@ -2,6 +2,7 @@
 poet: bhai-vir-singh
 form: nazm
 title: "چشماں-اننتں ناگ"
+title_en: "Chashma-Anantnag"
 verses:
   - text: "نرمل تیرا رنگ\nناؤں اننت ہے،\nغیبوں نکلیوں آئِ\nوہندا سدا توں،\nنرملتا دا دان\nدیویں ٹھنڈھیاں،\n'اننت' کارویں یاد\nانتاں والیاں ۔"
 source:

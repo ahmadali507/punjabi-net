@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "آہو نیں ہردم رہندا رانجھا"
+title_en: "Aaho Ni Hardam Rehnda Ranjha"
 verses:
   - text: "آہو نیں ہردم رہندا رانجھا،\nنیں میرے ساہمنے ۔"
   - text: "عہد ہو کے بین بجائی،\nاحمد ہو کے شکل دکھائی،\nآہو نیں چلیا عشقَ دا جہاں جہانی،\nمیرے ساہمنے ۔"

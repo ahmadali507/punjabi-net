@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "رین گئی لٹکے (لڑکے) سبھ تارے"
+title_en: "Rain Gayi Latke (Larke) Sabh Taare"
 verses:
   - text: "رین گئی لٹکے (لڑکے) سبھ تارے،\nاب تو جاگ مسافر پیارے ۔"
     refrain: true

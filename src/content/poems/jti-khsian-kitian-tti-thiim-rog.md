@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جتی کھسیاں کیتیاں تتی تھیئم روگُ"
+title_en: "Jitti Khusiyan Kitiyan Tatti Thiyam Rog"
 verses:
   - text: "جتی کھسیاں کیتیاں تتی تھیئم روگُ ۔۔\nچھلُ کارنِ ماریئے کھادھے دا کہ ہوگُ ؟26۔۔"
 source:

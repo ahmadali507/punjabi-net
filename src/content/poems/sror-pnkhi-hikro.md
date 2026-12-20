@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "سرور پنکھی ہیکڑو"
+title_en: "Sarvar Pankhi Hekarro"
 verses:
   - text: "سرور پنکھی ہیکڑو\nپھاہیوال پچاس\nایہہ تن لہرِیں گڈ تھیا\nسچّے تیری آس"
 source:

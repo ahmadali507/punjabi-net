@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "انی جندے مینڈڑیئے"
+title_en: "Ani Jinde Maindariye"
 verses:
   - text: "انی جندے مینڈڑیئے،\nتیرا نلیاں دا وکھتُ وہانا ۔1۔رہاؤ۔"
   - text: "راتیں قتیں دہیں اٹیریں،\nگوڈے لائیو تانا ۔1۔"

@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میرا ماہی آن ملائیو سئیؤ نیں"
+title_en: "Mera Mahi Aan Milayo Saiyo Ni"
 verses:
   - text: "میرا ماہی آن ملائیو سئیؤ نیں،\nمیں ماہی باجھ نہ جیوانگی ۔"
   - text: "کوہی کوہی اسیں ماہی پایا،\nچائ حلیمی گھر مول نہ آیا،\nمڑ بیلے ڈھونڈن جاؤ سئیؤ ۔"

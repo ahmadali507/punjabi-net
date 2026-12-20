@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "ہمت"
+title_en: "Himmat"
 verses:
   - text: "سے تقدیراں،\nگھڑیاں بھجیاں،\nسے بلیاں\nبجھ گئیاں۔"
   - text: "پر ہمت دیاں-\nپائیاں لیکاں،\nدن دن اگھڑن پئیاں۔"

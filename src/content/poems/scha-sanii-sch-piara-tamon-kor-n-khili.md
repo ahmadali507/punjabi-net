@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "سچا سانئی سچ پیارا تاموں کوڑ ن کھیلی"
+title_en: "Sacha Sanyi Sach Pyara Tamon Koorr Na Kheli"
 verses:
   - text: "سچا سانئی سچ پیارا تاموں کوڑ ن کھیلی ۔۔\nجنگل وچِ بسیرا ہوسی تتھِ ن کوئی بیلی ۔۔"
 source:

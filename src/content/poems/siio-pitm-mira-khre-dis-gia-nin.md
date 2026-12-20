@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سئیؤ پیتم میرا کہڑے دیس گیا نیں"
+title_en: "Saiyo Pitam Mera Kehde Des Gaya Ni"
 verses:
   - text: "سئیؤ پیتم میرا کہڑے دیس گیا نیں،\nچھڈّ اؤگنہاری پردیس لیا نیں ۔"
   - text: "اوہدے عشقَ انوکھے میری جان جلائی،\nسئیؤ مدتاں ہوئیاں کوئی خبر نہ آئی،\nساری عمر وچھوڑا میرے پیش پیا نیں ۔"

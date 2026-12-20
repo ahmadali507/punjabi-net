@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ کیا لڑ چٹے لٹ بی جائی چنج ونے"
+title_en: "Farida Kya Larr Chitte Lat Bi Jai Chunj Vane"
 verses:
   - text: "فریدہ کیا لڑ چٹے لٹ بی جائی چنج ونے ۔۔\nجے توں مرہِ پٹ تاں کیہا تیرا سو پری ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "کیہے لارے دینا ایں سانوں دو گھڑیاں مل جائیں"
+title_en: "Kehe Laare Dena Ain Sanu Do Ghariyan Mil Jain"
 verses:
   - text: "کیہے لارے دینا ایں سانوں دو گھڑیاں مل جائیں ۔"
   - text: "نیڑے وسیں تھاں نہ دسیں\nڈھونڈاں کت ولّ جاہیں،\nآپے جھاتی پائی احمد\nویکھاں تاں مڑ ناہیں ۔"

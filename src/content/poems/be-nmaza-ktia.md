@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "بے نمازا کُتّیا"
+title_en: "Be Namaza Kuttiya"
 verses:
   - text: "بے نمازا کُتّیا!\nایہہ نہ بھلّی رِیت\nکبھی چل نہ آیا\nپنجے وقت مسِیت"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "سکّر، کھنڈ، نِوات، گُڑ"
+title_en: "Shakar, Khand, Nivat, Gur"
 verses:
   - text: "سکّر، کھنڈ، نِوات، گُڑ\nماکھیوں ماجھا دُدھ\nسبھّے وستو مِٹّھیاں\nربّ نہ پُجن تُدھ"
 source:

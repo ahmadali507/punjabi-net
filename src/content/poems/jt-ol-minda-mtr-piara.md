@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "جتُ ولِ مینڈا متر پیارا"
+title_en: "Jit Val Mainda Mittar Pyara"
 verses:
   - text: "جتُ ولِ مینڈا متر پیارا،\nاتھے ونجھ آکھیں مینڈی عاجزی وو ۔رہاؤ۔"
   - text: "جوگنِ ہوواں دھونہاں پانواں،\nتیرے کارنِ میں مرِ جاواں،\nتیں ملیاں میری تازگی وو ۔1۔"

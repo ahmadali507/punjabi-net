@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ اکے لوڑ مقصدی اکے تا اﷲ لوڑ"
+title_en: "Farida Ike Lorr Maqsadi Ike Ta Allah Lorr"
 verses:
   - text: "فریدہ اکے لوڑ مقصدی اکے تا اﷲ لوڑ ۔۔\nدوہُ بیڑی ن لتُ دھرِ وننجی وکھر بوڑُ ۔۔"
 source:

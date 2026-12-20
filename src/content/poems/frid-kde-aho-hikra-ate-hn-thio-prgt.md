@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فرید کدے آہو ہیکڑا اتے ہن تھیؤ پرگٹ"
+title_en: "Farid Kade Aaho Hekarra Ate Hun Thio Pargat"
 verses:
   - text: "فرید کدے آہو ہیکڑا اتے ہن تھیؤ پرگٹ ۔۔\nایویں پان مشاہرو جا لائِ بیٹھو ہٹّ ۔۔"
 source:

@@ -2,6 +2,8 @@
 poet: sultan-bahu
 form: bait
 title: "اندر ہُو تے باہر ہُو"
+featured: true
+title_en: "Andar Hu Te Bahar Hu"
 verses:
   - text: "اندر ہُو تے باہر ہُو وت باہو کِتھ لبھیندا ہُو\nہُو دا داغ محبت والا ہر دم پیا سڑیندا ہُو"
   - text: "جِتھے ہُو کرے رُشنائی چھوڑ اندھیرا ویندا ہُو\nدوئیں جہان غُلام اُس باہو جو ہُو صحی کریندا ہُو"
@@ -13,3 +15,5 @@ work:
   id: abyat-sultan-bahu
   n: 6
 ---
+
+A bait by Sultan Bahu built on the word "Hu", He, the name for God that ends every line of his verse. It opens "Andar Hu te bahar Hu, vat Bahu kithe labhinda Hu", "He is inside and He is outside; where else, Bahu, would He be found?". The brand of love for Hu burns constantly in the heart. Where Hu gives light, darkness leaves. The closing line says both worlds become servants of the one who truly realises Hu. The verse plays on the poet's own name, Bahu, which echoes Hu, and expresses the Sufi idea that God fills all space within and without.

@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "قاصد پٹھاں یا میں آپ ونجھاں"
+title_en: "Qasid Pathan Ya Main Aap Vanjhan"
 verses:
   - text: "قاصد پٹھاں یا میں آپ ونجھاں،\nلکھاں چٹھیاں جاں حالَ پواواں ۔"
   - text: "پاڑ کے چولا، لاج والا،\nگل کفنیں پریت دی پاواں ۔"

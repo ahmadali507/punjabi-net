@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "اکھاں وچ دل جانی پیاریا"
+title_en: "Akhan Vich Dil Jani Pyareya"
 verses:
   - text: "اکھاں وچ دل جانی پیاریا،\nکیہی چیٹک لایا ای ۔"
   - text: "میں تیرے وچ ذرہ نہ جدائی،\nساتھوں آپ چھپایا ای ۔"

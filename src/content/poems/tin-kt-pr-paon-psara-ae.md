@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "تیں کت پر پاؤں پسارا اے"
+title_en: "Tain Kit Par Paun Pasara Ae"
 verses:
   - text: "تیں کت پر پاؤں پسارا اے ۔\nکوئی دم کا اتھاں گزارا اے ۔"
   - text: "اک پلک جھلک دا میلہ اے، کجھ کر لے ایہو ویلا اے،\nاک گھڑی غنیمت دہاڑا اے، تیں کت پر پاؤں پسارا اے ۔"

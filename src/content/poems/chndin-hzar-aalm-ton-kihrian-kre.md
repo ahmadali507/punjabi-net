@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "چندیں ہزار عالمُ توں کیہڑیاں کڑے"
+title_en: "Chandin Hazar Aalam Toon Kehriyan Kurre"
 verses:
   - text: "چندیں ہزار عالمُ توں کیہڑیاں کڑے ۔\nچریندی آئی لیلڑے،\nتمیندی انّ کڑے ۔رہاؤ۔"
   - text: "اچی گھاٹی چڑھدیاں،\nتیرے کنڈے پیر پڑے ۔\nتیں جیہا میں کوئی ن ڈٹھا،\nاگے ہوئِ مڑے ۔1۔"

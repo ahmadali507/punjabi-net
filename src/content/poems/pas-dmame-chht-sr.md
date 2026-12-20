@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "پاس دمامے چھت سِر"
+title_en: "Paas Damame Chhat Sir"
 verses:
   - text: "پاس دمامے چھت سِر\nبھیری سڈو رڈ\nجاءِ سُتّے جیران میں\nتِھیے اتِیماں گڈ"
 source:

@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "اٹھ کھولھ ننانے کنڈڑا"
+title_en: "Uth Kholh Nanane Kundda"
 verses:
   - text: "اٹھ کھولھ ننانے کنڈڑا،\nکوئی ہور نہیں ہن کول ۔"
   - text: "جاں میں دل دی سروت جمائی،\nحسن اضل دی چمک دکھائی،\nجاگ اٹھی انبھول نیں،\nکوئی ہور نہیں ہن کول ۔"

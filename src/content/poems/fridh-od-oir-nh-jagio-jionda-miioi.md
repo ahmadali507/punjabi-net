@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ وڈ ویر نہ جاگیو جیوندا مئیوئ"
+title_en: "Farida Vadd Ver Na Jagyo Jionda Muiyo"
 verses:
   - text: "فریدہ وڈ ویر نہ جاگیو جیوندا مئیوئ ۔۔\nجے تے رب وساریا توں رب نہ وسارؤئ ۔۔"
 source:

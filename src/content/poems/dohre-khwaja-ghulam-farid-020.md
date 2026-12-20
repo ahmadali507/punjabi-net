@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "لکھ لکھ واری صدقے تھیواں دلبر یوسف ثانی"
+title_en: "Lakh Lakh Wari Sadqe Theewan Dilbar Yusuf Sani"
 verses:
   - text: "لکھ لکھ واری صدقے تھیواں دلبر یوسف ثانی ۔\nدل دا مہرم راز اساڈا زند کراں قربانی ۔"
   - text: "ڈے دیدار لاچار پھراں میں لائیو ہجر دی کانی ۔\nیار فرید نوں مل ہکّ واریں حیران پھراں دل جانی ۔"

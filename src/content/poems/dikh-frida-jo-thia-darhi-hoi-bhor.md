@@ -2,6 +2,8 @@
 poet: baba-farid
 form: shalok
 title: "دیکھ فریدا جو تھیا داڑھی ہوئی بُھور"
+featured: true
+title_en: "Dekh Farida Jo Thiya"
 verses:
   - text: "دیکھ فریدا جو تھیا\nداڑھی ہوئی بُھور"
   - text: "اَگّا نیہڑے آئیا\nپِچھا رہئیا دُور"
@@ -15,3 +17,5 @@ work:
   id: shalok-baba-farid
   n: 9
 ---
+
+A shalok by Baba Farid on growing old: "Dekh Farida jo thiya, daarhi hoi bhoor", "look, Farid, what has happened: your beard has turned grey". The second half makes the meaning clear: what lies ahead has come near, and what lies behind is far away. Grey hair is a sign that death is approaching and youth is gone for good. Farid uses the image to wake himself, and the reader, to the shortness of life and the need to turn to God while there is still time. The plain, conversational tone, with the poet speaking to himself by name, is typical of his shaloks.

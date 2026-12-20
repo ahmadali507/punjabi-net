@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "راتیں جاگیں کریں عبادت"
+title_en: "Raatin Jaagen Karen Ibadat"
 verses:
   - text: "راتیں جاگیں کریں عبادت،\nراتیں جاگن کتے ۔\nتیتھوں اتے ۔"
   - text: "بھونکنوں بند مول نہ ہندے،\nجا روڑی تے ستے ۔\nتیتھوں اتے ۔"

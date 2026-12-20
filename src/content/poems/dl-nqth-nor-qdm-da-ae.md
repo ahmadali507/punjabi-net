@@ -2,6 +2,7 @@
 poet: aqil-muhammad-jogi
 form: kafi
 title: "دل نقطہ نور قدم دا اے"
+title_en: "Dil Nukta Noor Qadam Da Ae"
 verses:
   - text: "دل نقطہ نور قدم دا اے\nہک خال جمال صنم دا اے"
   - text: "جو ہے فرد مکمل کامل\nاپنے نقطہ دا ہے واصل\nکُل توں نیارا، کُل توں شامل\nعارف لوح قلم دا اے"

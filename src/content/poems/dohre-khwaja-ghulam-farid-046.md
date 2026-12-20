@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "سوہنی لڑھ پئی بحر غماں وچّ لڑدی بڈدی ویندی"
+title_en: "Sohni Lurh Pai Behr Ghaman Vich Lurdi Buddi Vendi"
 verses:
   - text: "سوہنی لڑھ پئی بحر غماں وچّ لڑدی بڈدی ویندی ۔\nسک مہینوال بےحال کیتس تے سے سے بانڑ مریدی ۔"
   - text: "غوطے کھاوے بانہہ الارے آخری وداع کریندی ۔\nیار فرید مہینوال دا کلمہ پڑھ جندڑی پئی مکیندی ۔"

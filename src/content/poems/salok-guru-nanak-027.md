@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "جؤ تؤ پریم کھیلن کا چاؤ"
+title_en: "Jau Tau Prem Khelan Ka Chao"
 verses:
   - text: "جؤ تؤ پریم کھیلن کا چاؤ ۔۔\nسرُ دھرِ تلی گلی میری آؤ ۔۔\nاتُ مارگِ پیرُ دھریجے ۔۔\nسرُ دیجے کانِ ن کیجے ۔۔1412)۔۔"
 source:

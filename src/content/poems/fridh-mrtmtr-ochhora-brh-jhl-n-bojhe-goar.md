@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ مرت(متر) وچھوڑا برہ جھل ن بوجھے گوار"
+title_en: "Farida Mit(Mitar) Vichhorra Birah Jhal Na Bujhe Gavaar"
 verses:
   - text: "فریدہ مرت(متر) وچھوڑا برہ جھل ن بوجھے گوار ۔۔\nکیا جاننِ اویارا بولا سندی سار ۔۔"
 source:

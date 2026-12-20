@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ ماؤ مہنڈی کملی جن جیون رکھیا ناؤں"
+title_en: "Farida Mau Mahandi Kamli Jin Jiwan Rakhya Naon"
 verses:
   - text: "فریدہ ماؤ مہنڈی کملی جن جیون رکھیا ناؤں ۔۔\nجا دن پنے موت دے، نہ جیون نہ ناؤں ۔۔"
 source:

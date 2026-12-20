@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا دھرم سالا وچ ناہیں، جتھے مومن بھوگ پوائے"
+title_en: "Bulleya Dharam Sala Vich Nahin, Jitthe Momin Bhog Pavaye"
 verses:
   - text: "بلھیا دھرم سالا وچ ناہیں، جتھے مومن بھوگ پوائے۔\nوچّ مسیتاں دھکے ملدے، ملاں تیوڑی پائے ۔"
   - text: "دولتمنداں نے بوہیاں اتے، روبدار بہائے ۔\nپکڑ دروازہ ربّ سچے دا،جتھوں دکھ دل دا مٹ جائے۔"

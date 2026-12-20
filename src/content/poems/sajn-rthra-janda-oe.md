@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "ساجن رٹھڑا جاندا وے"
+title_en: "Sajan Rutthra Janda Ve"
 verses:
   - text: "ساجن رٹھڑا جاندا وے،\nمیں بھلیاں وے لوکا ۔"
   - text: "ساجن مینڈا وے،\nمیں ساجنِ دی،\nساجن کارن میں جلیاں وے لوکا ۔1۔رہاؤ۔"

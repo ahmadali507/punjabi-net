@@ -2,6 +2,7 @@
 poet: sant-wali-ram
 form: kafi
 title: "انی سئیؤ پریم پیئے دا ایہو حالَ"
+title_en: "Ani Saiyo Prem Piye Da Eho Haal"
 verses:
   - text: "انی سئیؤ پریم پیئے دا ایہو حالَ ۔1۔رہاؤ۔"
   - text: "راتی دنے نینی نیند ن آوے،\nجالمُ برہو میں سٹی بالُ ۔1۔"

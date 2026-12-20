@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "میں وچ میں نہ رہِ گئی رائی"
+featured: true
+title_en: "Main Vich Main Na Reh Gayi Raai"
 verses:
   - text: "میں وچ میں نہ رہِ گئی رائی ۔\nجب کی پیا سنگ پیت لگائی ۔"
   - text: "جد وصل وسال بنائےگا، تد گنگے دا گڑ کھائیگا،\nسر پیر نہ اپنا پائیگا، میں ایہہ ہور نہ کسے بنائی ۔\nجب کی پیا سنگ پیت لگائی ۔"
@@ -22,3 +24,5 @@ work:
   id: kafian-bulleh-shah
   n: 95
 ---
+
+A kafi by Bulleh Shah with the refrain "Main vich main na reh gayi raai, jab ki piya sang preet lagai", "not a mustard-seed of 'I' is left in me since I fell in love with my beloved". This is the Sufi idea of fana, the ego passing away in God. Union is like a mute man tasting molasses: he knows the sweetness but cannot describe it. Now, he says, we have made our home in wahdat, oneness, and live with wonder; birth and death are left behind. He thought love would be easy, but it brings fire one moment and cold the next. The beloved takes many forms, yet makes him dance one single dance.

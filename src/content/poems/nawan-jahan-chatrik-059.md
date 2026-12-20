@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "ربّ تے مجور"
+title_en: "Rab Te Majoor"
 verses:
   - text: "جیوں جیوں رب،\nہندا جائے نیڑے،\nدوزخ دا ڈر\nلہندا جاوے۔"
   - text: "کافر کافر-\nآکھن والا،\nہن توں آپ\nپیا شرماوے۔"

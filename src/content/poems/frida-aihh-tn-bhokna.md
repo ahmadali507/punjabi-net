@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدا ایہہ تن بھوکنا"
+title_en: "Farida Ehh Tan Bhokna"
 verses:
   - text: "فریدا ایہہ تن بھوکنا\nنِت نِت دُکھیے کون\nکنّیں بُجّے دے رہا\nکِتّی وگّے پون"
 source:

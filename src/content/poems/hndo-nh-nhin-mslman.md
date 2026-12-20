@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "ہندو نہ نہیں مسلمان"
+featured: true
+title_en: "Hindu Na Nahin Musalman"
 verses:
   - text: "ہندو نہ نہیں مسلمان ۔\nبہیئے ترنجن تج ابھیمان ۔"
   - text: "سنی نہ نہیں ہم شیعہ ۔\nصلح کلّ کا مارگ لیا ۔"
@@ -17,3 +19,5 @@ work:
   id: kafian-bulleh-shah
   n: 40
 ---
+
+A short kafi by Bulleh Shah that opens "Hindu na nahin Musalman", "neither Hindu nor Muslim", and invites the reader to sit together in the trinjan, the circle where village women spin, after giving up pride. In brief pairs he refuses labels: not Sunni nor Shia, but the path of sulh-e-kul, peace with all; not hungry nor full, not naked nor clothed, not weeping nor laughing, not ruined nor settled. The seeker steps outside the ordinary ledger of sin and virtue. The last verse says that whoever fixes the heart on God leaves behind the division of Hindu and Turk. It is a clear statement of the Sufi idea that God's oneness is beyond sects.

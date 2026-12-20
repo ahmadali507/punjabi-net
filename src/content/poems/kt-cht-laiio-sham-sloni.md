@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "کت چت لائیو شام سلونی"
+title_en: "Kit Chit Laayo Shaam Saloni"
 verses:
   - text: "کت چت لائیو شام سلونی،\nمجھ برہن کی سار نہ لینی ۔"
   - text: "شام بن کچھ من نہیں آوے،\nتڑپت سگلی رین وہاوے،\nوہاں کی لگن موری سدھّ بدھ چھینی،\nکت چت لائیو شام سلونی ۔"

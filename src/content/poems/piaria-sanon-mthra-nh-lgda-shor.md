@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "پیاریا سانوں مٹھڑا نہ لگدا شور"
+title_en: "Pyareya Sanu Mitthra Na Lagda Shor"
 verses:
   - text: "ہن میں تے راضی رہناں،\nپیاریا سانوں مٹھڑا نہ لگدا شور ۔"
   - text: "میں گھر کھلا شگوپھا ہور،\nویکھیاں باغ بہاراں ہور،\nہن مینوں کجھ نہ کہنا،\nپیاریا سانوں مٹھڑا نہ لگدا شور ۔"

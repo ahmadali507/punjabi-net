@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "ہندو مولے بھولے اکھٹی جانہی"
+title_en: "Hindu Moole Bhoole Akhuti Jaanhi"
 verses:
   - text: "ہندو مولے بھولے اکھٹی جانہی ۔۔\nناردِ کہیا سِ پوج کرانہی ۔۔\nاندھے گنگے اندھ اندھارُ ۔۔\nپاتھرُ لے پوجہہ مگدھ گوار ۔۔\nاوہِ جا آپِ ڈبے تم کہا ترنہارُ ۔۔"
 source:

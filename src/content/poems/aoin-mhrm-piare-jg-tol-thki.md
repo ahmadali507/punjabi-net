@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "آویں محرم پیارے جگ ٹول تھکی"
+title_en: "Aaven Mehram Pyare Jag Tol Thakki"
 verses:
   - text: "آویں محرم پیارے جگ ٹول تھکی،\nجند گھول گھتی کدے درس دکھا ۔"
   - text: "پیا عشقَ تیرا پیا پیش میرے،\nنت حضر تیرے دتا پھوک جانی،\nرکھیں یاد میرے، سن فریاد میرے،\nدیویں داد میرے پیا اوڑ نبھاہ ۔"

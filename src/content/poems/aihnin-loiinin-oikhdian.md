@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "ایہنِیں لوئینیں ویکھدیاں"
+title_en: "Ehnin Loinin Vekhdiyan"
 verses:
   - text: "ایہنِیں لوئینیں ویکھدیاں\nکیتی چل گئی\nلوکاں آپو آپنی\nمیں آپنی پئی"
 source:

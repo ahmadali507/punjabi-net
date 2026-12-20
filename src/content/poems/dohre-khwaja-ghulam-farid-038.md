@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "سندھڑوں دلڑی تھئی اچاکے ڈیکھاں روہی سنجبر کوں"
+title_en: "Sindhron Dilri Thai Uchake Dekhan Rohi Sanjbar Kun"
 verses:
   - text: "سندھڑوں دلڑی تھئی اچاکے ڈیکھاں روہی سنجبر کوں ۔\nدلبر نال اخیں دے ڈیکھاں نہیں قرار صبر کوں ۔"
   - text: "چاچڑ مہز ن بھاندے دل کوں رہندا سوز جگر کوں ۔\nآکھ فرید ٹر پیر پیادی ہن سٹّ گھت ضرور گھر کوں ۔"

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "مشکل گھاٹ فقیری دا وو"
+title_en: "Mushkil Ghaat Faqiri Da Vo"
 verses:
   - text: "مشکل گھاٹ فقیری دا وو،\nپائِ کٹھالی درمتِ گالی،\nکرم جگائ شریری دا وو ۔رہاؤ۔"
   - text: "چھوڈِ تکبری پکڑِ حلیمی،\nراہِ پکڑو شیریں دا وو ۔1۔"

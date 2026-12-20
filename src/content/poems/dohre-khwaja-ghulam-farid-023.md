@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "دلبر آوے چا گل لاوے مٹھی ہردم منگدی دوائیں"
+title_en: "Dilbar Aave Cha Gal Lave Mithi Hardam Mangdi Duaen"
 verses:
   - text: "دلبر آوے چا گل لاوے مٹھی ہردم منگدی دوائیں ۔\nقسمت بھیڑی ڈتڑے رولے نکلن دردوں آہی ۔"
   - text: "کہیں گھڑی آرام ن آوے روندی سنج سباہیں ۔\nآکھ فرید ن کہیں دے شالہ نکھڑن یار کڈاہیں ۔"

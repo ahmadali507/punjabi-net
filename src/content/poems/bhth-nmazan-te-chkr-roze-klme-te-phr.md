@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بھٹھّ نمازاں تے چکڑ روضے، کلمے تے پھر گئی سیاہی"
+title_en: "Bhatth Namazan Te Chikkar Roze, Kalme Te Phir Gayi Siyahi"
 verses:
   - text: "بھٹھّ نمازاں تے چکڑ روضے، کلمے تے پھر گئی سیاہی ۔\nبلہے شاہ شہہ اندروں ملیا، بھلی پھرے لکائی ۔"
 source:

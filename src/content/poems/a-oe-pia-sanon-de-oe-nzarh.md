@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "آ وے پیا سانوں دے وے نظارہ"
+title_en: "Aa Ve Piya Sanu De Ve Nazara"
 verses:
   - text: "آ وے پیا سانوں دے وے نظارہ،\nمیں واری نت رہندا دیکھن دا چاء ۔"
   - text: "عشقَ تیرے نے گھائل کیتی،\nکسنوں آکھاں جو دل بیتی،\nہور کسے دا عذر نہ چارہ،\nمیں واری آپے لائیاں تے نبھاہ ۔"

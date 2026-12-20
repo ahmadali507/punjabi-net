@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "عشقَ فراقَ بے ترس سپاہی مگر پئے ہر ویلے"
+title_en: "Ishq Firaq Be Taras Sipahi Magar Paye Har Vele"
 verses:
   - text: "عشقَ فراقَ بے ترس سپاہی مگر پئے ہر ویلے\nپٹے-بندھ سٹے وچ پیراں وانگر ہاتھی پیلے"
   - text: "صبر تحمل کرن نہ دندے ظالم برے مریلے\nتدھ بن ایویں جان محمد جیوں دیوا بن تیلے"

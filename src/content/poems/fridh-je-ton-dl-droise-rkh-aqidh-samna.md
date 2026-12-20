@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ جے توں دل درویسے رکھ عقیدہ سامنا"
+title_en: "Farida Je Tun Dil Darvese Rakh Aqeeda Saamna"
 verses:
   - text: "فریدہ جے توں دل درویسے رکھ عقیدہ سامنا ۔۔\nدرہیں سیتی دیکھ، متھا موڑ نہ کنڈ دے ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "وو یارُ جنہاں نوں عشقَ تناں کتن کیہا"
+title_en: "Vo Yaar Jinhan Nu Ishq Tinan Kattan Keha"
 verses:
   - text: "وو یارُ جنہاں نوں عشقَ تناں کتن کیہا،\nالبیلی کیوں کتے ۔رہاؤ۔"
   - text: "لگا عشقَ چکی مسلاہت،\nبسریاں پنجے ستے ۔1۔"

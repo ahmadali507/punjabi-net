@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میں ہوئی آں مست دیوانی"
+title_en: "Main Hoi Aan Mast Diwani"
 verses:
   - text: "میں ہوئی آں مست دیوانی،\nماہی آن ملے ۔"
   - text: "کی کراں کچھ وسّ نہیں چلدا،\nبان عشقَ دا سینہ سلدا،\nہوئیاں آزز خاک نمانی،\nماہی آن ملے ۔"

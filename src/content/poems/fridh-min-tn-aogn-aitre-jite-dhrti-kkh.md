@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ میں تن اؤگن ایتڑے، جیتے دھرتی ککھُ"
+title_en: "Farida Main Tan Augan Itrre, Jitte Dharti Kakh"
 verses:
   - text: "فریدہ میں تن اؤگن ایتڑے، جیتے دھرتی ککھُ ۔۔\nتؤں جیہا میں ن لہاں، میں جیہیاں کئی لکھ ۔۔"
 source:

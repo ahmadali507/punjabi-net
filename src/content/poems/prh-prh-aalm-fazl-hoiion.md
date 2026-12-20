@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: dohra
 title: "پڑھ پڑھ عالم فاضل ہوئیوں"
+featured: true
+title_en: "Parh Parh Ilm Fazil Hoyon"
 verses:
   - text: "پڑھ پڑھ عالم فاضل ہوئیوں،\nکدے اپنے آپ نوں پڑھیائی نہیں۔"
   - text: "جا جا وڑدا ایں مندر مسیتیں،\nکدے من اپنے وچ وڑیائی نہیں ۔"
@@ -15,3 +17,5 @@ work:
   id: dohre-bulleh-shah
   n: 51
 ---
+
+A well-known dohra by Bulleh Shah, a short verse in couplets. It opens "Parh parh alim fazil hoyon, kade apne aap nu parhya ee nahin", "you read and read and became a scholar, but you never once read yourself". It goes on: you rush into temples and mosques but never enter your own heart; you fight Satan every day but never fight your own nafs, the selfish ego; you catch birds flying in the sky but never catch the one sitting at home. Each line contrasts outward effort with the inner work the Sufis call jihad against the self, and points to God, who lives within.

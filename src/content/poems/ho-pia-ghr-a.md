@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "ہو پیا گھر آ"
+title_en: "Ho Piya Ghar Aa"
 verses:
   - text: "ہو پیا گھر آ،\nجند ترسے تیرے درشن نوں ۔"
   - text: "میں کیتی تیرے عشقَ دیوانی،\nہے کوئی تیرا ہور نہ ثانی ہو پیا ۔"

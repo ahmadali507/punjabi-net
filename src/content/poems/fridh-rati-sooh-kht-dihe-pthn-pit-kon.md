@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ راتی سووہِ کھٹّ، ڈیہے پٹہں پیٹ کوں"
+title_en: "Farida Raati Sooh Khatt, Dihe Patthan Pet Kun"
 verses:
   - text: "فریدہ راتی سووہِ کھٹّ، ڈیہے پٹہں پیٹ کوں ۔۔\nجا تؤں کھٹن ویل، تڈاہیں تے سؤں رہیا ۔۔"
 source:

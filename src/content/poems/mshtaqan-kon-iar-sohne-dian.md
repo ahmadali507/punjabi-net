@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "مشتاقاں کوں یار سوہنے دیاں"
+title_en: "Mushtaqan Kon Yaar Sohne Diyan"
 verses:
   - text: "مشتاقاں کوں یار سوہنے دیاں چھکن کریندیاں چھما\nدیکھ عشاق بھی وقت اہیں دم سر دی چاون طمع\nحسن دی ہاک پئی ونج ہر جا کیا ابھا تے کیا لما\n'سچل' غریب کوں راتیں دہاں غمزا لایا غما"
 source:

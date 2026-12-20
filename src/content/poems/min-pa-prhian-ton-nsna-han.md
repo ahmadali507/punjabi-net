@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "میں پا پڑھیاں توں نسنا ہاں"
+title_en: "Main Pa Parhiyan Ton Nasna Haan"
 verses:
   - text: "میں پا پڑھیاں توں نسنا ہاں ۔\nمیں پا پڑھیاں توں نسنا ہاں ۔"
   - text: "کوئی منسپھّ ہو نروارے تاں میں دسناں ہاں،\nمیں پا پڑھیاں توں نسنا ہاں ۔"

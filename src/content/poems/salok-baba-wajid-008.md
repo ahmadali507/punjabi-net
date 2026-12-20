@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "ایتا مان نہ کریئے ڈریئے قادروں"
+title_en: "Ita Maan Na Kariye Dariye Qadron"
 verses:
   - text: "ایتا مان نہ کریئے ڈریئے قادروں\nکیتی بھر بھر گئی سمندروں ساغروں\nانلڑیندے ڈھیر لڑیندے جان مر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

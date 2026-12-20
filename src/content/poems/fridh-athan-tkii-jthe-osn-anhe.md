@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ اتھاں ٹکیئ جتھے وسن انھے"
+title_en: "Farida Uthan Tikiye Jithe Vasan Anhe"
 verses:
   - text: "فریدہ اتھاں ٹکیئ جتھے وسن انھے ۔۔\nنہ کو سانوں جانے بجھے نہ سانوں منے ۔۔"
 source:

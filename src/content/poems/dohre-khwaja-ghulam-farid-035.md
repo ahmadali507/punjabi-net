@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "ہکو علف کافی ملاں بے دی غرض ن کائی"
+title_en: "Hiko Alif Kafi Mullan Be Di Gharaz Na Kai"
 verses:
   - text: "ہکو علف کافی ملاں بے دی غرض ن کائی ۔\nاول آخر ظاہر باطن نال علف دے لائی ۔"
   - text: "ن ڈے ڈر کے علف کوں پھڑکے رمز علف سمجھائی ۔\nغلام فرید دل علف لٹی واہ میم کیتی رشنائی ۔"

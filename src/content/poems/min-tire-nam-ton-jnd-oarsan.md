@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میں تیرے نام توں جند وارثاں"
+title_en: "Main Tere Naam Ton Jind Varsan"
 verses:
   - text: "میں تیرے نام توں جند وارثاں،\nجھب آویں توں کلیر والیا ۔"
   - text: "سک پریم دی تن من پھوکدی،\nنت صابر صابر کوکدی،\nتیرے عشقَ میرا جی جالیا ۔"

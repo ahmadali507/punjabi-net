@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "آویں وے سجن کدے آ گلے لاویں"
+title_en: "Aaven Ve Sajan Kade Aa Gale Laaven"
 verses:
   - text: "آویں وے سجن کدے آ گلے لاویں،\nتیرے باجھوں میرا کوئی نہ سہارا ۔"
   - text: "میریاں ترسن اکھیاں مکھ وے دیکھن نوں،\nنام اﷲ دے سانوں دیویں وے نظارہ ۔"

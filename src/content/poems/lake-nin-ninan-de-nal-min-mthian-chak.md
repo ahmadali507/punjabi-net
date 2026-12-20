@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "لاکے نین نیناں دے نال، میں مٹھیاں چاک پیارے نے"
+title_en: "Laake Nain Nainan De Naal, Main Muthiyan Chaak Pyare Ne"
 verses:
   - text: "لاکے نین نیناں دے نال، میں مٹھیاں چاک پیارے نے ۔"
   - text: "ایسی گجھڑی رمز چلائی، تن من دی سبھ سرت بھلائی،\nپایا پریم جنجال، میں مٹھیاں چاک پیارے نے ۔"

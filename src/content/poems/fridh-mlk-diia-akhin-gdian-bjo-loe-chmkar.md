@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ ملک دییا اکھیں گدیاں بجو لوے چمکار"
+title_en: "Farida Malak Diya Akhin Gaddiyan Bijju Love Chamkar"
 verses:
   - text: "فریدہ ملک دییا اکھیں گدیاں بجو لوے چمکار ۔۔\nتنا کو نیدڑی کیوں پوے جنہاں ملک جیہے جندار ۔۔"
 source:

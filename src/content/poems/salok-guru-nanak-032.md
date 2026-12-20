@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "جیو جورو سرناونی آوے وارو وار"
+title_en: "Jio Joru Sirnavni Aave Vaaro Vaar"
 verses:
   - text: "جیو جورو سرناونی آوے وارو وار ۔۔\nجوٹھے جوٹھا مکھ وسے نت نت ہوئِ خوآرُ ۔۔\nسوچے ایہِ ن آکھیئہے بہنِ جِ پنڈا دھوئ ۔۔\nسوچے سیئی نانکا جن منِ وسیا سوئِ ۔۔"
 source:

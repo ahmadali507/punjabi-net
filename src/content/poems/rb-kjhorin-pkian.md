@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "رب کجُھورِیں پکیاں"
+title_en: "Rab Khajoorin Pakkiyan"
 verses:
   - text: "رب کجُھورِیں پکیاں\nماکھیا نئِیں وہن\nجو جو ونجے ویہڑا\nسو عُمر ہتھ پون"
 source:

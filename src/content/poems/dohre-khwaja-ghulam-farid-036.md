@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "عشقَ مجازی راز انوکھے کیا جانڑن ملاں ملوانڑیں"
+title_en: "Ishq Mijazi Raz Anokhe Kya Janran Mullan Mulwanrin"
 verses:
   - text: "عشقَ مجازی راز انوکھے کیا جانڑن ملاں ملوانڑیں ۔\nرمز حقیقی عارف سمجھن ناز دلبر دے بھانڑیں ۔"
   - text: "ہاں میں کتڑی یار دے در دی جانڑیں یار ن جانڑیں ۔\nآکھ فرید میڈی لوں لوں وچّ چا کیتے عشقَ ٹکانڑیں ۔"

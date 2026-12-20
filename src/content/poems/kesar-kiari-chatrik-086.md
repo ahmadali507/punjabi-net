@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "دوہڑا"
+title_en: "Dohra"
 verses:
   - text: "اندر وڑ وڑ ڈسکدیا !\n(توں) کی گل پا لئے جھیڑے ؟"
   - text: "لمیاں مزلاں (دے) لمے گیڑے،\n(تیتھوں) جانے نہیں نبیڑے ۔"

@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "کیا سمجھائیٔے گیان اگیانی جیؤ کؤ"
+title_en: "Kya Samjhaiye Gyan Agyani Jio Kau"
 verses:
   - text: "کیا سمجھائیٔے گیان اگیانی جیؤ کؤ ۔\nپڑی بھرم کی چوک بھجے نہیں پیؤُ کؤ ۔\nنمّ نہ میٹھی ہوئِ سنچ گڑ گھیؤ سیؤ ۔\nوجیدا جیسا ہوئِ سبھاؤ جائگا جیؤ سیؤ ۔"
 source:

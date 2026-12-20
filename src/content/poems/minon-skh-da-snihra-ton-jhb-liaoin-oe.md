@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "مینوں سکھ دا سنیہڑا توں جھب لیاویں وے"
+title_en: "Mainu Sukh Da Sunehra Toon Jhab Liyaveen Ve"
 verses:
   - text: "مینوں سکھ دا سنیہڑا توں جھب لیاویں وے،\nپاندھیا ہو ۔"
   - text: "میں کبڑی میں ڈبڑی ہوئیاں،\nمیرے سبھ دکھڑے بتلاویں وے ۔\nپاندھیا ہو ۔"

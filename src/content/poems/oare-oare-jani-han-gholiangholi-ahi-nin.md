@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "وارے وارے جانی ہاں گھولیاں(گھولی آہی) نیں"
+title_en: "Vaare Vaare Jani Haan Gholiyan (Gholi Aahi) Ni"
 verses:
   - text: "وارے وارے جانی ہاں گھولیاں(گھولی آہی) نیں ۔رہاؤ۔"
   - text: "جس ساجن دا دیوؤ تسیں میہنا،\nتس ساجن دی میں گولی آہی نیں ۔1۔"

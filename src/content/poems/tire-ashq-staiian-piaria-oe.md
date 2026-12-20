@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "تیرے عشقَ ستائیاں پیاریا وے"
+title_en: "Tere Ishq Sataiyan Pyareya Ve"
 verses:
   - text: "تیرے عشقَ ستائیاں پیاریا وے،\nہن لے سار سدائیاں پیاریا وے ۔"
   - text: "تیرے سنگ میرا نہں چروکا،\nدرشن دیویں جیون جوگا،\nکیوں آزز ترسائیاں پیاریا وے ۔"

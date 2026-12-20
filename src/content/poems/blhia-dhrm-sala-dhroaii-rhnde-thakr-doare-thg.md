@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا دھرم سالا دھڑوائی رہندے، ٹھاکر دوارے ٹھگّ"
+title_en: "Bulleya Dharam Sala Dharwai Rehnde, Thakur Duare Thag"
 verses:
   - text: "بلھیا دھرم سالا دھڑوائی رہندے، ٹھاکر دوارے ٹھگّ ۔\nوچ مسیتاں کستئیے رہندے، عاشق رہن الگّ ۔"
 source:

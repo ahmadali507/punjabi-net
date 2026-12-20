@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "ایویں گئی وہائِ"
+title_en: "Aiven Gayi Vahai"
 verses:
   - text: "ایویں گئی وہائِ،\nکوئی دم یادُ ن کیتا ۔رہاؤ۔"
   - text: "رہی ونائ تنائ،\nکوئی گز پاڑ ن لیتا ۔1۔"

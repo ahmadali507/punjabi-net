@@ -2,6 +2,7 @@
 poet: shah-murad
 form: kafi
 title: "اؤگناری نوں کوئِ گن ناہی"
+title_en: "Augnari Nu Koi Gun Nahi"
 verses:
   - text: "اؤگناری نوں کوئِ گن ناہی،\nکی عرض کراں دیدار دی ۔1۔رہاؤ۔"
   - text: "پلک بہاری جھاڑو دیوے،\nچوہڑی ہاں دربار دی ۔1۔"

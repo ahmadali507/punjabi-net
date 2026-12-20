@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "تسیں متِ کوئی کرو گمان"
+title_en: "Tusin Mat Koi Karo Guman"
 verses:
   - text: "تسیں متِ کوئی کرو گمان،\nجوبن دھن ٹھگُ ہے ۔1۔رہاؤ۔"
   - text: "ہنساں دے بھلاوے بھلی،\nجھولی لیتا بگّ ہے ۔1۔"

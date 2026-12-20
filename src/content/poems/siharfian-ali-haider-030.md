@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "ضواد-ضلالت کفر کنوں میں"
+title_en: "Zuad-Zalalat Kufr Kanon Main"
 verses:
   - text: "ضواد-ضلالت کفر کنوں میں،\nساتھ نبی دے آ پئی ۔\nکافر نفس شیطان دے اتے،\nفوج نبی دی دھا پئی ۔\nنہ'ت نبی رسول دی مینوں،\nشکر وانگ رس آ پئی ۔\nحیدر دے سر فضل الٰہی،\nتے دشمن دل بلا پئی ۔15۔"
 source:

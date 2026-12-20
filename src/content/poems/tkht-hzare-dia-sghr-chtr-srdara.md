@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "تخت ہزارے دیا، سگھڑ چتر سردارا"
+title_en: "Takht Hazare Diya, Sughad Chatur Sardara"
 verses:
   - text: "تخت ہزارے دیا، سگھڑ چتر سردارا ۔"
   - text: "پہلاں سیں توں لک چھپ رہندا، وچ سیالیں اٹھدا بہندا،\nآیا لین نظارہ، تخت ہزارے دیا، سگھڑ چتر سردارا ۔"

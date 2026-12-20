@@ -2,6 +2,7 @@
 poet: sain-labhu-shah
 form: dohra
 title: "جس نے چمک ڈٹھی دلبر دی، اوہ تڑف دیوانہ ہویا"
+title_en: "Jis Ne Chamak Ditthi Dilbar Di, Oh Tarap Deewana Hoya"
 verses:
   - text: "جس نے چمک ڈٹھی دلبر دی، اوہ تڑف دیوانہ ہویا ۔\nراتیں نیند آرام نہ اسنوں، دن راہاں دے وچ رویا ۔"
   - text: "دین مذہب تے ہستی چھڈی، اوہ ہو نرویر کھلویا ۔\nلبھو شاہ اوہ زندہ ہویا، اوہنوں بالکل کہہ نہ مویا ۔"

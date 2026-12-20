@@ -2,6 +2,7 @@
 poet: guru-arjan
 form: shalok
 title: "فریدا بُھوم رنگاولی"
+title_en: "Farida Bhoom Rangavli"
 verses:
   - text: "فریدا بُھوم رنگاولی\nمنجھ وسولا باگ\nجو جَن پِیر نواجیا\nتِنھاں آنچ نہ لاگ"
 source:

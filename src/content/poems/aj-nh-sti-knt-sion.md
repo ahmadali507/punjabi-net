@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "اَج نہ سُتّی کنت سیوں"
+title_en: "Aj Na Sutti Kant Siyon"
 verses:
   - text: "اَج نہ سُتّی کنت سیوں\nانگ مُڑیں مُڑجاءِ\nجاءِ پُچھو ڈوہا گنی\nتُم کِیو رَین وہاءِ"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "آوو لدھو ساتھڑو ایوے ونج کریں"
+title_en: "Aavo Laddho Sathrro Aive Vanj Karin"
 verses:
   - text: "آوو لدھو ساتھڑو ایوے ونج کریں ۔۔\nمول سمبھالیں اپنا پاچھے لاہا لئیں ۔۔"
 source:

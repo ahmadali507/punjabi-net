@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "کدی آ مل یار پیاریا"
+title_en: "Kadi Aa Mil Yaar Pyareya"
 verses:
   - text: "کدی آ مل یار پیاریا ۔\nتیریاں واٹاں توں سر واریا ۔"
     refrain: true

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "منڈپ مال نہ لاءِ"
+title_en: "Mandap Maal Na Laa"
 verses:
   - text: "منڈپ مال نہ لاءِ\nمرگ ستانی چت دھر\nسائی جاء سمھال\nجتھے ہی تُوں ونجنا"
 source:

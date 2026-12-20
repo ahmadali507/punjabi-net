@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "پرہلاد بھگت کی رکھیا کینی آپ ہرِ"
+title_en: "Prahlad Bhagat Ki Rakhya Kini Aap Har"
 verses:
   - text: "پرہلاد بھگت کی رکھیا کینی آپ ہرِ\nہرناکھس نکھہِ بداریا نرسنگھ روپ دھر\nدرپتِ ستا کے کارن ن لائیو بلم ہرِ\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

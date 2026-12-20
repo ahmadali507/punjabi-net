@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "گئے میت پیا پردیس"
+title_en: "Gaye Meet Piya Pardes"
 verses:
   - text: "گئے میت پیا پردیس،\nجیا چل اٹھ چلیئے ۔\nجہاں میت وسائیو دیس، جیا چل اٹھ چلیئے ۔"
   - text: "اڈّ رے کاگا خبر لیاؤ،\nسیس پیا کے چرنی لاؤ،\nمکھ سے ادیس،\nجیا چل اٹھ چلیئے ۔"

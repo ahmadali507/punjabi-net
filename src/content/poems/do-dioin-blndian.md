@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "دو دیوِیں بلندیاں"
+title_en: "Do Divin Balandiyan"
 verses:
   - text: "دو دیوِیں بلندیاں\nملک بہیٹھا آء\nگڑھ لِیتا گھٹ لُٹیا\nدیوڑے گیا بُجھا"
 source:

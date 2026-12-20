@@ -2,6 +2,7 @@
 poet: hashim-shah
 form: nazm
 title: "دھیان دھروں دکھ دور کرو سبھ، توڑ اتار جنزیر اسیراں"
+title_en: "Dhiyan Dharon Dukh Door Karo Sabh Torr Utaar Zanjeer Aseeran"
 verses:
   - text: "دھیان دھروں دکھ دور کرو سبھ، توڑ اتار جنزیر اسیراں ۔\nاوگنہار کی سار لؤ، ہور جان کی معاف کرو تقصیراں ۔\nتیرا ولی فرزند علی سردار، دو عالم کے سر پیراں ۔\nدات دیو فریاد کرے، کہ ہاشم شاہ کہے یا میراں !"
 source:

@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "لوکی آہندے لما بھیڑا"
+title_en: "Loki Aahnde Lamma Bhera"
 verses:
   - text: "لوکی آہندے لما بھیڑا،\nتے لوک لمیں دے باندے ۔"
   - text: "جیکر لما بھیڑا ہوندا،\nدریا لمے کیوں واہندے ۔"

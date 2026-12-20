@@ -2,6 +2,7 @@
 poet: bhai-vir-singh
 form: nazm
 title: "وچھڑی کونج"
+title_en: "Vichhdi Koonj"
 verses:
   - text: "مٹھے تاں لگدے مینوں\nپھلاں دے ہلارے،\nجان میری پر\nکسدی !"
 source:

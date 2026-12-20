@@ -2,6 +2,7 @@
 poet: guru-amar-das
 form: shalok
 title: "کالِیں دَھولِیں صاحب سدا ہے"
+title_en: "Kaalin Dholin Sahib Sada Hai"
 verses:
   - text: "کالِیں دَھولِیں صاحب سدا ہے\nجے کو چِت کرے\nاپنا لایا پریم نہ لگّی\nجے لوچے سبھ کوءِ\nایہ پِرم پیالہ کھسم کا\nجَیں بھاویں تَیں دے"
 source:

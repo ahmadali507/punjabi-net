@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ سے داڑھیاں کوڑاویاں جو سیتان بھچنِ"
+title_en: "Farida Se Daarhiyan Koorraviyan Jo Shaitan Bhachan"
 verses:
   - text: "فریدہ سے داڑھیاں کوڑاویاں جو سیتان بھچنِ ۔۔\nاہرن طلے ودان جیوں دوجک کھڑِ دھریئنِ ۔۔102"
 source:

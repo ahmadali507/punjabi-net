@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "کیڑھے دیسوں آئیؤں نیں کڑیئے"
+title_en: "Kerhe Deson Aaiyon Ni Kuriye"
 verses:
   - text: "کیڑھے دیسوں آئیؤں نیں کڑیئے،\nتیں کیہا کیہا شور مچائیو کیوں ۔"
   - text: "اپنا سوت تیں آپُ ونجھایا،\nدوسُ جلاہے نوں لائیو کیوں ۔رہاؤ۔"

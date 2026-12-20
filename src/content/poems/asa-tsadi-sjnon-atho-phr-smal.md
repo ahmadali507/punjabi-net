@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "عصا تساڈی سجنوں اٹھو پہر سمال"
+title_en: "Asa Tusadi Sajno Aathon Pahar Sambhal"
 verses:
   - text: "عصا تساڈی سجنوں اٹھو پہر سمال ۔۔\nڈیہیں وسو منے مے راتی سپنے نال ۔۔"
 source:

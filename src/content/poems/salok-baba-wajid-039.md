@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "دردوند درویش مکھہُ نہیں بولدے"
+title_en: "Dardvand Darvesh Mukhahu Nahin Bolde"
 verses:
   - text: "دردوند درویش مکھہُ نہیں بولدے ۔\nہک آوے پا آناج تاں روزہ کھولدے ۔\nچور اچکے کھان ملیدا تربتر ۔\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر ۔"
 source:

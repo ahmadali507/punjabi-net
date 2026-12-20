@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "وو کی آکڑِ آکڑِ چلنا"
+title_en: "Vo Ki Aakar Aakar Chalna"
 verses:
   - text: "وو کی آکڑِ آکڑِ چلنا ۔رہاؤ۔"
   - text: "کھائِ خوراکاں تے پہن پشاکاں،\nکی جم دا بقرا پلنا ۔2۔"

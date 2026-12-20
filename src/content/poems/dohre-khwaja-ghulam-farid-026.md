@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "درداں ماری رو رو ہاری نہیں پئے آندے دوست دلیندے"
+title_en: "Dardan Mari Ro Ro Haari Nahin Paye Aande Dost Dilende"
 verses:
   - text: "درداں ماری رو رو ہاری نہیں پئے آندے دوست دلیندے ۔\nجویں دلبر میں نال کیتی اویں دشمن ن کریندے ۔"
   - text: "سنجر تھل، حبل دے وچّ کیوں ول ول رولے ڈیندے ۔\nیار فریدہ منگاں دوائیں ن نکھڑن یار کہیندے ۔"

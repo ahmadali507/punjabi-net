@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سئیؤ تانگھ سجن دی رہندی"
+title_en: "Saiyo Tangh Sajan Di Rehndi"
 verses:
   - text: "سئیؤ تانگھ سجن دی رہندی،\nدرشن دیکھن نوں ۔"
   - text: "جے ساجن میرے ویہڑے آوے،\nجرم کرم دا سبھ دکھ جاوے،\nمیں لکھ لکھ شکر کریندی،\nدرشن دیکھن نوں ۔"

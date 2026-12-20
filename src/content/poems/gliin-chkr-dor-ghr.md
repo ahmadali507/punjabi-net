@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "گلئیں چِکڑ دور گھر"
+title_en: "Galiyin Chikkarr Door Ghar"
 verses:
   - text: "گلئیں چِکڑ دور گھر\nنال پیارے نینہہ\nچلاں تاں بِھجے کمبلی\nرہاں تاں ٹُٹے نینہہ"
 source:

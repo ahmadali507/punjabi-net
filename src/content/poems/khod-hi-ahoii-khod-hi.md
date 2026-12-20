@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "خود ہی اہوئی خود ہی"
+title_en: "Khud Hi Ahoi Khud Hi"
 verses:
   - text: "خود ہی اہوئی خود ہی، نہیں اور کوئی الیندا ۔\nمنصور ہوکے ویکھو، سولی اوپر چڑھیندا ۔\nترہوں ترہ تماشہ، آپ اپنا سنیندا ۔"
 source:

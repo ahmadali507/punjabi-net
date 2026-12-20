@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کالِیں جنہیں نہ روایا"
+title_en: "Kaalin Jinhin Na Ravaya"
 verses:
   - text: "کالِیں جنہیں نہ روایا\nدَھولِیں راوے کو\nکر سائیں سیئوں پرِہڑی\nرنگ نویلا ہو"
 source:

@@ -2,6 +2,7 @@
 poet: aqil-muhammad-jogi
 form: kafi
 title: "ہک دردوں دل آباد رہے"
+title_en: "Hik Dardon Dil Aabad Rahe"
 verses:
   - text: "ہک دردوں دل آباد رہے\nبیا کُل شے توں آزاد رہے"
   - text: "ایں عاجز جِندڑی ساڈڑی تے\nنِت سوہنیاں دا بیداد رہے"

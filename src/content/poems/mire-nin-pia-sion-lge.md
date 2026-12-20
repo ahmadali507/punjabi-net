@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میرے نین پیا سیوں لگے"
+title_en: "Mere Nain Piya Seon Lage"
 verses:
   - text: "میرے نین پیا سیوں لگے،\nوسر گئی لاج شرم ۔"
   - text: "میں جٹی تاک نکھٹڑی،\nوہم خیال پلک وچ تڑے،\nاٹھ گیا سارا بھرم،\nوسر گئی لاج شرم ۔"

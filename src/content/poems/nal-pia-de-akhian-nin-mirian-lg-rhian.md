@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "نال پیا دے اکھیاں، نیں میریاں لگّ رہیاں"
+title_en: "Naal Piya De Akhiyan, Ni Meriyan Lagg Rahiyan"
 verses:
   - text: "نال پیا دے اکھیاں، نیں میریاں لگّ رہیاں ۔"
   - text: "ایس شک دے عجب ہلارے، چاک ماہی دے طعنے سارے،\nمیں سر چشماں تے رکھاں، نیں میریاں لگّ رہیاں ۔"

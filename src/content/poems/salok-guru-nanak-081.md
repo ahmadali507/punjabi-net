@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "ساونُ راتِ اہاڑُ دہُ کامُ کرودھ دئِ کھیت"
+title_en: "Saavan Raat Ahaarr Dahu Kaam Krodh Dui Khet"
 verses:
   - text: "ساونُ راتِ اہاڑُ دہُ کامُ کرودھ دئِ کھیت ۔۔\nلبُ وتر دروگُ بیؤ ہالی راہکُ ہیت ۔۔\nہلُ بیچار ک وکار من حکمی کھٹے کھائِ ۔۔\nنانک لیکھے منگئ اؤتُ جنیدا جائ ۔۔955)۔۔"
 source:

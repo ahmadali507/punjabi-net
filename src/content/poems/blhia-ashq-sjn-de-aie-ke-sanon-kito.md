@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا عشقَ سجن دے آئے کے، سانوں کیتو سو ڈوم"
+title_en: "Bulleya Ishq Sajan De Aaye Ke, Sanu Keeto So Dom"
 verses:
   - text: "بلھیا عشقَ سجن دے آئے کے، سانوں کیتو سو ڈوم ۔\nاوہ پربھا اساڈا سخی ہے، میں سیوا کنوں سوم ۔"
 source:

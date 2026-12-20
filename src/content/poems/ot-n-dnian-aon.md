@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "وتّ ن دنیاں آون"
+title_en: "Vatt Na Duniyan Aavan"
 verses:
   - text: "وتّ ن دنیاں آون ۔\nسدا ن پھلے توریا،\nسدا ن لگے ساون ۔رہاؤ۔"
   - text: "ایہہ جوبن تیرا چار دہاڑے،\nکاہے کوں جھوٹھ کماون ۔"

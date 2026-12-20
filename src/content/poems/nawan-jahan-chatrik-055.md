@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "جمدوت نوں"
+title_en: "Jamdoot Nu"
 verses:
   - text: "جمدوت ! میرے تے ہالی رعب جما نہ،\nوارنٹ موت دے گھڑی مڑی دکھلا نہ۔"
   - text: "رب دا سوال تاں بڑا دریڈا جاپے،\nڈبدا تردا، لگ جاں گا کنڈھے آپے۔"

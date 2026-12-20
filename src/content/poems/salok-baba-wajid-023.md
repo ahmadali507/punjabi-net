@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "گھیؤ شکر تے ملیدا ملے بھرائیاں"
+title_en: "Ghio Shakar Te Malida Mile Bharaiyan"
 verses:
   - text: "گھیؤ شکر تے ملیدا ملے بھرائیاں\nکوڈی کوڈی ملے گراں گسائیاں\nگنگا نیر تیاگن پوجن ہور سر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

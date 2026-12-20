@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "موسم ساون روہی وٹھڑی ٹوبھا تار متاراں"
+title_en: "Mausam Sawan Rohi Vuthri Tobha Taar Mataran"
 verses:
   - text: "موسم ساون روہی وٹھڑی ٹوبھا تار متاراں ۔\nمال مویشی بکریاں گائیں چھڑ دیاں تھی قطاراں ۔"
   - text: "گھنڈ سہاون دل کوں بھاون نکلن سوز تواراں ۔\nہک یار فرید دم نال ہووے کیوں دردوں درد پکاراں ۔"

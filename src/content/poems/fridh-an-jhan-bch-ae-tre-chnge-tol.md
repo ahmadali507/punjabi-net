@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ ان جہان بچِ اے ترے چنگے ٹول"
+title_en: "Farida Un Jahan Bich E Tre Change Tol"
 verses:
   - text: "فریدہ ان جہان بچِ اے ترے چنگے ٹول ۔۔\nہتھوں ڈیوے نوِ چلے مکھوں مٹھا بول ۔۔"
 source:

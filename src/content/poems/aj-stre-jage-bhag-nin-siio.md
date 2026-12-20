@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "اج ستڑے جاگے بھاگ نیں سئیؤ"
+title_en: "Ajj Sutte Jaage Bhaag Ni Saiyo"
 verses:
   - text: "اج ستڑے جاگے بھاگ نیں سئیؤ،\nشہہ آیا میرے پاس ۔"
   - text: "ظاہر باطن پیتم ہویا،\nشرق کفر جاں دل توں کھویا،\nجاں میں گئی شہہ تن من ہویا،\nکیتا دوئی دا ناس ۔"

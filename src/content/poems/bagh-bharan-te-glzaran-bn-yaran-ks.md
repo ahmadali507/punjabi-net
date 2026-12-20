@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "باغ بہاراں تے گلزاراں بن یاراں کس کاری"
+title_en: "Baagh Baharan Te Gulzaran Bin Yaaran Kis Kaari"
 verses:
   - text: "باغ بہاراں تے گلزاراں بن یاراں کس کاری ؟\nیار ملے دکھ جان ہزاراں شکر کہاں لکھ واری"
   - text: "اچی جائی نینہں لگایا بنی مصیبت بھاری\nیاراں باجھ محمد بخشا کون کرے غمخاری"

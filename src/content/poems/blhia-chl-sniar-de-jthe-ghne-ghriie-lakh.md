@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا چل سنیار دے، جتھے گہنے گھڑیئے لاکھ"
+title_en: "Bulleya Chal Suniyar De, Jitthe Gehne Ghariye Lakh"
 verses:
   - text: "بلھیا چل سنیار دے، جتھے گہنے گھڑیئے لاکھ ۔\nصورتَ آپو اپنی، توں اکو روپا آکھ ۔"
 source:

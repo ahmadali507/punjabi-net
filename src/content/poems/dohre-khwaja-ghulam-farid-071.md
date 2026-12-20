@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "باغ تیڈے دا سنگترہ ہوواں مے تا شاخوں تروڑ کے نیواں"
+title_en: "Bagh Tede Da Sangtara Hovan Me Ta Shakhon Tror Ke Newan"
 verses:
   - text: "باغ تیڈے دا سنگترہ ہوواں مے تا شاخوں تروڑ کے نیواں ۔\nآواں ہتھ معشوقاں دے میں تاں ڈلیاں ڈلیاں تھیواں ۔"
   - text: "چوپن چوپ کے سٹن وچّ گلیاں میں تاں پیراں ہیٹھ منڈیواں ۔\nڈیون بہاریاں ساڑن میکوں توں سیکیں تے میں جیواں ۔"

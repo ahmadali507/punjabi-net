@@ -2,6 +2,8 @@
 poet: shah-hussain
 form: kafi
 title: "چرکھا میرا رنگلڑا رنگ لال"
+featured: true
+title_en: "Charkha Mera Rangla"
 verses:
   - text: "چرکھا میرا رنگلڑا رنگ لالُ ۔رہاؤ۔"
   - text: "جیوڈُ چرکھا تیوڈُ منے،\nہن کہہ گیا، باراں پنے،\nسائیں کارن لوئن رنے،\nروئِ وننجایا حالُ ۔1۔"
@@ -16,3 +18,5 @@ work:
   id: kafian-shah-hussain
   n: 24
 ---
+
+A kafi by Shah Hussain with the refrain "Charkha mera rangla rang laal", "my spinning wheel is bright, coloured red". The charkha stands for the body and life the soul has been given. She has spun as much as her wheel allows; she wept for the Lord and wept her strength away. All the girls came to braid their hair, but none came to share her sorrow, and now no one goes with her. The household quarrels and everyone blames her. Her parents trusted her with the wheel. The last line gives the teaching of zikr: keep the Lord's name in every breath.

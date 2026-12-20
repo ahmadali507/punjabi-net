@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ جا جا رنگ بازار میں سودا نہ کیتوم"
+title_en: "Farida Ja Ja Rang Bazar Main Sauda Na Kitom"
 verses:
   - text: "فریدہ جا جا رنگ بازار میں سودا نہ کیتوم ۔۔\nہٹ واریا وتھ گھڈاں یاد پئیومُ ۔۔"
 source:

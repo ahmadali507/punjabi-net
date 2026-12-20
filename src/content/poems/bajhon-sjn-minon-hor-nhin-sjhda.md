@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "باجھوں سجنُ مینوں ہورُ نہیں سجھدا"
+title_en: "Bajhon Sajan Mainu Hor Nahin Sujhda"
 verses:
   - text: "باجھوں سجنُ مینوں ہورُ نہیں سجھدا ۔\nباجھوں سجنُ مینوں ہورُ نہیں سجھدا ۔رہاؤ۔"
   - text: "من تنور آنہی دے المبے،\nسیج چڑھیدا مینڈا تن من بھجدا ۔1۔"

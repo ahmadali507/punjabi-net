@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "اڈّ ونج کانگا در سجناں تے اج دلڑی مونجھی ماندی"
+title_en: "Udd Vanj Kanga Dar Sajnan Te Aj Dilri Monjhi Mandi"
 verses:
   - text: "اڈّ ونج کانگا در سجناں تے اج دلڑی مونجھی ماندی ۔\nفالاں پاواں نیر وہاواں کئی دل دی خبر ن آندی ۔"
   - text: "انتظاری بے قراری دل جدائی ن سہندی ۔\nیار فرید آوم ہکّ واری وتاں کونج وانگے کیرنے کردی ۔"

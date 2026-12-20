@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میں بردی ہاں صابر پیا رے"
+title_en: "Main Bardi Haan Sabir Piya Re"
 verses:
   - text: "میں بردی ہاں صابر پیا رے،\nنام اﷲ دے سانوں درس دکھاویں ۔"
   - text: "شہر مدینہ کلیر تیرا،\nطرف تیری نت سجدہ میرا،\nنپٹ کمینی بندی دامن لاویں ۔"

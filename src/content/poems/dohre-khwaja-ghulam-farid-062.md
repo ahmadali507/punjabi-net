@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "سرخی کزلا ڈتم متھے کپڑے میل کچیلے"
+title_en: "Surkhi Kajla Dittam Matthe Kapre Mail Kuchaile"
 verses:
   - text: "سرخی کزلا ڈتم متھے کپڑے میل کچیلے ۔\nکیا دھانوا کیا زیور کپڑے کیا لاؤں تیل پھلیلے ۔"
   - text: "یار باجھوں ہن جیون کوڑے موت مارم چا پہلے ۔\nآب حیات ہے رخ دلبر دا فرید کرے ربّ میلے ۔"

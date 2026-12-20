@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "جے موہاکا گھرُ مہے گھرُ موہِ پتری دیئ"
+title_en: "Je Mohaka Ghar Muhe Ghar Muhe Pitri Dei"
 verses:
   - text: "جے موہاکا گھرُ مہے گھرُ موہِ پتری دیئ ۔۔\nاگے وستُ سنجانیئے پتری چور کرےئِ ۔۔\nوڈھیئہہ ہتھ دلال کے مسپھی ایہہ کرےئِ ۔۔\nنانک اگے سو ملے جِ کھٹے گھالے دیئ ۔۔"
 source:

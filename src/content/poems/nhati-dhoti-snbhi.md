@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "نہاتی دھوتی سنبہی"
+title_en: "Nahati Dhoti Sanbahi"
 verses:
   - text: "نہاتی دھوتی سنبہی\nسُتّی آءِ نچند\nرہی سُو بیڑی ہِنگ دی\nگئی کتھوری گندھ"
 source:

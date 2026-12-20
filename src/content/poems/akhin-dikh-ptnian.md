@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "اکھیں دیکھ پتِنیاں"
+title_en: "Akhin Dekh Patiniyan"
 verses:
   - text: "اکھیں دیکھ پتِنیاں\nسُن سُن رینے کنّ\nساکھ پکندی آئی آ\nہور کریندی ونّ"
 source:

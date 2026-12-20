@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سید بھیکھ کرے جاں کرپا"
+title_en: "Syed Bhikh Kare Jan Kirpa"
 verses:
   - text: "سید بھیکھ کرے جاں کرپا،\nعشقَ دلوں رہِ جاوے،\nتیں سنگ اکھیاں لگیاں،\nوے توں لک نہ رسیا ۔"
   - text: "باطن دے وچ رمز چلاویں،\nظاہر اپنا آپ چھپاویں،\nایس وچھوڑے نے پھٹیاں،\nوے توں لک نہ رسیا ۔"

@@ -2,6 +2,7 @@
 poet: aqil-muhammad-jogi
 form: kafi
 title: "سو بھید پرم دا سمجھ لیوسے"
+title_en: "So Bhed Prem Da Samajh Leyose"
 verses:
   - text: "سو بھید پرم دا سمجھ لیوسے\nہک بنسی بے آواز کنوں"
   - text: "کاہن کتھ ہک بین بجائی\nسبد سُنا، سبھ سُرت گنوائی\nاصلوں سُدھ بُدھ رہی نہ کائی\nروزہ تے نفل نماز کنوں"

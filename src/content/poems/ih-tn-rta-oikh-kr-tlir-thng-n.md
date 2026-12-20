@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "یہ تن رتا ویکھ کرِ تلیر ٹھنگ ن مار"
+title_en: "Ih Tan Ratta Vekh Kar Talir Thung Na Maar"
 verses:
   - text: "یہ تن رتا ویکھ کرِ تلیر ٹھنگ ن مار ۔۔\nجو رتے رب اپنے تن تنِ رتُ ن بھالِ ۔۔"
 source:

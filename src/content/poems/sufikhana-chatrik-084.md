@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "بولیاں"
+title_en: "Boliyan"
 verses:
   - text: "جدوں کھلھ گئی حسن پٹاری،\nپریم نے سروپ دھاریا ۔"
   - text: "تیرے نال دے ترے سبھ جاندے،\nتینوں کسے سدیا نہیں ؟"

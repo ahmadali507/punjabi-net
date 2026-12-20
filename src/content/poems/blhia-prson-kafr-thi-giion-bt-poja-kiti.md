@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا پرسوں کافر تھی گئیوں، بتّ پوجا کیتی کل"
+title_en: "Bulleya Parson Kafir Thi Gayon, Butt Pooja Keeti Kal"
 verses:
   - text: "بلھیا پرسوں کافر تھی گئیوں، بتّ پوجا کیتی کل ۔\nاسیں جا بیٹھے گھر اپنے، اوتھے کرن نہ ملیا گلّ ۔"
 source:

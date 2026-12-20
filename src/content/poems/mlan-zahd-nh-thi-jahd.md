@@ -2,6 +2,7 @@
 poet: aqil-muhammad-jogi
 form: kafi
 title: "مُلاں زاہد، نہ تھی جاہد"
+title_en: "Mullan Zahid, Na Thi Jahid"
 verses:
   - text: "مُلاں زاہد، نہ تھی جاہد\nعشق الٰہی عین ایمان"
   - text: "صوفیت دی چال نرالی\nشرع کنوں تھی ذرہ خالی\nسمجھ نہ سکدا کوئی نادان"

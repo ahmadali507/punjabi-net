@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "مینوں امبڑِ جو آکھدی کتِ نی"
+title_en: "Mainu Ambar Jo Aakhdi Katt Ni"
 verses:
   - text: "مینوں امبڑِ جو آکھدی کتِ نی،\nمینوں بھولی جو آکھدی کتِ نی ۔رہاؤ۔"
   - text: "میں نجِ کتنِ نوں سکھیاں،\nمینوں لگیاں سانگاں تکھیاں،\nمیں پچھی نوں ماراں لتِ نی ۔1۔"

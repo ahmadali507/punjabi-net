@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "رنگ سے ہوری کھیلونگی"
+title_en: "Rang Se Hori Khelungi"
 verses:
   - text: "رنگ سے ہوری کھیلونگی\nصابر کے دربار ۔"
   - text: "کیسر گھول رنگ بناؤں،\nبھر پچکاری پی پر پاؤں،\nدیکھوں میں عجب بہار،\nرنگ سے ہوری کھیلونگی ۔"

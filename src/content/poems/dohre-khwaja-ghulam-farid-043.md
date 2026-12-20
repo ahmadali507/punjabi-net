@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "مینگھ ملھاراں بارس باراں روہی ربّ وسائی"
+title_en: "Megh Malharan Baras Baran Rohi Rabb Wasai"
 verses:
   - text: "مینگھ ملھاراں بارس باراں روہی ربّ وسائی ۔\nبوٹے بوٹے گھنڈ سہاون سبزیاں کھتگی چائی ۔"
   - text: "پھوگ بوٹی تے لانڑیں کھپ واہ ناز کریندی لائی ۔\nیار فرید وسم پیا کولوں پھرہت روز سوائی ۔"

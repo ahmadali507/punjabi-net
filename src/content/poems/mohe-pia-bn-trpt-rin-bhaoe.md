@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "موہے پیا بن تڑپت رین بہاوے"
+title_en: "Mohe Piya Bin Tadpat Rain Bihave"
 verses:
   - text: "موہے پیا بن تڑپت رین بہاوے ۔\nلاکھ یتن کر بہیا باؤری،\nایسو چتر کؤ جا سناوے ۔"
   - text: "کون سنے موری من کی بتیا،\nسلگھے رین موری دھڑکت چھتیا،\nسیج سونی موہِ پیا ڈر پاوے ۔"

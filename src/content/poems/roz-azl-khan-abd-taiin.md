@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "روز اضل خاں عبد تائیں"
+title_en: "Roz Azal Khan Abad Tain"
 verses:
   - text: "روز اضل خاں عبد تائیں، اتھم گچیء گل گانی ۔\nڈوہ ڈنگایوں ڈسُ ن منہنجیوں، مہب کریو مہربانی ۔\nکیئں سچوء جی دلڑی دلبر، دوست کیو دیوانی ۔"
 source:

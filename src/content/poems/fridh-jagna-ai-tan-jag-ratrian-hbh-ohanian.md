@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ جاگنا ای تاں جاگُ راتڑیاں ہبھ وہانیاں"
+title_en: "Farida Jagna Ee Tan Jag Raatrriyan Habh Vihaniyan"
 verses:
   - text: "فریدہ جاگنا ای تاں جاگُ راتڑیاں ہبھ وہانیاں ۔۔\nپری وسان نہ کرنُ جے مو متھے بھاگ ۔۔"
 source:

@@ -160,6 +160,10 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
             <button type="button" class="tool" data-copy><T k="reader.copy" /></button>
             <button type="button" class="tool" data-print><T k="reader.print" /></button>
             <button type="button" class="tool" data-share><T k="reader.share" /></button>
+            <button type="button" class="tool tool--save" data-save aria-pressed="false" data-on={t(locale, 'engage.savedOne')} data-off={t(locale, 'engage.save')} data-title={d.title} data-roman={d.title_en ?? ''} data-poet={en ? poet.data.name.en : poet.data.name.pa}>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z" /></svg>
+              <span data-save-label><T k="engage.save" /></span>
+            </button>
           </div>
           <span class="reader-tools__status" role="status" aria-live="polite" data-copied={t(locale, 'reader.copied')} data-link-copied={t(locale, 'reader.linkCopied')}></span>
         </div>
@@ -214,8 +218,9 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
 
       {en && hasNotes && (
         <section class="poem__notes">
-          <h2><T k="poem.notes" /></h2>
+          <h2><T k="engage.about" /></h2>
           <div class="prose" lang="en" dir="ltr"><Content /></div>
+          {d.featured && <p class="muted poem__note-by" lang="en" dir="ltr">A reader's note by the punjabii.net editors, not yet reviewed.</p>}
         </section>
       )}
 
@@ -243,6 +248,11 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
           </ul>
         </section>
       )}
+
+      <p class="button-row poem__next no-print" data-pagefind-ignore>
+        <a class="button" href={localePath(locale, '/poems')} data-random><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3" /><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor" /><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor" /><circle cx="12" cy="12" r="1.1" fill="currentColor" /></svg> <T k="engage.another" /></a>
+        <a class="button" href={localePath(locale, '/saved')}><T k="engage.saved" /></a>
+      </p>
 
       <aside class="poet-card no-print" aria-labelledby="about-poet" data-pagefind-ignore>
         <h2 class="eyebrow" id="about-poet"><T k="poem.aboutPoet" /></h2>

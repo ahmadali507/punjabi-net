@@ -2,6 +2,8 @@
 poet: sultan-bahu
 form: bait
 title: "میں کوجھی میرا دِلبر سوہنا"
+featured: true
+title_en: "Main Kojhi Mera Dilbar Sohna"
 verses:
   - text: "میں کوجھی میرا دِلبر سوہنا، میں کیونکر اُس نوں بھاواں ہُو\nویہڑے ساڈے وڑدا ناہیں، پئی لکھ وسیلے پاواں ہُو"
   - text: "نہ سوہنی نہ دولت پلّے، کیونکر یار مناواں ہُو\nایہہ دُکھ ہر دم رہسی باہُو، روندڑی ہی مرجاواں ہُو"
@@ -13,3 +15,5 @@ work:
   id: abyat-sultan-bahu
   n: 141
 ---
+
+A bait in the archive's Sultan Bahu collection, each line ending in "Hu" (He, God). It opens "Main kojhi mera dilbar sohna, main kyunkar us nu bhawan Hu", "I am plain and my beloved is beautiful; how can I please him?". He never enters our courtyard, though I try a hundred thousand ways. I have no beauty and no wealth in my purse, so how can I win the friend? This grief will stay with me always, and I will die weeping. The speaker's humility before God is the heart of the verse: the seeker has nothing to offer but longing, and that longing is itself the path.

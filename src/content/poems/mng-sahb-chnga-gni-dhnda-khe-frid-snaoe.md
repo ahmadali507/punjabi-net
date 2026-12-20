@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "منگ صاحب چنگا گنی دہندا، کہےَ فرید سناوے"
+title_en: "Mang Sahib Changa Guni Dehanda, Kahe Farid Sunave"
 verses:
   - text: "منگ صاحب چنگا گنی دہندا، کہےَ فرید سناوے ۔۔\nبن گر نسدن پھراں نی مائی، پر کے ہاوے ۔۔"
 source:

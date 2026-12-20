@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کالے میڈے کپڑے"
+title_en: "Kaale Maidde Kaprre"
 verses:
   - text: "کالے میڈے کپڑے\nکالا میڈا ویس\nگُنہیں بھریا میں پھراں\nلوک کہیں درویش"
 source:

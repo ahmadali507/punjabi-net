@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "میری بُکّل دے وچ چور نی"
+featured: true
+title_en: "Meri Bukkal De Vich Chor"
 verses:
   - text: "میری بُکّل دے وچ چور نی، میری بُکّل دے وچ چور"
     refrain: true
@@ -60,3 +62,5 @@ work:
   id: kafian-bulleh-shah
   n: 104
 ---
+
+This kafi by Bulleh Shah turns on its refrain "Meri bukkal de vich chor ni", "there is a thief hidden in my shawl". The bukkal is the shawl a Punjabi wraps close around the body, so the thief is something hidden inside the self: the Divine, which slipped out quietly and set the whole world talking. Bulleh Shah sets Muslims, who fear the grave, beside Hindus, who fear the pyre, and says the quarrel between Ram Das and Fateh Muhammad melts away once that hidden one appears. He names his murshid (spiritual guide), Shah Inayat, as the one secretly pulling the kite string. It is one of the most often sung of all his kafis.

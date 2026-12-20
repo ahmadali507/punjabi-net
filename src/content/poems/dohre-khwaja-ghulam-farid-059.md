@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "سوہنا بیلا ساوے ٹلڑے عشقَ رانجھا جاگیرے"
+title_en: "Sohna Bela Saave Tilre Ishq Ranjha Jagire"
 verses:
   - text: "سوہنا بیلا ساوے ٹلڑے عشقَ رانجھا جاگیرے ۔\nمنجھیاں کٹیاں کوں دھنوائے آ نظر تینڈی اکسیرے ۔"
   - text: "مٹیاں ددھ ولوڑاں کویں تیں بن ہیر زہیرے ۔\nآکھ فرید دل ہجر ن سہندی ڈسّ ہیر دی کیا تکسیرے ۔"

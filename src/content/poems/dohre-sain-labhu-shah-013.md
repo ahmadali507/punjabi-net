@@ -2,6 +2,7 @@
 poet: sain-labhu-shah
 form: dohra
 title: "جنہاں چمک ڈٹھی دلبر دی، کی دساں کم اوہناں دے"
+title_en: "Jinhan Chamak Ditthi Dilbar Di, Ki Dassan Kam Ohnan De"
 verses:
   - text: "جنہاں چمک ڈٹھی دلبر دی، کی دساں کم اوہناں دے ۔\nسر کٹوائے تے سولی چڑھ گئے، پھر لتھے چمّ اوہناں دے ۔"
   - text: "پانی باجھ تہائے تڑفن، اتے قیدی حرم اوہناں دے ۔\nلبھو شاہ آخر وچ سجدے، پھر نکلے دم اوہناں دے ۔"

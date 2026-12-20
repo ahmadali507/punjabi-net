@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا قاضی راضی رشوتے، ملاں راضی موت"
+title_en: "Bulleya Qazi Razi Rishwate, Mullan Razi Maut"
 verses:
   - text: "بلھیا قاضی راضی رشوتے، ملاں راضی موت ۔\nعاشق راضی راگ تے، نہ پرتیت گھٹ ہوت ۔"
 source:

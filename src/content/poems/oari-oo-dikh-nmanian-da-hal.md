@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "واری وو دیکھ نمانیاں دا حالُ"
+title_en: "Vaari Vo Dekh Nimaniyan Da Haal"
 verses:
   - text: "واری وو دیکھ نمانیاں دا حالُ،\nکداوی وو مہر پوی ۔رہاؤ۔"
   - text: "راتیں درد دہیں درماندی،\nبرہُ بھچھائیڑ سینہ ۔1۔"

@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "جنہاں نوں یار ملے"
+title_en: "Jinhan Nu Yaar Mile"
 verses:
   - text: "جنہاں نوں یار ملے،\nبھاگ اوہناں دے اچھے ۔"
   - text: "جد میں سی تاں دلبر نہ سی،\nمیں نکلی پیا سبھ گھر باسے،\nخصم میرے بسے،\nجنہاں نوں یار ملے ۔"

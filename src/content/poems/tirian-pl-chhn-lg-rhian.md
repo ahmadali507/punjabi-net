@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "تیریاں پل چھن لگّ رہیاں"
+title_en: "Teriyan Pal Chhin Lagg Rahiyan"
 verses:
   - text: "تیریاں پل چھن لگّ رہیاں،\nتانگھاں ہو یار ۔"
   - text: "عشقَ تیرے نے کی کیتے کارے،\nمار سٹی تیرے نت دے لارے،\nبسر گیا گھر باہر ۔"

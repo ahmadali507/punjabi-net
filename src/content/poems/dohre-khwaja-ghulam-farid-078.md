@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "لوک کہن جو مجنوں نوں"
+title_en: "Lok Kehn Jo Majnun Nun"
 verses:
   - text: "لوک کہن جو مجنوں نوں،\nتیری لیلیٰ کالی مسّ اے ۔"
   - text: "مجنوں موڑ جواب دتو سے،\nمسّ کیتا بے-وسّ اے ۔"

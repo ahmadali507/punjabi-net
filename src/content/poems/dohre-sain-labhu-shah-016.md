@@ -2,6 +2,7 @@
 poet: sain-labhu-shah
 form: dohra
 title: "میں کدوں گل لگی بھائیاں، جے توں مگر مہیں دے گلیا"
+title_en: "Main Kadon Gal Lagi Bhaiyan, Je Toon Magar Mahin De Galeya"
 verses:
   - text: "میں کدوں گل لگی بھائیاں، جے توں مگر مہیں دے گلیا ۔\nتیری میری پئی جدائی، میرا لیکھ متھے دا بلیا ۔"
   - text: "جگر انگیٹھی وچ ہجر دے کولے، وانگ کباب دے جلیا ۔\nلبھو شاہ تینوں ملی آزادی، مینوں قید بری وچ ولیا ۔"

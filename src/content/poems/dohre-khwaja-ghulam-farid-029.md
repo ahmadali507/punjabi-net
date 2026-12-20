@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "وقت تہجد کئی سوہاگنی مٹیاں بہہ گھبکاون"
+title_en: "Waqt Tahajjud Kai Suhagni Mattiyan Beh Ghabkawan"
 verses:
   - text: "وقت تہجد کئی سوہاگنی مٹیاں بہہ گھبکاون ۔\nلا الا الّ للا ڈے ضرب مکھن کوں چاون ۔"
   - text: "پکڑ دامن پیر مناندا کھیر دی جاگ جگاون ۔\nغلام فرید پیر کامل باجھوں وچّ غفلت ڈدھّ پٹھاون ۔"

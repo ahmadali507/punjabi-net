@@ -2,6 +2,7 @@
 poet: mian-hidayatullah
 form: baran-maah
 title: "بارہ مانہہ"
+title_en: "Bara Mah"
 verses:
   - text: "بارہ مانہہ"
   - text: "چیتر چاہ وساکھ نوں وصل لوڑاں\nچڑھیا جیٹھ جانی میرا پار گیا"

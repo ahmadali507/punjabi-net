@@ -2,6 +2,7 @@
 poet: sain-labhu-shah
 form: dohra
 title: "جنہاں چمک ڈٹھی دلبر دی، اوہ رو رو دین دہائی"
+title_en: "Jinhan Chamak Ditthi Dilbar Di, Oh Ro Ro Den Duhai"
 verses:
   - text: "جنہاں چمک ڈٹھی دلبر دی، اوہ رو رو دین دہائی ۔\nجنگل دے وچ بھوندے پھردے، نالے آکھن لوک شدائی ۔"
   - text: "وچ دریا دے ڈب کے مر گئے، کتے تھل وچ جان گوائی ۔\nلبھو شاہ کوئی ڈٹھا کتابوں، نالے گلاں کرے لکائی ۔"

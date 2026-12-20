@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "آپ نوں پچھان بندے"
+title_en: "Aap Nu Pachhan Bande"
 verses:
   - text: "آپ نوں پچھان بندے ۔\nجے تدھ اپنا آپ پچھاتا،\nصاحب نوں ملن آسان بندے ۔رہاؤ۔"
   - text: "اچڑی ماڑی سوئنے دی سیجا،\nہر بن جان مسان بندے ۔1۔"

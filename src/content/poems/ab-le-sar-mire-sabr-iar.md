@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "اب لے سار میرے صابر یار"
+title_en: "Ab Le Saar Mere Sabir Yaar"
 verses:
   - text: "اب لے سار میرے صابر یار،\nشرن پروں تن من بلہار،\nمورے صابریہ اب نہ بسار ۔"
   - text: "گھڑی پل چھن موہے جی ترست ہے،\nتمرے درس بن کلھ نہ پرط ہے،\nبھول گیئو سنسار مورے صابریہ ۔"

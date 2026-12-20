@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "مدت ہوئی لیلیٰ موئی"
+title_en: "Muddat Hoi Laila Moi"
 verses:
   - text: "مدت ہوئی لیلیٰ موئی،\nمجنوں آن کھڑا قبر تے ۔"
   - text: "حالَ فقیری شوق ملن دا،\nآن کھڑا چپ کر تے ۔"

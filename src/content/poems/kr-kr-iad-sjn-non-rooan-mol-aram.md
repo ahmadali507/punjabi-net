@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "کر کرِ یاد سجن نوں روواں مول آرام نہ کوئی"
+title_en: "Kar Kar Yaad Sajan Nu Rovan Mool Aaram Na Koi"
 verses:
   - text: "کر کرِ یاد سجن نوں روواں مول آرام نہ کوئی\nڈھونڈ تھکا جگ دیس تمامی رہا مقام نہ کوئی"
   - text: "رٹھا یار مناوے میرا کون وسیلہ ہوئی\nلائِ سبون محبت والا داغ غماں دے دھوئی"

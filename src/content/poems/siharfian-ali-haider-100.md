@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "جیم-جمعے دی چھٹی بھائی"
+title_en: "Jeem-Jumme Di Chhutti Bhai"
 verses:
   - text: "جیم-جمعے دی چھٹی بھائی،\nویساں رانجھن یار داؤں ۔\nبلبل چھٹی پنجریوں ہن،\nویسی اس گلزار داؤں ۔\nطوطی چھٹی قید کنوں ہن،\nویسی سبزہ زار داؤں ۔\nحیدر جتھڑے یار پیارا،\nویساں اسے پار داؤں ۔5۔"
 source:

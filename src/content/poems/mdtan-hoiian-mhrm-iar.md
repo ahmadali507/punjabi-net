@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "مدتاں ہوئیاں محرم یار"
+title_en: "Muddatan Hoiyan Mehram Yaar"
 verses:
   - text: "مدتاں ہوئیاں محرم یار،\nوے آ ہن درس دکھا ۔"
   - text: "عشقَ تیرے دی اوہ واہ وڈیائی،\nتن میرے بھامبڑ لائی،\nدتیاں پھوک جلا،\nوے آ ہن درس دکھا ۔"

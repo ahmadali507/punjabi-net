@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "صبر منجھ کمان اے صبر کا نی ہون"
+title_en: "Sabr Manjh Kaman E Sabr Ka Ni Hon"
 verses:
   - text: "صبر منجھ کمان اے صبر کا نی ہون ۔۔\nصبر سندا بانُ، کھالکُ خطا ن کری ۔۔"
 source:

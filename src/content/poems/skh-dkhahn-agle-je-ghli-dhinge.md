@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "سکھ ڈکھاہں اگلے جے گہلی دھینگے"
+title_en: "Sukh Dukhahan Agle Je Gahli Dhinge"
 verses:
   - text: "سکھ ڈکھاہں اگلے جے گہلی دھینگے ۔۔\nسکھا لائِ کتھا تھیوے جاں بھکھ قبول کرے ۔۔"
 source:

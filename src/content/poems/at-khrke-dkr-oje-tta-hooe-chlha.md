@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "اٹّ کھڑکے دکڑ وجے، تتا ہووے چلھا"
+title_en: "Itt Kharke Dukkar Vajje, Tatta Hove Chulha"
 verses:
   - text: "اٹّ کھڑکے دکڑ وجے، تتا ہووے چلھا ۔\nآون فقیر تے کھا کھا جاون،راضی ہووے بلھا ۔"
 source:

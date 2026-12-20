@@ -2,6 +2,8 @@
 poet: baba-farid
 form: shalok
 title: "جو تَیں مارڻ مُکیّاں"
+featured: true
+title_en: "Farida Jo Tain Maaran Mukkiyan"
 verses:
   - text: "جو تَیں مارڻ مُکیّاں\nتنھاں نہ ماریں گُھمّ\nآپنے گھر جائیے\nپیر تِنھاں دے چُم"
 source:
@@ -12,3 +14,5 @@ work:
   id: shalok-baba-farid
   n: 7
 ---
+
+A shalok by Baba Farid that teaches forgiveness: "Jo tain maaran mukkiyan, tinha na maaren ghumm", "to those who strike you with their fists, do not strike back". Instead, Farid says, go to their home and kiss their feet. The verse sets out the Sufi ideal of answering harm with kindness, a lesson in patience (sabr) and humility that Farid returns to many times. It is short and blunt in the way of his shaloks, and is still quoted in Punjab as a saying. Many of Farid's shaloks, this one among them, are preserved in the Guru Granth Sahib.

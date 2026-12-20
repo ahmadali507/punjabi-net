@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سجن گل لا ہوں گھنگٹ کھولھ"
+title_en: "Sajan Gal La Haun Ghunghat Kholh"
 verses:
   - text: "سجن گل لا ہوں گھنگٹ کھولھ ۔"
   - text: "اس گھنگٹ نے کیتے کارے،\nعالم فاضل روندے سارے،\nگئے بتیرا ٹول ۔"

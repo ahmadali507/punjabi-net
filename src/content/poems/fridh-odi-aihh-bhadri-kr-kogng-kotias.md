@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ وڈی ایہہ بہادری، کرِ کوگنگ کوتیاسُ"
+title_en: "Farida Vaddi Ehh Bahaduri, Kar Kogang Kotiyas"
 verses:
   - text: "فریدہ وڈی ایہہ بہادری، کرِ کوگنگ کوتیاسُ ۔۔\nدرگاہ تھیوی مکھ اجلا کوئِ ن لگی داغ ۔۔"
 source:

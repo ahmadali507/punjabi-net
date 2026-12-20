@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ بھکھ ن لاون منگیا عشقَ ن پچھی جاتِ"
+title_en: "Farida Bhukh Na Laavan Mangya Ishq Na Puchhi Jaat"
 verses:
   - text: "فریدہ بھکھ ن لاون منگیا عشقَ ن پچھی جاتِ ۔۔\nنیند ن ستھر منگیا کویں بہانی راتِ ۔۔"
 source:

@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "اک نقطہ یار پڑھایا اے"
+featured: true
+title_en: "Ik Nukta Yaar Parhaya"
 verses:
   - text: "اک نقطہ یار پڑھایا اے ۔\nاک نقطہ یار پڑھایا اے ۔"
   - text: "این غین دی ہکا صورتَ، اک نقطے شور مچایا اے،\nاک نقطہ یار پڑھایا اے ۔"
@@ -15,3 +17,5 @@ work:
   id: kafian-bulleh-shah
   n: 46
 ---
+
+In this short kafi Bulleh Shah repeats "Ik nukta yaar parhaya ae", "the Beloved taught me a single dot". The nukta is the dot of the Arabic script: the letters ain and ghain look the same except for one dot, and that tiny mark changes everything. For the Sufi, the one point that matters is the lesson of love and unity, not piles of learning. He recalls Sassi, whose heart Punnun of the Hot clan came to steal, as a picture of the Beloved coming in human form. The last verse says God has no fixed form and that he found Him through his murshid (guide), Shah Inayat.

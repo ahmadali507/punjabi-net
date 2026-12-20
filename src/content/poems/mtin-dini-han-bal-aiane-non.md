@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "متیں دینی ہاں بالِ ایانے نوں"
+title_en: "Matten Deni Haan Baal Iyane Nu"
 verses:
   - text: "متیں دینی ہاں بالِ ایانے نوں ۔رہاؤ۔"
   - text: "پنجاں ندیاں دے منہُ آئیو،\nکیہا دوسُ مہانے نوں ۔1۔"

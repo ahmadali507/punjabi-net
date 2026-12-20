@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "زے-زبر ن تپھاوت"
+title_en: "Zay-Zabar Na Tafawut"
 verses:
   - text: "زے-زبر ن تپھاوت،\nمسہپھ رخ اس یار دا اے ۔\nنقطہ بے بسملا دا اوہ،\nخط سیاح رخسار دا اے ۔\nپچھے خط بسملا لکھی،\nزلف ورق زرکار دا اے ۔\nعلی حیدر ویکھ الحمد پڑھیوے،\nلکھیا ایہہ ستار دا اے ۔11۔"
 source:

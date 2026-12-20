@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ درد جنہاں دے دائرے دی اس سول سہنِ"
+title_en: "Farida Dard Jinhan De Daire Di As Sool Sahan"
 verses:
   - text: "فریدہ درد جنہاں دے دائرے دی اس سول سہنِ ۔۔\nمنجھے چڑھہنِ کہا ہیاں منجھے ہی تلینِ ۔۔"
 source:

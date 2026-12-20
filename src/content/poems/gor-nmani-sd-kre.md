@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "گور نمانی سڈ کرے"
+title_en: "Gor Nimani Sadd Kare"
 verses:
   - text: "گور نمانی سڈ کرے\nنگھریا گھر آو\nسَر پَر مَیں تھے آونا\nمرنوں نہ ڈریاو"
 source:

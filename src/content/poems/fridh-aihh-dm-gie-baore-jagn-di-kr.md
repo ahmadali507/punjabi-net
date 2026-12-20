@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ ایہہ دم گئے باؤرے، جاگن دی کرِ روپ"
+title_en: "Farida Ehh Dam Gaye Baure, Jagan Di Kar Roop"
 verses:
   - text: "فریدہ ایہہ دم گئے باؤرے، جاگن دی کرِ روپ ۔۔\nایہہ دم ہیرے لال نے، گنے شاہ نوں سونپ ۔۔"
 source:

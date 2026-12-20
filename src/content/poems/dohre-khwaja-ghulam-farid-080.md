@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "صورتَ والے مان کریندے"
+title_en: "Surat Wale Maan Karende"
 verses:
   - text: "صورتَ والے مان کریندے،\nٹردے سینہ کڈھ کے ۔"
   - text: "صورتَ دی مغروری کولوں،\nساڈی گل ن سندے کھڑکے ۔"

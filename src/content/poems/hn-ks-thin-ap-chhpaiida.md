@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "ہن کس تھیں آپ چھپائیدا"
+featured: true
+title_en: "Hun Kis Thin Aap Chhupaida"
 verses:
   - text: "کتے ملاں ہو بلیندے ہو، کتے سنت فرض دسیندے ہو،\nکتے رام دہائی دیندے ہو، کتے متھے تلک لگائیدا ۔\nہن کس تھیں آپ چھپائیدا ۔"
   - text: "میں میری ہے کہ تیری ہے، ایہہ انت بھسم دی ڈھیری ہے،\nایہہ ڈھیری پیا نے گھیری ہے، ڈھیری نوں ناچ نچائدا ۔\nہن کس تھیں آپ چھپائیدا ۔"
@@ -26,3 +28,5 @@ work:
   id: kafian-bulleh-shah
   n: 42
 ---
+
+A kafi by Bulleh Shah addressed to God, with the refrain "Hun kis thin aap chhupaida", "now from whom are you hiding yourself?". He sees God everywhere: preaching as a mulla, calling on Ram, wearing a forehead mark, grazing cows in Brindaban, coming to Mecca as a pilgrim. He made Joseph a prisoner and let the fish swallow Jonah, then raised them to thrones. Mansur was sent to the gallows, and the poet half-jokingly asks for blood money for his brother. This is wahdat al-wujud, the idea that one Being appears in every form. The last verse says: Bulleh has truly recognised you in every face, so you can no longer hide from me.

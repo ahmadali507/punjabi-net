@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: kafi
 title: "اساں کنوں دل چایو وے یار"
+title_en: "Asan Kanun Dil Chayo Ve Yaar"
 verses:
   - text: "اساں کنوں دل چایو وے یار\nجاپے کتھاں ونج لایو"
   - text: "یوبروچل کیچ دا والی\nکیتو حال کنوں بے حالی\nپربت روہ رُلایو وے یار"

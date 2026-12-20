@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "مرویساں کرلاندی مٹھڑی اکھیں ساون برساتے"
+title_en: "Marvesan Kurlandi Mithri Akhin Sawan Barsate"
 verses:
   - text: "مرویساں کرلاندی مٹھڑی اکھیں ساون برساتے ۔\nسیج سولاں دی لگن کنڈڑے سوج ہجر ڈینہ راتے ۔"
   - text: "جہڑے طعنے شہر کھواری ڈتڑے عشقَ براتے ۔\nفریدہ جمدی مر ونجاں ہا اہا جندڑی سولاں واطے ۔"

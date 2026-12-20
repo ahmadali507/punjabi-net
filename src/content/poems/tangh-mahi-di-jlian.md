@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "تانگھ ماہی دی جلیاں"
+featured: true
+title_en: "Tangh Mahi Di Jaliyan"
 verses:
   - text: "تانگھ ماہی دی جلیاں،\nنت کاگ اڈاواں کھلیاں ۔"
   - text: "کؤڈی دمڑے پلے نہ کائی، پار وننجن نوں میں سدھرائی،\nنال ملاحاں دے نہیں آشنائی، جھیڑا کراں وللیاں ۔\nتانگھ ماہی دی جلیاں ۔"
@@ -20,3 +22,5 @@ work:
   id: kafian-bulleh-shah
   n: 140
 ---
+
+A kafi by Bulleh Shah with the refrain "Tangh mahi di jaliyan, nit kaag udawan khaliyan", "burning with longing for my beloved, I stand every day shooing crows", a Punjabi folk sign of waiting for someone to arrive. The speaker stands on the bank of the Chenab river with no coin for the ferry, while whirlpools swallow strong swimmers and lions roam the forest on the far side. She cannot swim and has no oar or raft. Like the Sohni story, the river is the hard crossing between the soul and God. She ends hoping Bulleh's Lord will come home, so she can forget all fear at the sight of him.

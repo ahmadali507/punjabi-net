@@ -2,6 +2,7 @@
 poet: shah-sharaf
 form: kafi
 title: "ہوری میں کیسے کھیلوں رتِ بسنت"
+title_en: "Hori Main Kaise Khelun Rut Basant"
 verses:
   - text: "ہوری میں کیسے کھیلوں رتِ بسنت\nمیں پاوونگی ساجن کروں انند"
   - text: "جب کی بھئی بسنت پنچمی\nگھرِ ناہِ ہمارو اپنو کنت"

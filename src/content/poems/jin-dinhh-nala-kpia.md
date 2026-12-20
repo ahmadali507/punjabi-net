@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جیں دینہہ نالا کپّیا"
+title_en: "Jin Dinh Nala Kappiya"
 verses:
   - text: "جیں دینہہ نالا کپّیا\nجے گل کپّیں چُکھ\nپَوَن نہ اِتّی ماملے\nسہاں نہ اِتّی دُکھ"
 source:

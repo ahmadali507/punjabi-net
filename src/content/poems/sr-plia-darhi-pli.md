@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "سِر پلیا داڑھی پلی"
+title_en: "Sir Palya Darhi Pali"
 verses:
   - text: "سوہرے ڈھوئی نہ لہے\nپیئے ناہیں تھاوں\nپِر واتڑی نہ پُچھ ای\nدھن سُہاگن ناوں"
 source:

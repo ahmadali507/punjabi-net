@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "ایہنِیں نکّی جنگھیئیں"
+title_en: "Ehnin Nikki Janghiyin"
 verses:
   - text: "ایہنِیں نکّی جنگھیئیں\nتھل ڈونگر بھویوم\nاَج فریدا کوجڑا\nسَے کوہاں تھویوم"
 source:

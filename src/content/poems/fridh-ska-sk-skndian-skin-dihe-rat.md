@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ سکا سک سکندیاں، سکیں ڈیہے راتِ"
+title_en: "Farida Sakka Sak Sakandiyan, Sakin Dihe Raat"
 verses:
   - text: "فریدہ سکا سک سکندیاں، سکیں ڈیہے راتِ ۔۔\nمینڈیاں سکاں سبھ پجنِ جا پریا پائی جھاتِ ۔۔"
 source:

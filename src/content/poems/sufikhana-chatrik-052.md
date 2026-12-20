@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "ساقی"
+title_en: "Saqi"
 verses:
   - text: "کافی قوالی"
   - text: "رہے سلامت، ترے چمن دی،\nسدا سہانی بہار ساقی !\nحسن تیرے دا نخار دیکھاں میں،\nحشر تک بر-قرار ساقی !"

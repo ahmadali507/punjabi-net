@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "ہتھڑی وٹے ہتھڑے پیراں وٹے پیر"
+title_en: "Hathrri Vatte Hathrre Pairan Vatte Pair"
 verses:
   - text: "ہتھڑی وٹے ہتھڑے پیراں وٹے پیر ۔۔\nتساں ن متیا گاجراں اساں ن متے بیر ۔۔"
 source:

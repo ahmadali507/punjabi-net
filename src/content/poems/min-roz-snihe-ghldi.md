@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میں روز سنیہے گھلدی"
+title_en: "Main Roz Sanehe Ghaldi"
 verses:
   - text: "میں روز سنیہے گھلدی\nوے نہ چر لاویں سجنا ۔"
   - text: "میں تیرے سنگ پیت جے لائی،\nایویں رو رو عمر گوائی،\nنہ جان جدائیاں سنبھال دی،\nوے نہ چر لاویں سجنا ۔"

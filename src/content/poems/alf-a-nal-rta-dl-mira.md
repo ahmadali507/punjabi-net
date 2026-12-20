@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "علف اﷲ نال رتا دل میرا"
+title_en: "Alif Allah Naal Ratta Dil Mera"
 verses:
   - text: "علف اﷲ نال رتا دل میرا،\nمینوں 'بے' دی خبر نہ کائی ۔"
   - text: "'بے' پڑھدیاں مینوں سمجھ نہ آوے،\nلذت علف دی آئی ۔"

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جے جاناں تِل تھورڑے"
+title_en: "Je Janan Til Thorre"
 verses:
   - text: "فریدا!\nجے جاناں تِل تھورڑے\nسنبھل بُک بھریں\nجے جاناں شَوہ ننڈھڑا\nتھوڑا مان کریں"
 source:

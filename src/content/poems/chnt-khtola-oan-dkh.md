@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "چِنت کھٹولا وان دُکھ"
+title_en: "Chint Khatola Vaan Dukh"
 verses:
   - text: "چِنت کھٹولا وان دُکھ\nبِرہ وچھاون لیف\nایہہ ہمارا جیونا\nتُوں صاحب سچے ویکھ"
 source:

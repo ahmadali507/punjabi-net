@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "محفل"
+title_en: "Mehfil"
 verses:
   - text: "ساقی ! اج تیری محفل وچ،\nکوئی راگ نہیں، کوئی رنگ نہیں۔"
   - text: "چکر نہیں جام صراحی دا،\nکوئی نچدا مست ملنگ نہیں۔"

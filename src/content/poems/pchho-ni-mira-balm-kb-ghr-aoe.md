@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "پچھو نی میرا بالم کب گھر آوے"
+title_en: "Puchho Ni Mera Balam Kab Ghar Aave"
 verses:
   - text: "پچھو نی میرا بالم کب گھر آوے،\nتپدی سکیندی جند نوں ترسائے ۔"
   - text: "ڈھونڈت ڈھونڈت سدھّ بدھ ہاری،\nنظر نہ آوے اوہدی صورتَ پیاری،\nنپٹ کمینی بندی نوں لے گل لاوے ۔"

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "بڈھا تھیا سیخ فریدہ کمبن لگے ٹال"
+title_en: "Buddha Thiya Sheikh Farida Kamban Lagi Taal"
 verses:
   - text: "بڈھا تھیا سیخ فریدہ کمبن لگے ٹال ۔۔\nٹنڈڑیاں جل لانیاں ترن لگی مالھ ۔۔"
 source:

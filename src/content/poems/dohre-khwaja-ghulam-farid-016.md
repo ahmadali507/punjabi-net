@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "ہر ویلے تانگھ دلبر دی رو رو کاگ اڈاراں"
+title_en: "Har Wele Tangh Dilbar Di Ro Ro Kaag Udaran"
 verses:
   - text: "ہر ویلے تانگھ دلبر دی رو رو کاگ اڈاراں ۔\nفالاں پاواں قاصد بھیجاں تھی گیا حالَ بیماراں ۔"
   - text: "یار باجھوں ہن جیون کوڑے اندر درد ہزاراں ۔\nغلام فرید میں روواں ایویں جویں وچھڑی کونج قطاراں ۔"

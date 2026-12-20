@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "داس کبیر جلاہے ارادھیا اک ہرِ"
+title_en: "Das Kabir Julahe Aradhya Ik Har"
 verses:
   - text: "داس کبیر جلاہے ارادھیا اک ہرِ\nنامدیو چھیمبے دھیایا اک چت لائِ کر\nبالمیک جو جمیاں جائ چنڈال گھر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

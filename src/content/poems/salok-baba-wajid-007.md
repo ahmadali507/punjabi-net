@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "گٔوآں دیندا گھاہُ ملیدا کتیاں"
+title_en: "Gauan Dinda Ghah Malida Kuttiyan"
 verses:
   - text: "گٔوآں دیندا گھاہُ ملیدا کتیاں\nجاگدیاں توں کھوہُ، دیندا ستیاں\nچہوں کوٹا ہے پانی، تال سر بصر\nوجیدا کون صاحب نو آکھے انج نہی انج کر"
 source:

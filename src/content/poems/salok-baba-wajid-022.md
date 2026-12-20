@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "کنجریاں اتے بھنڈاں ملدے مال جر"
+title_en: "Kanjriyan Ate Bhandan Milde Maal Zar"
 verses:
   - text: "کنجریاں اتے بھنڈاں ملدے مال جر\nبیل اٹھاون بھار ترے خان گھر\nبراہمن اتے سعید پھردے دربدر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

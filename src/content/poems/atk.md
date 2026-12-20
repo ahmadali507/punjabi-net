@@ -2,6 +2,7 @@
 poet: bhai-vir-singh
 form: nazm
 title: "اٹک"
+title_en: "Attock"
 verses:
   - text: "پرشن-"
   - text: "جگاں توں توں آویں جاویں،\nتکھا تکھا ٹریا جاویں،\nپل چھن ٹھہریں ناہیں،\nلگاتار چال پئی ۔"

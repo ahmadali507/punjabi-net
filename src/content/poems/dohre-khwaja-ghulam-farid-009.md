@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "وقت جنازے میاں رانجھا مینڈیاں آپ پڑھائیں تکبیراں"
+title_en: "Waqt Janaze Mian Ranjha Mendiyan Aap Parhaen Takbeeran"
 verses:
   - text: "وقت جنازے میاں رانجھا مینڈیاں آپ پڑھائیں تکبیراں ۔\nاس ویلے میں جیندی ہوساں کرکے کفن لویراں ۔"
   - text: "لیراں دی بہہ کفنی سیواں رلاں حالَ فقیراں ۔\nحساب کتاب مینڈا رانجھا لیسی کجھ حاجت نہیں نکیراں ۔"

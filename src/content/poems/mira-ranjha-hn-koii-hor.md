@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "میرا رانجھا ہُن کوئی ہور"
+featured: true
+title_en: "Mera Ranjha Hun Koi Hor"
 verses:
   - text: "میرا رانجھا ہُن کوئی ہور"
     refrain: true
@@ -16,3 +18,5 @@ work:
   id: kafian-bulleh-shah
   n: 99
 ---
+
+A short kafi by Bulleh Shah with the refrain "Mera Ranjha hun koi hor", "my Ranjha is now someone else". Ranjha, the beloved of the Heer Ranjha story, stands for the Beloved, God, who keeps taking new forms. The poem says that the calls to prayer from the shining throne were heard at Lahore, that those struck by love wander like cattle in the forest, and that the master of Takht Hazara has slipped away from there like a thief. The closing line is one of Bulleh Shah's best-known: "we are not going to die; it is someone else lying in the grave", the Sufi idea that the true self, once joined with God, does not die.

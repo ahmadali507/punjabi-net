@@ -2,6 +2,7 @@
 poet: sain-maula-shah
 form: kafi
 title: "تخت ہزارے نہ جا رسّ کے"
+title_en: "Takht Hazare Na Ja Russ Ke"
 verses:
   - text: "وسّ جھنگ سیالیں یار،\nتخت ہزارے نہ جا رسّ کے ۔"
     refrain: true

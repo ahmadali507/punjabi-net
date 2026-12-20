@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا وارے جائیے اوہناں توں،جہڑے گلیں دین پرچا"
+title_en: "Bulleya Vaare Jaiye Ohnan Ton, Jehre Gallin Den Parcha"
 verses:
   - text: "بلھیا وارے جائیے اوہناں توں،جہڑے گلیں دین پرچا ۔\nسوئی سلائی دان کرن، تے آہرن لین چھپا ۔"
 source:

@@ -2,6 +2,8 @@
 poet: sultan-bahu
 form: bait
 title: "جیوندے کِیہ جانَن سار مویاں دی"
+featured: true
+title_en: "Jeonde Ki Jaanan Saar Moyan Di"
 verses:
   - text: "جیوندے کِیہ جانَن سار مویاں دی سو جانے جو مَردا ہُو\nقبراں دے وِچ اَن٘ نہ پانی خرچ لوڑیندا گھر دا ہُو"
   - text: "اِک وچھوڑا ماں پیو بھائیاں بیا عذاب قبر دا ہُو\nوِاہ نصیبا باہُو جیہڑا وِچ حیاتی مردا ہُو"
@@ -17,3 +19,5 @@ work:
   id: abyat-sultan-bahu
   n: 102
 ---
+
+A bait by Sultan Bahu, every line ending in "Hu" (He, God). It opens "Jeonde ki jaanan saar moyan di, so jaane jo marda Hu", "what do the living know of the dead? Only the one who dies knows". In the grave there is no food or water, and one needs provisions from home, meaning good deeds sent ahead. There is the parting from mother, father and brothers, and the trial of the grave besides. The last line turns it around: blessed, says Bahu, is the one who dies while still alive. That is the Sufi saying "die before you die", killing the ego (fana) while still in this life.

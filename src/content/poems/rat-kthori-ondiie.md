@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "رات کتُھوری ونڈئیے"
+title_en: "Raat Kathoori Vandiye"
 verses:
   - text: "رات کتُھوری ونڈئیے\nسُتّیاں ملے نہ بھاو\nجِنھاں نَین نندراولے\nتِنھاں مِلن کواو"
 source:

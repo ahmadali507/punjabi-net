@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "اپنے تن دی خبر نہ کائی، ساجن دی خبر لیاوے کون"
+title_en: "Apne Tan Di Khabar Na Kai, Sajan Di Khabar Liyave Kaun"
 verses:
   - text: "اپنے تن دی خبر نہ کائی، ساجن دی خبر لیاوے کون۔\nنہ ہوں خاکی نہ ہوں آتش ، نہ ہوں پانی پؤن ۔"
   - text: "کپے وچ روڑ کھڑکدے ، مورکھ آکھن بولے کون ۔\nبلھا سائیں گھٹ گھٹ رویا،جیوں آٹے وچ لون ۔"

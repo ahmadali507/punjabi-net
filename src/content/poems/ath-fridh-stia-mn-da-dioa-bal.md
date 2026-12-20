@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "اٹھ فریدہ ستیا من دا دیوا بال"
+title_en: "Uth Farida Suttiya Man Da Diva Baal"
 verses:
   - text: "اٹھ فریدہ ستیا من دا دیوا بال ۔۔\nصاحب جہناں دے جاگدے نفر کی سوون نال ۔۔"
 source:

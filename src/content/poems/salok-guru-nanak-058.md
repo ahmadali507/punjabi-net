@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "ناون چلے تیرتھی منِ کھوٹے تنِ چور"
+title_en: "Naavan Chale Teerath Man Khote Tan Chor"
 verses:
   - text: "ناون چلے تیرتھی منِ کھوٹے تنِ چور ۔۔\nاکُ بھاؤ لتھی ناتیا دئِ بھا چڑیئسُ ہور ۔۔\nباہرِ دھوتی تومڑی اندرِ وسُ نکور ۔۔\nسادھ بھلے انناتیا چور سِ چورا چور ۔۔"
 source:

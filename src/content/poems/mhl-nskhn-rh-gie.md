@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "محل نسکھن رہ گئے"
+title_en: "Mahal Niskhan Reh Gaye"
 verses:
   - text: "محل نسکھن رہ گئے\nواسا آیا تِل\nگوراں سے نِمانیاں\nبہسن رُوحاں مَل\nآکھیں شیخا \"بندگی\"\nچلّن اج کہ کل"
 source:

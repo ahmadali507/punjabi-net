@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "چوہڑی ہاں دربار دی"
+title_en: "Chuhri Haan Darbar Di"
 verses:
   - text: "چوہڑی ہاں دربار دی ۔رہاؤ۔"
   - text: "دھیان دی چھجلی گیان دا جھاڑو،\nکام کرودھ نت جھاڑدی ۔\nقاضی جانے سانوں حاکم،\nجانے، ساتھے پھارکھتی ویگار دی ۔1۔"

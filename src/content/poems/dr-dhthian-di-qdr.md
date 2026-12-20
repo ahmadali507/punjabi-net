@@ -2,6 +2,7 @@
 poet: bhai-vir-singh
 form: nazm
 title: "در ڈھٹھیاں دی قدر"
+title_en: "Dar Dhatthiyan Di Qadar"
 verses:
   - text: "در ڈھٹھیاں دے گناں دی\nقدر ن پیندی یار:\nگلے پئے پھل-ہار دی\nبھاسے ن مہکار ۔"
 source:

@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "منگلا-چرنلا"
+title_en: "Mangla-Charan"
 verses:
   - text: "گیت-(طرز انگریزی)"
   - text: "دین دنی دے مالک ! توں کردے بیڑا پار،\nبرکتاں وسا کے، باغ تے لیا بہار،\nپا دے ٹھنڈھ ٹھار ۔ دین دنی…"

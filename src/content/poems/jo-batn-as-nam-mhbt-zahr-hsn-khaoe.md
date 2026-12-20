@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "جو باطن اسِ نام محبت ظاہر حسن کہاوے"
+title_en: "Jo Batin Is Naam Mohabbat Zahir Husn Kahave"
 verses:
   - text: "جو باطن اسِ نام محبت ظاہر حسن کہاوے\nحسن محبت مہرم توڑوں کیوں مہرم شرماوے"
   - text: "مہرم نال ملے جد مہرم انگ نسنگ لگاوے\nحسن عشقَ اک ذات محمد توڑے کوئی سداوے"

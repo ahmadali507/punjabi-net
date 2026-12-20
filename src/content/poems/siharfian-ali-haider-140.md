@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: siharfi
 title: "شین-شطرنج وچھا نیناں دی"
+title_en: "Sheen-Shatranj Vichha Nainan Di"
 verses:
   - text: "شین-شطرنج وچھا نیناں دی،\nایہہ منصوبہ بھی لاونیاں ۔\nکجلا ہاتھی پلک پیادے،\nاسپ نگاہ تے پاونیاں ۔\nپھرزیں بند کمند اوہ زلفاں،\nگل اساڈے پاونیاں ۔\nحیدر شاہ رخ مات کیتا،\nایہہ اچن کھیڈ کھڈاونیاں ۔13۔"
 source:

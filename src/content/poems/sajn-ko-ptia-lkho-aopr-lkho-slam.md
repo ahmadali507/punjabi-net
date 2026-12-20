@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "ساجنُ کؤ پتیا لکھو اوپرِ لکھو سلام"
+title_en: "Saajan Kau Patiya Likho Opar Likho Salaam"
 verses:
   - text: "ساجنُ کؤ پتیا لکھو اوپرِ لکھو سلام ۔۔\nجب کے ساجن بیچھرے نینی نیند حرام ۔۔"
 source:

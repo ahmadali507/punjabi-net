@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کندھ کُہاڑا سِر گھڑا"
+title_en: "Kandh Kuhara Sir Gharra"
 verses:
   - text: "کندھ کُہاڑا سِر گھڑا\nوَن کَے سر لوہار\nہَوں لوڑی شوہ آپنا\nتُوں لوڑی انگبار"
 source:

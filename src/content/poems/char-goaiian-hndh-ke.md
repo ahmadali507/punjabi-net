@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "چار گوائیاں ہنڈھ کے"
+title_en: "Char Gavaiyan Handh Ke"
 verses:
   - text: "چار گوائیاں ہنڈھ کے\nچار گنوائیاں سَم\nلیکھا رب منگیسِیا\nتوں آیوں کیہڑے کم؟"
 source:

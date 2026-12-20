@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "اکھیاں"
+title_en: "Akhiyan"
 verses:
   - text: "پیارے دی\nدید لئی،\nدنیاں تے آئیاں،\nاکھیاں۔"
   - text: "انتظاری دے لئی،\nراہ تے وچھائیاں،\nاکھیاں۔"

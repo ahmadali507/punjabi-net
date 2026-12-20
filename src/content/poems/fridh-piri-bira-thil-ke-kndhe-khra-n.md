@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ پیری بیڑا ٹھیل کے کنڈھے کھڑا ن ہوؤ"
+title_en: "Farida Peeri Berra Theil Ke Kandhe Khara Na Hovo"
 verses:
   - text: "فریدہ پیری بیڑا ٹھیل کے کنڈھے کھڑا ن ہوؤ ۔۔\nوطن آون تھیسیا ایت ن نندڑی سوؤ ۔۔"
 source:

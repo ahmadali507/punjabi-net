@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کاگے آئِ ڈھنڈولیا، پائِ مٹھّ کو ہڈّ"
+title_en: "Kaage Aaye Dhandolya Paaye Mutth Ko Hadd"
 verses:
   - text: "کاگے آئِ ڈھنڈولیا، پائِ مٹھّ کو ہڈّ ۔۔\nجن پنجر برہا بسے ماس کہاں تے رت ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا قصور بے دستور، اوتھے جانا بنیا ضرور"
+title_en: "Bulleya Qasoor Be Dastoor, Othe Jana Banya Zaroor"
 verses:
   - text: "بلھیا قصور بے دستور، اوتھے جانا بنیا ضرور ۔\nنہ کوئی پنّ نہ دان ہے، نہ کوئی لاگ دستور ۔"
 source:

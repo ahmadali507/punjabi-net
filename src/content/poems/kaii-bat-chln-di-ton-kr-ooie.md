@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "کائی بات چلن دی توں کر ووئے"
+title_en: "Kai Baat Chalan Di Toon Kar Voye"
 verses:
   - text: "کائی بات چلن دی توں کر ووئے،\nاتے رہنا ناہیں ۔"
   - text: "ساڈھے ترے ہتھ ملکھ بندے دی،\nگور نمانی گھر ووئے ۔رہاؤ۔"

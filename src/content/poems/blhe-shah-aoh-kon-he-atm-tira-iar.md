@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلہے شاہ اوہ کون ہے، اتم تیرا یار"
+title_en: "Bulleh Shah Oh Kaun Hai, Uttam Tera Yaar"
 verses:
   - text: "بلہے شاہ اوہ کون ہے، اتم تیرا یار ۔\nاوسے کے ہاتھ قرآن ہے، اوسے گل زنار ۔"
 source:

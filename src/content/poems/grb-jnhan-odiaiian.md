@@ -2,6 +2,7 @@
 poet: guru-arjan
 form: shalok
 title: "گرب جِنہاں وڈیائیاں"
+title_en: "Garab Jinhan Vadiaiyan"
 verses:
   - text: "گرب جِنہاں وڈیائیاں\nدھن جوبن آگاہ\nخالی چلے دھن سیوں\nٹِبّے جِیوں منِیہاہ"
 source:

@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "قسم خدا دی در دلبر دا ہرگز چھوڑ ن ویسوں"
+title_en: "Qasam Khuda Di Dar Dilbar Da Hargiz Chhod Na Vesun"
 verses:
   - text: "قسم خدا دی در دلبر دا ہرگز چھوڑ ن ویسوں ۔\nانشائلا جیندیاں تائیں پوری توڑ نبھیسوں ۔"
   - text: "دلوں بجانو جندڑی صدقے اصلوں فرق ن پیسوں ۔\nآکھ فرید ہاں خاک قدماں دی تھی غلام جلیسوں ۔"

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جو سِر سائیں نہ نِویں"
+title_en: "Jo Sir Sain Na Nivin"
 verses:
   - text: "جو سِر سائیں نہ نِویں\nسو سِر کیجیئے کاءِ\nکُنّے ہیٹھ جلائیے\nبالن سندے تھاںءِ"
 source:

@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "کیوں اوہلے بہہ بہہ جھاکی دا"
+featured: true
+title_en: "Kyun Ohle Beh Beh Jhaki Da"
 verses:
   - text: "کیوں اوہلے بہہ بہہ جھاکی دا ۔\nایہہ پردہ کس توں راکھی دا ۔"
   - text: "کارن پیت میت بن آیا، میم دا گھنگھٹ مکھ پر پایا،\nعہد تے احمد نام دھرایا، سر چھتر جھلے لولاکی دا ۔\nکیوں اوہلے بہہ بہہ جھاکی دا ۔"
@@ -19,3 +21,5 @@ work:
   id: kafian-bulleh-shah
   n: 76
 ---
+
+A kafi by Bulleh Shah with the refrain "Kyun ohle beh beh jhaki da, eh parda kis ton rakhi da", "why do you keep peeping from behind a screen; from whom are you keeping this veil?". The poem speaks to God, who for love's sake put the letter mim over his face like a veil, so that Ahad (the One) became Ahmad (the Prophet). You are everything yourself, so why claim to be apart? Sometimes you are Roman, sometimes Syrian, master and slave alike. Whoever drinks the Saqi's cup cannot stay silent. Bulleh says the Beloved came in the form of Shah Inayat, his murshid, and asks the reader to make the body a furnace of love.

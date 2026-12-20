@@ -2,6 +2,7 @@
 poet: mian-muhammad-bakhsh
 form: dohra
 title: "آ سجنا منہ دس کدائیں جان تیرے توں واری"
+title_en: "Aa Sajna Munh Dass Kadain Jaan Tere Ton Vaari"
 verses:
   - text: "آ سجنا منہ دس کدائیں جان تیرے توں واری\nتونہیں جان ایمان دلے دا تدھّ بن میں کس کاری"
   - text: "حوراں تے گلمان بہشتی چاہے خلقت ساری\nتیرے باجھ محمد مینوں نہ کوئی چیز پیاری"

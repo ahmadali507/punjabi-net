@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ مٹھا بولن نو چلن ہیتھہُ بھی کچھ دین"
+title_en: "Farida Mittha Bolan No Chalan Hethahu Bhi Kuchh Dain"
 verses:
   - text: "فریدہ مٹھا بولن نو چلن ہیتھہُ بھی کچھ دین ۔۔\nربّ تناں دی بکلی جنگل کیوں ڈھونڈھین ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "لکھیں نال پیار دے کاتبا وے"
+title_en: "Likhin Naal Pyar De Katiba Ve"
 verses:
   - text: "لکھیں نال پیار دے کاتبا وے،\nچٹھڑی جھبّ اساڈے یار دی جی ۔"
   - text: "لکھیں بعد خطاب القاب میاں،\nسانوں سکّ ہے اک دیدار دی جی ۔"

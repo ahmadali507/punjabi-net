@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "تم ہم کو کیوں وساریو ایہہ بھلی ن ریتِ"
+title_en: "Tum Hum Ko Kyun Visaryo Ehh Bhali Na Reet"
 verses:
   - text: "تم ہم کو کیوں وساریو ایہہ بھلی ن ریتِ ۔۔\nکیا تم لکھ نہیں جانتے کہ منہُ وساری پریتِ ۔۔"
 source:

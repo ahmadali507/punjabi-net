@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کوکیندیاں چاکیندیاں"
+title_en: "Kookendiyan Chaakendiyan"
 verses:
   - text: "کوکیندیاں چاکیندیاں\nمتِّیں دیندیاں نِت\nجو شیطان ونجایا\nسے کِت پھیرے چِت"
 source:

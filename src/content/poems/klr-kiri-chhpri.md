@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کلّر کیری چھپڑی"
+title_en: "Kallar Keri Chhapri"
 verses:
   - text: "کلّر کیری چھپڑی\nآءِ اُلتّھے ہنجھ\nچنجو بوڑن نہ پِیویں\nاُڈن سندی ڈنجھ"
 source:

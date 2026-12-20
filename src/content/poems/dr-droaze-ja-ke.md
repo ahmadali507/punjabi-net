@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "در دروازے جاءِ کے"
+title_en: "Dar Darvaze Jaaye Ke"
 verses:
   - text: "در دروازے جاءِ کے\nکِیو ڈِٹھو گھڑیال\nایہہ ندوسا ماریے\nہم دوساں دا کیا حال؟"
 source:

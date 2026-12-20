@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سئیؤ چاک میرے گھر آیا"
+title_en: "Saiyo Chaak Mere Ghar Aaya"
 verses:
   - text: "سئیؤ چاک میرے گھر آیا ۔\nمینوں اجڑی آن وسایا ۔"
   - text: "ماہی تخت ہزارے والا کارن ہیر سیالے،\nکرکے ناز نیاز ہزاراں، لے مکھ ناد وجایا ۔"

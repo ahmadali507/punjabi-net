@@ -2,6 +2,7 @@
 poet: bhai-vir-singh
 form: nazm
 title: "کرنے دی خوشبو تے کرنے دی"
+title_en: "Karne Di Khushbu Te Karne Di"
 verses:
   - text: "کرنے دی خوشبو کرنے دے ادھکھڑے\nپھلّ نوں جو اجے بند کلی دی شکل\nوچ ہے مانوں اندروں ہی آکھدی ہے :-"
   - text: "خوشبو :-"

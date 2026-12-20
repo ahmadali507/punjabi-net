@@ -2,6 +2,7 @@
 poet: sain-murad
 form: nazm
 title: "سسی پنوں وچوں"
+title_en: "Sassi Punnu Vichon"
 verses:
   - text: "اندر وڑ روواں تتی میں سسی،\nکوٹھے چڑھ وجائیں توں ڈھول مائی ۔\nحاصل لکھ لیراں ہوسن مول تینوں،\nکھیہنوں عشقَ دا نہ توں پھرول مائی ۔"
 source:

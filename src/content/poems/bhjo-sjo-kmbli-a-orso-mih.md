@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "بھجؤ سجؤ کمبلی اﷲ ورسؤ میہُ"
+title_en: "Bhijjo Sijjo Kambli Allah Varso Meeh"
 verses:
   - text: "بھجؤ سجؤ کمبلی اﷲ ورسؤ میہُ ۔۔\nجائ ملا تنا سجنا تٹؤ ناہی نیہُ ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ خاکُ سندیاں ڈھیریاں اپر میلے ککھ"
+title_en: "Farida Khak Sandiyan Dheriyan Upar Maile Kakh"
 verses:
   - text: "فریدہ خاکُ سندیاں ڈھیریاں اپر میلے ککھ ۔۔\nاوچے ہو کوئی ن آوئی اتھے وننے لکھ ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "اتن میں کیوں آئی ساں"
+title_en: "Attan Main Kyun Aayi San"
 verses:
   - text: "اتن میں کیوں آئی ساں،\nمیری تند ن پئیا کائ ۔"
   - text: "آؤندیاں اٹھِ کھیڈنِ لگی،\nچرکھا چھڈیا چائ ۔رہاؤ۔"

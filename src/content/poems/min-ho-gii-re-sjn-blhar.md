@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "میں ہو گئی رے سجن بلہار"
+title_en: "Main Ho Gayi Re Sajan Balihar"
 verses:
   - text: "میں ہو گئی رے سجن بلہار ۔"
   - text: "میں بردی توں صاحب میرا،\nجاں میں دیکھاں درشن تیرا،\nہوواں شکر گزار،\nہو گئی رے سجن بلہار ۔"

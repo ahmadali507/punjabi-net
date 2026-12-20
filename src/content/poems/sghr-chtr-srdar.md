@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سگھڑ چتر سردار"
+title_en: "Sughad Chatur Sardar"
 verses:
   - text: "سگھڑ چتر سردار،\nپیا من موہے درس نہ دینا ۔"
   - text: "چھیل چھبیلے چھل-ولّ کینہ،\nپیت کرت میرا من چتّ چھینا،\nکبوں نہ لینی سار ۔"

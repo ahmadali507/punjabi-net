@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "ہور نے سبھے گلڑیاں، اﷲ اﷲ دی گلّ"
+title_en: "Hor Ne Sabhe Gallarhiyan, Allah Allah Di Gall"
 verses:
   - text: "ہور نے سبھے گلڑیاں، اﷲ اﷲ دی گلّ ۔\nکجھ رولا پایا عالماں، کجھ کاغذ پایا جھلّ ۔"
 source:

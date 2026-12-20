@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "توں گھر آ جا وے شاماں مہکیاں"
+title_en: "Toon Ghar Aa Ja Ve Shaman Mehkiyan"
 verses:
   - text: "توں گھر آ جا وے شاماں مہکیاں ۔"
   - text: "سیج ستی نینن نیند نہ آوے،\nتیں باجھوں کجھ مول نہ بھاوے،\nمیں گھر چھڈّ روہیاں ملیاں ۔"

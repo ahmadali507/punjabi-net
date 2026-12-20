@@ -2,6 +2,7 @@
 poet: aqil-muhammad-jogi
 form: kafi
 title: "عشق دی ساری شان"
+title_en: "Ishq Di Saari Shaan"
 verses:
   - text: "عشق دی ساری شان\nساری شان خدا دی"
   - text: "عشق اصل عالم دا\nباعث کون مکان"

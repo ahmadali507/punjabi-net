@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "صد جندڑی او یار تیرے دیکھن نوں"
+title_en: "Sad Jindri O Yaar Tere Dekhan Nu"
 verses:
   - text: "صد جندڑی او یار تیرے دیکھن نوں ۔\nسدا جند ترسے او یار ۔"
   - text: "آپی سانوں چیٹک لایا، پریم جھروکھے ایہہ سمجھایا،\nدل دا سبھ اصرار، سدا جند ترسے او یار ۔"

@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "آؤ سیّو رل دیو نی ودھائی"
+title_en: "Aao Saiyo Ral Deo Ni Vadhai"
 verses:
   - text: "آؤ سَیّو رل دیو نی ودھائی\nمیں بر پایا رانجھا ماہی"
     refrain: true

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جِ فریدہ بھنی گھڑی سونویں اتے تٹے نگر لجُ"
+title_en: "Je Farida Bhanni Ghari Savanvin Ate Tute Nagar Laj"
 verses:
   - text: "جِ فریدہ بھنی گھڑی سونویں اتے تٹے نگر لجُ ۔۔\nاجرائیلُ پھریستا بھے گھرِ ناٹھی اجُ ۔۔\nگھن آیا جند کوُ کیہا کریسی پجُ ۔۔"
 source:

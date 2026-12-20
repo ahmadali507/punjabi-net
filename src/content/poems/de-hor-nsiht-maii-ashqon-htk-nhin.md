@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "دے ہور نصیحت مائی، عشقوں ہٹک نہیں"
+title_en: "De Hor Nasihat Mai, Ishqon Hatak Nahin"
 verses:
   - text: "عشقَ جیہا نہ ہادی کوئی،\nعشقَ ہووے تاں ملدی ڈھوئی،\nبھیت ماہی دے پائے، عشقوں ہٹک نہیں ۔"
   - text: "عشقَ اساں نوں چاک ملایا،\nساقی ہو کے جام پلایا،\nمست الست بنائے، عشقوں ہٹک نہیں ۔"

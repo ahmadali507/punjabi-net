@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "کیچی ہوت پنل کوں گھن گئے ہائِ تیز رفتار اٹھاں دی"
+title_en: "Kechi Hot Punnal Kun Ghin Gaye Haye Tez Raftar Uthan Di"
 verses:
   - text: "کیچی ہوت پنل کوں گھن گئے ہائِ تیز رفتار اٹھاں دی ۔\nتھی بے دار سسی سڈّ مارے ونجے کونج وانگ کرلاندی ۔"
   - text: "ڈیکھے پیرِ پوون گھیرے تتی ظالم ریت تھلاں دی ۔\nآکھ فرید سسی موئی تھلاں وچّ کفن بوچھن باہ سراندی ۔"

@@ -2,6 +2,7 @@
 poet: sachal-sarmast
 form: kafi
 title: "عشقَ لگا گھر وسر گیوسے"
+title_en: "Ishq Laga Ghar Visar Gayose"
 verses:
   - text: "عشقَ لگا گھر وسر گیوسے، مطلب سدھ تھیوسے ۔\nحاصل آ تھیوسے سارا، جو کجھ آپ منگیوسے ۔\nسود زیان کنوں مییاں، سچل ہن تا چھٹ پیوسے ۔"
 source:

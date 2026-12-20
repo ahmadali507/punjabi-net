@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا پینڈے پڑے پریم کے، کیا پینڈا آواگون"
+title_en: "Bulleya Painde Pare Prem Ke, Kya Painda Aavagon"
 verses:
   - text: "بلھیا پینڈے پڑے پریم کے، کیا پینڈا آواگون ۔\nاندھے کو اندھا مل گیا، راہ بتاوے کون ۔"
 source:

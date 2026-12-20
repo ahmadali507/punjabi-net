@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "عشقَ لیلا وچّ مجنوں کامل کھڑا لیلا یاد کریندا"
+title_en: "Ishq Laila Vich Majnun Kamil Khara Laila Yaad Karenda"
 verses:
   - text: "عشقَ لیلا وچّ مجنوں کامل کھڑا لیلا یاد کریندا ۔\nباراں سال جنگل دے وچّ چمّ بدن کھڑا سکیندا ۔"
   - text: "سگ لیلا دا باہر آیا پیا مجنوں پیر چمیندا ۔\nصادق عشقَ فرید جنہاں کوں جیندیں موئیں توڑ نبھیندا ۔"

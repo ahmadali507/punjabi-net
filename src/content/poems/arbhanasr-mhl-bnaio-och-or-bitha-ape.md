@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "اربہ-عناصر محل بنایو، وچ وڑ بیٹھا آپے"
+title_en: "Arba Anasir Mahal Banayo, Vich Varh Baitha Aape"
 verses:
   - text: "اربہ-عناصر محل بنایو، وچ وڑ بیٹھا آپے ۔\nآپے کڑیاں آپے نینگر، آپے بننا ایں ماپے ۔"
   - text: "آپے مریں تے آپے جیویں، آپے کریں سیاپے ۔\nبلھیا جو کجھ قدرت ربّ دی، آپے آپ سننجاپے ۔"

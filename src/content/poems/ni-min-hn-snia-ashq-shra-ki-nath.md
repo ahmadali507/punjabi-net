@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "نی میں ہن سنیا عشقَ شرع کی ناطہ"
+title_en: "Ni Main Hun Suneya Ishq Shara Ki Naata"
 verses:
   - text: "نی میں ہن سنیا عشقَ شرع کی ناطہ ۔"
     refrain: true

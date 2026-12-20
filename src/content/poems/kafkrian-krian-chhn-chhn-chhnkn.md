@@ -2,6 +2,7 @@
 poet: ali-haider-multani
 form: nazm
 title: "کاف-کڑیاں کڑیاں چھن چھن چھنکن"
+title_en: "Kaaf-Kariyan Kariyan Chhan Chhan Chhankan"
 verses:
   - text: "کاف-کڑیاں کڑیاں چھن چھن چھنکن\nدل اساڈڑے نوں کھسدیاں ۔\nوانگ عنا الہد ذکر ربانے،\nپون گھنگھوراں رس دیاں ۔\nیا وت ٹلی دوویں رڑکن،\nکوچ دیاں خبراں دسدیاں ۔\nحیدر ویکھکے حالَ میرے نوں،\nتاہیئیں کھڑ کھڑ ہسدیاں ۔30۔"
 source:

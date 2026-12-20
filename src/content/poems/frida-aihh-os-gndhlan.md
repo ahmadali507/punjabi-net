@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدا ایہہ وِس گندھلاں"
+title_en: "Farida Ehh Vis Gandhlan"
 verses:
   - text: "فریدا ایہہ وِس گندھلاں\nدھریاں کھنڈ لِواڑ\nاِک راہیندے رہ گئے\nاِک رادھی گئے اُجاڑ"
 source:

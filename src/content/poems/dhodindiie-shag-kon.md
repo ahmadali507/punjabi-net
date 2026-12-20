@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "ڈُھوڈیندئیے سُہاگ کُوں"
+title_en: "Dhudhendiye Suhag Kun"
 verses:
   - text: "ڈُھونڈیندئیے سُہاگ کُوں\nتَوتن کائی کور\nجِنہاں ناوں سُہاگنی\nتِنہاں جھاک نہ ہور"
 source:

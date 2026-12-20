@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "سجن دے گل بانہہ اساڈی"
+title_en: "Sajan De Gal Banh Asadi"
 verses:
   - text: "سجن دے گل بانہہ اساڈی،\nکیوں کر آکھاں چھڈّ وے اڑیا ۔"
   - text: "پوستیاں دے پوست وانگوں،\nعمل پیا اساڈے ہڈّ وے اڑیا ۔"

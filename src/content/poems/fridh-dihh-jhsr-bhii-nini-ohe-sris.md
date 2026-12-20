@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ دیہہ جہسرِ بھئی، نینی وہے سریس"
+title_en: "Farida Deh Jhasar Bhai, Naini Vahe Sarees"
 verses:
   - text: "فریدہ دیہہ جہسرِ بھئی، نینی وہے سریس ۔۔\nسے کوہاں منجا بھیا اننن تھیا بدیش ۔۔"
 source:

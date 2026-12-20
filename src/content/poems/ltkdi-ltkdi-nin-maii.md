@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "لٹکدی لٹکدی نیں مائی"
+title_en: "Latakdi Latakdi Ni Mai"
 verses:
   - text: "لٹکدی لٹکدی نیں مائی،\nہرِ بولو رامُ لٹکدی ساہرے چلی ۔"
   - text: "سسُ نناناں دیونِ طعنے،\nپھردی ہیں گھنگھٹ کھلھی ۔"

@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا میں مٹی گھمیار دی، گلّ آکھ نہ سکدی ایک"
+title_en: "Bulleya Main Mitti Ghumiyar Di, Gall Aakh Na Sakdi Ek"
 verses:
   - text: "بلھیا میں مٹی گھمیار دی، گلّ آکھ نہ سکدی ایک ۔\nتتڑ میرا کیوں گھڑیا، مت جائے الیک سلیک ۔"
 source:

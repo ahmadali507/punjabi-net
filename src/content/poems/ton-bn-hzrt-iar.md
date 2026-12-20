@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: kafi
 title: "توں بن حضرت یار"
+title_en: "Toon Bin Hazrat Yaar"
 verses:
   - text: "توں بن حضرت یار\nہر دم پھراں حیرانی"
   - text: "ماہی باجھوں سول گھنیرے\nجیون ہے بے کار\nجانم دل دا جانی"

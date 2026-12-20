@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "پاڑ پٹولہ دھج کریں"
+title_en: "Paarr Patola Dhaj Karin"
 verses:
   - text: "پاڑ پٹولہ دھج کریں\nکمبلِڑی پہریو\nجنھیں ویسِیں شوہ مِلے\nسے ای ویس کریو"
 source:

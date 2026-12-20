@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "مدتاں گزر گئیاں"
+title_en: "Muddatan Guzar Gaiyan"
 verses:
   - text: "مدتاں گزر گئیاں،\nآویں محرم یار ۔"
   - text: "برہوں جلی نوں نہ جلاویں،\nآن اساں نوں درس دکھاویں،\nجان کراں بلہار ۔"

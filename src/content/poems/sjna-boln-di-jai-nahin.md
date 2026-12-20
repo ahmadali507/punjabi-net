@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "سجنا بولن دی جائ ناہیں"
+title_en: "Sajna Bolan Di Jai Nahin"
 verses:
   - text: "سجنا بولن دی جائ ناہیں ۔\nاندر باہر اکا سانئیں،\nکس نوں آکھ سنائیں ۔"
   - text: "اکو دلبر سبھ گھٹِ رویا،\nدوجا نہیں کدائیں ۔"

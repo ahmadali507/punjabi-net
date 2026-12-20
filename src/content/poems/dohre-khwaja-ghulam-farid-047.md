@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "رانجھا تخت ہزارے دا آیا خاطر ہیر سیالے"
+title_en: "Ranjha Takht Hazare Da Aaya Khatir Heer Siyale"
 verses:
   - text: "رانجھا تخت ہزارے دا آیا خاطر ہیر سیالے ۔\nجھنگ وچّ دیرے مال چرائس منجھی باغ سالے ۔"
   - text: "جوگی بن کے کنّ پڑوائس کیتا عشقَ کمالے ۔\nڈیکھ فردِ فقیر دی پالیس جو واہ جوگی لج پالے ۔"

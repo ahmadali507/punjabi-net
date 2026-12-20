@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "تانگھ نظارے دی سن پیارے میاں وے"
+title_en: "Tangh Nazare Di Sun Pyare Mian Ve"
 verses:
   - text: "تانگھ نظارے دی سن پیارے میاں وے،\nسانوں تہاڈی ہردم رہندی،\nتانگھ نظارے دی ۔"
   - text: "دیش پیا دے جے کوئی جاوے،\nنام خدا دے خبر لیاوے،\nسوہنے سارے دی ۔"

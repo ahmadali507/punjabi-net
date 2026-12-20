@@ -2,6 +2,7 @@
 poet: shah-sharaf
 form: kafi
 title: "اک پچھدیاں پنڈتِ جوئسی"
+title_en: "Ik Puchhdiyan Pandit Joisi"
 verses:
   - text: "اک پچھدیاں پنڈتِ جوئسی\nکدِ پیا ملاوا ہوئسی\nملِ درد وچھوڑا کھوئسی"
   - text: "تپ رہیسُ مائی میرا جی بلے\nمے پیؤُ ن دیکھیا دئِ نین بھرے"

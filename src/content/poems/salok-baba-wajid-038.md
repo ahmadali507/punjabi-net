@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "اکناں نوں گھیؤ کھنڈ نہ میدا بھاوئی"
+title_en: "Iknan Nun Ghio Khand Na Maida Bhaavai"
 verses:
   - text: "اکناں نوں گھیؤ کھنڈ نہ میدا بھاوئی\nبہتی بہتی مایہ چلی آوئی\nاکناں نہیں ساگ الونا پیٹ بھر\nوجیدا کون صاحب نوں آکھے انج نہی انج کر"
 source:

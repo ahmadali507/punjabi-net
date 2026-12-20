@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "الست کنوں دل مست ہوئم جاں سنئم الستی کولے"
+title_en: "Alast Kanun Dil Mast Hoyam Jan Suniam Alasti Kole"
 verses:
   - text: "الست کنوں دل مست ہوئم جاں سنئم الستی کولے ۔\n'کالو بلا' اقرار اساڈا با صدق صفحہ روح بولے ۔"
   - text: "اہدوں احمد بن کر آیا ہکّ میم کھڑا وچّ اولے ۔\nغلام فرید دی دل چا لٹڑی او سوہنے عربی ڈھولے ۔"

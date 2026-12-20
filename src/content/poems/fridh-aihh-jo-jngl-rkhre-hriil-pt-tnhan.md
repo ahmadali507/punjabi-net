@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ ایہہ جو جنگل رکھڑے ہریئلُ پتُ تنہاں"
+title_en: "Farida Ehh Jo Jangal Rukhrre Hariyal Pat Tinhan"
 verses:
   - text: "فریدہ ایہہ جو جنگل رکھڑے ہریئلُ پتُ تنہاں ۔۔\nپوتھاں لکھیا ارتھُ دا ایکسُ ایکسُ مانہہ ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "جے تُوں عقل لطیف"
+title_en: "Je Tun Aqal Latif"
 verses:
   - text: "جے تُوں عقل لطیف\nکالے لِکھ نہ لیکھ\nآپنے گریوان میں\nسِر نِیواں کر دیکھ"
 source:

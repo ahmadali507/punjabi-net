@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "پیا پیا کرتے حمیں پیا ہوئے، اب پیا کس نوں کہیئے"
+title_en: "Piya Piya Karte Hamin Piya Hoye, Ab Piya Kis Nu Kahiye"
 verses:
   - text: "پیا پیا کرتے حمیں پیا ہوئے، اب پیا کس نوں کہیئے ۔"
   - text: "ہجر وصل ہم دونوں چھوڑے، اب کس کے ہو رہیئے ۔\nپیا پیا کرتے حمیں پیا ہوئیے ۔"

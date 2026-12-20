@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "اک پل ٹکن نہ دیندا"
+title_en: "Ik Pal Tikan Na Dinda"
 verses:
   - text: "اک پل ٹکن نہ دیندا،\nوے سجنا عشقَ تیرا ۔"
   - text: "بے خود مست المست بناوے،\nمائیں وہدت دا جام پلاوے،\nجد ساقی ہوکے بہندا ۔"

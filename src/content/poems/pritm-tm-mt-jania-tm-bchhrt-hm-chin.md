@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "پریتم تم متِ جانیا تم بچھرت ہم چین"
+title_en: "Pritam Tum Mat Janya Tum Bichhrat Hum Chain"
 verses:
   - text: "پریتم تم متِ جانیا تم بچھرت ہم چین ۔۔\nدادھے بنِ کی لاکڑی سلگھتُ ہوں دن رین ۔۔"
 source:

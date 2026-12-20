@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "ہکّ ہکّ ناز دلبر دے ساکوں کیتا چا خریدے"
+title_en: "Hikk Hikk Naz Dilbar De Sakun Keeta Cha Khareede"
 verses:
   - text: "ہکّ ہکّ ناز دلبر دے ساکوں کیتا چا خریدے ۔\nرخ دلبر دا ساڈے واسطے چاند مبارک عیدے ۔"
   - text: "دلبر کول آکھیندے وسم پھرہت مہج مزیدے ۔\nباندا بردا تیں دلبر دا ہردم غلام فریدے ۔"

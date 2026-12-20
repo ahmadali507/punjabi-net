@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: dohra
 title: "بلھیا کنک کوڈی کامنی، تینوں ہی تلوار"
+title_en: "Bulleya Kanak Kodi Kamni, Teenon Hi Talwar"
 verses:
   - text: "بلھیا کنک کوڈی کامنی، تینوں ہی تلوار ۔\nآئے تھے نام جپن کو، اور وچے لیتے مار ۔"
 source:

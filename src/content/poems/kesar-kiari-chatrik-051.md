@@ -2,6 +2,7 @@
 poet: dhani-ram-chatrik
 form: nazm
 title: "کس واسطے"
+title_en: "Kis Waste"
 verses:
   - text: "فکر وچ گھل گھل مراں، کس واسطے ؟\nڈردیاں ہر ہر کراں، کس واسطے ؟"
   - text: "زندگی دی جد حقیقت کھل گئی،\nموت توں سہماں، ڈراں کس واسطے ؟"

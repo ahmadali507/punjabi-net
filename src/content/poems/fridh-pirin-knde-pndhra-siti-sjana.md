@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ پیریں کنڈے پندھڑا، سیتی سجانا"
+title_en: "Farida Pairin Kande Pandhrra, Seeti Sujana"
 verses:
   - text: "فریدہ پیریں کنڈے پندھڑا، سیتی سجانا ۔۔\nبھٹھّ ہنڈولہِ دا پینگھنا، سیتی اجانا ۔۔"
 source:

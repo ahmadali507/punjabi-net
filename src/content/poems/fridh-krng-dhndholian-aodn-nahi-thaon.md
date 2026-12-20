@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ کرنگ ڈھنڈھولیاں اوڈن ناہی تھاؤں"
+title_en: "Farida Karang Dhandholiyan Odan Nahi Thaon"
 verses:
   - text: "فریدہ کرنگ ڈھنڈھولیاں اوڈن ناہی تھاؤں ۔۔\nہک نہ چوڈیں مینڈی جیبھڑی جتُ گھناں ہرِ ناؤں ۔۔"
 source:

@@ -2,6 +2,7 @@
 poet: sain-labhu-shah
 form: dohra
 title: "علم پڑھدیاں توں عمر گزاری، توں عمل وچ کدوں لیاویں"
+title_en: "Ilm Parhdiyan Toon Umar Guzari, Toon Amal Vich Kadon Liyaven"
 verses:
   - text: "علم پڑھدیاں توں عمر گزاری، توں عمل وچ کدوں لیاویں ؟\nاس دے نالوں اک علف چنگیرا، جے اس تے عمل کماویں ۔"
   - text: "عمل بناں ہے علم نکما، ایویں ضایع وقت گواویں ۔\nلبھو شاہ ایہہ لمی کہانی، توں الفوں اﷲ پاویں ۔"

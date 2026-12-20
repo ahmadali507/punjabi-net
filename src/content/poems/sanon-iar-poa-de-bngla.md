@@ -2,6 +2,7 @@
 poet: miran-shah-jalandhari
 form: kafi
 title: "سانوں یار پوا دے بنگلا"
+title_en: "Sanu Yaar Pawa De Bangla"
 verses:
   - text: "سوہنا بنگلا من چت بھاوے،\nدوتی دشمن پاس نہ آوے،\nگردے لوا دئیں جنگلا ۔"
   - text: "رل مل سئیاں ترننجن لاواں،\nہس رس گیت وصل دے گاواں،\nچرخہ منگا دیئیں رنگلا ۔"

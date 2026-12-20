@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کون سو اکّھر، کون گُن"
+title_en: "Kaun So Akkhar, Kaun Gun"
 verses:
   - text: "کون سو اکّھر، کون گُن،\nکون سو منیا منت\nکون سَو ویسو ہَوں کِری\nجِت وس آوے کنت"
 source:

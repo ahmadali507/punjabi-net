@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ کوڑ ن کائی سجھیا، سچُ ن لگنِ داگُ"
+title_en: "Farida Koorr Na Kai Sujhya, Sach Na Lagan Daag"
 verses:
   - text: "فریدہ کوڑ ن کائی سجھیا، سچُ ن لگنِ داگُ ۔۔\nہک پریا دی پلک دا ساری عمر سہاگُ ۔۔"
 source:

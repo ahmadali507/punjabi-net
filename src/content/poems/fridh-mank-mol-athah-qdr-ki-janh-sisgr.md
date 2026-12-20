@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ مانک مول اتھاہُ، قدر کی جانہِ سیسگر"
+title_en: "Farida Manak Mol Athah, Qadar Ki Janeh Seesgar"
 verses:
   - text: "فریدہ مانک مول اتھاہُ، قدر کی جانہِ سیسگر ۔۔\nاکے ت گوڑہا شاہ، اکے تاں جانہِ جؤہری ۔۔"
 source:

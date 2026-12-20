@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "درد وچھوڑے دا حالَ"
+title_en: "Dard Vichhore Da Haal"
 verses:
   - text: "درد وچھوڑے دا حالَ،\nنی میں کینوں آکھاں ۔"
   - text: "سولاں مار دیوانی کیتی،\nبرہں پیا ساڈے خیال،\nنی میں کینوں آکھاں ۔"

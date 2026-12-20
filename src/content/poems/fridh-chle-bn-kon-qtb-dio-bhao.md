@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ چلے بن کؤں قطب دیوَ بہاؤ"
+title_en: "Farida Chale Ban Kaun Qutb Deo Bahao"
 verses:
   - text: "فریدہ چلے بن کؤں قطب دیوَ بہاؤ ۔۔\nباپ چور بابے بھیریا چارو ڈارِ بندھاؤ ۔۔"
 source:

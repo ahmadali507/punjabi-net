@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "ساون مد سہاگ دی سوہنی عارف عبرت کھادے"
+title_en: "Sawan Mad Suhag Di Sohni Arif Ibrat Khade"
 verses:
   - text: "ساون مد سہاگ دی سوہنی عارف عبرت کھادے ۔\nکھمن خمدی بدل گزکاراں کئی آندے تے کئی جاندے ۔"
   - text: "یار جنہاں دے کول پئے وسدے ہار سنگار پے ٹھاندے ۔\nیار فرید آ سینے لائیے ڈسّ باقی کیا چانہدے ۔"

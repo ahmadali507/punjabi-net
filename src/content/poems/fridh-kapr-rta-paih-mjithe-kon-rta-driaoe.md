@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ کاپڑ رتا پائہِ مجیٹھے کؤن رتا دریاوے"
+title_en: "Farida Kaparr Ratta Paih Majithe Kaun Ratta Dariyave"
 verses:
   - text: "فریدہ کاپڑ رتا پائہِ مجیٹھے کؤن رتا دریاوے ۔۔\nبندہ ناؤ اﷲ دے رتا ست بن اور ن بھاوے ۔۔\nبھٹھ پئی ساہگتی مجلس جت صاحب چت ن آوے ۔۔"
 source:

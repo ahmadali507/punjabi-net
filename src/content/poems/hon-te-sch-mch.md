@@ -2,6 +2,7 @@
 poet: bhai-vir-singh
 form: nazm
 title: "ہؤں تے سچ مچّ"
+title_en: "Haun Te Sach Much"
 verses:
   - text: "بھنجے آکڑ ٹردیا !\nنہ سمجھیں میں اچا:\nتوں اچا نہیں سہنیاں،\nتوں چچا جاں لچا ۔\nچھت اتے چڑھ بیٹھیا !\nنہ سمجھیں میں ن اچا\nتوں اچے توں اچا پیارے،\nتوں سچے توں سچا ۔"
 source:

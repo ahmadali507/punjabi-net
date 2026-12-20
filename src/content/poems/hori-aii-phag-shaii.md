@@ -2,6 +2,7 @@
 poet: shah-sharaf
 form: kafi
 title: "ہوری آئی پھاگ سہائی"
+title_en: "Hori Aayi Phaag Suhai"
 verses:
   - text: "ہوری آئی پھاگ سہائی برہں پھرے نسنگُ\nاڈ رے کاگا دیسُ سدچھن کبِ گھرِ آوے کنت"
   - text: "ہوری کو کھیلے کو کھیلے جاں کے پیا چلے پردیسُ"

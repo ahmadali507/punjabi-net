@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "آ وے ماہی تیں کوں الھا گھن آوے"
+title_en: "Aa Ve Mahi Tain Kun Allah Ghin Aave"
 verses:
   - text: "آ وے ماہی تیں کوں الھا گھن آوے،\nکیوں چاتوں چل کہاڑی ۔"
   - text: "امید ہائی لکھاں دی میکوں،\nتیں تاں ہکاں توڑ ن چاہڑی ۔"

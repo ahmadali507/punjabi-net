@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "منجھ مزید شہید ہمیشہ دلبر ڈتڑے رولے"
+title_en: "Munjh Mazeed Shaheed Hamesha Dilbar Ditre Role"
 verses:
   - text: "منجھ مزید شہید ہمیشہ دلبر ڈتڑے رولے ۔\nبھلّ گئی سرخی کجلا ساکوں ہجر کنوں تن کولے ۔"
   - text: "کپڑے میلے لیر کتیراں رل گئے بوچھن چولے ۔\nاے جندڑی قربان فریدہ اجے خل ہسّ یار چا بولے ۔"

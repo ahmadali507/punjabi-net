@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "کِتھے تیرے ماپے آ"
+title_en: "Kithe Tere Maape Aa"
 verses:
   - text: "کِتھے تیرے ماپے آ\nجِنھی تُوں جنیوں\nتَیں پاسوں اوہ لد گئے\nتُوں اجے نہ پتینوں"
 source:

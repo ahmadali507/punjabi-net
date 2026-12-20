@@ -2,6 +2,7 @@
 poet: sain-maula-shah
 form: kafi
 title: "موڑ لے مہاراں ساڈے ول وے"
+title_en: "Mor Le Muharan Saade Val Ve"
 verses:
   - text: "اسوارا نیلی والیا،\nموڑ لے مہاراں ساڈے ول وے ۔"
     refrain: true

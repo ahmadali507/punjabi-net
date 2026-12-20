@@ -2,6 +2,8 @@
 poet: baba-farid
 form: shalok
 title: "میں جانیا دُکھ مُجھی کو"
+featured: true
+title_en: "Farida Main Jaaneya Dukh Mujh Ko"
 verses:
   - text: "میں جانیا دُکھ مُجھی کو\nدُکھ سبھائے جگ\nاُچّے چڑھ کے دیکھیا\nتاں گھر گھر ایہا اگ"
 source:
@@ -12,3 +14,5 @@ work:
   id: shalok-baba-farid
   n: 81
 ---
+
+One of Baba Farid's best-known shaloks, short verses in Punjabi from the twelfth and thirteenth centuries, among the oldest poetry in the language. It reads "Main jaaneya dukh mujh ko, dukh sabaye jag", "I thought sorrow was mine alone, but sorrow fills the whole world". The second half gives the picture: when I climbed up high and looked around, I saw this same fire burning in every house. In four short lines Farid moves from self-pity to compassion, a lesson in seeing one's own suffering as part of the human condition. Many of Farid's shaloks, this one included, are preserved in the Sikh scripture, the Guru Granth Sahib.

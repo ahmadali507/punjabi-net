@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "آکھ فریدہ کی کراں ہن وکھت وہانا"
+title_en: "Aakh Farida Ki Karan Hun Vakhat Vihana"
 verses:
   - text: "آکھ فریدہ کی کراں ہن وکھت وہانا ۔۔\nاوڑک ویلا ویکھ کے بہو پچھوتانا ۔۔"
 source:

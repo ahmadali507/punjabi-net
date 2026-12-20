@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "تیرے عشق نچایا کر کے تھیّا تھیّا"
+featured: true
+title_en: "Tere Ishq Nachaya"
 verses:
   - text: "تیرے عشق نچایا کر کے تھیّا تھیّا"
     refrain: true
@@ -33,3 +35,5 @@ work:
   id: kafian-bulleh-shah
   n: 14
 ---
+
+One of Bulleh Shah's most famous kafis, it repeats "Tere ishq nachaya kar ke thaiyya thaiyya", "your love has made me dance, thaiyya thaiyya", the last words being the beat of the dance. Ishq here is overwhelming love for God, felt through love for the murshid (spiritual guide). The speaker has drunk the cup of poison knowingly and begs the healer to come quickly; the sun has set and only its red glow remains; the boat of reason has floated away. The Beloved becomes his qibla and Kaaba, his direction of prayer. The poem ends at the door of Shah Inayat, his murshid, and is among the most widely sung of his kafis.

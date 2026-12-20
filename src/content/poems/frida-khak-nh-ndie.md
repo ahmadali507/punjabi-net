@@ -2,6 +2,8 @@
 poet: baba-farid
 form: shalok
 title: "فریدا خاک نہ نندیے"
+featured: true
+title_en: "Farida Khak Na Nindiye"
 verses:
   - text: "فریدا خاک نہ نندیے\nخاکو جیڈ نہ کوءِ"
   - text: "جِیوندیاں پِیراں تلے\nمویاں اُپر ہوءِ"
@@ -13,3 +15,5 @@ work:
   id: shalok-baba-farid
   n: 17
 ---
+
+A shalok by Baba Farid that teaches humility through dust: "Farida khak na nindiye, khakon jed na koe", "Farid, do not speak ill of the dust; nothing is as great as dust". The second half explains: while we live, dust is under our feet; when we die, it lies on top of us. The verse reminds the reader that everyone returns to earth, so pride is foolish and the humble ground deserves respect. Like many of Farid's shaloks it is short, plain and easy to remember, which is why it is still quoted across Punjab. It is preserved in the Guru Granth Sahib.

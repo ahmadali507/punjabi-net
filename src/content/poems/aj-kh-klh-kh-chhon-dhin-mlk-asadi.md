@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "اج کہ کلھ کہ چہوں دہیں ملکُ اساڈی ہیر"
+title_en: "Aj Ke Kal Ke Chahun Dahin Malak Asaddi Heer"
 verses:
   - text: "اج کہ کلھ کہ چہوں دہیں ملکُ اساڈی ہیر ۔۔\nکے جتا کے ہارآؤ سؤدا ایہا ویر ۔۔"
 source:

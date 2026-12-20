@@ -2,6 +2,8 @@
 poet: bulleh-shah
 form: kafi
 title: "رانجھا جوگیڑا بن آیا"
+featured: true
+title_en: "Ranjha Jogi Ban Aaya"
 verses:
   - text: "رانجھا جوگیڑا بن آیا ۔\nواہ سانگی سانگ رچایا ۔"
   - text: "ایس جوگی دے نین کٹورے، بازاں وانگو لیندے ڈورے،\nمکھ ڈٹھیاں دکھ جاون جھورے، ایہناں اکھیاں لال ونجایا ۔\nرانجھا جوگیڑا بن آیا ۔"
@@ -16,3 +18,5 @@ work:
   id: kafian-bulleh-shah
   n: 127
 ---
+
+A kafi by Bulleh Shah with the refrain "Ranjha jogira ban aaya, vah saangi saang rachaya", "Ranjha has come dressed as a jogi; what a fine disguise the actor has put on". It recalls Ranjha coming in a jogi's dress, with rings in his ears and beads at his neck, to reach Heer. His eyes are like bowls and hunt like falcons; seeing his face takes all sorrow away; his beauty is a second Joseph. The image of God as an actor wearing a disguise is a favourite Sufi way of saying the One appears in many forms. Heer happily becomes the jogi's companion and says this old love can no longer stay hidden.

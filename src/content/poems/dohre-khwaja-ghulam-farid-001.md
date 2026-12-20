@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "وڈڑے ویلے اٹھی کے سئیاں ساز وضو بیٹھیاں گھبکاون سیں ٹھہاون"
+title_en: "Wadre Wele Uthi Ke Saiyan Saaz Wazu Baithiyan Ghabkawan Sain Thahawan"
 verses:
   - text: "وڈڑے ویلے اٹھی کے سئیاں ساز وضو بیٹھیاں گھبکاون سیں ٹھہاون ۔\nتے جڑ جڑ لانون میل مخن پینڈیاں ڈولے ڈین سوغات چلاون ۔"
   - text: "میں جیہیاں بدکار نکمیاں یار فرید اودیاں در در نوٹ بھنواون ۔\nازلوں بھاگ تنھاں دے متھے جیہڑیاں سیج تے یار مناون ۔"

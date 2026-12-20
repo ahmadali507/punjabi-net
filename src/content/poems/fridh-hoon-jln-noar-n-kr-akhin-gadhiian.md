@@ -2,6 +2,7 @@
 poet: baba-farid
 form: shalok
 title: "فریدہ ہوون جلن نوار، ن کرِ اکھیں گاڈھییاں"
+title_en: "Farida Hovan Jalan Nivar, Na Kar Akhin Gaadhiyan"
 verses:
   - text: "فریدہ ہوون جلن نوار، ن کرِ اکھیں گاڈھییاں ۔۔\nلمی ندرِ نہال، سبھو جگ ہی وانڈھڑا ۔۔"
 source:

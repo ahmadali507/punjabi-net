@@ -29,6 +29,22 @@ const recommended = poets.filter((p) => p.data.recommended).slice(0, 4);
 const selected = [...poems]
   .sort((a, b) => Number(b.data.featured) - Number(a.data.featured) || Number(b.data.verses.length > 0) - Number(a.data.verses.length > 0))
   .slice(0, 4);
+// Poem of the day: one of the featured (best-loved) kalams. The build shows one; the browser re-picks for the
+// reader's own date (src/scripts/engage.ts), so it changes every day without a rebuild.
+const esc = (x: string) => x.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+const featuredPoems = poems.filter((p) => p.data.featured && p.data.verses.length > 0).sort((a, b) => a.id.localeCompare(b.id));
+const potdItems = featuredPoems.map((p) => {
+  const poet = poetById.get(p.data.poet.id);
+  const lines = p.data.verses.flatMap((v) => v.text.split('\n')).filter((l) => l.trim()).slice(0, 4);
+  const href = localePath(locale, `/poems/${p.id}`);
+  return {
+    html: `<a class="potd__title" href="${href}" lang="pnb" dir="rtl">${esc(p.data.title)}</a>`
+      + (en && p.data.title_en ? `<p class="potd__roman" lang="en">${esc(p.data.title_en)}</p>` : '')
+      + `<p class="potd__poet">${esc((en ? poet?.data.name.en : poet?.data.name.pa) ?? '')}</p>`
+      + `<blockquote class="potd__lines" lang="pnb" dir="rtl">${lines.map((l) => `<span class="line">${esc(l)}</span>`).join('')}</blockquote>`
+      + `<a class="button button--sm" href="${href}">${esc(en ? ui['engage.readOn'].en : ui['engage.readOn'].pa)}</a>`,
+  };
+});
 // A proverb that changes with each build day, so the page is static but not frozen.
 const day = Math.floor(Date.now() / 86_400_000);
 const proverb = proverbs.length ? proverbs[day % proverbs.length] : undefined;
@@ -57,10 +73,19 @@ if (SITE.footerCouplet) {
       <p class="home-hero__intro"><T k="home.intro" /></p>
       <div class="button-row">
         <a class="button button--primary button--lg" href={localePath(locale, '/poems')}><T k="home.explore" /></a>
+        <a class="button button--lg" href={localePath(locale, '/poems')} data-random><T k="engage.randomCta" /></a>
         <a class="home-hero__link" href={localePath(locale, '/poets')}><T k="home.meet" /> <span aria-hidden="true">{en ? '→' : '←'}</span></a>
       </div>
     </div>
   </section>
+
+  {potdItems.length > 0 && (
+    <section class="column home-block potd" aria-labelledby="h-potd">
+      <h2 id="h-potd" class="eyebrow"><T k="engage.potd" /></h2>
+      <div class="potd__card" data-potd set:html={potdItems[day % potdItems.length].html} />
+      <script type="application/json" id="potd-data" set:html={JSON.stringify(potdItems).replace(/</g, '\\u003c')} />
+    </section>
+  )}
 
   {recommended.length > 0 && (
     <section class="wrap home-block" aria-labelledby="h-poets">

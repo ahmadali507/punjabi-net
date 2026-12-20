@@ -2,6 +2,7 @@
 poet: guru-nanak
 form: shalok
 title: "تن نہ تپاءِ تنُور"
+title_en: "Tan Na Tapaa Tanoor"
 verses:
   - text: "تن نہ تپاءِ تنُور\nجِیوں بالن ہڈ نہ بال\nسِر پیرِیں کیا پھیڑیا\nاندر پِری نہال"
 source:

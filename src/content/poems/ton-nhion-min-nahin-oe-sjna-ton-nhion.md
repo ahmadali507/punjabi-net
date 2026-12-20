@@ -2,6 +2,7 @@
 poet: bulleh-shah
 form: kafi
 title: "توں نہیوں میں ناہیں وے سجنا، توں نہیوں میں ناہیں"
+title_en: "Toon Nahiyon Main Nahin Ve Sajna, Toon Nahiyon Main Nahin"
 verses:
   - text: "کھولے دے پرچھاویں وانگو، گھم رہا من ماہیں ۔\nتوں نہیوں میں ناہیں وے سجنا، توں نہیوں میں ناہیں ۔"
   - text: "جاں بولاں توں نالے بولیں چپّ کراں من ماہیں ۔\nتوں نہیوں میں ناہیں وے سجنا، توں نہیوں میں ناہیں ۔"

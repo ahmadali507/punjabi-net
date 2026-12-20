@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "اکنا محل اسارے ممٹ ماڑیاں"
+title_en: "Ikna Mahal Usare Mamat Maarriyan"
 verses:
   - text: "اکنا محل اسارے ممٹ ماڑیاں\nاک بنن سر تے بھار اٹھائن کھاریاں\nاکنا دے ہیٹھ ترے اک پھردے دربدر\nوجیدا کون صاحب نوں آکھے انج نہیں انج کر"
 source:

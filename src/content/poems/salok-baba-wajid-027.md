@@ -2,6 +2,7 @@
 poet: baba-wajid
 form: shalok
 title: "نہ کر خودی گمان جوان مر جائنگا"
+title_en: "Na Kar Khudi Guman Jawan Mar Jainga"
 verses:
   - text: "نہ کر خودی گمان جوان مر جائنگا\nدھنّ جوبن تھر ناہِ انت پچھتاہنگا\nجیسی کچ کی چوڑی، تیسی دیہہ ہے\nوجیدا تھر صاحب دا نام، ہور سبھ کھیہہ ہے"
 source:

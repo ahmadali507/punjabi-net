@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "ادھی ادھی راتیں ن چھیڑ مہیں نوں"
+title_en: "Adhi Adhi Raatin Na Chhed Mahin Nun"
 verses:
   - text: "ادھی ادھی راتیں ن چھیڑ مہیں نوں،\nمیں ہیر ہڑینیاں تینوں ۔"
   - text: "بوٹے بوٹے ناگ پلمدے،\nمتاں ڈنگ مرینیں تینوں ۔"

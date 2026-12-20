@@ -2,6 +2,7 @@
 poet: shah-hussain
 form: kafi
 title: "مائیں نیں میں بھئی دوانی"
+title_en: "Maye Ni Main Bhayi Deewani"
 verses:
   - text: "مائیں نیں میں بھئی دوانی،\nدیکھ جگت مے شورُ ۔\nاکنا ڈولی اکنا گھوڑی،\nاکُ سوے اکُ گور ۔1۔رہاؤ۔"
   - text: "ننگیں پیریں جاندڑے ڈٹھڑے،\nجن کے لاکھ کروڑ ۔1۔"

@@ -2,6 +2,7 @@
 poet: khwaja-ghulam-farid
 form: dohra
 title: "اکھیں ساڈیاں قدم تساڈے"
+title_en: "Akhin Sadiyan Qadam Tusade"
 verses:
   - text: "اکھیں ساڈیاں قدم تساڈے\nبدھی وفا دی قسم خدا دی ۔"
   - text: "سینہ ساڈا سیج تساڈی\nلیٹ سوہنا دل آہ دی قسم خدا دی ۔"
