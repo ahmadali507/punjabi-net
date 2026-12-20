@@ -128,6 +128,9 @@ html[lang='pnb'] .poem-row { flex-direction: row; }
 .poem-group { margin-block-end: 2.25rem; }
 .poem-group[hidden] { display: none; }
 .poem-group h2 { font-size: 1.1rem; color: var(--muted); margin-block-end: 0.6rem; }
+/* /poems: a poet's complete works (one row each), then their single poems. */
+.poem-group__part + .poem-group__part { margin-block-start: 1.25rem; }
+.poem-group__sub { margin-block-end: 0.4rem; }
 
 /* ---------- Forms ---------- */
 .form-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: 1.25rem; }

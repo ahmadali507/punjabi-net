@@ -1,27 +1,45 @@
 ---
-/** /poems and /pa/poems: all poems grouped by poet, filterable by form and poet. */
+/**
+ * /poems and /pa/poems: all poems grouped by poet, filterable by form and poet.
+ * A complete work (qissa, book or collection) is one row that opens the whole text, as on the poet
+ * page: listing its parts one by one put 5,355 sections, in alphabetical rather than story order,
+ * between a reader and the single poems, and made this the heaviest page on the site.
+ */
 import Base from '~/layouts/Base.astro';
+import Pa from '~/components/Pa.astro';
 import T from '~/components/T.astro';
 import PoemRow from '~/components/PoemRow.astro';
-import { asLocale, localePath, t, tf } from '~/i18n';
-import { getForms, getPoems, getPoets } from '~/lib/content';
+import { asLocale, localePath, num, t, tf } from '~/i18n';
+import type { UIKey } from '~/i18n/ui';
+import { getForms, getPoems, getPoets, getWorks, poemsOfWork, type Poem } from '~/lib/content';
 import '~/styles/lists.css';
 
 const locale = asLocale(Astro.currentLocale);
 const en = locale === 'en';
-const [poems, poets, forms] = await Promise.all([getPoems(), getPoets(), getForms()]);
+const [poems, poets, forms, works] = await Promise.all([getPoems(), getPoets(), getForms(), getWorks()]);
 const formById = new Map(forms.map((f) => [f.id, f]));
+const workById = new Map(works.map((w) => [w.id, w]));
+const partCount = new Map(await Promise.all(works.map(async (w) => [w.id, (await poemsOfWork(w.id)).length] as const)));
+// A part is read in its work, except one by another poet than the work's (a Guru's shalok within
+// Farid's sequence): that one stays in its own poet's list, so every poet's poems are still here.
+const inOwnWork = (p: Poem) => !!p.data.work && workById.get(p.data.work.id.id)?.data.poet.id === p.data.poet.id;
 const groups = poets
-  .map((poet) => ({ poet, poems: poems.filter((p) => p.data.poet.id === poet.id) }))
-  .filter((g) => g.poems.length > 0);
+  .map((poet) => ({
+    poet,
+    works: works.filter((w) => w.data.poet.id === poet.id),
+    poems: poems.filter((p) => p.data.poet.id === poet.id && !inOwnWork(p)),
+  }))
+  .filter((g) => g.works.length > 0 || g.poems.length > 0);
 const usedForms = forms.filter((f) => poems.some((p) => p.data.form.id === f.id));
+// Chips only for forms something in the list carries, so no chip empties the page.
+const listedForms = usedForms.filter((f) => groups.some((g) => g.works.some((w) => w.data.form.id === f.id) || g.poems.some((p) => p.data.form.id === f.id)));
 ---
 <Base title={t(locale, 'nav.poems')} description={`${poems.length.toLocaleString('en')} Punjabi poems by ${groups.length} poets in Shahmukhi: kafis, dohas, baits, shaloks and whole qisse such as Heer and Saif-ul-Malook, each with its printed source.`} crumbs={[{ name: t(locale, 'nav.poems'), path: localePath(locale, '/poems') }]} pageType="CollectionPage">
   <section class="wrap section" data-filter>
     <header class="list-head">
       <div>
         <h1><T k="nav.poems" /></h1>
-        <p class="muted">{tf(locale, 'poems.summary', { n: poems.length, p: groups.length, f: usedForms.length })}</p>
+        <p class="muted">{tf(locale, 'poems.summary', { n: poems.length, p: groups.length, f: usedForms.length })} · <a href={localePath(locale, '/works')}>{tf(locale, 'works.count', { n: works.length })}</a></p>
       </div>
       <div data-filter-controls hidden>
         <label class="visually-hidden" for="poet-filter"><T k="poems.poet" /></label>
@@ -33,15 +51,42 @@ const usedForms = forms.filter((f) => poems.some((p) => p.data.form.id === f.id)
     </header>
     <div class="chips" role="group" aria-label={t(locale, 'poems.form')} data-filter-controls hidden>
       <button type="button" class="chip" data-filter-key="form" data-filter-value=""><T k="filter.all" /></button>
-      {usedForms.map((f) => <button type="button" class="chip" data-filter-key="form" data-filter-value={f.id}>{en ? f.data.name.en : f.data.name.pa}</button>)}
+      {listedForms.map((f) => <button type="button" class="chip" data-filter-key="form" data-filter-value={f.id}>{en ? f.data.name.en : f.data.name.pa}</button>)}
     </div>
 
     {groups.map((g) => (
       <section class="poem-group" data-filter-group aria-labelledby={`g-${g.poet.id}`}>
         <h2 id={`g-${g.poet.id}`}>{en ? g.poet.data.name.en : g.poet.data.name.pa}</h2>
-        <ul class="poem-rows">
-          {g.poems.map((p) => <PoemRow poem={p} form={formById.get(p.data.form.id)} />)}
-        </ul>
+        {g.works.length > 0 && (
+          <div class="poem-group__part" data-filter-group>
+            <h3 class="eyebrow poem-group__sub"><T k="poet.works" /></h3>
+            <ul class="poem-rows">
+              {g.works.map((w) => {
+                const form = formById.get(w.data.form.id);
+                const n = partCount.get(w.id) ?? 0;
+                return (
+                  <li class="poem-row poem-row--work" data-filter-item data-form={w.data.form.id} data-poet={g.poet.id}
+                      data-filter-text={`${w.data.title} ${w.data.title_en} ${g.poet.data.name.en}`.toLowerCase()}>
+                    <a class="poem-row__title" href={localePath(locale, `/works/${w.id}`)}><Pa t={w.data.title} /></a>
+                    <span class="poem-row__meta">
+                      {form && <span class="tag tag--accent">{en ? form.data.name.en : form.data.name.pa}</span>}
+                      <span class="muted"><T k={`work.kind.${w.data.kind}` as UIKey} /> · {num(locale, n)} <T k={n === 1 ? 'work.part' : 'work.parts'} /></span>
+                      {en && <span class="poem-row__en muted" lang="en">{w.data.title_en}</span>}
+                    </span>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        )}
+        {g.poems.length > 0 && (
+          <div class="poem-group__part" data-filter-group>
+            {g.works.length > 0 && <h3 class="eyebrow poem-group__sub"><T k="poet.singlePoems" /></h3>}
+            <ul class="poem-rows">
+              {g.poems.map((p) => <PoemRow poem={p} form={formById.get(p.data.form.id)} />)}
+            </ul>
+          </div>
+        )}
       </section>
     ))}
     <p class="empty" data-filter-empty hidden><T k="filter.none" /></p>
