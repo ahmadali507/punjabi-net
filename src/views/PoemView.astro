@@ -60,7 +60,7 @@ const narrativePart = Boolean(work && (work.data.kind === 'qissa' || ['var', 'ja
 // The search-result summary opens with the poem's own first lines, verbatim (joined with " / "), then its form
 // and poet: form and poet alone gave every page of a poet the same summary, and a search for a line found none
 // of its words there.
-const opening = openingLines(d.verses);
+const opening = openingLines(d.verses, en ? 90 : 130);
 const description: string = !en
   ? hasText && opening
     ? `${opening} — ${form.data.name.pa}، ${poet.data.name.pa}۔`
