@@ -392,7 +392,11 @@ html[lang='pnb'] .menu__links { font-size: 1.1rem; }
 
 .saved-page { padding-block: 2rem 3rem; }
 .saved-list { list-style: none; padding: 0; margin: 1.5rem 0; }
-.saved-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1rem; padding: 0.6rem 0; border-bottom: 1px solid var(--rule); }
+.saved-row { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 1rem; padding: 0.6rem 0; border-bottom: 1px solid var(--rule); }
+.saved-row .tool { grid-row: 1 / span 2; grid-column: 2; }
 .saved-row__title { font-family: var(--font-sm); font-size: 1.3rem; line-height: 2; text-decoration: none; }
-.saved-row__meta { flex: 1; }
+.saved-row__meta { grid-column: 1; }
+.saved-row__title { grid-column: 1; justify-self: start; }
 @media print { .bar-random, .bar-saved, .poem__next { display: none !important; } }
+.famous-more { margin-top: 0.75rem; }
+.famous-more > summary { cursor: pointer; color: var(--accent); font-weight: 500; margin-bottom: 0.75rem; }

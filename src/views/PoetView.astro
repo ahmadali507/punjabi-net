@@ -67,7 +67,12 @@ const pageTitle = en ? `${d.name.en} (${d.name.pa})${hasPoetry ? ': Punjabi poet
 
 // Best known: the poems the editors mark as featured (famous kalams), with their opening lines.
 const famous = inCopyright ? [] : (await poemsByPoet(poet.id)).filter((p) => p.data.featured && p.data.verses.length > 0);
-const firstLineOf = (p: (typeof famous)[number]) => p.data.verses[0].text.split('\n')[0];
+// The card's second line: the first line of the poem that is not just its title again.
+const firstLineOf = (p: (typeof famous)[number]) => {
+  const lines = p.data.verses.flatMap((v) => v.text.split('\n')).map((l) => l.trim()).filter(Boolean);
+  const norm = (x: string) => x.replace(/[\u064B-\u065F\u0670،,.!؟?\s]/g, '');
+  return lines.find((l) => !norm(l).startsWith(norm(p.data.title)) && !norm(p.data.title).startsWith(norm(l))) ?? lines[1] ?? lines[0];
+};
 // Questions people ask about a poet, answered from the page's own facts (English page; FAQPage JSON-LD for answer engines).
 const allPoems = await poemsByPoet(poet.id);
 const formNames = [...new Set(allPoems.map((p) => p.data.form.id))];
@@ -159,7 +164,7 @@ const initial = new Intl.Segmenter().segment(d.name.pa)[Symbol.iterator]().next(
       <section class="section-block famous" aria-labelledby="poet-famous">
         <h2 id="poet-famous"><T k="engage.famousPoet" /></h2>
         <ul class="famous-list">
-          {famous.map((p) => (
+          {famous.slice(0, 12).map((p) => (
             <li class="famous-card">
               <a class="famous-card__title" href={localePath(locale, `/poems/${p.id}`)}><Pa t={p.data.title} /></a>
               {en && p.data.title_en && <span class="famous-card__roman" lang="en">{p.data.title_en}</span>}
@@ -167,6 +172,20 @@ const initial = new Intl.Segmenter().segment(d.name.pa)[Symbol.iterator]().next(
             </li>
           ))}
         </ul>
+        {famous.length > 12 && (
+          <details class="famous-more">
+            <summary>{en ? `Show all ${famous.length}` : `سارے ${paDigits(famous.length)} ویکھو`}</summary>
+            <ul class="famous-list">
+              {famous.slice(12).map((p) => (
+                <li class="famous-card">
+                  <a class="famous-card__title" href={localePath(locale, `/poems/${p.id}`)}><Pa t={p.data.title} /></a>
+                  {en && p.data.title_en && <span class="famous-card__roman" lang="en">{p.data.title_en}</span>}
+                  <span class="famous-card__line"><Pa t={firstLineOf(p)} /></span>
+                </li>
+              ))}
+            </ul>
+          </details>
+        )}
       </section>
     )}
 
