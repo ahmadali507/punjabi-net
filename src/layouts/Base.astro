@@ -22,15 +22,22 @@ interface Props {
   pageType?: string;
   /** Preload the Nastaliq font: on /pa, and on pages whose main content is Shahmukhi text (poems, proverbs). */
   preloadNastaliq?: boolean;
+  /**
+   * The one URL this page's content should be indexed under, when it is not this page (SEO audit 2026-12-20):
+   * a /pa poem shows the same Shahmukhi text as its English twin, so it points there, and neither carries hreflang.
+   */
+  canonicalPath?: string;
+  /** Leave out the en/pnb hreflang links (pages whose twin is not a translation, or that are not indexed). */
+  noAlternates?: boolean;
 }
 
-const { title, description: desc, type = 'website', noindex = false, jsonLd, crumbs, pageType, preloadNastaliq } = Astro.props;
+const { title, description: desc, type = 'website', noindex = false, jsonLd, crumbs, pageType, preloadNastaliq, canonicalPath, noAlternates = false } = Astro.props;
 const locale = asLocale(Astro.currentLocale);
 // Punjabi pages never carry an English description: fall back to the site's Punjabi one.
 const description = locale === 'pa' ? (desc && !hasLatin(desc) ? desc : SITE.descriptionPa) : (desc ?? SITE.description);
 const fullTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} · ${locale === 'pa' ? SITE.taglinePa : SITE.tagline}`;
 const path = cleanPath(Astro.url.pathname);
-const canonical = new URL(path, Astro.site).href;
+const canonical = new URL(canonicalPath ?? path, Astro.site).href;
 const alt = {
   en: new URL(alternatePath(path, 'en'), Astro.site).href,
   pa: new URL(alternatePath(path, 'pa'), Astro.site).href,
@@ -69,9 +76,9 @@ const ldGraph = graph({
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" hreflang="en" href={alt.en} />
-    <link rel="alternate" hreflang="pnb" href={alt.pa} />
-    <link rel="alternate" hreflang="x-default" href={alt.en} />
+    {!noAlternates && <link rel="alternate" hreflang="en" href={alt.en} />}
+    {!noAlternates && <link rel="alternate" hreflang="pnb" href={alt.pa} />}
+    {!noAlternates && <link rel="alternate" hreflang="x-default" href={alt.en} />}
     <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'} />
 
     <meta property="og:site_name" content={SITE.name} />

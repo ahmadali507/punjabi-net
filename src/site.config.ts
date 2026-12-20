@@ -7,7 +7,7 @@ export const SITE = {
   /** Shown in the footer only when set. Set it once the account exists. */
   instagram: null as string | null,
   /** The site's own profiles elsewhere, for structured data (schema.org sameAs). Not shown on the page. */
-  sameAs: ['https://www.instagram.com/punjabiidotnet/'],
+  sameAs: ['https://www.instagram.com/punjabi_poetry_sanjhi/', 'https://www.youtube.com/channel/UC8u0bR8SkXrLPQxkampK9lw'],
   /** Closing couplet in the footer: a poem slug + verse index, shown only if that verse exists. */
   footerCouplet: null as { poem: string; verse: number } | null,
   /**

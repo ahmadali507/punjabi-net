@@ -51,17 +51,22 @@ const posLabels = Object.fromEntries([...POS.map((p) => [p, t(locale, `pos.${p}`
 const hasText = d.verses.length > 0;
 const dates = en ? lifespan(poet.data) : lifespanPa(poet.data);
 
-const pageTitle = en ? `${d.title_en ?? d.title} · ${poet.data.name.en}` : `${d.title} · ${poet.data.name.pa}`;
-// Punjabi pages: the search-result summary opens with the poem's own first lines, verbatim (joined with " / "),
-// then its form and poet. Form and poet alone gave every page of a poet the same summary (all 956 of
-// Damodar's sections read "قصہ، دمودر۔"), and a search for a line found none of its words there.
+// English pages carry the Shahmukhi title and both spellings of the poet, so they answer searches in either script.
+const pageTitle = en ? `${d.title_en ? `${d.title_en} (${d.title})` : d.title} · ${poet.data.name.en} (${poet.data.name.pa})` : `${d.title} · ${poet.data.name.pa}`;
+// SEO audit 2026-12-20. A stanza of a continuous narrative (a qissa, var, jangnama or baran maah) is read on its
+// work's page, which holds the whole text: the stanza page stays for readers but is not indexed. Poems in
+// collections (kafis, shaloks, dohre, baits, nazms) are poems in their own right and are indexed.
+const narrativePart = Boolean(work && (work.data.kind === 'qissa' || ['var', 'jangnama', 'baran-maah'].includes(work.data.form?.id ?? '')));
+// The search-result summary opens with the poem's own first lines, verbatim (joined with " / "), then its form
+// and poet: form and poet alone gave every page of a poet the same summary, and a search for a line found none
+// of its words there.
 const opening = openingLines(d.verses);
 const description: string = !en
   ? hasText && opening
     ? `${opening} — ${form.data.name.pa}، ${poet.data.name.pa}۔`
     : `${form.data.name.pa}، ${poet.data.name.pa}۔ متن حالے چڑھایا نہیں گیا۔`
   : hasText
-  ? `${d.title_en ? `${d.title_en} (${d.title})` : d.title}: ${/^[aeiou]/i.test(form.data.name.en) ? 'an' : 'a'} ${form.data.name.en.toLowerCase()} by ${poet.data.name.en}${dates ? ` (${dates})` : ''}${work ? `, from ${work.data.title_en}` : ''}. Full text in Shahmukhi${d.translation ? ' with an English translation' : ''}, with word meanings.`
+  ? `${opening ? `“${opening}”: ` : ''}${d.title_en ? `${d.title_en}, ` : ''}${/^[aeiou]/i.test(form.data.name.en) ? 'an' : 'a'} ${form.data.name.en.toLowerCase()} by ${poet.data.name.en}${dates ? ` (${dates})` : ''}${work ? `, from ${work.data.title_en}` : ''}. Full text in Shahmukhi${d.translation ? ' with an English translation' : ''}, with word meanings.`
   : `${form.data.name.en} by ${poet.data.name.en}. Text not yet entered.`;
 // The poem itself, as text answer engines can quote (capped so very long parts stay light).
 const site = Astro.site!;
@@ -107,7 +112,7 @@ const crumbs: Crumb[] = [
 const stanzaNo = d.verses.map((v, i) => (v.refrain ? 0 : d.verses.slice(0, i + 1).filter((x) => !x.refrain).length));
 const num = (n: number) => (en ? String(n) : paDigits(n));
 ---
-<Base title={pageTitle} description={description} type="article" jsonLd={jsonLd} crumbs={crumbs} noindex={!hasText} preloadNastaliq>
+<Base title={pageTitle} description={description} type="article" jsonLd={jsonLd} crumbs={crumbs} noindex={!hasText || narrativePart} canonicalPath={en ? undefined : `/poems/${poem.id}`} noAlternates preloadNastaliq>
   <article class="poem" data-pagefind-body={indexed || undefined} data-pagefind-filter="type:poem" data-pagefind-meta={`title:${d.title}${en && d.title_en ? ` · ${d.title_en}` : ''}`}>
     {en && <meta data-pagefind-meta="pa[content]" content={d.title} />}
     {work && d.work && (
