@@ -7,7 +7,7 @@ import { execSync } from 'node:child_process';
 // SEO audit 2026-12-20 (Google crawled ~3,000 pages and indexed under 100). The sitemap lists only pages with
 // content of their own: a /pa poem repeats its English twin's Shahmukhi text (it points there as canonical),
 // and a stanza of a qissa, var, jangnama or baran maah is read on its work's page (it is noindex).
-const front = (f) => readFileSync(f, 'utf8').split(/^---$/m)[1] ?? '';
+const front = (/** @type {string} */ f) => readFileSync(f, 'utf8').split(/^---$/m)[1] ?? '';
 const narrativeWorks = new Set(readdirSync('src/content/works').filter((f) => f.endsWith('.md')).filter((f) => {
   const fm = front(`src/content/works/${f}`);
   return /^kind: qissa$/m.test(fm) || /^form: (var|jangnama|baran-maah)$/m.test(fm);
@@ -26,7 +26,7 @@ try {
     else if (line && !lastmod.has(line)) lastmod.set(line, date);
   }
 } catch { /* no git: no lastmod */ }
-const fileOf = (path) => {
+const fileOf = (/** @type {string} */ path) => {
   const m = /^\/(?:pa\/)?(poets|works|poems|dictionary|proverbs|forms)\/([^/]+)$/.exec(path);
   if (!m) return null;
   const dir = `src/content/${m[1]}`;
