@@ -1,7 +1,7 @@
 /**
  * The reel format of 2026-12-21 (owner: "rebuild the reel format"), made for reach:
  *  - hook first: the clip opens on a sung line at second 0, no title card;
- *  - each line on its own screen, in three layers: Shahmukhi (large, lit up word-run by word-run as it is
+ *  - each line on its own screen, in three layers: Shahmukhi (large, the whole line lit while it is
  *    sung), Roman Punjabi, and a short English meaning;
  *  - motion all through: a slow zoom and a slowly turning rosette behind the text, lines sliding in;
  *  - a hook line at the top for the first seconds ("Bulleh Shah wrote this over 250 years ago"), then the poet;
@@ -133,8 +133,9 @@ window.frame = (t) => {
     const op = i === cur ? inT : (i === cur - 1 ? 1 - outT : 0);
     ln.style.opacity = op.toFixed(3);
     ln.style.transform = 'translateY(' + (i === cur ? 40 * (1 - inT) : -40 * outT).toFixed(1) + 'px)';
-    const p = Math.max(0, Math.min(1, (t - T[i].t) / Math.max(0.8, T[i].end - T[i].t - 0.2)));
-    ln._parts.forEach(({ w, a, b }) => { const q = Math.max(0, Math.min(1, (p - a) / (b - a))); w.style.clipPath = 'inset(0 0 0 ' + ((1 - q) * 100).toFixed(2) + '%)'; });
+    // The line being sung is lit as a whole (owner, 2026-12-21: no left-to-right fill).
+    const lit = ease((t - T[i].t) / 0.3).toFixed(3);
+    ln._parts.forEach(({ w }) => { w.style.opacity = lit; });
   });
   const e = ease((t - CARD_AT) / 0.5);
   $('#end').style.display = e > 0 ? 'flex' : 'none'; $('#end').style.opacity = e;
