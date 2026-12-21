@@ -15,7 +15,7 @@ import { get, update, json, mediaPath, deleteMedia, suggestCaption, youtubeTitle
 const IG_ID = '17841424496735616';
 
 async function toYouTube(p, caption) {
-  // Owner rule 2026-12-19: never the sung recording on YouTube; the same kalam over our own symphony instead.
+  // The same sung reel as Instagram (owner 2026-12-21). needsYouTubeCut() is false now; kept for a symphony-only post.
   let file = mediaPath(p.id, 'video.mp4');
   if (needsYouTubeCut(p)) {
     file = mediaPath(p.id, 'video-yt.mp4');

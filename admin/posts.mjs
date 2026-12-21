@@ -28,13 +28,16 @@ try { db.exec('alter table post add column sung text'); } catch { /* already the
 // A reel that follows the singer's own order (refrains, repeats, verses out of order): JSON
 // [{ t, text, verse, refrain }] with t in seconds from the start of the video, text as sung.
 try { db.exec('alter table post add column script text'); } catch { /* already there */ }
+// The reel's opening line at the top (2026-12-21 format); empty means "<poet> wrote this N years ago".
+try { db.exec('alter table post add column hook text'); } catch { /* already there */ }
 
 /** The script's lines in time order, or null when the post is timed per poem line instead. */
 export function scriptLines(p, duration) {
   const s = json(p.script, null);
   if (!Array.isArray(s) || !s.length) return null;
   return s.filter((x) => Number.isFinite(x.t) && x.t >= 0 && x.t < duration - 1 && String(x.text ?? '').trim())
-    .sort((a, b) => a.t - b.t).map((x) => ({ text: String(x.text).trim(), verse: Number(x.verse) || 0, refrain: Boolean(x.refrain), t: x.t }));
+    .sort((a, b) => a.t - b.t).map((x) => ({ text: String(x.text).trim(), verse: Number(x.verse) || 0, refrain: Boolean(x.refrain), t: x.t,
+      roman: String(x.roman ?? '').trim(), en: String(x.en ?? '').trim() }));
 }
 
 /** A new post for a poem in the archive. */
@@ -72,7 +75,7 @@ export function poem(slug) {
   const form = front(join(REPO, 'src/content/forms', `${p.form}.md`));
   const lines = [];
   p.verses.forEach((v, vi) => v.text.split('\n').map((t) => t.trim()).filter(Boolean).forEach((text) => lines.push({ text, verse: vi, refrain: Boolean(v.refrain) })));
-  return { slug, title: p.title, poet: p.poet, poetPa: poet.name.pa, poetEn: poet.name.en, formPa: form.name.pa, formEn: form.name.en, lines, sourceBook: p.source?.book ?? '' };
+  return { slug, title: p.title, titleEn: p.title_en ?? '', died: String(poet.died ?? ''), poet: p.poet, poetPa: poet.name.pa, poetEn: poet.name.en, formPa: form.name.pa, formEn: form.name.en, lines, sourceBook: p.source?.book ?? '' };
 }
 
 export function seed() {
@@ -143,15 +146,27 @@ export function makeSymphony(id) {
 }
 
 /** The suggested caption: short, plain, no verses. */
+/** The Roman title people search for ("Meri Bukkal De Vich Chor"), from the poem's title_en. */
+const romanTitle = (p) => { try { return poem(p.poem).titleEn || ''; } catch { return ''; } };
+
+/**
+ * The suggested caption: short and plain, no verses. Since 2026-12-21 it opens with the Roman title (what people
+ * type into Instagram/YouTube search) and asks for a comment (comments lift reach more than likes).
+ */
 export function suggestCaption(p) {
   const tag = p.poet_en.replace(/[^A-Za-z]/g, '');
-  if (p.note === 'symphony') return [`Kalam of Sufi poet: ${p.poet_en}`, 'Music: an original soft symphony, made for punjabii.net', '', `#Punjabi #SufiKalam #${tag} #PunjabiPoetry`].join('\n');
-  return [`Kalam of Sufi poet: ${p.poet_en}`, /^AI\b/i.test(p.singer) ? 'Voice: AI-generated in the style of a Sufi kafi. Not a real singer.' : p.singer ? `Sung in the melodious voice of legendary artist: ${p.singer}` : '', '', `#Punjabi #SufiKalam #${tag}${/^AI\b/i.test(p.singer) ? ' #AIvoice' : ''}`].filter((x, i) => x || i === 2).join('\n');
+  const head = romanTitle(p) ? `${romanTitle(p)} | ${p.title}` : '';
+  const ask = 'Which line stays with you? Tell us in the comments.';
+  if (p.note === 'symphony') return [head, `Kalam of Sufi poet: ${p.poet_en}`, 'Music: an original soft symphony, made for punjabii.net', '', ask, '', `#Punjabi #SufiKalam #${tag} #SufiPoetry`].filter((x, i, a) => x || (i && a[i - 1])).join('\n');
+  const ai = /^AI\b/i.test(p.singer);
+  return [head, `Kalam of Sufi poet: ${p.poet_en}`, ai ? 'Voice: AI-generated in the style of a Sufi kafi. Not a real singer.' : p.singer ? `Sung in the melodious voice of legendary artist: ${p.singer}` : '', '', ask, '', `#Punjabi #SufiKalam #${tag} #SufiPoetry${ai ? ' #AIvoice' : ''}`].filter((x, i, a) => x || (i && a[i - 1])).join('\n');
 }
 
 export function youtubeTitle(p) {
   const tail = ` · ${p.poet_en} #Shorts`;
-  let title = p.title;
+  const roman = romanTitle(p);
+  let title = roman ? `${roman} | ${p.title}` : p.title;
+  if (title.length + tail.length > 100) title = p.title;
   if (title.length + tail.length > 100) title = title.slice(0, 100 - tail.length - 1).replace(/\s+\S*$/, '') + '…';
   return title + tail;
 }

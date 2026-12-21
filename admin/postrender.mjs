@@ -10,15 +10,16 @@ import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { REPO } from './config.mjs';
 import { db } from './db.mjs';
+import { renderReel, defaultHook } from './reelv2.mjs';
 import { poem, get, update, json, mediaPath, postDir, FFMPEG, cleanTimings, MAX_SECONDS, reelLines, scriptLines, ensureDir } from './posts.mjs';
 
 const require = createRequire(join(homedir(), '.local/tools/'));
 const { chromium } = require('playwright-core');
 const FPS = 30, FADE = 0.4, PER_PAGE = 5;
-const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+export const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const font = (f) => `url(data:font/woff2;base64,${readFileSync(join(REPO, 'public/fonts', f)).toString('base64')})`;
 // The pen nib and ink drop (social/instagram/profile/logo/logo-light.svg), on the reel's paper with no background square.
-const LOGO = (size) => `<svg width="${size}" height="${size}" viewBox="0 0 200 200"><g transform="translate(10.62 26.1) scale(0.7635)"><g transform="translate(10 -12) rotate(40 100 100)"><path d="M80 26 H120 V40 C121 60 126 76 124 92 C121 114 110 132 100 152 C90 132 79 114 76 92 C74 76 79 60 80 40 Z" fill="#1d1b18"/><rect x="80" y="40" width="40" height="3.2" fill="#f6f3ec"/><path d="M100 98 V150" stroke="#f6f3ec" stroke-width="3.2" stroke-linecap="round"/><circle cx="100" cy="94" r="6.5" fill="#f6f3ec"/></g><path d="M76 140 C82 151 88 158 88 166 A12 12 0 0 1 64 166 C64 158 70 151 76 140 Z" fill="#e0a72e"/></g></svg>`;
+export const LOGO = (size) => `<svg width="${size}" height="${size}" viewBox="0 0 200 200"><g transform="translate(10.62 26.1) scale(0.7635)"><g transform="translate(10 -12) rotate(40 100 100)"><path d="M80 26 H120 V40 C121 60 126 76 124 92 C121 114 110 132 100 152 C90 132 79 114 76 92 C74 76 79 60 80 40 Z" fill="#1d1b18"/><rect x="80" y="40" width="40" height="3.2" fill="#f6f3ec"/><path d="M100 98 V150" stroke="#f6f3ec" stroke-width="3.2" stroke-linecap="round"/><circle cx="100" cy="94" r="6.5" fill="#f6f3ec"/></g><path d="M76 140 C82 151 88 158 88 166 A12 12 0 0 1 64 166 C64 158 70 151 76 140 Z" fill="#e0a72e"/></g></svg>`;
 
 // Where to find us, for the end card: the accounts as the dashboard last read them.
 const fact = (k) => { try { return JSON.parse(db.prepare('select value from fact where key = ?').get(k)?.value ?? 'null'); } catch { return null; } };
@@ -26,7 +27,7 @@ const IG_ICON = `<svg width="54" height="54" viewBox="0 0 24 24" fill="none" str
 const YT_ICON = `<svg width="60" height="54" viewBox="0 0 26 24"><rect x="1" y="4" width="24" height="16" rx="5" fill="#855c00"/><path d="M10.5 8.5v7l6-3.5z" fill="#f6f3ec"/></svg>`;
 
 // The paper every frame sits on (fonts, page colour, grain, border).
-const PAPER_CSS = () => `@font-face{font-family:N;src:${font('nastaliq-core.woff2')}}@font-face{font-family:N;src:${font('nastaliq-ext.woff2')}}
+export const PAPER_CSS = () => `@font-face{font-family:N;src:${font('nastaliq-core.woff2')}}@font-face{font-family:N;src:${font('nastaliq-ext.woff2')}}
 @font-face{font-family:S;src:${font('serif-core.woff2')};font-weight:400 700}@font-face{font-family:S;src:${font('serif-ext.woff2')};font-weight:400 700}
 *{margin:0;box-sizing:border-box}
 body{width:1080px;height:1920px;overflow:hidden;background:#f6f3ec;color:#23211d;font-family:N;position:relative}
@@ -35,13 +36,13 @@ body{width:1080px;height:1920px;overflow:hidden;background:#f6f3ec;color:#23211d
 .border{position:absolute;inset:44px;border:1.5px solid rgba(133,92,0,.28)}
 .border::after{content:"";position:absolute;inset:10px;border:1px solid rgba(133,92,0,.14)}
 `;
-const SCENE_CSS = `.scene{position:absolute;inset:44px;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center}`;
-const PAPER_HTML = `<div class="paper"></div>
+export const SCENE_CSS = `.scene{position:absolute;inset:44px;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center}`;
+export const PAPER_HTML = `<div class="paper"></div>
 <svg class="grain" width="1080" height="1920"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .35  0 0 0 0 .3  0 0 0 .5 0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
 <div class="border"></div>
 `;
 // The closing card: who we are, then where to follow us (owner request 2026-12-20: ask viewers to follow and subscribe).
-const END_CSS = `.end .name{direction:ltr;font:600 80px S;color:#23211d;margin-top:30px}
+export const END_CSS = `.end .name{direction:ltr;font:600 80px S;color:#23211d;margin-top:30px}
 .end .hook{font-size:60px;line-height:1.9;margin-top:24px}
 .end .hen{direction:ltr;font:400 38px S;color:#77736b}
 .end .cta{font-size:62px;line-height:1.75;color:#855c00;margin-top:50px}
@@ -50,7 +51,7 @@ const END_CSS = `.end .name{direction:ltr;font:600 80px S;color:#23211d;margin-t
 .end .acc div{display:flex;align-items:center;gap:26px;font:600 44px S;color:#23211d}
 .end .acc span{text-align:left}
 .end .acc small{font:400 30px S;color:#77736b;display:block}`;
-function endCard() {
+export function endCard() {
   const ig = { username: 'punjabi_poetry_sanjhi', ...fact('ig.account') }, yt = { title: 'Punjabi-Hub', ...fact('yt.channel') };
   return `<div class="scene end" id="end">${LOGO(200)}<div class="name">punjabii.net</div><div class="hen">to help you read Punjabi poetry</div>
 <div class="cta">ساڈے نال جُڑے رہو<br>فالو تے سبسکرائب کرو</div><div class="cen">Follow &amp; Subscribe</div>
@@ -103,17 +104,20 @@ export async function renderPost(id) {
     const times = cleanTimings(json(p.timings, []), src.lines.length, D);
     return reelLines(p, src).map((l, i) => ({ ...l, t: times[i] })).filter((l) => l.t != null);
   })();
-  const r = await renderVideo(p, src, { timed, D, audio: p.tap ? null : p.audio, from: p.a_from ?? 0, cardAt: p.card_at, out: mediaPath(id, 'video.mp4') });
+  // The reel format of 2026-12-21 (admin/reelv2.mjs): one line per screen, lit as sung, Roman and English under it.
+  const lastStart = timed.at(-1)?.t ?? 0;
+  const cardAt = p.card_at > lastStart + 1 && p.card_at < D - 1 ? p.card_at : Math.max(lastStart + 3, D - 3);
+  const r = await renderReel({ src, lines: timed, D, cardAt, audio: p.tap ? null : p.audio, from: p.a_from ?? 0, hook: p.hook || defaultHook(src), out: mediaPath(id, 'video.mp4') });
   update(id, { video: mediaPath(id, 'video.mp4'), video_secs: D, status: 'draft', error: null });
   if (needsYouTubeCut(p)) await renderYouTubeCut(id);
   return r;
 }
 
 /**
- * Owner rule 2026-12-19: YouTube never gets the sung recording. It gets the same kalam, the same lines, over an
- * original soft symphony (admin/symphony.py). Each line once, in the order it is first sung.
+ * YouTube gets the same sung reel as Instagram (owner, 2026-12-21: the sung Shorts get 3-6x the views of the
+ * symphony ones). The symphony cut below (rule of 2026-12-19, now retired) stays available but is not used.
  */
-export const needsYouTubeCut = (p) => p.note !== 'symphony' && json(p.platforms, []).includes('youtube');
+export const needsYouTubeCut = () => false;
 export async function renderYouTubeCut(id) {
   const p = get(id);
   const src = poem(p.poem);

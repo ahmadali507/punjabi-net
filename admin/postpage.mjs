@@ -27,7 +27,7 @@ function list() {
   return [
     head('Post to YouTube and Instagram', 'One short video a day: a poem in our look, each line arriving as it is sung, with the audio you choose.'),
     wait > 0 ? callout('One post a day', `<p>The last post went out recently. The next one can go in about ${wait.toFixed(0)} hour${wait.toFixed(0) === '1' ? '' : 's'}.</p>`) : '',
-    sectionHead('Reels', 'One goes out each evening, oldest approved first: 6–7 pm (PKT) for four days, then 8–9 pm, then 10–11 pm, then back to 6 pm. YouTube gets the same lines over our own symphony, never the singing. Open one to watch it, change the caption, or hold it back.'),
+    sectionHead('Reels', 'One goes out each evening, oldest approved first: 6–7 pm (PKT) for four days, then 8–9 pm, then 10–11 pm, then back to 6 pm. YouTube and Instagram get the same sung reel. Open one to watch it, change the caption, or hold it back.'),
     `<ul class="postlist">${cards}</ul>`,
   ].join('\n');
 }
