@@ -26,6 +26,19 @@ export const ids = {
 };
 
 /** A year schema.org can read ("1542"), or nothing for "c. 1173", "1757?" or "12th century". */
+/**
+ * A meta description of a useful length: search engines (Bing flags it) want about 120–160 characters.
+ * Adds the extra sentences, in order, while the text is under 120 and the next one still fits in 160.
+ */
+export function fillDescription(base: string, extras: string[], min = 120, max = 160): string {
+  let s = base.trim();
+  for (const x of extras) {
+    if (s.length >= min) break;
+    if (x && s.length + 1 + x.length <= max) s += ` ${x}`;
+  }
+  return s;
+}
+
 export const plainYear = (d?: string) => (d && /^\d{3,4}$/.test(d) ? d : undefined);
 
 /** Drop undefined, null, empty strings and empty arrays, so the JSON stays clean. */

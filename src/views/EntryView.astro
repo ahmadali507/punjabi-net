@@ -8,7 +8,7 @@ import { asLocale, localePath, t, PA_LANG } from '~/i18n';
 import { DIALECT_PA } from '~/lib/pa';
 import { firstLetter, getPoets, getWorks, linesUsingEntry, type Entry } from '~/lib/content';
 import type { UIKey } from '~/i18n/ui';
-import { abs, ids } from '~/lib/seo';
+import { fillDescription, abs, ids } from '~/lib/seo';
 import '~/styles/lists.css';
 import '~/styles/dictionary.css';
 
@@ -45,7 +45,8 @@ const posName = t(locale, `pos.${d.pos}` as UIKey).toLowerCase();
 const meanings = d.senses.join('; ');
 const offers = ['Shahmukhi spelling', 'pronunciation', d.examples.length ? 'examples' : '', total ? `lines from ${total.toLocaleString('en-US')} ${total === 1 ? 'poem' : 'poems'} that use it` : ''].filter(Boolean);
 const description = en
-  ? `Meaning of ${plain} (${d.headword}) in Punjabi: ${meanings}${/[.?!]$/.test(meanings) ? '' : '.'} ${cap(posName)}${d.gender ? `, ${t(locale, `gender.${d.gender}` as UIKey)}` : ''}. ${offers.slice(0, -1).join(', ')} and ${offers[offers.length - 1]}.`
+  ? fillDescription(`Meaning of ${plain} (${d.headword}) in Punjabi: ${meanings}${/[.?!]$/.test(meanings) ? '' : '.'} ${cap(posName)}${d.gender ? `, ${t(locale, `gender.${d.gender}` as UIKey)}` : ''}. ${offers.slice(0, -1).join(', ')} and ${offers[offers.length - 1]}.`, [
+      'From the punjabii.net Punjabi–English dictionary.', `Based on Bhai Maya Singh’s Panjabi Dictionary (1895).`])
   : `${d.headword}: ${d.definition_pa ?? ''}`;
 const site = Astro.site!;
 const jsonLd = {

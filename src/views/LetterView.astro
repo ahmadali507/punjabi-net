@@ -1,6 +1,7 @@
 ---
 /** /dictionary/letter/{x}: every headword under one letter. */
 import Base from '~/layouts/Base.astro';
+import { fillDescription } from '~/lib/seo';
 import Pa from '~/components/Pa.astro';
 import T from '~/components/T.astro';
 import { asLocale, localePath, t, tf } from '~/i18n';
@@ -12,9 +13,10 @@ import '~/styles/dictionary.css';
 interface Props { letter: string }
 const { letter } = Astro.props;
 const locale = asLocale(Astro.currentLocale);
+const en = locale === 'en';
 const entries = (await getEntries()).filter((e) => firstLetter(e.data.headword) === letter);
 ---
-<Base title={`${t(locale, 'nav.dictionary')}: ${letter}`} description={`Punjabi words beginning with ${letter}.`}>
+<Base title={`${t(locale, 'nav.dictionary')}: ${letter}`} description={en ? fillDescription(`Punjabi words beginning with ${letter}: ${entries.length.toLocaleString('en')} ${entries.length === 1 ? 'entry' : 'entries'} in Shahmukhi, with pronunciation and English meanings.`, ['From the punjabii.net Punjabi–English dictionary, based on Bhai Maya Singh’s Panjabi Dictionary (1895).', 'Based on Bhai Maya Singh’s Panjabi Dictionary (1895).']) : `${letter} نال شروع ہون والے پنجابی لفظ، اوہناں دے معنیاں نال۔`}>
   <section class="column section">
     <p class="eyebrow"><a href={localePath(locale, '/dictionary')}><T k="nav.dictionary" /></a></p>
     <header class="letter-head">

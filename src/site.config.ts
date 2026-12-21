@@ -20,5 +20,5 @@ export const SITE = {
   tagline: 'Punjabi poetry in Shahmukhi',
   taglinePa: 'شاہ مکھی وچ پنجابی شاعری',
   description: 'A non-commercial archive of Punjabi poetry, poets, proverbs and vocabulary, in Shahmukhi.',
-  descriptionPa: 'پنجابی شاعری، شاعراں، اکھاناں تے لفظاں دا غیر تجارتی ذخیرہ، شاہ مکھی وچ۔',
+  descriptionPa: 'پنجابی شاعری، شاعراں، اکھاناں تے لفظاں دا غیر تجارتی ذخیرہ، شاہ مکھی وچ: بابا فرید، شاہ حسین، بلھے شاہ، سلطان باہو تے وارث شاہ دا پورا کلام، معنیاں نال۔',
 };

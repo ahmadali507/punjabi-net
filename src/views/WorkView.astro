@@ -14,7 +14,7 @@ import { asLocale, localePath, t, PA_LANG } from '~/i18n';
 import type { UIKey } from '~/i18n/ui';
 import { lifespanPa } from '~/lib/pa';
 import { chaptersOf, lifespan, openingLines, paDigits, poemsOfWork, worksByPoet, type Work } from '~/lib/content';
-import { abs, ids } from '~/lib/seo';
+import { abs, ids, fillDescription } from '~/lib/seo';
 import '~/styles/reader.css';
 import '~/styles/work.css';
 
@@ -51,7 +51,7 @@ const unit = collection ? 'poems' : 'parts';
 // Punjabi summaries open with the work's own first lines, verbatim, as Punjabi poem pages do.
 const opening = en ? '' : openingLines(parts.flatMap((p) => p.data.verses));
 const description = en
-  ? `${nameEn}${byEn}${dates ? ` (${dates})` : ''}: the complete ${t(locale, `work.kind.${d.kind}` as UIKey).toLowerCase()} in Shahmukhi, ${parts.length === 1 ? 'the whole text' : `all ${parts.length} ${unit}`} on one page, with word meanings.`
+  ? fillDescription(`${nameEn}${byEn}${dates ? ` (${dates})` : ''}: the complete ${t(locale, `work.kind.${d.kind}` as UIKey).toLowerCase()} in Shahmukhi, ${parts.length === 1 ? 'the whole text' : `all ${parts.length} ${unit}`} on one page, with word meanings.`, ['Free to read online, in Nastaliq script.'])
   : `${opening ? `${opening} — ` : ''}${d.title}، ${poet.data.name.pa} دا پورا ${form.data.name.pa}۔`;
 const site = Astro.site!;
 const jsonLd = {

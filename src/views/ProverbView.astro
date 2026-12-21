@@ -7,7 +7,7 @@ import Source from '~/components/Source.astro';
 import { asLocale, localePath, t, tf } from '~/i18n';
 import { getProverbs, type Proverb } from '~/lib/content';
 import { TOPIC_PA } from '~/lib/pa';
-import { abs } from '~/lib/seo';
+import { abs, fillDescription } from '~/lib/seo';
 import '~/styles/lists.css';
 import '~/styles/reader.css';
 
@@ -25,7 +25,8 @@ const en = locale === 'en';
 const literal = d.literal_en.replace(/\s+/g, ' ').replace(/[\s,;:]+$/, '');
 const title = en ? literal : d.text;
 const description = en
-  ? `Punjabi proverb ${d.text.replace(/\s+/g, ' ')}${d.romanized ? ` (${d.romanized.replace(/\s+/g, ' ')})` : ''}: “${literal}”${d.meaning_en ? `. Meaning: ${d.meaning_en.replace(/\s+/g, ' ')}` : ''}`
+  ? fillDescription(`Punjabi proverb ${d.text.replace(/\s+/g, ' ')}${d.romanized ? ` (${d.romanized.replace(/\s+/g, ' ')})` : ''}: “${literal}”${d.meaning_en ? `. Meaning: ${d.meaning_en.replace(/\s+/g, ' ')}` : /[.?!]$/.test(literal) ? '' : '.'}`, [
+      'With its literal translation and its meaning in use.', 'A Punjabi saying explained.'])
   : (d.meaning_pa ?? d.text);
 const site = Astro.site!;
 const jsonLd = {

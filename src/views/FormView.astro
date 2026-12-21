@@ -7,7 +7,7 @@ import PoemRow from '~/components/PoemRow.astro';
 import Source from '~/components/Source.astro';
 import { render } from 'astro:content';
 import { asLocale, localePath, t } from '~/i18n';
-import { abs } from '~/lib/seo';
+import { abs, fillDescription } from '~/lib/seo';
 import { getForms, getPoems, getPoets, type Form } from '~/lib/content';
 import '~/styles/lists.css';
 import '~/styles/reader.css';
@@ -21,6 +21,15 @@ const { Content } = await render(form);
 const [poems, poets, forms] = await Promise.all([getPoems(), getPoets(), getForms()]);
 const poetById = new Map(poets.map((p) => [p.id, p]));
 const inForm = poems.filter((p) => p.data.form.id === form.id);
+// The form's own definition, then how many poems of it the archive holds and by whom (Bing: descriptions too short).
+const byPoet = new Map<string, number>();
+for (const p of inForm) byPoet.set(p.data.poet.id, (byPoet.get(p.data.poet.id) ?? 0) + 1);
+const topPoets = [...byPoet.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([id]) => poetById.get(id)?.data.name.en).filter(Boolean);
+const formDescription = fillDescription(d.description, [
+  inForm.length ? `Read ${inForm.length.toLocaleString('en')} ${d.name.en.toLowerCase()} poems in Shahmukhi${topPoets.length ? ` by ${topPoets.length > 1 ? `${topPoets.slice(0, -1).join(', ')} and ${topPoets.at(-1)}` : topPoets[0]}` : ''}.` : '',
+  inForm.length ? `Read ${inForm.length.toLocaleString('en')} examples in Shahmukhi.` : '',
+  'Examples in Shahmukhi, with word meanings.',
+]);
 const site = Astro.site!;
 const jsonLd = {
   '@type': 'DefinedTerm',
@@ -36,7 +45,7 @@ const crumbs = [
   { name: en ? d.name.en : d.name.pa, path: localePath(locale, `/forms/${form.id}`) },
 ];
 ---
-<Base title={en ? `${d.name.en} (${d.name.pa})` : d.name.pa} description={en ? d.description : d.description_pa} type="article" jsonLd={jsonLd} crumbs={crumbs}>
+<Base title={en ? `${d.name.en} (${d.name.pa})` : d.name.pa} description={en ? formDescription : d.description_pa} type="article" jsonLd={jsonLd} crumbs={crumbs}>
   <article class="column section" data-pagefind-body={en || undefined} data-pagefind-filter="type:form" data-pagefind-meta={`title:${en ? `${d.name.en} · ${d.name.pa}` : d.name.pa}`}>
     {en && <meta data-pagefind-meta="pa[content]" content={d.name.pa} />}
     <p class="eyebrow"><a href={localePath(locale, '/forms')}><T k="nav.forms" /></a></p>
