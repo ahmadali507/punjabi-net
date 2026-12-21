@@ -1,8 +1,9 @@
 [Unit]
-Description=punjabii.net admin: daily posting slot, 3 pm Pakistan time (10:00 UTC)
+Description=punjabii.net admin: evening posting window, Pakistan time (6-7, 8-9 or 10-11 pm, moving every 4 days)
 
 [Timer]
-OnCalendar=*-*-* 10:00:00 UTC
+OnCalendar=*-*-* 13..18:00/5:00 UTC
+AccuracySec=30s
 
 [Install]
 WantedBy=timers.target

@@ -1,5 +1,5 @@
 [Unit]
-Description=punjabii.net admin: post the next approved Short/Reel (daily 3 pm PKT)
+Description=punjabii.net admin: post the next approved Short/Reel in the evening window
 
 [Service]
 Type=oneshot

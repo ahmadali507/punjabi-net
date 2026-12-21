@@ -53,3 +53,10 @@ if (queue.length) {
     spawn('systemctl', ['--user', 'start', '--no-block', 'pn-autopilot.service'], { stdio: 'ignore' });
   }
 }
+
+// Reels the owner picked on the Post tab: start the reel maker (it makes them one at a time and quits).
+import('./picks.mjs').then(({ seedPicks }) => {
+  seedPicks();
+  if (db.prepare("select 1 from reel_pick where status = 'chosen'").get())
+    spawn('systemctl', ['--user', 'start', '--no-block', 'pn-reelmaker.service'], { stdio: 'ignore' });
+});

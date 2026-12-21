@@ -2,8 +2,10 @@
 import { esc, num, head, panel, callout, dateTime, status } from './ui.mjs';
 import { ZONE_LABEL } from './ui.mjs';
 import { sectionHead } from './searchpage.mjs';
-import { seed, all, get, poem, step, json, suggestCaption, cleanTimings, waitHours, MAX_SECONDS, youtubeTitle, reelLines, hasYtCut } from './posts.mjs';
+import { seed, all, get, poem, step, json, suggestCaption, cleanTimings, waitHours, MAX_SECONDS, youtubeTitle, reelLines, hasYtCut, reelKind } from './posts.mjs';
 import { connection } from './db.mjs';
+import { seedPicks, picks } from './picks.mjs';
+import { upcoming } from './postschedule.mjs';
 
 const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
 const STEP = {
@@ -12,10 +14,48 @@ const STEP = {
 };
 const form = (action, id, label, { cls = 'btn', extra = '' } = {}) => `<form method="post" action="/post/act" class="inline"><input type="hidden" name="action" value="${action}"><input type="hidden" name="id" value="${id}">${extra}<button class="${cls}" type="submit">${esc(label)}</button></form>`;
 
+
+const KIND = { song: 'Sung kalam', story: 'Folk tale' };
+const PKT_DAY = (ms) => new Date(ms).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Asia/Karachi' });
+const PKT_TIME = (ms) => new Date(ms).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Karachi' });
+
+function schedulePanel() {
+  const rows = upcoming(4).map((u) => `<tr><td>${esc(PKT_DAY(u.at))}</td><td>${esc(PKT_TIME(u.at))}${u.pinned ? ' <small>(your time)</small>' : ''}</td><td>${esc(KIND[u.kind])}</td>
+<td>${u.post ? `<a href="/post?id=${u.post.id}" dir="auto">${esc(u.post.title)}</a>` : `${status('warn')} <span>nothing approved yet — <a href="#picks">pick one</a> or approve a made one</span>`}</td></tr>`).join('');
+  return panel('Coming up', `<div class="scroll"><table class="sched"><thead><tr><th>Day</th><th>Time (PKT)</th><th>Kind</th><th>Reel</th></tr></thead><tbody>${rows}</tbody></table></div>
+<p class="quiet">If a turn has no approved reel of its kind, nothing is posted that day.</p>`);
+}
+
+const PICK_STATE = { open: '', chosen: ['warn', 'picked: waiting for the reel maker'], making: ['warn', 'being made now (30–90 min)'], made: ['ok', 'made: watch and approve it below'], failed: ['error', 'could not be made'] };
+function pickCard(k) {
+  const st = PICK_STATE[k.status];
+  const act = (action, label, cls = 'btn') => `<form method="post" action="/post/pick" class="inline"><input type="hidden" name="id" value="${k.id}"><input type="hidden" name="action" value="${action}"><button class="${cls}" type="submit">${esc(label)}</button></form>`;
+  const buttons = k.status === 'open' || k.status === 'failed'
+    ? `<form method="post" action="/post/pick" class="pick-form"><input type="hidden" name="id" value="${k.id}"><input type="hidden" name="action" value="choose"><input type="text" name="note" placeholder="Note for the maker (optional)" aria-label="Note for the maker"><button class="btn primary" type="submit">${k.status === 'failed' ? 'Try again' : 'Make this reel'}</button></form>${act('drop', 'Not this one')}`
+    : k.status === 'chosen' ? act('cancel', 'Cancel') : k.status === 'made' && k.post_id ? `<a class="btn primary" href="/post?id=${k.post_id}">Watch and approve</a>` : '';
+  return `<li class="pickcard"><div class="pc-title">${esc(k.title)} <span dir="rtl" lang="pnb">${esc(k.title_pa)}</span></div>
+<div class="pc-meta">${esc(k.poet)} · ${esc(k.singer)}</div><p>${esc(k.pitch)}</p>
+${st ? `<p>${status(st[0])} <span>${esc(st[1])}</span></p>` : ''}${k.note && k.status !== 'open' ? `<p class="quiet">${esc(k.note)}</p>` : ''}
+<div class="row">${buttons}</div></li>`;
+}
+
+function picksPanel() {
+  seedPicks();
+  const col = (kind, blurb) => { const list = picks(kind).filter((k) => k.status !== 'made' || !all().some((p) => p.id === k.post_id && p.status === 'posted')); return `<div><h3>${esc(KIND[kind])}s</h3><p class="quiet">${blurb}</p><ul class="picklist">${list.map(pickCard).join('')}</ul></div>`; };
+  return `<section class="panel" id="picks"><div class="panel-head"><h2>Pick the next reels</h2><span class="note">You choose; I make it and put it here for you to approve</span></div>
+<div class="pickcols">${col('song', 'A famous kalam in the singer’s own recording, about a minute, with Roman and English under each line.')}${col('story', 'The narrator tells the tale; the real song comes up on its key lines; drawn scenes.')}</div></section>`;
+}
+
 function list() {
   const rows = all();
   const wait = waitHours();
   const cards = rows.map((p) => {
+    if (reelKind(p) === 'story') {
+      const [st, word] = STEP[step(p)] ?? ['off', p.status];
+      return `<li class="postcard"><div class="pc-main"><div class="pc-title" dir="auto">${esc(p.title)}</div>
+<div class="pc-meta">Folk tale · narrated, with the song${p.post_at ? ` · set for ${esc(dateTime(p.post_at))} ${ZONE_LABEL}` : ''}</div></div>
+<div class="pc-side">${status(st)} <span>${esc(word)}</span>${p.posted_at ? `<small>${esc(dateTime(p.posted_at))} ${ZONE_LABEL}</small>` : ''}<a class="btn${step(p) === 'posted' ? '' : ' primary'}" href="/post?id=${p.id}">${step(p) === 'posted' ? 'View' : 'Open'}</a></div></li>`;
+    }
     let src; try { src = poem(p.poem); } catch { return ''; }
     const [st, word] = STEP[step(p)] ?? ['off', p.status];
     const first = src.lines.slice(0, 2).map((l) => l.text).join(' ، ');
@@ -25,14 +65,40 @@ function list() {
 <div class="pc-side">${status(st)} <span>${esc(word)}</span>${p.posted_at ? `<small>${esc(dateTime(p.posted_at))} ${ZONE_LABEL}</small>` : ''}<a class="btn${step(p) === 'posted' ? '' : ' primary'}" href="/post?id=${p.id}">${step(p) === 'posted' ? 'View' : 'Open'}</a></div></li>`;
   }).join('');
   return [
-    head('Post to YouTube and Instagram', 'One short video a day: a poem in our look, each line arriving as it is sung, with the audio you choose.'),
-    wait > 0 ? callout('One post a day', `<p>The last post went out recently. The next one can go in about ${wait.toFixed(0)} hour${wait.toFixed(0) === '1' ? '' : 's'}.</p>`) : '',
-    sectionHead('Reels', 'One goes out each evening, oldest approved first: 6–7 pm (PKT) for four days, then 8–9 pm, then 10–11 pm, then back to 6 pm. YouTube and Instagram get the same sung reel. Open one to watch it, change the caption, or hold it back.'),
+    head('Post to YouTube and Instagram', 'One reel every two days, taking turns: a sung kalam with its meaning, then a Punjabi folk tale told with the song.'),
+    schedulePanel(),
+    picksPanel(),
+    sectionHead('Reels', 'Approved reels go out in the evening window: 6–7 pm (PKT) for four days, then 8–9 pm, then 10–11 pm, then back to 6 pm. YouTube and Instagram get the same reel. Open one to watch it, change the caption, approve it, or hold it back.'),
     `<ul class="postlist">${cards}</ul>`,
   ].join('\n');
 }
 
+function storyDetail(p) {
+  const st = step(p);
+  const results = json(p.results, {});
+  const parts = [`<p><a href="/post">← All posts</a></p>`, head(p.title, 'Folk tale · narrated, with the song')];
+  if (p.error) parts.push(callout('Something went wrong', `<p>${esc(p.error)}</p>`, 'warn'));
+  if (st === 'posted') {
+    parts.push(panel('Posted', `<ul class="cons">${Object.entries(results).map(([k, v]) => `<li>${status('ok')}<span class="name">${k === 'youtube' ? 'YouTube' : 'Instagram'}</span><small>${v.url ? `<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.url)}</a>` : esc(v.id)}</small></li>`).join('')}</ul><p class="quiet">${esc(dateTime(p.posted_at))} ${ZONE_LABEL}. The video has been deleted from the server.</p>`));
+    return parts.join('\n');
+  }
+  if (p.video) parts.push(panel('Watch', `<video controls playsinline preload="metadata" class="preview" src="/post/${p.id}/video"></video>`));
+  if (st === 'scheduled') {
+    parts.push(panel('Approved', `<p class="lede">${p.post_at ? `Set to go out ${esc(dateTime(p.post_at))} ${ZONE_LABEL}.` : 'It goes out on the next folk-tale turn.'}</p>${form('unschedule', p.id, 'Take it back out of the queue')}`));
+  } else if (p.video) {
+    parts.push(panel('Caption and approval', `<form method="post" action="/post/act" class="stack-form"><input type="hidden" name="id" value="${p.id}">
+<label for="caption">Caption (Instagram) and the top of the YouTube description</label>
+<textarea id="caption" name="caption" rows="7" dir="auto">${esc(p.caption ?? '')}</textarea>
+<p class="quiet">YouTube title: <bdi><b>${esc(`${p.title} #Shorts`.slice(0, 100))}</b></bdi></p>
+<input type="hidden" name="pf" value="youtube"><input type="hidden" name="pf" value="instagram">
+<label class="chk strong"><input type="checkbox" name="approve" value="1" required> I have watched the video and approve posting it.</label>
+<div class="row"><button class="btn" type="submit" name="action" value="caption">Save caption only</button><button class="btn primary" type="submit" name="action" value="schedule">Approve for its turn</button></div></form>`));
+  }
+  return parts.join('\n');
+}
+
 function detail(p) {
+  if (reelKind(p) === 'story') return storyDetail(p);
   const src = poem(p.poem);
   const st = step(p);
   const times = json(p.timings, []);

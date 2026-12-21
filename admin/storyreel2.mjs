@@ -15,9 +15,10 @@ import { spawn, spawnSync, execSync, execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync, rmSync, mkdtempSync } from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { FFMPEG } from './posts.mjs';
 import { PAPER_CSS, SCENE_CSS, END_CSS, endCard, LOGO, esc } from './postrender.mjs';
-import { artScene } from './storyart.mjs';
+import { artScene, registerScenes } from './storyart.mjs';
 import { SCENE_ANIM_CSS, SCENE_ANIM_JS } from './storyscenes.mjs';
 import { ART_ANIM_JS } from './storyart.mjs';
 
@@ -108,6 +109,8 @@ export function mixAudio(story, L, out) {
 }
 
 export async function renderStory2({ story, out, stills }) {
+  // A tale's own scenes: story.art lists scene modules (absolute, or relative to admin/), each exporting `scenes`.
+  for (const m of story.art ?? []) registerScenes((await import(m.startsWith('/') ? pathToFileURL(m).href : new URL(m, import.meta.url).href)).scenes);
   const L = layout(story);
   // Shots: each scene of a beat gets a wide then a close shot.
   const shots = [];

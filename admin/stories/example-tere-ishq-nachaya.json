@@ -1,0 +1,120 @@
+{
+ "title": "Tere Ishq Nachaya",
+ "label": "Tere Ishq Nachaya",
+ "credit": "Kalam: Bulleh Shah · Voice: Abida Parveen",
+ "song": "<work>/dl/song.m4a  (Abida Parveen, Tere Ishq Nachaya, SoundCloud track 171771176)",
+ "speed": 1.12,
+ "tail": 4.6,
+ "beats": [
+  {
+   "audio": "<work>/beats/n1.wav",
+   "ms": 8103,
+   "head": "Ek Sayyid, gali mein naachta hua",
+   "scenes": [
+    "gali"
+   ],
+   "ur": "قصور کا ایک سیّد زادہ... ایک دن بھری گلی میں ناچنے لگا۔ لوگ ہنسے... اور گھر والوں نے منہ موڑ لیا۔"
+  },
+  {
+   "audio": "<work>/beats/n2.wav",
+   "ms": 6884,
+   "head": "Bulleh Shah",
+   "scenes": [
+    "bulleh"
+   ],
+   "ur": "وہ بُلّھے شاہ تھے۔ اور یہ ناچ... ایک روٹھے ہوئے مرشد کو منانے کے لیے تھا۔"
+  },
+  {
+   "song": [
+    222.8,
+    231.6
+   ],
+   "lines": [
+    {
+     "at": 0,
+     "sung": "تیرے عشق نچایا، کر کے تھیّا تھیّا",
+     "roman": "Tere ishq nachaya, kar ke thaiya thaiya"
+    }
+   ],
+   "scenes": [
+    "urs"
+   ]
+  },
+  {
+   "audio": "<work>/beats/n3.wav",
+   "ms": 9357,
+   "head": "Murshid: ek Arain baghban",
+   "scenes": [
+    "garden"
+   ],
+   "ur": "اُن کے مرشد، شاہ عنایت، ذات کے ارائیں تھے... باغوں میں کام کرنے والے۔ سیّد گھرانے کو یہ رشتہ گوارا نہ تھا۔"
+  },
+  {
+   "audio": "<work>/beats/n4.wav",
+   "ms": 7256,
+   "head": "Darwaza band",
+   "scenes": [
+    "door"
+   ],
+   "ur": "کہتے ہیں، بُلّھے سے ایک بے ادبی ہو گئی... اور مرشد روٹھ گئے۔ دروازہ بند ہو گیا۔"
+  },
+  {
+   "audio": "<work>/beats/n5.wav",
+   "ms": 10019,
+   "head": "Jo koi Sayyid na karta",
+   "scenes": [
+    "lesson"
+   ],
+   "ur": "شاہ عنایت کو راگ اور رقص پسند تھا۔ تو بُلّھے نے وہ کیا، جو کوئی سیّد نہ کرتا... ایک رقاصہ سے ناچنا سیکھا۔"
+  },
+  {
+   "audio": "<work>/beats/n6.wav",
+   "ms": 8649,
+   "head": "Urs ki raat",
+   "scenes": [
+    "whirl"
+   ],
+   "ur": "پاؤں میں گھنگرو باندھے... اور عرس کی رات، مرشد کے سامنے ناچتے رہے... جب تک مرشد نے پہچان نہ لیا۔"
+  },
+  {
+   "audio": "<work>/beats/n7.wav",
+   "ms": 8568,
+   "head": "\"Bulla nahi... bhulla aan\"",
+   "scenes": [
+    "meet"
+   ],
+   "ur": "شاہ عنایت نے پوچھا: تُو بُلّھا ہے؟ جواب آیا: بُلّھا نہیں... بھُلّا ہوں۔"
+  },
+  {
+   "song": [
+    289.6,
+    304
+   ],
+   "lines": [
+    {
+     "at": 0,
+     "sung": "چھیتی آویں وے طبیبا، نئیں تے میں مر گئیاں",
+     "roman": "Chheti aavin ve tabiba, nahin te main mar gaiyan"
+    },
+    {
+     "at": 6.6,
+     "sung": "تیرے عشق نچایا، کر کے تھیّا تھیّا",
+     "roman": "Tere ishq nachaya, kar ke thaiya thaiya"
+    }
+   ],
+   "scenes": [
+    "urs",
+    "whirl"
+   ]
+  },
+  {
+   "audio": "<work>/beats/n8.wav",
+   "ms": 6873,
+   "head": "Ishq mein zaat nahi",
+   "scenes": [
+    "kasur"
+   ],
+   "ur": "صوفی کہتے ہیں: عشق میں ذات نہیں دیکھی جاتی... اَنا قربان کی جاتی ہے۔"
+  }
+ ]
+}

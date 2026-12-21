@@ -148,6 +148,12 @@ ${Array.from({ length: 5 }, (_, i) => `<g class="drift" style="--x:-${120 + i * 
 };
 
 export const ART_SCENES = Object.keys(SCENES);
+/** The drawing kit, for a tale's own scene module (admin/stories/<tale>.mjs): see admin/stories/README.md. */
+export const kit = { W, H, rnd: () => r(), lg, rg, DUSK, NIGHT, skyline, lights, lampRow, jali, rays, petals, floor, shadow, person, crowd, BULLEH, INAYAT };
+/** Add a tale's scenes, e.g. registerScenes({ 'heer-river': (u) => '…svg…' }). Names must not clash with others. */
+export function registerScenes(more) {
+  for (const [k, f] of Object.entries(more)) { if (SCENES[k]) throw new Error(`scene "${k}" already exists`); SCENES[k] = f; ART_SCENES.push(k); }
+}
 export function artScene(name, u = 0) {
   if (!SCENES[name]) throw new Error(`unknown art scene "${name}" (have: ${ART_SCENES.join(', ')})`);
   seed = 11 + u * 97;

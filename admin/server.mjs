@@ -14,6 +14,7 @@ import { layout, esc } from './ui.mjs';
 import * as pages from './pages.mjs';
 import { postPage } from './postpage.mjs';
 import * as P from './posts.mjs';
+import * as PK from './picks.mjs';
 
 const STATIC = join(ADMIN_DIR, 'static');
 const TYPES = { '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png' };
@@ -164,6 +165,18 @@ const server = createServer(async (req, res) => {
       }
       const back = form.get('back');
       return redirect(res, back && ROUTES[back] ? back : '/autopilot');
+    }
+
+    // The owner picks the next reels: "choose" sends a contender to the reel maker (requests.mjs starts it).
+    if (path === '/post/pick' && req.method === 'POST') {
+      if (!sameOrigin(req)) return send(res, 403, 'Forbidden');
+      const form = await readForm(req, 4096);
+      const k = PK.pick(form.get('id'));
+      const action = form.get('action');
+      if (k && action === 'choose' && ['open', 'failed'].includes(k.status)) PK.setPick(k.id, { status: 'chosen', chosen_at: now(), note: (form.get('note') ?? '').trim().slice(0, 400) || null });
+      if (k && action === 'cancel' && k.status === 'chosen') PK.setPick(k.id, { status: 'open', chosen_at: null });
+      if (k && action === 'drop' && ['open', 'failed'].includes(k.status)) PK.setPick(k.id, { status: 'dropped' });
+      return redirect(res, '/post#picks');
     }
 
     const pm = /^\/post\/(\d+)\/(audio|video|ytvideo)$/.exec(path);

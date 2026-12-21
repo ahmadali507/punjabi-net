@@ -1,0 +1,8 @@
+[Unit]
+Description=punjabii.net admin: send today's 100 priority pages to Bing (URL Submission API + IndexNow)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/azureuser/.t3/projects/punjabi-net
+ExecStart=/home/azureuser/.local/node/bin/node admin/bingsubmit.mjs

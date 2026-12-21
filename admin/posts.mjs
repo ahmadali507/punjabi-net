@@ -30,6 +30,11 @@ try { db.exec('alter table post add column sung text'); } catch { /* already the
 try { db.exec('alter table post add column script text'); } catch { /* already there */ }
 // The reel's opening line at the top (2026-12-21 format); empty means "<poet> wrote this N years ago".
 try { db.exec('alter table post add column hook text'); } catch { /* already there */ }
+// A fixed posting time chosen by the owner (UTC ISO), overriding the evening window and the cadence for this post.
+try { db.exec('alter table post add column post_at text'); } catch { /* already there */ }
+
+/** Two kinds of reel take turns (owner, 2026-12-21): a sung kalam, then a narrated folk tale, then a sung kalam… */
+export const reelKind = (p) => (p?.note === 'story' ? 'story' : 'song');
 
 /** The script's lines in time order, or null when the post is timed per poem line instead. */
 export function scriptLines(p, duration) {

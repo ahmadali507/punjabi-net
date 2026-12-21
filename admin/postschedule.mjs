@@ -1,16 +1,55 @@
 /**
  * The evening posting window (owner rule 2026-12-19), Pakistan time:
  * 6–7 pm for four days, then 8–9 pm for four days, then 10–11 pm for four days, then back to 6–7 pm.
- * Each day the post goes out at a different minute inside that hour. One post a day, oldest approved first.
+ * Each posting day the reel goes out at a different minute inside that hour.
+ * Cadence (owner, 2026-12-21): one reel every two days, the two kinds taking turns — a sung kalam, then a narrated
+ * folk tale, then a sung kalam… (counted from 23 Dec 2026). A post with its own time (post_at) goes out then instead.
  * Run every 5 minutes through the evening by pn-post-schedule.timer. Nothing is posted that the owner has not approved.
  */
-import { db, now, addEvent } from './db.mjs';
-import { update, waitHours, hasVideo } from './posts.mjs';
+import { db, now, addEvent, fact, setFact } from './db.mjs';
+import { update, waitHours, hasVideo, reelKind } from './posts.mjs';
 import { publishPost } from './postpublish.mjs';
 
 const PKT = 5 * 36e5;              // Pakistan is UTC+5 all year
 const CYCLE_START = Date.UTC(2026, 11, 19); // 19 Dec 2026: first day of a 6 pm block
 const STARTS = [18, 20, 22];       // the window's first hour, moving 2 h every 4 days
+export const EVERY_DAYS = 2;       // one reel every two days
+const CADENCE_FROM = '2026-12-23'; // posts before this day ran daily and do not count for the gap
+const pktDay = (iso) => new Date(Date.parse(iso) + PKT).toISOString().slice(0, 10);
+const dayDiff = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
+
+/** The last reel posted, and which kind comes next. */
+export function lastPosted() {
+  return db.prepare("select * from post where status = 'posted' order by posted_at desc limit 1").get() ?? null;
+}
+export function nextKind() {
+  const last = lastPosted();
+  return reelKind(last) === 'story' ? 'song' : 'story';
+}
+
+/** The next posting turns from today: [{ day, kind, at, post? }]. Pinned posts take their own day. */
+export function upcoming(n = 4, t = Date.now()) {
+  const queue = db.prepare("select * from post where status = 'scheduled' order by id").all().filter((p) => p.video && hasVideo(p.id));
+  const pinned = queue.filter((p) => p.post_at).sort((a, b) => a.post_at.localeCompare(b.post_at));
+  const free = queue.filter((p) => !p.post_at);
+  const last = lastPosted();
+  let kind = reelKind(last) === 'story' ? 'song' : 'story';
+  let lastDay = last ? pktDay(last.posted_at) : null;
+  const out = [];
+  for (let d = 0; out.length < n && d < 60; d++) {
+    const w = windowFor(t + d * 864e5);
+    const pin = pinned.find((p) => pktDay(p.post_at) === w.day);
+    if (pin) { out.push({ day: w.day, kind: reelKind(pin), at: Date.parse(pin.post_at), post: pin, pinned: true }); kind = reelKind(pin) === 'story' ? 'song' : 'story'; lastDay = w.day; continue; }
+    if (d === 0 && lastDay === w.day) continue; // already posted today
+    if (lastDay && lastDay >= CADENCE_FROM && dayDiff(lastDay, w.day) < EVERY_DAYS) continue;
+    if (lastDay && w.day < CADENCE_FROM && dayDiff(lastDay, w.day) < 1) continue;
+    const i = free.findIndex((p) => reelKind(p) === kind);
+    const post = i >= 0 ? free.splice(i, 1)[0] : null;
+    out.push({ day: w.day, kind, at: w.at, post });
+    kind = kind === 'story' ? 'song' : 'story'; lastDay = w.day;
+  }
+  return out;
+}
 
 /** Today's window in Pakistan time, as UTC milliseconds: { day, from, to, at } (at: today's chosen minute). */
 export function windowFor(t = Date.now()) {
@@ -26,18 +65,22 @@ export function windowFor(t = Date.now()) {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const w = windowFor();
   const t = Date.now();
   const fmt = (x) => new Date(x + PKT).toISOString().slice(11, 16);
-  if (t < w.at || t >= w.to) { console.log(`outside today's slot (${w.day}, ${fmt(w.at)} PKT, window ${fmt(w.from)}–${fmt(w.to)})`); process.exit(0); }
-  const today = db.prepare("select count(*) n from post where status = 'posted' and posted_at >= ?").get(new Date(w.dayFrom).toISOString()).n;
-  if (today) { console.log('already posted today'); process.exit(0); }
-  const next = db.prepare("select * from post where status = 'scheduled' order by id").all().find((p) => p.video && hasVideo(p.id));
-  if (!next) { console.log('no approved video waiting'); process.exit(0); }
-  if (waitHours() > 0) { console.log(`last post too recent, ${waitHours().toFixed(1)} h to go`); process.exit(0); }
+  const turn = upcoming(1, t)[0];
+  const w = windowFor(t);
+  if (!turn || turn.day !== w.day) { console.log(`not a posting day (${w.day}); next: ${turn?.day} ${turn?.kind}`); process.exit(0); }
+  const to = turn.pinned ? turn.at + 3 * 36e5 : w.to;
+  if (t < turn.at || t >= to) { console.log(`outside today's slot (${w.day}, ${fmt(turn.at)} PKT, ${turn.kind})`); process.exit(0); }
+  const next = turn.post;
+  if (!next) {
+    if (fact(`post.missing.${w.day}`, null) == null) { setFact(`post.missing.${w.day}`, turn.kind); addEvent('post', `No ${turn.kind === 'story' ? 'folk-tale' : 'sung kalam'} reel was ready for today's turn; nothing posted.`); }
+    console.log(`no ${turn.kind} reel ready`); process.exit(0);
+  }
+  if (!turn.pinned && waitHours() > 0) { console.log(`last post too recent, ${waitHours().toFixed(1)} h to go`); process.exit(0); }
   update(next.id, { status: 'publishing', busy_since: now(), error: null });
   try {
-    const r = await publishPost(next.id);
+    const r = await publishPost(next.id, turn.pinned ? { force: true } : {});
     update(next.id, { busy_since: null });
     console.log(r.done ? 'posted' : `not finished: ${r.errors.join(' | ')}`, next.id);
   } catch (e) {
