@@ -23,8 +23,14 @@ async function toYouTube(p, caption) {
     caption = suggestCaption({ ...p, note: 'symphony' });
   }
   const body = readFileSync(file);
+  // A story reel (note 'story', 2026-12-21): a narrated folk tale; its title is set on the post and it links to the qissa.
+  const story = p.note === 'story' ? json(p.script, {}) : null;
   const meta = {
-    snippet: {
+    snippet: story ? {
+      title: `${p.title} #Shorts`.slice(0, 100),
+      description: `${caption}\n\n${story.link ? `Read the full qissa: ${story.link}\n\n` : ''}#Shorts #Punjabi #PunjabiFolklore`,
+      tags: ['Punjabi folk tale', 'Punjabi qissa', ...(story.tags ?? []), 'Shorts'], categoryId: '24', defaultLanguage: 'ur',
+    } : {
       title: youtubeTitle(p),
       description: `${caption}\n\nRead the full poem: https://punjabii.net/poems/${p.poem}\n\n#Shorts #Punjabi #PunjabiPoetry`,
       tags: ['Punjabi poetry', 'Sufi kalam', p.poet_en, 'Shorts'], categoryId: '10', defaultLanguage: 'pa',

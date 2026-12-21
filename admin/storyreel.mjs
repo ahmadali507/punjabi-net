@@ -15,7 +15,7 @@ import { readFileSync, rmSync } from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { FFMPEG } from './posts.mjs';
-import { PAPER_CSS, END_CSS, endCard, esc } from './postrender.mjs';
+import { PAPER_CSS, SCENE_CSS, END_CSS, endCard, LOGO, esc } from './postrender.mjs';
 import { storyScene, SCENE_ANIM_CSS, SCENE_ANIM_JS } from './storyscenes.mjs';
 
 const require = createRequire(join(homedir(), '.local/tools/'));
@@ -75,12 +75,15 @@ export async function renderStory({ story, out, stills }) {
   // Camera moves cycle so neighbouring shots never move the same way.
   const MOVES = [[1.0, 1.12, 0, 0, 0, -30], [1.12, 1.02, 0, 0, -20, 20], [1.04, 1.14, -30, 30, 0, 0], [1.14, 1.04, 25, -25, 10, -10]];
 
-  const html = `<!doctype html><html lang="ur" dir="rtl"><head><meta charset="utf-8"><style>${PAPER_CSS()}${END_CSS}
+  const html = `<!doctype html><html lang="ur" dir="rtl"><head><meta charset="utf-8"><style>${PAPER_CSS()}${SCENE_CSS}${END_CSS}
 html,body{overflow:hidden;background:#000}${SCENE_ANIM_CSS}.shot svg{display:block;width:100%;height:100%}
 .shot{position:absolute;inset:-54px;background-size:cover;background-position:center;opacity:0;will-change:transform,opacity}
-#vig,#tag,#hook,#sub,#site{z-index:100}
+#vig,#tag,#hook,#sub,#site,#brand{z-index:100}
+#brand{position:absolute;top:70px;left:0;right:0;display:flex;flex-direction:column;align-items:center}
+#brand .bn{direction:ltr;font:600 34px S;letter-spacing:.16em;color:#f3ead8;margin-top:6px;text-shadow:0 2px 12px #000}
+#brand .bs{direction:ltr;font:600 26px S;letter-spacing:.26em;text-transform:uppercase;color:#e0a72e;margin-top:10px;text-shadow:0 2px 12px #000}
 #vig{position:absolute;inset:0;background:radial-gradient(120% 75% at 50% 42%,transparent 55%,rgba(0,0,0,.55)),linear-gradient(to bottom,rgba(0,0,0,.35),transparent 22%,transparent 52%,rgba(0,0,0,.82) 88%)}
-#hook{position:absolute;top:230px;left:70px;right:70px;text-align:center}
+#hook{position:absolute;top:330px;left:70px;right:70px;text-align:center}
 #hook .u{font-size:84px;line-height:2.1;color:#fff;text-shadow:0 4px 30px rgba(0,0,0,.9)}
 #hook .e{direction:ltr;font:600 40px/1.3 S;color:#e0a72e;text-shadow:0 2px 18px rgba(0,0,0,.9);margin-top:10px}
 #tag{position:absolute;top:110px;left:0;right:0;text-align:center;direction:ltr;font:600 28px S;letter-spacing:.26em;text-transform:uppercase;color:#e0a72e;opacity:.9;text-shadow:0 2px 12px #000}
@@ -95,6 +98,7 @@ html,body{overflow:hidden;background:#000}${SCENE_ANIM_CSS}.shot svg{display:blo
 </style></head><body>
 ${shots.map((s, i) => s.img.startsWith('scene:') ? `<div class="shot" data-i="${i}">${storyScene(s.img.slice(6), i)}</div>` : `<div class="shot" data-i="${i}" style="background-image:url(${uris.get(s.img)})"></div>`).join('')}
 <div id="vig"></div>
+<div id="brand">${DARK(LOGO(120))}<div class="bn">punjabii.net</div><div class="bs">${esc(story.tag ?? 'Punjab ki kahaniyan')}</div></div>
 <div id="tag">${esc(story.tag ?? 'Punjab ki kahaniyan')}</div>
 <div id="hook"><div class="u">${esc(story.hook.ur)}</div><div class="e">${esc(story.hook.en)}</div></div>
 <div id="sub">${subs.map((p, i) => `<div class="s" data-i="${i}"><div class="u">${esc(p.text)}</div><div class="e">${esc(p.en)}</div></div>`).join('')}</div>
@@ -118,8 +122,8 @@ window.frame = (t) => {
     el.style.display = (t > s.end + XF && i < shots.length - 1) ? 'none' : 'block';
   });
   // The hook card holds while the first beat is spoken; then the subtitles take over.
-  const hk = t < HOOK_END ? ease(t / 0.4) : 1 - ease((t - HOOK_END) / 0.5);
-  $('#hook').style.opacity = hk.toFixed(3); $('#hook').style.transform = 'scale(' + (1 + 0.03 * Math.min(t, HOOK_END) / HOOK_END).toFixed(4) + ')';
+  const hk = t < HOOK_END ? 1 : 1 - ease((t - HOOK_END) / 0.5);
+  $('#hook').style.opacity = hk.toFixed(3); $('#brand').style.opacity = hk.toFixed(3); $('#tag').style.opacity = (0.9 * (1 - hk)).toFixed(3); $('#hook').style.transform = 'scale(' + (1 + 0.03 * Math.min(t, HOOK_END) / HOOK_END).toFixed(4) + ')';
   subs.forEach((el, i) => {
     const s = SU[i], vis = s.bi > 0 && t >= s.t - 0.1 && t < (SU[i + 1] && SU[i + 1].bi === s.bi ? SU[i + 1].t - 0.1 : s.end + 0.35);
     const a = vis ? ease((t - (s.t - 0.1)) / 0.25) : 0;
@@ -164,6 +168,6 @@ window.frame = (t) => {
 if (process.argv[1]?.endsWith('storyreel.mjs')) {
   const story = JSON.parse(readFileSync(process.argv[2], 'utf8'));
   const [, , , out, sdir] = process.argv;
-  const r = await renderStory({ story, out, stills: sdir ? { dir: sdir, times: [0.5, 3, 7, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72].filter((x) => x < layout(story.beats).D) } : null });
+  const r = await renderStory({ story, out, stills: sdir ? { dir: sdir, times: [0, 3, 6.4, 82, 84.3, 7, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72].filter((x) => x < layout(story.beats).D) } : null });
   console.log(JSON.stringify(r));
 }

@@ -70,7 +70,7 @@ const nightSky = (u, stops = [[0, '#05070f'], [0.45, '#121a33'], [1, '#2c3150']]
 
 const SCENES = {
   // The hook: Sohni at the water's edge at night, the pot held to her, the moon on the Chenab.
-  bank: (u) => `${nightSky(u)}${stars(90, 40, 820)}${moon(800, 660, 70, u)}
+  bank: (u) => `${nightSky(u)}${stars(90, 40, 820)}${moon(800, 770, 66, u)}
 ${treeline(930, '#0b1020', 70)}${fog(930, 50, 0.10)}${water(940, '#1a2440', '#060912', u)}${lightPath(800, 950, 1750, '#e9eefc')}
 <path d="M0 1500 Q300 1470 560 1580 T1080 1700 V1920 H0 Z" fill="#05070c"/>${reeds(10, 260, 1530, '#05070c', 100, 260, 26)}
 <g transform="translate(470 1590) scale(1.55)">${sohni()}</g>${rings(470, 1600, 2, 90, '#9fb0d8')}`,
