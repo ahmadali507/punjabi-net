@@ -4,7 +4,7 @@
  * plus a small JSON blob for word meanings.
  */
 import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
-import { dictionaryIndex, fold, fromDictionary, meaningsFor, type DictMeaning } from './meanings';
+import { dictionaryIndex, fold, fromDictionary, meaningsFor, wordsOf, type DictMeaning } from './meanings';
 
 export type Poet = CollectionEntry<'poets'>;
 export type Poem = CollectionEntry<'poems'>;
@@ -78,6 +78,83 @@ export async function getEntries(): Promise<Entry[]> {
 /** Poems whose glossary points at this entry (the dictionary → poem half of the two-way link). */
 export async function poemsUsingEntry(id: string): Promise<Poem[]> {
   return (await getPoems()).filter((p) => p.data.glossary.some((g) => ('entry' in g ? g.entry.id : g.id) === id));
+}
+
+/** One line of a poem, verbatim, that holds a dictionary word. `hit` is the word as written there. */
+export interface WordUse { poem: Poem; line: string; hit: string }
+
+const USES_KEPT = 240;
+let usesIndex: Promise<Map<string, { uses: WordUse[]; total: number }>> | undefined;
+/**
+ * Every poem line that holds a dictionary word, by entry id, one line per poem. The match is the poem reader's own
+ * (meanings.ts): the word's spelling, vowel marks aside, is the headword or a listed form and no other entry shares
+ * it, so each line here is one whose meaning card links back to this entry. Best-loved kalams come first, then
+ * poems read on their own pages, then stanzas of long narratives; `total` counts every poem.
+ */
+function wordUses() {
+  usesIndex ??= (async () => {
+    const dict = await dictionaryIndex();
+    const narrative = new Set((await getWorks()).filter(isNarrativeWork).map((w) => w.id));
+    const rank = (p: Poem) => (p.data.featured ? 0 : p.data.work && narrative.has(p.data.work.id.id) ? 2 : 1);
+    const poems = [...(await getPoems())].sort((a, b) => rank(a) - rank(b));
+    const folded = new Map<string, string>();
+    const out = new Map<string, { uses: WordUse[]; total: number }>();
+    for (const poem of poems) {
+      const seen = new Set<string>();
+      for (const v of poem.data.verses) {
+        for (const raw of v.text.split('\n')) {
+          const line = raw.trim();
+          for (const w of wordsOf(line)) {
+            let k = folded.get(w);
+            if (k === undefined) folded.set(w, (k = fold(w)));
+            const e = dict.get(k);
+            if (!e || seen.has(e.id)) continue;
+            seen.add(e.id);
+            let rec = out.get(e.id);
+            if (!rec) out.set(e.id, (rec = { uses: [], total: 0 }));
+            rec.total++;
+            if (rec.uses.length < USES_KEPT) rec.uses.push({ poem, line, hit: w });
+          }
+        }
+      }
+    }
+    return out;
+  })();
+  return usesIndex;
+}
+
+/**
+ * Up to `n` lines that use a dictionary word, for its page: the poems whose glossary names it first (with no line
+ * when the glossary matched a spelling the text does not show plainly), then one line per poet in turn, so a common
+ * word is shown across poets rather than in one long qissa. `total` counts every poem that uses it.
+ */
+export async function linesUsingEntry(entry: Entry, n = 8): Promise<{ uses: WordUse[]; total: number }> {
+  const rec = (await wordUses()).get(entry.id) ?? { uses: [], total: 0 };
+  const glossed = await poemsUsingEntry(entry.id);
+  const named = new Set(glossed.map((p) => p.id));
+  const picked: WordUse[] = glossed.slice(0, n).map((poem) => {
+    const spellings = new Set([entry.data.headword, entry.data.forms.plural, entry.data.forms.feminine, entry.data.forms.oblique,
+      ...poem.data.glossary.flatMap((g) => ('entry' in g && g.entry.id === entry.id ? (g.match ?? []) : []))].filter(Boolean).map((s) => fold(s!)));
+    for (const v of poem.data.verses) {
+      for (const raw of v.text.split('\n')) {
+        const hit = wordsOf(raw).find((w) => spellings.has(fold(w)));
+        if (hit) return { poem, line: raw.trim(), hit };
+      }
+    }
+    return { poem, line: '', hit: '' };
+  });
+  const byPoet = new Map<string, WordUse[]>();
+  for (const u of rec.uses) {
+    if (named.has(u.poem.id)) continue;
+    const k = u.poem.data.poet.id;
+    if (!byPoet.has(k)) byPoet.set(k, []);
+    byPoet.get(k)!.push(u);
+  }
+  const queues = [...byPoet.values()];
+  for (let round = 0; picked.length < n && queues.some((q) => q.length > round); round++) {
+    for (const q of queues) if (q[round] && picked.length < n) picked.push(q[round]);
+  }
+  return { uses: picked, total: Math.max(rec.total, glossed.length) };
 }
 
 const byTitle = (a: Poem, b: Poem) => a.data.title.localeCompare(b.data.title, 'pnb');
@@ -288,5 +365,8 @@ export async function isNarrativePart(poem: Poem): Promise<boolean> {
   if (!poem.data.work) return false;
   const works = await getWorks();
   const w = works.find((x) => x.id === poem.data.work!.id.id);
-  return Boolean(w && (w.data.kind === 'qissa' || ['var', 'jangnama', 'baran-maah'].includes(w.data.form?.id ?? '')));
+  return Boolean(w && isNarrativeWork(w));
+}
+function isNarrativeWork(w: Work): boolean {
+  return w.data.kind === 'qissa' || ['var', 'jangnama', 'baran-maah'].includes(w.data.form?.id ?? '');
 }

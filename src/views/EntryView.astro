@@ -1,13 +1,12 @@
 ---
-/** /dictionary/{slug}: one entry, with the poems that gloss it (two-way link). */
+/** /dictionary/{slug}: one entry, with lines from the poems that use it (two-way link with the meaning card). */
 import Base from '~/layouts/Base.astro';
 import Pa from '~/components/Pa.astro';
 import T from '~/components/T.astro';
 import Source from '~/components/Source.astro';
-import PoemRow from '~/components/PoemRow.astro';
-import { asLocale, localePath, t } from '~/i18n';
+import { asLocale, localePath, t, PA_LANG } from '~/i18n';
 import { DIALECT_PA } from '~/lib/pa';
-import { firstLetter, getPoets, poemsUsingEntry, type Entry } from '~/lib/content';
+import { firstLetter, getPoets, getWorks, linesUsingEntry, type Entry } from '~/lib/content';
 import type { UIKey } from '~/i18n/ui';
 import { abs, ids } from '~/lib/seo';
 import '~/styles/lists.css';
@@ -18,8 +17,14 @@ const { entry } = Astro.props;
 const d = entry.data;
 const locale = asLocale(Astro.currentLocale);
 const letter = firstLetter(d.headword);
-const poems = await poemsUsingEntry(entry.id);
+// The word in the archive's own poems: lines whose meaning card links here (see linesUsingEntry), the word marked.
+const { uses, total } = await linesUsingEntry(entry);
 const poetById = new Map((await getPoets()).map((p) => [p.id, p]));
+const workById = new Map((await getWorks()).map((w) => [w.id, w]));
+const marked = (line: string, hit: string) => line.split(/(\s+)/).map((part) => {
+  const m = part.match(/^([^\p{L}\p{M}\p{N}]*)(.*?)([^\p{L}\p{M}\p{N}]*)$/u);
+  return m && hit && m[2] === hit ? { pre: m[1], word: m[2], post: m[3] } : { text: part };
+});
 const forms = (['plural', 'feminine', 'oblique'] as const).filter((k) => d.forms[k]);
 const en = locale === 'en';
 // Punjabi pages show only Shahmukhi (and Urdu, which shares the script): no romanisation, no English.
@@ -38,7 +43,7 @@ for (const part of glossParts.slice(1)) {
 const pageTitle = en ? `${cap(plain)} (${d.headword}) meaning in Punjabi: ${gloss}` : d.headword;
 const posName = t(locale, `pos.${d.pos}` as UIKey).toLowerCase();
 const meanings = d.senses.join('; ');
-const offers = ['Shahmukhi spelling', 'pronunciation', d.examples.length ? 'examples' : '', poems.length ? `${poems.length} ${poems.length === 1 ? 'poem' : 'poems'} that use it` : ''].filter(Boolean);
+const offers = ['Shahmukhi spelling', 'pronunciation', d.examples.length ? 'examples' : '', total ? `lines from ${total.toLocaleString('en-US')} ${total === 1 ? 'poem' : 'poems'} that use it` : ''].filter(Boolean);
 const description = en
   ? `Meaning of ${plain} (${d.headword}) in Punjabi: ${meanings}${/[.?!]$/.test(meanings) ? '' : '.'} ${cap(posName)}${d.gender ? `, ${t(locale, `gender.${d.gender}` as UIKey)}` : ''}. ${offers.slice(0, -1).join(', ')} and ${offers[offers.length - 1]}.`
   : `${d.headword}: ${d.definition_pa ?? ''}`;
@@ -139,10 +144,34 @@ const crumbs = [
       </section>
     )}
 
-    {poems.length > 0 && (
+    {uses.length > 0 && (
       <section class="entry__block entry__poems" data-pagefind-ignore>
         <h2><T k="dict.appears" /></h2>
-        <ul class="poem-rows">{poems.map((p) => <PoemRow poem={p} poet={poetById.get(p.data.poet.id)} />)}</ul>
+        <ul class="usages usages--poems">
+          {uses.map((u) => {
+            const poet = poetById.get(u.poem.data.poet.id);
+            const work = u.poem.data.work ? workById.get(u.poem.data.work.id.id) : undefined;
+            return (
+              <li>
+                {u.line && (
+                  <p class="usages__pa" lang={PA_LANG} dir="rtl">
+                    {marked(u.line, u.hit).map((s) => ('word' in s ? <>{s.pre}<mark>{s.word}</mark>{s.post}</> : s.text))}
+                  </p>
+                )}
+                <span class="usages__from">
+                  <a href={localePath(locale, `/poems/${u.poem.id}`)}><Pa t={u.poem.data.title} /></a>
+                  {poet && <span class="muted"> · {en ? poet.data.name.en : poet.data.name.pa}</span>}
+                  {work && <span class="muted"> · {en ? work.data.title_en : <Pa t={work.data.title} />}</span>}
+                </span>
+              </li>
+            );
+          })}
+        </ul>
+        {en && (
+          <p class="muted entry__poems-note" lang="en" dir="ltr">
+            Lines from the archive written with this spelling{total > uses.length ? `, from ${uses.length} of the ${total.toLocaleString('en-US')} poems that use it` : ''}. Open a poem and tap the word for its meaning there.
+          </p>
+        )}
       </section>
     )}
 

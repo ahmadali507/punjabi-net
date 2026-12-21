@@ -59,6 +59,12 @@ html[lang='pnb'] .entry__pron { text-align: end; }
 .usages__pa { font-size: 1.25rem; text-align: end; }
 html[lang='pnb'] .usages__pa { text-align: start; }
 .entry__poems { padding: 1rem 1.25rem; border: 1px solid color-mix(in oklab, var(--accent) 50%, transparent); border-radius: var(--radius); }
+/* Lines from the poems: the line, then where it is from, the word marked as in search results. */
+.usages--poems p.usages__pa { margin: 0; line-height: 2.1; }
+.usages--poems mark { background: var(--accent-wash); color: var(--ink); border-radius: 2px; padding-inline: 0.1em; }
+.usages--poems li:last-child { border-bottom: 0; }
+.usages__from { font-size: 0.95rem; }
+.entry__poems-note { margin: 0.5rem 0 0; font-size: 0.85rem; }
 .entry__source { margin-block-start: 2rem; font-size: 0.9rem; }
 /* Values line up at the start of the row whatever their script. */
 html:not([lang='pnb']) .entry__forms dd { text-align: left; }
