@@ -3,8 +3,8 @@
  *   node admin/makereel.mjs spec.json
  * spec: { slug, src, singer, schedule, hook?, lines: [[t, text, verse, refrain?, roman?, en?], ...],
  *         card_at,                       // after the last sung word of the stretch, over the music
- *         clip?: "hook" | "full",        // default "hook": the 2026-12-21 format, at most 35 s, opening on a sung line
- *         start?: 0,                     // (hook) which line the clip opens on
+ *         clip?: "hook" | "full",        // default "hook": about 60 s, 4–5 couplets at a normal pace, opening on a sung line
+ *         start?,                        // (hook) force the couplet the clip opens on (default: the best stretch)
  *         from?, to?,                    // (full) the passage to use
  *         post?: id }                    // re-cut an existing post instead of making a new one; src defaults to its video
  * Times are seconds in the source recording. The cut audio is deleted after rendering: only the video stays on
@@ -21,7 +21,7 @@ const all = spec.lines.map(([t, text, verse, refrain, roman, en]) => ({ t, text,
 let { from, to } = spec, cardAt = spec.card_at, lines = all;
 if ((spec.clip ?? 'hook') === 'hook') {
   const total = Number(execFileSync(FFMPEG.replace(/ffmpeg$/, 'ffprobe'), ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', spec.src ?? mediaPath(spec.post, 'video.mp4')], { encoding: 'utf8' }));
-  ({ from, to, cardAt, lines } = chooseClip(all, { total, start: spec.start ?? 0, lastEnd: spec.card_at }));
+  ({ from, to, cardAt, lines } = chooseClip(all, { total, start: spec.start, lastEnd: spec.card_at }));
 }
 const D = +(to - from).toFixed(2);
 if (!(D > 10 && D <= MAX_SECONDS)) throw new Error(`passage is ${D} s; it must be 10–${MAX_SECONDS} s`);

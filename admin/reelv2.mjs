@@ -1,6 +1,7 @@
 /**
  * The reel format of 2026-12-21 (owner: "rebuild the reel format"), made for reach:
- *  - hook first: the clip opens on a sung line at second 0, no title card;
+ *  - hook first: the clip opens on a sung line at second 0, no title card; about 60 s, 4–5 couplets sung at a
+ *    normal pace (chooseClip skips stretches with long held notes or gaps);
  *  - each line on its own screen, in three layers: Shahmukhi (large, the whole line lit while it is
  *    sung), Roman Punjabi, and a short English meaning;
  *  - motion all through: a slow zoom and a slowly turning rosette behind the text, lines sliding in;
@@ -22,7 +23,10 @@ const { chromium } = require('playwright-core');
 export const FPS = 25;
 // The pen nib on dark ink: the nib turns cream, its slit and breather hole take the background.
 const DARK = (svg) => svg.replaceAll('#1d1b18', '#f3ead8').replaceAll('fill="#f6f3ec"', 'fill="#171512"').replaceAll('stroke="#f6f3ec"', 'stroke="#171512"').replaceAll('#855c00', '#e0a72e');
-export const CLIP_MAX = 35;      // seconds; the clip should be watched to the end
+export const CLIP_TARGET = 60;   // seconds (owner, 2026-12-21: 4–5 couplets in about a minute)
+export const CLIP_MAX = 68;
+const LONG = 14;                 // a line held longer than this (seconds to the next line) is a long pause: avoid it
+const MAX_UNITS = 5;             // couplets (screens) per reel
 const CARD = 3;                  // seconds of follow card at the end
 const ROSETTE = (() => {
   // An eight-fold rosette in thin gold lines: a quiet geometric ornament in the manner of a manuscript border.
@@ -45,18 +49,28 @@ export function defaultHook(src, year = new Date().getUTCFullYear()) {
 }
 
 /**
- * Pick a clip of at most CLIP_MAX seconds that opens on a sung line.
- * lines: [{t}] in source seconds; ends: the first line's index to start at (default: the first line).
- * Returns { from, to, cardAt } in source seconds; a long last line is cut by the card, not skipped.
+ * Pick the stretch of the recording to use: about a minute, 4–5 couplets, sung at a normal pace.
+ * Every start line is tried; a stretch scores one point per couplet it holds and loses heavily for each
+ * couplet held longer than LONG seconds (long melismas and instrumental gaps lose viewers). Ties go to
+ * the earlier stretch, so the opening couplet wins when it is sung normally. `start` forces the first couplet.
+ * lines: [{t}] in source seconds. Returns { from, to, cardAt, lines } in source seconds.
  */
-export function chooseClip(lines, { total, start = 0, max = CLIP_MAX, lastEnd } = {}) {
-  const from = Math.max(0, lines[start].t - 0.15);
-  let last = start;
-  while (last + 1 < lines.length && lines[last + 1].t < from + max - CARD - 4) last++;
-  const naturalEnd = last + 1 < lines.length ? lines[last + 1].t - 0.3 : (lastEnd ?? total - CARD);
-  const cardAt = Math.min(naturalEnd, from + max - CARD);
-  const to = Math.min(total, cardAt + CARD);
-  return { from, to, cardAt, lines: lines.slice(start, last + 1) };
+export function chooseClip(lines, { total, start, max = CLIP_MAX, target = CLIP_TARGET, lastEnd } = {}) {
+  const endOf = (j) => (j + 1 < lines.length ? lines[j + 1].t - 0.3 : (lastEnd ?? total - CARD));
+  let best = null;
+  for (const i of start != null ? [start] : lines.map((_, k) => k)) {
+    const from = Math.max(0, lines[i].t - 0.15);
+    let j = i;
+    while (j + 1 < lines.length && j + 1 - i < MAX_UNITS && endOf(j + 1) - from <= target + 4) j++;
+    const n = j - i + 1;
+    const slow = lines.slice(i, j + 1).filter((_, k) => endOf(i + k) - lines[i + k].t > LONG).length;
+    const len = Math.min(endOf(j), from + max - CARD) - from;
+    const score = n - 3 * slow - (len < 40 ? 2 : 0) - (len < 25 ? 4 : 0); // short reels only when nothing better exists
+    if (!best || score > best.score) best = { score, i, j, from };
+  }
+  const { i, j, from } = best;
+  const cardAt = Math.min(endOf(j), from + max - CARD);
+  return { from, to: Math.min(total, cardAt + CARD), cardAt, lines: lines.slice(i, j + 1) };
 }
 
 export async function renderReel({ src, lines, D, cardAt, audio, from = 0, hook, out, stills }) {
