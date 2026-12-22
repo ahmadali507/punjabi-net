@@ -6,7 +6,7 @@ import T from '~/components/T.astro';
 import Source from '~/components/Source.astro';
 import { asLocale, localePath, t, PA_LANG } from '~/i18n';
 import { DIALECT_PA } from '~/lib/pa';
-import { firstLetter, getPoets, getWorks, linesUsingEntry, type Entry } from '~/lib/content';
+import { firstLetter, getPoets, getWorks, linesUsingEntry, shortGloss, type Entry } from '~/lib/content';
 import type { UIKey } from '~/i18n/ui';
 import { fillDescription, abs, ids } from '~/lib/seo';
 import '~/styles/lists.css';
@@ -34,12 +34,7 @@ const tr = (en ? (['ur', 'hi', 'en'] as const) : (['ur'] as const)).filter((k) =
 const plain = d.romanized.normalize('NFD').replace(/\p{M}/gu, '');
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 // A short gloss for the title: the first sense without its grammar notes ("(p.p. khada)"), cut at a comma.
-const glossParts = d.senses[0].replace(/\s*\([^)]*\)/g, '').split(/\s*,\s*/).map((s) => s.trim()).filter(Boolean);
-let gloss = glossParts[0] ?? d.senses[0];
-for (const part of glossParts.slice(1)) {
-  if (gloss.length + part.length + 2 > 26) break;
-  gloss += `, ${part}`;
-}
+const gloss = shortGloss(d.senses[0]);
 const pageTitle = en ? `${cap(plain)} (${d.headword}) meaning in Punjabi: ${gloss}` : d.headword;
 const posName = t(locale, `pos.${d.pos}` as UIKey).toLowerCase();
 const meanings = d.senses.join('; ');

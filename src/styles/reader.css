@@ -101,6 +101,9 @@
 .poem__translator { font-size: 0.9rem; }
 .poem__notes { margin-block: 2rem; }
 .poem__notes h2, .poet-card h2, .more h2 { margin-block-end: 0.5rem; }
+/* The poem's dictionary words, as chips (dictionary.css) linking to their pages. */
+.poem__words { margin-block: 2rem; }
+.poem__words h2 { margin-block-end: 0.75rem; }
 .poem__meta { margin: 2rem 0; font-size: 0.9rem; display: grid; gap: 0.75rem; }
 .poem__meta div { display: grid; grid-template-columns: minmax(6rem, auto) 1fr; gap: 0.25rem 1rem; }
 .poem__meta dt { color: var(--muted); }

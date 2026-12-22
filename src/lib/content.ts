@@ -157,6 +157,54 @@ export async function linesUsingEntry(entry: Entry, n = 8): Promise<{ uses: Word
   return { uses: picked, total: Math.max(rec.total, glossed.length) };
 }
 
+const GRAMMAR_POS = new Set(['postposition', 'conjunction', 'pronoun', 'particle']);
+/**
+ * The dictionary words of a poem, in the order they first appear: the entries its meaning cards link to, matched as
+ * the reader matches them (the poem's own glossary first, then the unambiguous dictionary spelling). The poem → word
+ * half of the two-way link, as plain links at the foot of the page. Glossary words the text does not show plainly
+ * come last. Unless the poem's glossary names them, grammar words are left out (they say nothing about the poem),
+ * and so are matches on spellings under three letters, which unvowelled are often another word in the line (جو is
+ * "barley" in the dictionary but "who" in most poems); the lexicon's base-form guesses stop at three letters too.
+ */
+export async function entriesInPoem(poem: Poem): Promise<Entry[]> {
+  const dict = await dictionaryIndex();
+  const explicit = new Map<string, Entry>();
+  const glossed: Entry[] = [];
+  for (const g of poem.data.glossary) {
+    const e = await getEntry('entry' in g ? g.entry : g);
+    if (!e) continue;
+    glossed.push(e);
+    for (const sp of [e.data.headword, e.data.forms.plural, e.data.forms.feminine, e.data.forms.oblique, ...('entry' in g ? (g.match ?? []) : [])]) {
+      if (sp) explicit.set(normalise(sp), e);
+    }
+  }
+  const out = new Map<string, Entry>();
+  for (const v of poem.data.verses) {
+    for (const line of v.text.split('\n')) {
+      for (const w of wordsOf(line)) {
+        const named = explicit.get(normalise(w));
+        const e = named ?? dict.get(fold(w));
+        if (!e || out.has(e.id)) continue;
+        if (!named && ([...fold(w)].length < 3 || GRAMMAR_POS.has(e.data.pos))) continue;
+        out.set(e.id, e);
+      }
+    }
+  }
+  for (const e of glossed) if (!out.has(e.id)) out.set(e.id, e);
+  return [...out.values()];
+}
+
+/** A short English gloss for a title or a word chip: the first sense without its grammar notes ("(p.p. khada)"), cut at a comma. */
+export function shortGloss(sense: string, max = 26): string {
+  const parts = sense.replace(/\s*\([^)]*\)/g, '').split(/\s*,\s*/).map((s) => s.trim()).filter(Boolean);
+  let gloss = parts[0] ?? sense;
+  for (const part of parts.slice(1)) {
+    if (gloss.length + part.length + 2 > max) break;
+    gloss += `, ${part}`;
+  }
+  return gloss;
+}
+
 const byTitle = (a: Poem, b: Poem) => a.data.title.localeCompare(b.data.title, 'pnb');
 
 /** "c. 1680 – 1757", "– 1757", "c. 1680 –", or "" */

@@ -14,11 +14,12 @@ import { getEntry, render } from 'astro:content';
 import { asLocale, localePath, t, PA_LANG } from '~/i18n';
 import type { UIKey } from '~/i18n/ui';
 import { lifespanPa, verificationPa } from '~/lib/pa';
-import { lifespan, openingLines, paDigits, poemsByPoet, poemsOfWork, segmentLine, wordMeanings, type Poem } from '~/lib/content';
+import { entriesInPoem, lifespan, openingLines, paDigits, poemsByPoet, poemsOfWork, segmentLine, shortGloss, wordMeanings, type Poem } from '~/lib/content';
 import { POS } from '~/content.config';
 import { abs, ids, type Crumb } from '~/lib/seo';
 import '~/styles/reader.css';
 import '~/styles/work.css';
+import '~/styles/dictionary.css';
 
 interface Props { poem: Poem }
 const { poem } = Astro.props;
@@ -50,6 +51,10 @@ const { items: gloss, lookup } = await wordMeanings(poem, (id) => localePath(loc
 const posLabels = Object.fromEntries([...POS.map((p) => [p, t(locale, `pos.${p}` as UIKey)]), ['proper noun', t(locale, 'pos.proper')]]);
 const hasText = d.verses.length > 0;
 const dates = en ? lifespan(poet.data) : lifespanPa(poet.data);
+// The poem's dictionary words as plain links under it: readers who never tap a word still see what it means, and
+// each word page (which lists the poems that use it) is reached from the poems themselves, not only from the index.
+const WORDS_SHOWN = 12;
+const words = hasText ? (await entriesInPoem(poem)).slice(0, WORDS_SHOWN) : [];
 
 // English pages carry the Shahmukhi title and both spellings of the poet, so they answer searches in either script.
 const pageTitle = en ? `${d.title_en ? `${d.title_en} (${d.title})` : d.title} · ${poet.data.name.en} (${poet.data.name.pa})` : `${d.title} · ${poet.data.name.pa}`;
@@ -221,6 +226,26 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
           <h2><T k="engage.about" /></h2>
           <div class="prose" lang="en" dir="ltr"><Content /></div>
           {d.featured && <p class="muted poem__note-by" lang="en" dir="ltr">A reader's note by the punjabii.net editors, not yet reviewed.</p>}
+        </section>
+      )}
+
+      {words.length > 0 && (
+        <section class="poem__words no-print" aria-labelledby="poem-words" data-pagefind-ignore>
+          <h2 class="eyebrow" id="poem-words"><T k="reader.meanings" /></h2>
+          <ul class="word-chips">
+            {words.map((e) => (
+              <li>
+                <a href={localePath(locale, `/dictionary/${e.id}`)}>
+                  <Pa t={e.data.headword} />
+                  {en ? (
+                    <span class="muted" lang="en" dir="ltr"><i lang="pa-Latn">{e.data.romanized}</i> {shortGloss(e.data.senses[0])}</span>
+                  ) : (
+                    e.data.definition_pa && <span class="muted">{e.data.definition_pa.split('؛')[0].trim()}</span>
+                  )}
+                </a>
+              </li>
+            ))}
+          </ul>
         </section>
       )}
 
