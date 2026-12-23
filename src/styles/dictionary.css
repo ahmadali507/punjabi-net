@@ -66,6 +66,11 @@ html[lang='pnb'] .usages__pa { text-align: start; }
 .usages__from { font-size: 0.95rem; }
 .entry__poems-note { margin: 0.5rem 0 0; font-size: 0.85rem; }
 .entry__source { margin-block-start: 2rem; font-size: 0.9rem; }
+/* More words at the foot of a word page: same spelling first, then the neighbours under its letter. */
+.entry__nearby { margin-block: 2.5rem 1rem; padding-block-start: 1.5rem; border-top: 1px solid var(--rule); }
+.entry__nearby h2 { margin-block-end: 0.75rem; }
+.entry__nearby h2 :lang(pnb) { line-height: 1.6; }
+.entry__nearby-all { margin: 1rem 0 0; font-size: 0.95rem; }
 /* Values line up at the start of the row whatever their script. */
 html:not([lang='pnb']) .entry__forms dd { text-align: left; }
 html[lang='pnb'] .entry__forms dd { text-align: right; }

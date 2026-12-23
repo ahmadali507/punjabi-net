@@ -4,9 +4,9 @@ import Base from '~/layouts/Base.astro';
 import Pa from '~/components/Pa.astro';
 import T from '~/components/T.astro';
 import Source from '~/components/Source.astro';
-import { asLocale, localePath, t, PA_LANG } from '~/i18n';
+import { asLocale, localePath, t, tf, PA_LANG } from '~/i18n';
 import { DIALECT_PA } from '~/lib/pa';
-import { firstLetter, getPoets, getWorks, linesUsingEntry, shortGloss, type Entry } from '~/lib/content';
+import { firstLetter, getEntries, getPoets, getWorks, linesUsingEntry, shortGloss, type Entry } from '~/lib/content';
 import type { UIKey } from '~/i18n/ui';
 import { fillDescription, abs, ids } from '~/lib/seo';
 import '~/styles/lists.css';
@@ -54,6 +54,27 @@ const jsonLd = {
   url: abs(site, localePath(locale, `/dictionary/${entry.id}`)),
   inDefinedTermSet: { '@type': 'DefinedTermSet', '@id': ids.dictionary(site), name: 'Punjabi–English dictionary (Shahmukhi)', url: abs(site, '/dictionary') },
 };
+// More words, at the foot of the page, for a reader who came from a search for one. Words with the same plain
+// spelling come first: "kora" is three entries (کورا frost, کوڑا bitter, کورا unused), each on its own page, and a
+// search can land on the one it did not mean. Then the words on either side of this one under its letter, in
+// dictionary order, so every word page links to its neighbours and not only to its letter.
+const NEARBY = 10;
+const plainOf = (e: Entry) => e.data.romanized.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+const allEntries = await getEntries();
+const sameSpelling = allEntries.filter((e) => e.id !== entry.id && (e.data.headword === d.headword || plainOf(e) === plainOf(entry)));
+const inLetter = allEntries.filter((e) => firstLetter(e.data.headword) === letter);
+const at = inLetter.findIndex((e) => e.id === entry.id);
+const taken = new Set([entry.id, ...sameSpelling.map((e) => e.id)]);
+const around: Entry[] = [];
+for (let k = 1; around.length < NEARBY - sameSpelling.length && (at - k >= 0 || at + k < inLetter.length); k++) {
+  for (const e of [inLetter[at - k], inLetter[at + k]]) {
+    if (e && !taken.has(e.id) && around.length < NEARBY - sameSpelling.length) around.push(e);
+  }
+}
+around.sort((a, b) => inLetter.indexOf(a) - inLetter.indexOf(b));
+const nearby = [...sameSpelling, ...around];
+// The Punjabi gloss for a chip: the first part of the Punjabi definition that is not the headword itself, to its comma.
+const paGloss = (e: Entry) => (e.data.definition_pa ?? '').split('؛').map((s) => s.trim()).find((s) => s && s !== e.data.headword)?.split('،')[0].trim() ?? '';
 const crumbs = [
   { name: t(locale, 'nav.dictionary'), path: localePath(locale, '/dictionary') },
   { name: letter, path: localePath(locale, `/dictionary/letter/${letter}`) },
@@ -173,5 +194,30 @@ const crumbs = [
 
     {d.transliterated && <p class="notice"><T k="dict.translit" /></p>}
     <p class="entry__source muted" data-pagefind-ignore><T k="poem.source" />: <Source source={d.source} /></p>
+
+    {nearby.length > 0 && (
+      <section class="entry__block entry__nearby no-print" aria-labelledby="nearby-words" data-pagefind-ignore>
+        <h2 id="nearby-words">{en ? <>More words under <span lang={PA_LANG} dir="rtl">{letter}</span></> : <><T k="dict.letter" /> {letter}</>}</h2>
+        <ul class="word-chips">
+          {nearby.map((e) => (
+            <li>
+              <a href={localePath(locale, `/dictionary/${e.id}`)}>
+                <Pa t={e.data.headword} />
+                {en ? (
+                  <span class="muted" lang="en" dir="ltr"><i lang="pa-Latn">{e.data.romanized}</i> {shortGloss(e.data.senses[0])}</span>
+                ) : (
+                  paGloss(e) && <span class="muted">{paGloss(e)}</span>
+                )}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <p class="entry__nearby-all">
+          <a href={localePath(locale, `/dictionary/letter/${letter}`)}>
+            {en ? <>All {inLetter.length.toLocaleString('en-US')} words under <span lang={PA_LANG} dir="rtl">{letter}</span></> : <><T k="filter.all" /> {tf(locale, 'dict.words', { n: inLetter.length })}</>}
+          </a>
+        </p>
+      </section>
+    )}
   </article>
 </Base>
