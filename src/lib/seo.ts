@@ -77,7 +77,7 @@ export function graph(opts: {
     url: abs(site, '/'),
     logo: { '@type': 'ImageObject', url: abs(site, '/icon-512.png'), width: 512, height: 512 },
     description: SITE.description,
-    sameAs: SITE.sameAs,
+    sameAs: [SITE.instagram, SITE.youtube],
   };
   const website: Node = {
     '@type': 'WebSite',

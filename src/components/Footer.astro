@@ -14,9 +14,8 @@ const year = new Date().getFullYear();
       <li><a href={localePath(locale, '/about')}><T k="nav.about" /></a></li>
       <li><a href={localePath(locale, '/about#contribute')}><T k="nav.contribute" /></a></li>
       <li><a href={localePath(locale, '/forms')}><T k="nav.forms" /></a></li>
-      {SITE.instagram && (
-        <li><a href={`https://www.instagram.com/${SITE.instagram}`} rel="me noopener"><T k="footer.instagram" /></a></li>
-      )}
+      <li><a href={SITE.instagram} rel="me noopener"><T k="footer.instagram" /></a></li>
+      <li><a href={SITE.youtube} rel="me noopener"><T k="footer.youtube" /></a></li>
     </ul>
     <p class="site-footer__fine"><T k="footer.noncommercial" /> <T k="footer.source" /></p>
     <p class="site-footer__fine"><bdi dir="ltr">© {num(asLocale(Astro.currentLocale), year)} <span lang="en">{SITE.name}</span></bdi></p>

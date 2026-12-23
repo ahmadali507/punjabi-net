@@ -83,6 +83,10 @@ export const ui = {
     en: 'Instagram',
     pa: 'انسٹاگرام',
   },
+  'footer.youtube': {
+    en: 'YouTube',
+    pa: 'یوٹیوب',
+  },
   'footer.source': {
     en: 'Every text records its printed source. Corrections are welcome.',
     pa: 'ہر لکھت نال اوہدی چھپی کتاب دا حوالہ اے۔ درستی جی آیاں نوں۔',
