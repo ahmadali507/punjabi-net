@@ -13,9 +13,11 @@
  * the server, until it is posted. With "schedule": true the reel joins the daily evening queue.
  * Owner rule 2026-12-23: no line may be sung more than twice in a reel; a reel carries the whole poem.
  */
-import { readFileSync, rmSync, renameSync } from 'node:fs';
+import { readFileSync, writeFileSync, rmSync, renameSync } from 'node:fs';
+import { homedir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { ADMIN_DIR } from './config.mjs';
 import { createPost, ensureDir, mediaPath, update, get, FFMPEG, MAX_SECONDS } from './posts.mjs';
 import { renderPost } from './postrender.mjs';
 import { chooseClip } from './reelv2.mjs';
@@ -26,19 +28,28 @@ let { from, to } = spec, cardAt = spec.card_at, lines = all, src = spec.src, spl
 if (spec.cuts) {
   // Splice the chosen stretches into one track; line times (source seconds) move with their stretch.
   if (!src) throw new Error('cuts need src');
-  const parts = spec.card_cut ? [...spec.cuts, spec.card_cut] : spec.cuts;
-  let at = 0;
+  // admin/splice.py joins them smoothly (it may move a join by up to 0.7 s), then line times follow their stretch.
+  const work = dirname(process.argv[2]), full = join(work, `full-${process.pid}.wav`), plan = join(work, `plan-${process.pid}.json`);
+  spliced = join(work, `spliced-${process.pid}.wav`);
+  const cuts = spec.card_cut ? [...spec.cuts, spec.card_cut] : spec.cuts;
+  execFileSync(FFMPEG, ['-y', '-loglevel', 'error', '-i', src, '-vn', '-ac', '2', '-ar', '44100', '-c:a', 'pcm_s16le', full]);
+  writeFileSync(plan, JSON.stringify({ cuts }));
+  const done = JSON.parse(execFileSync(join(homedir(), '.local/tts-venv/bin/python'), ['-I', join(ADMIN_DIR, 'splice.py'), full, spliced, plan], { encoding: 'utf8' }));
+  rmSync(full, { force: true }); rmSync(plan, { force: true });
+  console.log(JSON.stringify({ joins: done.joins }));
+  // The stretch a source time belongs to: the one that was asked to hold it (joins may have nudged its edges).
+  const landed = (t) => done.parts.find((q) => t >= q.a - 0.8 && t < q.b + 0.05);
   lines = [];
-  parts.forEach(([a, b], k) => {
-    for (const l of all) if (k < spec.cuts.length && l.t >= a && l.t < b) lines.push({ ...l, t: at + (l.t - a) });
-    if (k === spec.cuts.length) cardAt = at;
-    at += b - a;
-  });
+  for (const [a, b] of spec.cuts) for (const l of all) {
+    if (l.t < a || l.t >= b) continue;
+    const q = landed(Math.max(l.t, a + 0.75)) ?? landed(l.t);
+    lines.push({ ...l, t: Math.max(0, q.at + (l.t - q.a)) });
+  }
   if (lines.length !== all.length) throw new Error('every line must fall inside exactly one of the cuts');
-  from = 0; to = at; cardAt ??= at - 3;
-  spliced = join(dirname(process.argv[2]), `spliced-${process.pid}.wav`);
-  const chain = parts.map(([a, b], k) => `[0:a]atrim=${a}:${b},asetpts=PTS-STARTPTS,afade=t=in:d=0.08,afade=t=out:st=${(b - a - 0.12).toFixed(3)}:d=0.12[a${k}]`).join(';');
-  execFileSync(FFMPEG, ['-y', '-loglevel', 'error', '-i', src, '-filter_complex', `${chain};${parts.map((_, k) => `[a${k}]`).join('')}concat=n=${parts.length}:v=0:a=1[out]`, '-map', '[out]', spliced]);
+  lines.sort((x, y) => x.t - y.t);
+  from = 0; to = done.seconds;
+  if (spec.card_cut) { const q = done.parts.at(-1); cardAt = q.at + Math.max(0, spec.card_cut[0] - q.a); }
+  cardAt ??= to - 3;
   src = spliced;
 } else if ((spec.clip ?? 'hook') === 'hook') {
   const total = Number(execFileSync(FFMPEG.replace(/ffmpeg$/, 'ffprobe'), ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', spec.src ?? mediaPath(spec.post, 'video.mp4')], { encoding: 'utf8' }));

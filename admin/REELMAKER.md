@@ -60,6 +60,9 @@ it ends on the follow card. Read `admin/makereel.mjs` and `admin/reelv2.mjs` fir
    {"slug": "<brief.slug>", "src": "WORK/dl/song.m4a", "singer": "<singer>", "schedule": false,
     "cuts": [[a, b], …], "card_cut": [a, b], "lines": [[t, "…", 1, false, "…", "…"], …]}
    ```
+   - It must sound **sung straight through** (owner, 2026-12-23). Use as few, as long stretches as you can: keep
+     continuous singing together and join only at the end of a sung phrase, into the start of one, ideally at the
+     same point of the rhythm. `admin/splice.py` (run by makereel) blends the joins and may move them by 0.7 s.
    - `cuts`: the stretches to keep, in the poem's order; cut at breaths, one singing of each phrase (two at most).
    - `card_cut`: about 3.5 s of music with no singing (often the intro), played under the follow card.
    - Times are seconds in the source recording.
