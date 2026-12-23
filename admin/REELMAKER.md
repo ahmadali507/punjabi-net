@@ -20,6 +20,9 @@ something poor.
   - Use SoundCloud through yt-dlp: `yt-dlp "scsearch8:<title> <singer>" --flat-playlist --print "%(duration)s | %(title)s | %(url)s"`,
     then `yt-dlp -f bestaudio -o WORK/dl/song.%(ext)s <url>`. Other public sites (archive.org…) are fine too.
   - Prefer full-length tracks over 30 s previews.
+- **No line is sung more than twice** in any reel (owner, 2026-12-23). Trim the singer's repetitions out of the
+  audio. Listing a line once while it is heard three or four times still breaks the rule: check by transcribing the
+  finished video.
 - **Text = what is sung.** Show the words the singer actually sings, in Shahmukhi, with Roman Punjabi and (for
   songs) a short English meaning. Don't skip lines because the wording differs from the archive; show the sung
   wording. The archive poem itself is never changed.
@@ -41,9 +44,11 @@ something poor.
 
 ## Kind: song (a sung kalam with its meaning)
 
-This is the simple reel format of 2026-12-21: about 60 s and 4–5 couplets. It opens on a sung line; each line shows
-Shahmukhi (lit as a whole while sung), Roman and a short English meaning; it ends on the follow card. Read
-`admin/makereel.mjs` and `admin/reelv2.mjs` first.
+This is the simple reel format of 2026-12-21, carrying **the whole poem** (owner, 2026-12-23): every line of the
+archive poem that the singer sings, each heard once or at most twice, spliced together from anywhere in the
+recording. Skip other poets' couplets that the singer mixes in, and long alaap. About 45–150 s (never over 180).
+It opens on a sung line; each line shows Shahmukhi (lit as a whole while sung), Roman and a short English meaning;
+it ends on the follow card. Read `admin/makereel.mjs` and `admin/reelv2.mjs` first.
 
 1. Download the recording and transcribe it.
 2. List every sung line with its start time in the source recording: `[t, shahmukhi, verse, refrain, roman, english]`.
@@ -53,9 +58,11 @@ Shahmukhi (lit as a whole while sung), Roman and a short English meaning; it end
 3. Write `WORK/spec.json`:
    ```json
    {"slug": "<brief.slug>", "src": "WORK/dl/song.m4a", "singer": "<singer>", "schedule": false,
-    "card_at": <seconds after the last sung word you use>, "lines": [[t, "…", 1, false, "…", "…"], …]}
+    "cuts": [[a, b], …], "card_cut": [a, b], "lines": [[t, "…", 1, false, "…", "…"], …]}
    ```
-   The default `clip: "hook"` picks the best ~60 s stretch itself.
+   - `cuts`: the stretches to keep, in the poem's order; cut at breaths, one singing of each phrase (two at most).
+   - `card_cut`: about 3.5 s of music with no singing (often the intro), played under the follow card.
+   - Times are seconds in the source recording.
 4. Run `FFMPEG=… node admin/makereel.mjs WORK/spec.json`. It prints `{id, …}` and leaves the post as a draft.
 5. Check the result:
    - take frames from `~/.local/share/punjabii-admin/posts/<id>/video.mp4` at several times and look at them;
@@ -82,7 +89,7 @@ Read `admin/storyreel2.mjs`, `admin/storyart.mjs` and `admin/uplift.mjs`.
    - `head`: a short Roman Urdu headline (2–5 words) shown at the top while the beat plays.
 2. **Voice**: `node admin/uplift.mjs WORK/beats.json WORK/beats` writes the WAVs and their lengths. Listen-check by
    transcribing one WAV with whisper if unsure.
-3. **Song moments**: pick 2 (at most 3) stretches of 7–15 s where the famous line is sung clearly. The first
+3. **Song moments** (no line sung more than twice across the whole reel): pick 2 (at most 3) stretches of 7–15 s where the famous line is sung clearly. The first
    comes after beat 2 as the hook payoff, the last near the end. Give their source times
    `song: [from, to]` and `lines: [{at, sung, roman}]` (`at`: seconds into the moment).
 4. **Scenes**: write `WORK/scenes.mjs`:
