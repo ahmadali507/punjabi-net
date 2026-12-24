@@ -1,0 +1,23 @@
+---
+/** "Read more elsewhere": a few hand-picked pages on other sites (English pages only; see src/lib/elsewhere.ts). */
+import type { Link } from '~/lib/elsewhere';
+
+interface Props { links: Link[]; heading?: string }
+const { links, heading = 'Read more elsewhere' } = Astro.props;
+---
+{links.length > 0 && (
+  <section class="elsewhere no-print" aria-labelledby="elsewhere-h" data-pagefind-ignore>
+    <h2 id="elsewhere-h">{heading}</h2>
+    <ul class="elsewhere__list">
+      {links.map((l) => (
+        <li>
+          <a href={l.url} rel="noopener">
+            <span class="elsewhere__site">{l.site}</span>
+            <span class="elsewhere__title">{l.title}</span>
+            <span class="elsewhere__why">{l.why}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}

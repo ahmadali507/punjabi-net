@@ -6,7 +6,11 @@ featured: true
 title_en: "Ni Mai Mainu Kheriyan Di Gal Na Aakh"
 verses:
   - text: "نی مائیں مینوں کھیڑیاں دی گَل نہ آکھ"
+    roman: "Ni maaye mainoon Kheriyaan di gall na aakh"
+    en: "O mother, do not speak to me of the Kheras."
   - text: "رانجھن میرا میں رانجھے دی، کھیڑیاں نوں کُوڑی جھاک\nلوک جانیں ہِیر کملی ہوئی، ہیرے دا ور چاک\nکہے حُسین فقیر سائیں دا، جان دا مولٰی پاک"
+    roman: "Raanjhan mera main Raanjhay di, Kheriyaan noon koori jhaak\nLok jaanen Heer kamli hoi, Heeray da var chaak\nKahay Husain faqeer saaeen da, jaan da maula paak"
+    en: "Ranjhan is mine and I am Ranjha's; the Kheras hope in vain.\nPeople think that Heer has gone mad: Heer's bridegroom is the herdsman.\nSays Husain, the Lord's faqir: the pure Lord knows."
 glossary:
   - fakir
 source:
@@ -16,6 +20,8 @@ verification_note: "Transcribed from Wikisource, where the text is marked public
 work:
   id: kafian-shah-hussain
   n: 90
+translation:
+  translator: "punjabii.net, drafted with AI"
 ---
 
 A short kafi by Shah Hussain in the voice of Heer: "Ni mai mainu Kheriyan di gal na aakh", "mother, do not speak to me of the Kheras". The Kheras are the family into which Heer is married against her will in the Heer Ranjha story. Ranjha is mine and I am Ranjha's, she says; the Kheras' hopes are false. People think Heer has gone mad, but Heer's bridegroom is the chak, the herdsman Ranjha. In Sufi reading the soul belongs only to God, and the forced marriage is attachment to the world. Hussain, faqir of the Lord, ends: only the pure Lord knows.

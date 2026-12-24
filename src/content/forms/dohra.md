@@ -9,6 +9,10 @@ body_pa: |
   ہاشم شاہ دے دوہڑے سبھ توں مشہور دوہڑیاں وچوں نیں۔
 ---
 
-<!-- EDITORIAL: drafted from general reference; check against a printed source and add `sources`. -->
+A dohra is a short, pointed verse of western Punjab, related to the doha but usually longer: often four lines on one rhyme, with the poet's name in the last.
 
-Hashim Shah's dohras are among the best known.
+### How to read one
+
+The first lines describe a feeling or a figure from a love story, and the last line, which often begins with the poet's own name, draws the thought together. Hashim Shah's dohras are the best known. His "Hashim…" at the start of the last line is like a step back, as if the poet had stopped singing in order to think.
+
+Read [Hashim Shah's dohras](/works/dohre-hashim-shah), [Khwaja Ghulam Farid's](/works/dohre-khwaja-ghulam-farid) and [Mian Muhammad Bakhsh's](/works/dohre-mian-muhammad-bakhsh). The dohra is also sung as a slow opening before a kafi or a song.

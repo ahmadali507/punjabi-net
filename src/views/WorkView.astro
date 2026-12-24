@@ -7,6 +7,8 @@
 import Base from '~/layouts/Base.astro';
 import Pa from '~/components/Pa.astro';
 import T from '~/components/T.astro';
+import Elsewhere from '~/components/Elsewhere.astro';
+import { elsewhereForWork } from '~/lib/elsewhere';
 import Source from '~/components/Source.astro';
 import WordCard from '~/components/WordCard.astro';
 import { getCollection, getEntry, render } from 'astro:content';
@@ -98,7 +100,12 @@ const crumbs = [
         {parts.length > 0 && <a class="button button--primary" href={`#p-${parts[0].data.work!.n}`}><T k="work.start" /></a>}
         <a class="button" href="#about-work"><T k="work.about" /></a>
       </p>
-      {en && hasIntro && <div class="prose work__intro" lang="en" dir="ltr"><Content /></div>}
+      {en && hasIntro && (
+        <div class="work__intro work__story" lang="en" dir="ltr">
+          <div class="prose"><Content /></div>
+          <p class="muted work__by">Introduction drafted with AI from the text on this page, not yet checked by an editor.</p>
+        </div>
+      )}
       {!en && d.intro_pa && <div class="prose work__intro"><p>{d.intro_pa}</p></div>}
     </header>
 
@@ -150,6 +157,7 @@ const crumbs = [
       <dl class="poem__meta" data-pagefind-ignore>
         <div><dt><T k="poem.source" /></dt><dd><Source source={d.source} /></dd></div>
       </dl>
+      {en && <Elsewhere links={elsewhereForWork(work.id, poet.id)} />}
       <p class="work__foot no-print">
         {chapters.length > 1 && <a class="button" href="#contents">↑ <T k="work.toContents" /></a>}
         {next && (

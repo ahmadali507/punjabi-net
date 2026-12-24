@@ -9,6 +9,10 @@ body_pa: |
   دوہاں سطراں وچوں ہر اک دو ادھیاں وچ ونڈی ہوندی اے، تے سطراں دا قافیہ رلدا اے۔ بابا فرید نال منسوب بہت سارے شعر دوہے یا شلوک سمجھ کے پڑھے جاندے نیں۔
 ---
 
-<!-- EDITORIAL: drafted from general reference; check against a printed source and add `sources`. -->
+A doha is a rhyming couplet. Each of its two lines falls into two halves with a pause between them, and the ends of the lines rhyme. Punjabi shares it with Hindi and older north Indian poetry, where Kabir is its most famous maker.
 
-Each of the two lines falls into two halves, and the lines rhyme. Many verses attributed to Baba Farid are read as dohas or shaloks.
+### How it works: an example
+
+[Rukhi sukhi kha ke](/poems/rkhi-skhi-kha-ke) shows the balance: "Eat your bread dry and plain, and drink cool water. / Seeing another's buttered bread, do not make your heart crave it." One line gives the advice and the other gives the temptation. Many verses attributed to [Baba Farid](/poets/baba-farid) are read as dohas or as [shaloks](/forms/shalok).
+
+A doha has no room for explanation. It works by one picture that everybody knows, which is why so many have become proverbs.

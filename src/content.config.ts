@@ -3,8 +3,8 @@
  * Git history is the editorial record.
  *
  * Script rule: all Punjabi text is Shahmukhi. Romanisation appears only as a
- * pronunciation aid in the dictionary (and optionally for proverbs), never as
- * a way to read the archive.
+ * pronunciation aid (dictionary, proverbs, and under each line of the translated
+ * poems, where the reader can hide it), never in place of the Shahmukhi.
  */
 import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
@@ -193,16 +193,22 @@ const works = defineCollection({
 
 /* ---------- Poems ---------- */
 
-/** A couplet or stanza. Lines are separated by "\n". `en` must have the same number of lines. */
+/** A couplet or stanza. Lines are separated by "\n". `roman` and `en` must have the same number of lines. */
 const verse = z
   .object({
     text: pa,
+    /** How the line is said, in plain Roman letters: an aid shown under the Shahmukhi. */
+    roman: z.string().trim().optional(),
     en: z.string().trim().optional(),
     refrain: z.boolean().default(false),
   })
   .refine((v) => !v.en || v.en.split('\n').length === v.text.split('\n').length, {
     message: 'The English translation must have the same number of lines as the verse',
     path: ['en'],
+  })
+  .refine((v) => !v.roman || v.roman.split('\n').length === v.text.split('\n').length, {
+    message: 'The Roman reading must have the same number of lines as the verse',
+    path: ['roman'],
   });
 
 /**

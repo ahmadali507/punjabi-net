@@ -3,6 +3,8 @@
 import Base from '~/layouts/Base.astro';
 import Pa from '~/components/Pa.astro';
 import T from '~/components/T.astro';
+import Elsewhere from '~/components/Elsewhere.astro';
+import { PROVERB_LINKS } from '~/lib/elsewhere';
 import Source from '~/components/Source.astro';
 import { asLocale, localePath, t, tf } from '~/i18n';
 import { getProverbs, type Proverb } from '~/lib/content';
@@ -20,6 +22,10 @@ const i = all.findIndex((p) => p.id === proverb.id);
 const prev = all[i - 1];
 const next = all[i + 1];
 const en = locale === 'en';
+// Four more sayings on the same subject, the ones that follow this one (wrapping round).
+const related = d.topic
+  ? [...all.slice(i + 1), ...all.slice(0, i)].filter((p) => p.data.topic === d.topic).slice(0, 4)
+  : [];
 // Punjabi pages: the proverb, its Punjabi explanation and the source, nothing in English.
 const literal = d.literal_en.replace(/\s+/g, ' ').replace(/[\s,;:]+$/, '');
 // Titles name the saying itself, as people search for one ("uttam kheti madham vipar meaning"), not its literal
@@ -97,6 +103,22 @@ const crumbs = [
     )}
 
     {d.transliterated && <p class="notice" style="text-align:start"><T k="proverbs.translit" /></p>}
+
+    {related.length > 0 && (
+      <section class="more proverb__related no-print" aria-labelledby="related-proverbs" data-pagefind-ignore>
+        <h2 class="eyebrow" id="related-proverbs"><T k="proverbs.related" /></h2>
+        <ul class="poem-list">
+          {related.map((p) => (
+            <li>
+              <a href={localePath(locale, `/proverbs/${p.id}`)}><Pa t={p.data.text.split('\n')[0]} /></a>
+              {en && <p class="muted" lang="en" dir="ltr">{p.data.literal_en.replace(/\s+/g, ' ')}</p>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {en && <Elsewhere links={PROVERB_LINKS} />}
 
     <nav class="pager no-print" data-pagefind-ignore>
       {prev ? <a href={localePath(locale, `/proverbs/${prev.id}`)} rel="prev"><T k="proverbs.prev" /></a> : <span></span>}

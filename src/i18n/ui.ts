@@ -131,6 +131,8 @@ export const ui = {
   'engage.famousPoet': { en: 'Best known', pa: 'مشہور کلام' },
   'engage.about': { en: 'About this poem', pa: 'ایس کلام بارے' },
   'engage.faq': { en: 'Questions and answers', pa: 'سوال جواب' },
+  'reader.roman': { en: 'Roman', pa: 'رومن' },
+  'reader.english': { en: 'English', pa: 'انگریزی' },
   'reader.tools': {
     en: 'Reading tools',
     pa: 'پڑھن دیاں سہولتاں',
@@ -389,6 +391,7 @@ export const ui = {
     en: '{i} of {n}',
     pa: '{n} وچوں {i}',
   },
+  'proverbs.related': { en: 'More on the same subject', pa: 'ایسے گل بارے ہور اکھان' },
   'proverbs.prev': {
     en: 'Previous',
     pa: 'پچھلا',

@@ -71,6 +71,46 @@
   margin: 0.4rem 0 0;
 }
 
+/* Parallel text: Shahmukhi on its own (right) side, the Roman reading and the meaning facing it.
+   On phones the three are stacked, line by line. */
+.verses--parallel { max-width: 62rem; }
+.verses--parallel .verse { padding-block: 1.4rem; }
+.pair + .pair { margin-block-start: 1.1rem; }
+.pair__aid p { margin: 0; }
+.verse__roman { font-size: calc(0.98rem * var(--reading-scale)); line-height: 1.5; color: var(--accent); }
+.pair .verse__en { font-size: calc(1.1rem * var(--reading-scale)); color: var(--ink); margin-block-start: 0.1rem; }
+.no-roman .verse__roman, .no-en .verse__en { display: none; }
+.tool[data-aid][aria-pressed='true'] { background: var(--accent-wash); border-color: color-mix(in oklab, var(--accent) 45%, var(--rule)); color: var(--ink); }
+.verse--refrain .pairs { background: var(--accent-wash); border-radius: var(--radius); padding: 0.75rem 1rem; }
+@media (min-width: 52rem) {
+  .pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 0 2.5rem; align-items: center; }
+  .pair .verse__text { order: 2; text-align: start; }
+  .pair__aid { text-align: start; border-inline-end: 1px solid var(--rule); padding-inline-end: 1.5rem; align-self: stretch; display: flex; flex-direction: column; justify-content: center; }
+  .verses--parallel .verse__n { text-align: end; padding-inline-end: 0.25rem; }
+  .no-roman.no-en .pair { display: block; }
+  .no-roman.no-en .pair .verse__text { text-align: center; }
+  .no-roman.no-en .pair__aid { display: none; }
+}
+
+/* A line quoted in an introduction, and the headings inside running prose. */
+.prose h3 { font-size: 1.12rem; margin: 1.75rem 0 0.4rem; }
+.prose blockquote:lang(pnb) {
+  font-family: var(--font-sm); font-size: 1.35rem; line-height: 2.2; text-align: center;
+  margin: 1.25rem 0; padding: 0.5rem 1rem; border: 0; border-block: 1px solid var(--rule); color: var(--accent);
+}
+.prose ul { padding-inline-start: 1.2rem; }
+.prose li { margin-block-end: 0.35rem; }
+
+/* ---------- Read more elsewhere: links to other sites ---------- */
+.elsewhere { margin-block: 2.5rem; }
+.elsewhere h2 { margin-block-end: 0.75rem; }
+.elsewhere__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+.elsewhere__list a { display: block; height: 100%; padding: 0.8rem 1rem; border: 1px solid var(--rule); border-radius: var(--radius); text-decoration: none; color: var(--ink); }
+.elsewhere__list a:hover { border-color: var(--accent); background: var(--accent-wash); }
+.elsewhere__site { display: block; font-size: 0.8rem; color: var(--accent); }
+.elsewhere__title { display: block; font-weight: 600; line-height: 1.35; }
+.elsewhere__why { display: block; font-size: 0.9rem; color: var(--muted); line-height: 1.45; margin-block-start: 0.2rem; }
+
 /* Toolbar: the meanings switch leads, like a primary control. */
 .tool { display: inline-flex; align-items: center; gap: 0.4rem; }
 .tool--meanings { font-weight: 600; }
@@ -179,6 +219,11 @@
   .verse + .verse { border-top: 0; }
   html[lang] .verse__n { display: inline; font-size: 7pt; line-height: 1; margin: 0; }
   .verse__text:lang(pnb) { line-height: 1.7; font-size: var(--verse-size); }
+  .verses--parallel { columns: 1; }
+  .pair + .pair { margin-block-start: 1mm; }
+  .verse__roman { font-size: 8pt; line-height: 1.2; color: inherit; }
+  .pair__aid { border: 0; }
+  .elsewhere { display: none; }
   html[lang] .verse__en { font-size: 8pt; line-height: 1.25; margin-top: 0; }
   .w { text-decoration: none; }
   .gloss, .poem__hint, .notice, .poem__notes { display: none !important; }

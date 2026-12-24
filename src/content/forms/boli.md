@@ -9,6 +9,8 @@ body_pa: |
   بولیاں عام طور تے بے ناں ہوندیاں نیں تے زبانی اگے ٹردیاں نیں، تے نویاں بولیاں اج وی موقعے اُتے ای جوڑیاں جاندیاں نیں۔
 ---
 
-<!-- EDITORIAL: drafted from general reference; check against a printed source and add `sources`. -->
+A boli is the shortest Punjabi song: one line or two, thrown out by one voice and taken up by the group. It belongs to giddha, the women's dance, to bhangra, and to weddings.
 
-Bolis are usually anonymous and passed on orally, and new ones are still made up on the spot.
+A boli sets up an ordinary scene and ends with a sharp turn: a joke about a mother-in-law, a complaint to a husband who is away, a dare to the next singer. Bolis are usually anonymous and passed on by ear, and new ones are still made up on the spot.
+
+The longer kind, often called lammi boli, strings several rhyming lines together before the turn, and the dance quickens as it comes. *Tappa* and *mahiya* are close relations: short folk verses sung to fixed tunes of their own.

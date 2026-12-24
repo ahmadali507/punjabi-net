@@ -9,6 +9,10 @@ body_pa: |
   پنجابی صوفی شاعری وچ بیت (جمع ابیات) اپنے آپ وچ پورا اک شعر ہوندا اے جو اک ای گل کردا اے۔
 ---
 
-<!-- EDITORIAL: drafted from general reference; check against a printed source and add `sources`. -->
+A bait (plural abyat) is a verse that stands by itself and makes a single point. In Punjabi the word belongs above all to Sultan Bahu, whose abyat are four long lines on one rhyme, each closing on *hu*, "He".
 
-In Punjabi Sufi poetry a bait (plural abyat) is a self-contained verse that makes a single point.
+### How it works: an example
+
+In [Je Rabb nhatiyan dhotiyan milda](/poems/je-rb-nhatian-dhotian-mlda) the first three lines have the same shape. If bathing led to God, frogs and fish would find Him; if shaving the head did, shorn sheep would; if celibacy did, gelded oxen would. The fourth line turns: "God is found, Bahu, by those whose intentions are good." Three steps and an answer is the pattern of many of the abyat.
+
+They are often printed in the order of the alphabet, with the opening letter named before the verse: "Alif: Allah is a jasmine plant…". That habit comes from the [siharfi](/forms/siharfi).

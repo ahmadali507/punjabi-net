@@ -42,16 +42,29 @@ export function initReader() {
 
   const canonical = () => document.querySelector<HTMLLinkElement>('link[rel="canonical"]')?.href ?? location.href;
   const poemText = () => {
-    const stanzas = [...verses.querySelectorAll('.verse__text')].map((p) =>
-      [...p.querySelectorAll('.line')].map((l) => l.textContent?.trim() ?? '').join('\n'),
+    const stanzas = [...verses.querySelectorAll('.verse')].map((p) =>
+      [...p.querySelectorAll('.verse__text .line')].map((l) => l.textContent?.trim() ?? '').join('\n'),
     );
     return `${verses.dataset.title ?? ''}\n\n${stanzas.join('\n\n')}\n\n— ${verses.dataset.poet ?? ''}\n${canonical()}`;
   };
 
+  // The Roman reading and the English meaning can each be hidden; the choice is kept.
+  const setAid = (btn: HTMLButtonElement, on: boolean) => {
+    btn.setAttribute('aria-pressed', String(on));
+    verses.classList.toggle(`no-${btn.dataset.aid}`, !on);
+  };
+  tools.querySelectorAll<HTMLButtonElement>('[data-aid]').forEach((b) => {
+    try { if (localStorage.getItem(`pn-aid-${b.dataset.aid}`) === '0') setAid(b, false); } catch { /* not stored */ }
+  });
+
   tools.addEventListener('click', async (e) => {
     const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('button');
     if (!btn) return;
-    if (btn.dataset.size) setSize(Number(btn.dataset.size));
+    if (btn.dataset.aid) {
+      const on = btn.getAttribute('aria-pressed') !== 'true';
+      setAid(btn, on);
+      try { localStorage.setItem(`pn-aid-${btn.dataset.aid}`, on ? '1' : '0'); } catch { /* not stored */ }
+    } else if (btn.dataset.size) setSize(Number(btn.dataset.size));
     else if (btn.hasAttribute('data-copy')) { if (await copy(poemText())) say(status.dataset.copied); }
     else if (btn.hasAttribute('data-print')) window.print();
     else if (btn.hasAttribute('data-share')) {

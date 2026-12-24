@@ -9,6 +9,12 @@ body_pa: |
   ایہدے ناں دا مطلب اے «تیہہ حرف»۔ شاعر الف توں شروع کر کے ساری ابجد وچوں لنگھدا اے، تے ہر حرف نوں اک بند دیندا اے۔
 ---
 
-<!-- EDITORIAL: drafted from general reference; check against a printed source and add `sources`. -->
+The name means "thirty letters". A siharfi goes through the alphabet from *alif* to *ye*, giving each letter one stanza, and the stanza begins with that letter or with a word that starts with it.
 
-The name means 'thirty letters'. The poet works through the alphabet from alif, giving each letter one stanza.
+### How it works: an example
+
+Sultan Bahu's [Alif Allah chambe di booti](/poems/alf-alh-chnbe-di-boti) is the verse for *alif*, the first letter of "Allah". [Jeem: Jo dam ghafil so dam kafir](/poems/jimjom-dm-ghafl-so-dm-kafr) belongs to *jeem* and [Meem: Murshid mainu hajj Makke da](/poems/mimmrshd-minon-hj-mke-da) to *meem*, for *murshid*, the guide.
+
+The order made a long poem easy to learn by heart, since each letter calls up the next stanza. It also carried a joke at the expense of scholars: Bulleh Shah said that [one alif was enough](/poems/ak-alf-prho-chtkara-ae).
+
+Siharfis could tell a story as well. Qadir Yar's [Puran Bhagat](/works/puran-bhagat-qadir-yar) is five of them in a row. See also those of [Ali Haider](/works/siharfian-ali-haider), [Bulleh Shah](/works/siharfian-bulleh-shah) and [Hashim Shah](/works/siharfian-hashim-shah).

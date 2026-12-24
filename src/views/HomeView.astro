@@ -6,6 +6,9 @@
 import Base from '~/layouts/Base.astro';
 import Pa from '~/components/Pa.astro';
 import T from '~/components/T.astro';
+import Elsewhere from '~/components/Elsewhere.astro';
+import { GENERAL_LINKS } from '~/lib/elsewhere';
+import '~/styles/reader.css';
 import PoetCard from '~/components/PoetCard.astro';
 import PoemRow from '~/components/PoemRow.astro';
 import { getEntry } from 'astro:content';
@@ -118,6 +121,8 @@ if (SITE.footerCouplet) {
       </div>
     </section>
   )}
+
+  {en && <div class="wrap home-block"><Elsewhere links={GENERAL_LINKS} heading="Punjabi poetry, stories and proverbs around the web" /></div>}
 
   {couplet && (
     <figure class="couplet" slot="couplet">

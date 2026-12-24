@@ -7,6 +7,8 @@
 import Base from '~/layouts/Base.astro';
 import Pa from '~/components/Pa.astro';
 import T from '~/components/T.astro';
+import Elsewhere from '~/components/Elsewhere.astro';
+import { elsewhereForPoet } from '~/lib/elsewhere';
 import Source from '~/components/Source.astro';
 import WordCard from '~/components/WordCard.astro';
 import { Image } from 'astro:assets';
@@ -50,6 +52,8 @@ const { items: gloss, lookup } = await wordMeanings(poem, (id) => localePath(loc
 // Part-of-speech labels in the page's language, for the meaning card.
 const posLabels = Object.fromEntries([...POS.map((p) => [p, t(locale, `pos.${p}` as UIKey)]), ['proper noun', t(locale, 'pos.proper')]]);
 const hasText = d.verses.length > 0;
+const parallel = en && d.verses.some((v) => v.en);
+const hasRoman = parallel && d.verses.some((v) => v.roman);
 const dates = en ? lifespan(poet.data) : lifespanPa(poet.data);
 // The poem's dictionary words as plain links under it: readers who never tap a word still see what it means, and
 // each word page (which lists the poems that use it) is reached from the poems themselves, not only from the index.
@@ -71,7 +75,7 @@ const description: string = !en
     ? `${opening} — ${form.data.name.pa}، ${poet.data.name.pa}۔`
     : `${form.data.name.pa}، ${poet.data.name.pa}۔ متن حالے چڑھایا نہیں گیا۔`
   : hasText
-  ? `${opening ? `“${opening}”: ` : ''}${d.title_en ? `${d.title_en}, ` : ''}${/^[aeiou]/i.test(form.data.name.en) ? 'an' : 'a'} ${form.data.name.en.toLowerCase()} by ${poet.data.name.en}${dates ? ` (${dates})` : ''}${work ? `, from ${work.data.title_en}` : ''}. Full text in Shahmukhi${d.translation ? ' with an English translation' : ''}, with word meanings.`
+  ? `${opening ? `“${opening}”: ` : ''}${d.title_en ? `${d.title_en}, ` : ''}${/^[aeiou]/i.test(form.data.name.en) ? 'an' : 'a'} ${form.data.name.en.toLowerCase()} by ${poet.data.name.en}${dates ? ` (${dates})` : ''}${work ? `, from ${work.data.title_en}` : ''}. Full text in Shahmukhi${d.translation ? ', Roman and line-by-line English,' : ','} with word meanings.`
   : `${form.data.name.en} by ${poet.data.name.en}. Text not yet entered.`;
 // The poem itself, as text answer engines can quote (capped so very long parts stay light).
 const site = Astro.site!;
@@ -102,7 +106,7 @@ const jsonLd = {
   isPartOf: work && d.work ? { '@type': 'Book', '@id': ids.work(site, work.id), name: work.data.title, alternateName: work.data.title_en, url: abs(site, `/works/${work.id}`) } : undefined,
   position: d.work?.n,
   isBasedOn: { '@type': 'Book', name: d.source.book, editor: d.source.editor, publisher: d.source.publisher, url: d.source.url },
-  workTranslation: enText ? { '@type': 'CreativeWork', inLanguage: 'en', text: cap(enText), translator: { '@type': 'Person', name: d.translation!.translator } } : undefined,
+  workTranslation: enText ? { '@type': 'CreativeWork', inLanguage: 'en', text: cap(enText), translator: d.translation!.source ? { '@type': 'Person', name: d.translation!.translator } : { '@id': ids.org(site) } } : undefined,
   license: poet.data.copyright_status === 'public_domain' ? 'https://creativecommons.org/publicdomain/mark/1.0/' : undefined,
   isAccessibleForFree: true,
   publisher: { '@id': ids.org(site) },
@@ -140,6 +144,7 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
     <header class="column poem__head">
       <p class="eyebrow">
         <a href={localePath(locale, `/forms/${form.id}`)}>{en ? form.data.name.en : form.data.name.pa}</a>
+        {parallel && <> · <span lang="en">Lyrics, Roman and English meaning</span></>}
       </p>
       <h1 class="poem__title"><Pa t={d.title} /></h1>
       {en && d.title_en && <p class="poem__title-en">{d.title_en}</p>}
@@ -159,6 +164,8 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
                 <T k="reader.meanings" />
               </button>
             )}
+            {hasRoman && <button type="button" class="tool" data-aid="roman" aria-pressed="true"><T k="reader.roman" /></button>}
+            {parallel && <button type="button" class="tool" data-aid="en" aria-pressed="true"><T k="reader.english" /></button>}
             {gloss.length > 0 && <span class="tools-sep" aria-hidden="true"></span>}
             <button type="button" class="tool" data-size="-1" aria-label={t(locale, 'reader.smaller')}>{en ? 'A−' : 'ا−'}</button>
             <button type="button" class="tool" data-size="1" aria-label={t(locale, 'reader.larger')}>{en ? 'A+' : 'ا+'}</button>
@@ -174,7 +181,7 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
         </div>
 
 
-        <ol class:list={['verses', { 'verses--long': d.verses.length > 6 }]} data-verses data-title={d.title} data-poet={en ? poet.data.name.en : poet.data.name.pa}>
+        <ol class:list={['verses', { 'verses--long': d.verses.length > 6, 'verses--parallel': parallel }]} data-verses data-title={d.title} data-poet={en ? poet.data.name.en : poet.data.name.pa}>
           {d.verses.map((v, i) => (
             <li class:list={['verse', { 'verse--refrain': v.refrain }]}>
               <span class="verse__n">
@@ -184,6 +191,26 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
                   <><span class="visually-hidden"><T k="reader.verse" /> </span>{num(stanzaNo[i])}</>
                 )}
               </span>
+              {en && v.en ? (
+                // Parallel text: each line with its reading in Roman letters and its meaning beside it.
+                <div class="pairs">
+                  {v.text.split('\n').map((line, j) => (
+                    <div class="pair">
+                      <p class="verse__text" lang={PA_LANG} dir="rtl">
+                        <span class="line">
+                          {segmentLine(line, lookup).map((seg) =>
+                            seg.g === undefined ? seg.text : <button type="button" class="w" data-g={seg.g} tabindex="-1">{seg.text}</button>,
+                          )}
+                        </span>
+                      </p>
+                      <div class="pair__aid" lang="en" dir="ltr">
+                        {v.roman && <p class="verse__roman" lang="pa-Latn">{v.roman.split('\n')[j]}</p>}
+                        <p class="verse__en">{v.en!.split('\n')[j]}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              ) : (
               <p class="verse__text" lang={PA_LANG} dir="rtl">
                 {v.text.split('\n').map((line) => (
                   <span class="line">
@@ -193,10 +220,6 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
                   </span>
                 ))}
               </p>
-              {en && v.en && (
-                <p class="verse__en" lang="en" dir="ltr">
-                  {v.en.split('\n').map((line) => <span class="line">{line}</span>)}
-                </p>
               )}
             </li>
           ))}
@@ -216,7 +239,7 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
     <div class="column poem__after">
       {en && d.translation && (
         <p class="muted poem__translator">
-          <T k="poem.translation" />: <bdi lang="en">{d.translation.translator}</bdi>
+          <T k="poem.translation" />: <bdi lang="en">{d.translation.translator}</bdi>{!d.translation.source && <span lang="en"> from the Shahmukhi text above, not yet checked by an editor. See a mistake? <a href="/about#contribute">Tell us</a>.</span>}
           {d.translation.source && <>, <Source source={d.translation.source} /></>}
         </p>
       )}
@@ -289,6 +312,8 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
         </p>
         {en ? <p lang="en" dir="ltr">{poet.data.bio_short}</p> : poet.data.bio_short_pa && <p>{poet.data.bio_short_pa}</p>}
       </aside>
+
+      {en && <Elsewhere links={elsewhereForPoet(poet.id)} />}
 
       {more.length > 0 && (
         <section class="more no-print" aria-labelledby="more-poet" data-pagefind-ignore>
