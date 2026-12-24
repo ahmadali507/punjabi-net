@@ -20,6 +20,10 @@ const narrativeParts = new Set(readdirSync('src/content/poems').filter((f) => f.
 // When each content file last changed (git), for <lastmod>: Google uses it to decide what to recrawl.
 const lastmod = new Map();
 try {
+  // Cloudflare clones only the latest commit, which would date every page today: get the history first.
+  const shallow = () => execSync('git rev-parse --is-shallow-repository', { encoding: 'utf8' }).trim() === 'true';
+  if (shallow()) { try { execSync('git fetch --unshallow --quiet', { stdio: 'ignore', timeout: 120_000 }); } catch { /* checked next */ } }
+  if (shallow()) throw new Error('no history'); // no date is better than a wrong one
   let date = '';
   for (const line of execSync('git log --format=%%%cI --name-only -- src/content', { encoding: 'utf8', maxBuffer: 1 << 28 }).split('\n')) {
     if (line.startsWith('%')) date = line.slice(1);
