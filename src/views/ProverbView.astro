@@ -21,9 +21,26 @@ const prev = all[i - 1];
 const next = all[i + 1];
 const en = locale === 'en';
 // Punjabi pages: the proverb, its Punjabi explanation and the source, nothing in English.
-// English titles: the proverb's literal sense, without trailing punctuation; the Shahmukhi leads the description.
 const literal = d.literal_en.replace(/\s+/g, ' ').replace(/[\s,;:]+$/, '');
-const title = en ? literal : d.text;
+// Titles name the saying itself, as people search for one ("uttam kheti madham vipar meaning"), not its literal
+// translation ("The best occupation is farming…"), which no one types. The first line, then the next lines joined
+// with " / " while the whole stays within `max` letters (results show only a title's start); closing punctuation
+// is dropped, and a first line over `lineMax` letters is cut at a word. English pages use plain Roman letters,
+// without the length and stress marks ("Uttam khetī" → "Uttam kheti"), as searchers type; the page keeps them.
+const saying = (text: string, lineMax: number, max: number) => {
+  const lines = text.split('\n').map((l) => l.trim().replace(/[\s.,;:—–\-۔،؛]+$/u, '')).filter(Boolean);
+  let s = lines[0] ?? '';
+  if (s.length > lineMax) return `${s.slice(0, lineMax).replace(/\s+\S*$/, '').replace(/[\s.,;:—–\-،؛]+$/u, '')} …`;
+  for (const l of lines.slice(1)) {
+    if (s.length + 3 + l.length > max) break;
+    s += ` / ${l}`;
+  }
+  return s;
+};
+const plainRoman = d.romanized?.normalize('NFD').replace(/\p{M}/gu, '');
+const title = en
+  ? plainRoman ? `${saying(plainRoman, 60, 45)}: Punjabi proverb meaning` : literal
+  : `${saying(d.text, 70, 60)} · ${t(locale, 'nav.proverbs')}`;
 const description = en
   ? fillDescription(`Punjabi proverb ${d.text.replace(/\s+/g, ' ')}${d.romanized ? ` (${d.romanized.replace(/\s+/g, ' ')})` : ''}: “${literal}”${d.meaning_en ? `. Meaning: ${d.meaning_en.replace(/\s+/g, ' ')}` : /[.?!]$/.test(literal) ? '' : '.'}`, [
       'With its literal translation and its meaning in use.', 'A Punjabi saying explained.'])
