@@ -1,4 +1,4 @@
-/* The Post tab: upload audio, mark when each line starts, save settings. No libraries. */
+/* One reel's page: play from a line, caption length, unsaved changes; and, for a reel made by hand, upload audio, mark when each line starts, save settings. No libraries. */
 (() => {
   const $ = (q) => document.querySelector(q);
   const say = (el, text) => { if (el) el.textContent = text; };
@@ -24,6 +24,30 @@
   $('#use-tap')?.addEventListener('click', async () => {
     const r = await post('/post/save', { id, mode: 'tap', length: $('#tap-length').value });
     if (r.error) alert(r.error); else location.reload();
+  });
+
+  /* review: press a line to hear it; the line being sung is marked */
+  const reel = $('#reel'), seeks = [...document.querySelectorAll('[data-seek]')];
+  seeks.forEach((b) => b.addEventListener('click', () => {
+    reel.currentTime = Math.max(0, Number(b.dataset.seek) - 1);
+    reel.play().catch(() => {});
+    const box = reel.getBoundingClientRect();
+    if (box.bottom < 120 || box.top > innerHeight - 120) reel.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  }));
+  if (reel && seeks.length) reel.addEventListener('timeupdate', () => {
+    const on = seeks.filter((b) => Number(b.dataset.seek) <= reel.currentTime + 0.05).at(-1);
+    seeks.forEach((b) => { if (b === on) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+  });
+  document.querySelectorAll('[data-count]').forEach((n) => {
+    const box = document.getElementById(n.dataset.count);
+    const show = () => { n.textContent = `${box.value.length} of ${box.maxLength}`; };
+    box.addEventListener('input', show); show();
+  });
+  document.querySelectorAll('form[data-guard]').forEach((f) => {
+    const box = f.querySelector('textarea'), first = box.value;
+    let sent = false;
+    f.addEventListener('submit', () => { sent = true; });
+    addEventListener('beforeunload', (e) => { if (!sent && box.value !== first) e.preventDefault(); });
   });
 
   const list = $('#lines');

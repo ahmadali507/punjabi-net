@@ -46,6 +46,7 @@ export function seedPicks() {
 }
 
 export const picks = (kind) => db.prepare("select * from reel_pick where kind = ? and status != 'dropped' order by case status when 'making' then 0 when 'chosen' then 1 when 'failed' then 2 when 'open' then 3 else 4 end, sort, id").all(kind);
+export const setAside = (kind) => db.prepare("select * from reel_pick where kind = ? and status = 'dropped' order by sort, id").all(kind);
 export const pick = (id) => db.prepare('select * from reel_pick where id = ?').get(Number(id));
 export function setPick(id, f) {
   const keys = Object.keys(f);

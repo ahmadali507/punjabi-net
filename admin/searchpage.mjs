@@ -4,7 +4,7 @@
  * any date range can be shown and compared with the one before it.
  */
 import { db, series, fact } from './db.mjs';
-import { esc, num, day, dateTime, ZONE_LABEL, sum, panel, tile, chart, stack, rankTable, change, status } from './ui.mjs';
+import { esc, num, day, dateTime, ZONE_LABEL, sum, panel, chart, explorer, insights, stack, rankTable, change, status } from './ui.mjs';
 import { sectionOf } from './gscsync.mjs';
 
 export const RANGES = [['7', '7 days'], ['28', '28 days'], ['90', '3 months'], ['all', 'All time']];
@@ -72,7 +72,7 @@ const KIND = {
   unknown: { name: 'Not checked yet', cls: 'k-none', mark: '', say: 'The dashboard asks Google about about 1,200 pages a day, so the whole site is covered in about two weeks, then kept fresh.' },
 };
 
-export function gscPage(r = '28') {
+export function gscPage(r = '28', view = 'overview') {
   const P = period(r);
   if (!P) return '<p class="quiet">No Search Console numbers yet.</p>';
   const { days, prev } = P;
@@ -83,7 +83,8 @@ export function gscPage(r = '28') {
   const queries = agg('query', days), queriesPrev = byKey(agg('query', prev));
   const pagesRaw = agg('page', days), pagesPrev = byKey(agg('page', prev));
   const countries = agg('country', days), devices = agg('device', days);
-  const idx = new Map(db.prepare('select url, coverage, last_crawl from gsc_index').all().map((x) => [x.url, x]));
+  // Only pages the site still lists: Google is also asked about addresses that have since left the sitemap.
+  const idx = new Map(db.prepare('select i.url, i.coverage, i.last_crawl from gsc_index i join site_url u on u.url = i.url').all().map((x) => [x.url, x]));
   const checked = idx.size;
   const kinds = { in: 0, crawled: 0, waiting: 0, other: 0 };
   for (const x of idx.values()) kinds[indexKind(x.coverage)]++;
@@ -100,7 +101,7 @@ export function gscPage(r = '28') {
   }
   if (queries[0]) lines.push(['', `The search that showed the site most was <b>“${esc(queries[0].key)}”</b> (${num(queries[0].impressions)} times, usually around position ${Math.round(queries[0].position)}).`]);
   const topPage = [...pagesRaw].sort((a, b) => b.clicks - a.clicks || b.impressions - a.impressions)[0];
-  if (topPage) lines.push(['', `The page people found most was <b>${esc(path(topPage.key))}</b> (${num(topPage.clicks)} clicks, ${num(topPage.impressions)} times shown).`]);
+  if (topPage) lines.push(['', `The page people found most was <b>${esc(path(topPage.key))}</b> (${num(topPage.clicks)} click${topPage.clicks === 1 ? '' : 's'}, ${num(topPage.impressions)} times shown).`]);
   const cTot = sum(countries.map((c) => c.impressions));
   if (countries.length) {
     const phone = devices.find((d) => d.key === 'MOBILE');
@@ -110,26 +111,19 @@ export function gscPage(r = '28') {
     lines.push([kinds.in / checked < 0.3 ? 'bad' : 'good', `Google's index: of the ${num(checked)} pages checked so far (of ${num(sitemapTotal)}), <b>${num(kinds.in)} are in Google</b> and ${num(kinds.crawled)} were read but left out. Only pages in Google can appear in results, so this is the number to grow.`]);
   }
   const wwwImp = sum(pagesRaw.filter((p) => p.key.includes('://www.')).map((p) => p.impressions)), allImp = sum(pagesRaw.map((p) => p.impressions));
-  if (allImp && wwwImp / allImp > 0.1) lines.push(['warn', `${pctOf(wwwImp, allImp)}% of the times shown were for <b>www.punjabii.net</b> addresses, a second copy of the site. Sending www to the main address would put all of Google's attention on one copy.`]);
+  if (allImp && wwwImp / allImp > 0.1) lines.push(['warn', `${pctOf(wwwImp, allImp)}% of the times shown were for <b>www.punjabii.net</b> addresses, a second copy of the site. They have been sent on to the main address since 15 December, so this share should fade.`]);
   const qImp = sum(queries.map((q) => q.impressions));
   if (now.impressions && qImp < now.impressions) lines.push(['', `Google hides searches that only a few people make. Here that is ${pctOf(now.impressions - qImp, now.impressions)}% of the times shown, so the search lists below are the part Google reveals.`]);
 
-  /* ---- tiles ---- */
-  const tiles = [
-    tile({ label: `Times shown · ${P.label}`, value: num(now.impressions), delta: fair ? Math.round(((now.impressions - before.impressions) / before.impressions) * 100) : null, sub: fair ? 'vs the period before' : 'in Google results', spark: now.i }),
-    tile({ label: `Clicks · ${P.label}`, value: num(now.clicks), delta: fair && before.clicks >= 5 ? Math.round(((now.clicks - before.clicks) / before.clicks) * 100) : null, sub: 'people who came to the site', spark: now.c }),
-    tile({ label: 'Click rate', value: rate(now.clicks, now.impressions), sub: 'of people who saw the site, how many clicked' }),
-    tile({ label: 'Average position', value: pos(now.position), sub: '1 is the top result · 1–10 is page one' }),
-  ].join('');
-
-  /* ---- daily charts ---- */
+  /* ---- headline numbers, each with its own days in the chart below ---- */
   const ctr = days.map((_, k) => (now.i[k] ? (now.c[k] / now.i[k]) * 100 : null));
   const posDaily = days.map((_, k) => (now.i[k] ? now.p[k] : null));
-  const charts = `<div class="grid two-even">${
-    panel('Times shown in Google, per day', chart({ days, series: [{ name: 'Times shown', values: now.i }] }), { note: `${day(days[0])} – ${day(days.at(-1))}` })
-  }${panel('Clicks to the site, per day', chart({ days, series: [{ name: 'Clicks', values: now.c }] }))}${
-    panel('Average position, per day', `<p class="lede">Higher on the chart is better: #1 is the top result.</p>${chart({ days, series: [{ name: 'Position', values: posDaily }], invert: true, digits: 1 })}`)
-  }${panel('Click rate, per day', chart({ days, series: [{ name: 'Click rate', values: ctr }], unit: '%', digits: 1 }))}</div>`;
+  const numbers = explorer([
+    { label: 'Times shown', value: num(now.impressions), delta: fair ? Math.round(((now.impressions - before.impressions) / before.impressions) * 100) : null, sub: fair ? 'vs the period before' : 'in Google results', title: 'Times shown in Google, per day', chart: { days, series: [{ name: 'Times shown', values: now.i }] } },
+    { label: 'Clicks', value: num(now.clicks), delta: fair && before.clicks >= 5 ? Math.round(((now.clicks - before.clicks) / before.clicks) * 100) : null, sub: 'people who came to the site', title: 'Clicks to the site, per day', chart: { days, series: [{ name: 'Clicks', values: now.c }] } },
+    { label: 'Click rate', value: rate(now.clicks, now.impressions), sub: 'clicked after seeing the site', title: 'Click rate, per day', chart: { days, series: [{ name: 'Click rate', values: ctr }], unit: '%', digits: 1 } },
+    { label: 'Average position', value: pos(now.position), sub: '1–10 is page one', title: 'Average position, per day', lede: 'Higher on the chart is better: #1 is the top result.', chart: { days, series: [{ name: 'Position', values: posDaily }], invert: true, digits: 1 } },
+  ]);
 
   /* ---- week by week ---- */
   const weeks = new Map();
@@ -150,10 +144,11 @@ export function gscPage(r = '28') {
     { label: 'Click rate', get: (w) => rate(w.clicks, w.impressions) },
     { label: 'Position', get: (w) => (w.impressions ? pos(w.possum / w.impressions) : '–') },
     { label: 'vs week before', get: () => '', html: (w) => change(w.impressions, w.prev, { min: 10 }) },
-  ], { limit: 70 });
+  ], { limit: 8 });
 
   /* ---- Google's index ---- */
   const parts = ['in', 'crawled', 'waiting', 'other'].map((k) => ({ ...KIND[k], value: kinds[k] }));
+  if (sitemapTotal > checked) parts.push({ ...KIND.unknown, value: sitemapTotal - checked });
   const secRows = db.prepare(`select u.section, count(*) pages, count(i.url) checked,
       sum(case when i.coverage like '%indexed%' and i.coverage not like '%not indexed%' then 1 else 0 end) in_google,
       sum(case when i.coverage like 'Crawled%' then 1 else 0 end) leftout
@@ -169,13 +164,13 @@ export function gscPage(r = '28') {
   const idxDays = db.prepare("select distinct day from metric where source = 'gscidx' order by day").all().map((x) => x.day);
   const idxSeries = (key) => series('gscidx', key, idxDays);
   const inSeries = idxDays.map((d) => sum(db.prepare("select value from metric where source = 'gscidx' and day = ? and key like '%indexed%' and key not like '%not indexed%'").all(d).map((x) => x.value)));
-  const recent = db.prepare('select url, last_crawl from gsc_index where last_crawl is not null order by last_crawl desc limit 10').all();
-  const indexPanel = panel("Pages in Google's index", `<p class="lede">Of the ${num(checked)} pages checked so far. The other ${num(Math.max(0, sitemapTotal - checked))} are still to be checked.</p>${stack(parts)}
-    <div class="explain">${['in', 'crawled', 'waiting', 'other', 'unknown'].map((k) => `<p><b>${KIND[k].name}:</b> ${esc(KIND[k].say)}</p>`).join('')}</div>`, { note: `${num(checked)} of ${num(sitemapTotal)} pages checked` });
+  const recent = [...idx.values()].filter((x) => x.last_crawl).sort((a, b) => b.last_crawl.localeCompare(a.last_crawl)).slice(0, 10);
+  const indexPanel = panel("Pages in Google's index", `<p class="lede">A page has to be in Google's index before it can show up in any search.</p>${stack(parts)}
+    <details><summary>What these mean</summary><div class="explain">${['in', 'crawled', 'waiting', 'other', 'unknown'].map((k) => `<p><b>${KIND[k].name}:</b> ${esc(KIND[k].say)}</p>`).join('')}</div></details>`, { note: `${num(checked)} of ${num(sitemapTotal)} pages checked` });
+  const recentPanel = panel('Pages Google read most recently', recent.length ? `<ul class="cons">${recent.map((x) => `<li>${status(indexKind(x.coverage) === 'in' ? 'ok' : 'warn')}<span class="name" dir="auto">${esc(path(x.url))}</span><small>read ${esc(dateTime(x.last_crawl))} ${ZONE_LABEL} · ${esc(KIND[indexKind(x.coverage)].name)}</small></li>`).join('')}</ul>` : '<p class="quiet">Not checked yet.</p>');
   const indexMore = `<div class="grid two-even">${panel('By part of the site', secTable)}${
-    idxDays.length >= 2 ? panel('Pages in Google over time', chart({ days: idxDays, series: [{ name: 'In Google', values: inSeries }, { name: 'Checked', values: idxSeries('_checked') }] }))
-      : panel('Pages Google read most recently', recent.length ? `<ul class="cons">${recent.map((x) => `<li>${status(indexKind(idx.get(x.url)?.coverage) === 'in' ? 'ok' : 'warn')}<span class="name">${esc(path(x.url))}</span><small>read ${esc(dateTime(x.last_crawl))} ${ZONE_LABEL} · ${esc(KIND[indexKind(idx.get(x.url)?.coverage)].name)}</small></li>`).join('')}</ul>` : '<p class="quiet">Not checked yet.</p>')
-  }</div>`;
+    idxDays.length >= 2 ? panel('Pages in Google over time', `<p class="lede">Counts every address ever checked, including ones no longer in the sitemap.</p>${chart({ days: idxDays, series: [{ name: 'In Google', values: inSeries }, { name: 'Checked', values: idxSeries('_checked') }] })}`) : ''
+  }${recentPanel}`;
 
   /* ---- audience ---- */
   const countryTable = rankTable(countries, [
@@ -183,7 +178,7 @@ export function gscPage(r = '28') {
     { label: 'Times shown', get: (c) => c.impressions, bar: true },
     { label: 'Clicks', get: (c) => c.clicks },
     { label: 'Share', get: (c) => `${pctOf(c.impressions, cTot)}%` },
-  ], { limit: 12 });
+  ]);
   const devStack = stack(['MOBILE', 'DESKTOP', 'TABLET'].map((k, i) => ({ name: DEVICE[k], value: devices.find((d) => d.key === k)?.impressions ?? 0, cls: `k-s${i + 1}` })));
   const langs = { en: 0, pa: 0 };
   for (const p of pagesRaw) langs[sectionOf(p.key).lang] += p.impressions;
@@ -240,28 +235,24 @@ export function gscPage(r = '28') {
   ]);
 
   const maps = fact('gsc.sitemaps') ?? [];
-  const rangeNav = `<nav class="range" aria-label="Date range"><span>Show</span>${RANGES.map(([k, label]) => `<a href="/search?range=${k}"${k === r ? ' aria-current="true"' : ''}>${label}</a>`).join('')}</nav>`;
+  const mapPanel = panel('Sitemaps in Search Console', maps.length ? `<ul class="cons">${maps.map((m) => `<li>${status(m.errors ? 'error' : 'ok')}<span class="name">${esc(m.path.replace(/^https?:\/\/[^/]+/, ''))}</span><small>${m.read ? `read ${esc(dateTime(m.read))} ${ZONE_LABEL}` : 'not read yet'} · ${num(m.submitted)} pages${m.errors ? ` · ${m.errors} errors` : ''}</small></li>`).join('')}</ul>` : '<p class="quiet">No sitemap submitted in Search Console yet.</p>');
+  const foot = `<p class="foot">Google has numbers from ${day(P.first)}; they arrive 2–3 days late, so the last days can still grow.</p>`;
 
-  return [
-    rangeNav,
-    `<ul class="plain">${lines.map(([cls, html]) => `<li class="${cls}">${html}</li>`).join('')}</ul>`,
-    `<div class="tiles">${tiles}</div>`,
-    charts,
-    panel('Week by week', weekTable, { note: `since ${day(P.first)}` }),
-    sectionHead("Google's index", 'A page has to be in Google\'s index before it can show up in any search.'),
-    indexPanel,
-    indexMore,
-    sectionHead('Who searches', `From where, on what, and in which script. ${P.label}.`),
-    `<div class="grid two-even">${panel('Countries', countryTable)}${panel('Devices', devStack)}${panel('Which language of the site', langStack)}${panel('Script people search in', `${scriptStack}<p class="foot">Only from the searches Google reveals.</p>`)}</div>`,
-    `<div class="grid two-even">${panel('Where in Google they saw the site', typeTable)}${panel('Special result types', appear.length ? rankTable(appear, [{ label: 'Type', get: (a) => a.key.replace(/_/g, ' ').toLowerCase() }, { label: 'Times shown', get: (a) => a.impressions, bar: true }, { label: 'Clicks', get: (a) => a.clicks }]) : '<p class="quiet">None yet: no rich results, videos or translated results so far.</p>')}</div>`,
-    sectionHead('What they search for', `${P.label}. Searches Google hides for privacy are not listed.`),
-    panel('Top searches', rankTable(queries, qCols, { limit: 25 })),
-    `<div class="grid two-even">${panel('New searches this week', rankTable(fresh, qCols.slice(0, 4), { empty: 'No new searches in the last 7 days.', limit: 15 }))}${panel('Close to page one', `<p class="lede">Searches where the site already sits between position 4 and 20. A small push moves these up, so the autopilot reads this list.</p>${rankTable(chances, qCols.slice(0, 4), { empty: 'None in this range.', limit: 15 })}`)}</div>`,
-    sectionHead('Which pages they find', P.label),
-    panel('Parts of the site', sectionTable),
-    panel('Top pages', rankTable(pagesRaw, pCols, { limit: 25 })),
-    panel('Shown but never clicked', `<p class="lede">Pages Google showed at least 5 times that nobody clicked. A clearer title or description in the result usually helps.</p>${rankTable(noClick, pCols.slice(0, 4), { empty: 'None in this range.', limit: 15 })}`),
-    panel('Sitemaps in Search Console', maps.length ? `<ul class="cons">${maps.map((m) => `<li>${status(m.errors ? 'error' : 'ok')}<span class="name">${esc(m.path.replace(/^https?:\/\/[^/]+/, ''))}</span><small>${m.read ? `read ${esc(dateTime(m.read))} ${ZONE_LABEL}` : 'not read yet'} · ${num(m.submitted)} pages${m.errors ? ` · ${m.errors} errors` : ''}</small></li>`).join('')}</ul>` : '<p class="quiet">No sitemap submitted in Search Console yet.</p>'),
-    `<p class="foot">Search Console property ${esc(fact('gsc.range')?.property ?? '')}. Google has numbers from ${day(P.first)}; they arrive 2–3 days late, so the last days can still grow.</p>`,
-  ].join('\n');
+  const views = {
+    overview: () => [numbers, insights(lines, 4), panel('Week by week', weekTable, { note: `since ${day(P.first)}` }), foot],
+    index: () => [indexPanel, `${indexMore}${mapPanel}</div>`],
+    searches: () => [
+      panel('Top searches', rankTable(queries, qCols, { empty: 'Google revealed no searches in this range.' }), { note: P.label }),
+      `<div class="grid two-even">${panel('Close to page one', `<p class="lede">Already between position 4 and 20: a small push moves these up. The autopilot reads this list.</p>${rankTable(chances, qCols.slice(0, 4), { empty: 'None in this range.' })}`)}${panel('New this week', rankTable(fresh, qCols.slice(0, 4), { empty: 'No new searches in the last 7 days.' }))}</div>`,
+      '<p class="foot">Searches Google hides for privacy are not listed.</p>'],
+    pages: () => [
+      panel('Top pages', rankTable(pagesRaw, pCols), { note: P.label }),
+      panel('Parts of the site', sectionTable),
+      panel('Shown but never clicked', `<p class="lede">Shown at least 5 times, clicked by nobody. A clearer title or description in the result usually helps.</p>${rankTable(noClick, pCols.slice(0, 4), { empty: 'None in this range.' })}`)],
+    audience: () => [
+      `<div class="grid two-even">${panel('Countries', countryTable)}<div class="col">${panel('Devices', devStack)}${panel('Which language of the site', langStack)}${panel('Script people search in', `${scriptStack}<p class="foot">Only from the searches Google reveals.</p>`)}</div>${panel('Where in Google they saw the site', typeTable)}${panel('Special result types', appear.length ? rankTable(appear, [{ label: 'Type', get: (a) => a.key.replace(/_/g, ' ').toLowerCase() }, { label: 'Times shown', get: (a) => a.impressions, bar: true }, { label: 'Clicks', get: (a) => a.clicks }]) : '<p class="quiet">None yet: no rich results, videos or translated results so far.</p>')}</div>`],
+  };
+  const ranged = view !== 'index';
+  const rangeNav = ranged ? `<nav class="range" aria-label="Date range">${RANGES.map(([k, label]) => `<a href="/search?view=${view}&amp;range=${k}"${k === r ? ' aria-current="true"' : ''}>${label}</a>`).join('')}</nav>` : '';
+  return [rangeNav, ...(views[view] ?? views.overview)()].join('\n');
 }

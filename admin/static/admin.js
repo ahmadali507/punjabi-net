@@ -1,4 +1,5 @@
-/* Draws the line charts at their real width, with a crosshair tooltip. The table under each chart
+/* Small behaviours for every page (tabs, show more, confirm, messages), then the charts.
+   Draws the line charts at their real width, with a crosshair tooltip. The table under each chart
    carries the same numbers, so nothing depends on this script. */
 (() => {
   const NS = 'http://www.w3.org/2000/svg';
@@ -26,7 +27,8 @@
     const direct = data.series.length > 1 && data.series.length <= 4 && W >= 480;
     const longest = Math.max(...data.series.map((s) => s.name.length));
     const m = { l: 38, r: direct ? 14 + longest * 6.6 : 12, t: 10, b: 24 };
-    const max = niceMax(Math.max(...data.series.flatMap((s) => s.values.map((v) => v ?? 0))));
+    let max = niceMax(Math.max(...data.series.flatMap((s) => s.values.map((v) => v ?? 0))));
+    if (!data.digits && (max / 2) % 1) max = max < 2 ? 2 : max + 1; // counts get whole-number gridlines
     const lo = data.invert ? 1 : 0;
     const x = (i) => m.l + (n === 1 ? 0 : (i / (n - 1)) * (W - m.l - m.r));
     /* invert: rank charts, where 1 is best and sits at the top */
@@ -54,7 +56,10 @@
         pen = true;
         last = i;
       });
+      if (data.series.length === 1 && !data.invert && s.values.every((v) => v != null) && n > 1) el('path', { class: `area a${s.slot}`, d: `${d}L${x(n - 1).toFixed(1)} ${y(0)}L${x(0).toFixed(1)} ${y(0)}Z` }, svg);
       el('path', { class: `line l${s.slot}`, d }, svg);
+      /* a day with no neighbours has no line through it, so it gets a dot */
+      s.values.forEach((v, i) => { if (v != null && i !== last && s.values[i - 1] == null && s.values[i + 1] == null) el('circle', { class: `d${s.slot}`, cx: x(i), cy: y(v), r: 3.5 }, svg); });
       if (last >= 0) {
         el('circle', { class: `d${s.slot}`, cx: x(last), cy: y(s.values[last]), r: 4 }, svg);
         ends.push({ name: s.name, y: y(s.values[last]), at: x(last) });
@@ -127,4 +132,98 @@
   const figs = [...document.querySelectorAll('figure.chart')];
   const ro = new ResizeObserver((entries) => entries.forEach((e) => draw(e.target.closest('figure.chart'))));
   figs.forEach((f) => ro.observe(f.querySelector('.plot')));
+})();
+
+(() => {
+  /* Tabs: arrow keys move, only the chosen panel shows. */
+  document.querySelectorAll('[data-tabs]').forEach((box) => {
+    const tabs = [...box.querySelectorAll('[role=tab]')];
+    const pick = (t, focus) => {
+      tabs.forEach((x) => {
+        const on = x === t;
+        x.setAttribute('aria-selected', on);
+        x.tabIndex = on ? 0 : -1;
+        document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+      });
+      if (focus) t.focus();
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => pick(t));
+      t.addEventListener('keydown', (e) => {
+        const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+        if (to == null) return;
+        e.preventDefault();
+        pick(tabs[(to + tabs.length) % tabs.length], true);
+      });
+    });
+  });
+
+  document.querySelectorAll('[data-more]').forEach((b) => b.addEventListener('click', () => {
+    const rows = b.closest('.panel').querySelectorAll('tr.extra[hidden]');
+    const scope = b.closest('p').previousElementSibling;
+    [...rows].filter((r) => scope.contains(r)).forEach((r) => { r.hidden = false; });
+    b.closest('p').remove();
+  }));
+
+  /* Actions that cannot simply be pressed again ask first. */
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-confirm]');
+    if (!b || b.dataset.sure) return;
+    if (b.form && !b.formNoValidate && !b.form.reportValidity()) { e.preventDefault(); return; }
+    e.preventDefault();
+    const d = document.createElement('dialog');
+    d.className = 'ask';
+    d.setAttribute('aria-label', b.textContent);
+    const p = document.createElement('p');
+    p.textContent = b.dataset.confirm;
+    const row = document.createElement('div');
+    row.className = 'row';
+    const no = Object.assign(document.createElement('button'), { type: 'button', className: 'btn', textContent: 'Cancel' });
+    const yes = Object.assign(document.createElement('button'), { type: 'button', className: 'btn primary', textContent: b.textContent });
+    no.addEventListener('click', () => d.close());
+    yes.addEventListener('click', () => { d.close(); b.dataset.sure = '1'; b.click(); delete b.dataset.sure; });
+    d.addEventListener('close', () => { d.remove(); b.focus(); });
+    row.append(no, yes);
+    d.append(p, row);
+    document.body.append(d);
+    d.showModal();
+  });
+
+  /* One press, one request: the pressed button shows it is working. */
+  document.addEventListener('submit', (e) => {
+    const b = e.submitter;
+    if (e.defaultPrevented || !b) return;
+    if (e.target.dataset.sent) { e.preventDefault(); return; }
+    e.target.dataset.sent = '1';
+    b.classList.add('busy');
+    b.setAttribute('aria-busy', 'true');
+  });
+  window.addEventListener('pageshow', (e) => {
+    if (!e.persisted) return;
+    document.querySelectorAll('form[data-sent]').forEach((f) => { delete f.dataset.sent; });
+    document.querySelectorAll('.busy').forEach((b) => { b.classList.remove('busy'); b.removeAttribute('aria-busy'); });
+  });
+
+  const toast = document.querySelector('.toast');
+  if (toast) {
+    const url = new URL(location.href);
+    url.searchParams.delete('done'); url.searchParams.delete('pick');
+    history.replaceState(null, '', url);
+    let left = setTimeout(() => toast.remove(), toast.querySelector('form') ? 12000 : 6000);
+    const hold = () => clearTimeout(left);
+    toast.addEventListener('pointerenter', hold);
+    toast.addEventListener('focusin', hold);
+    toast.addEventListener('pointerleave', () => { left = setTimeout(() => toast.remove(), 3000); });
+  }
+
+  /* On a phone the second row of links scrolls sideways: bring the current one into view. */
+  document.querySelectorAll('.subnav [aria-current]').forEach((a) => {
+    const row = a.parentElement;
+    row.scrollLeft = a.offsetLeft - (row.clientWidth - a.offsetWidth) / 2;
+  });
+
+  /* A link to one change (#c12) opens its card. */
+  const openCard = () => { const c = /^#c\d+$/.test(location.hash) && document.querySelector(location.hash); if (c) { c.open = true; c.scrollIntoView(); } };
+  openCard();
+  window.addEventListener('hashchange', openCard);
 })();

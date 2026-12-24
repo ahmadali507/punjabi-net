@@ -3,22 +3,22 @@
  * it through a Cloudflare tunnel. Every page needs a signed-in session.
  */
 import { createServer } from 'node:http';
-import { spawn } from 'node:child_process';
-import { readFileSync, statSync, createReadStream, createWriteStream, existsSync, unlinkSync } from 'node:fs';
+import { spawn, execFile } from 'node:child_process';
+import { readFileSync, statSync, createReadStream, createWriteStream, unlinkSync, renameSync } from 'node:fs';
 import { pipeline } from 'node:stream/promises';
 import { join, extname, normalize } from 'node:path';
 import { ADMIN_DIR, ADMIN_HOST, PORT, DATA } from './config.mjs';
 import { db, now, fact } from './db.mjs';
 import { hasPassword, login, logout, signedIn, lockedFor } from './auth.mjs';
-import { layout, esc } from './ui.mjs';
+import { layout, esc, toast } from './ui.mjs';
 import * as pages from './pages.mjs';
-import { postPage } from './postpage.mjs';
+import { postPage, waiting } from './postpage.mjs';
 import * as P from './posts.mjs';
 import * as PK from './picks.mjs';
 
 const STATIC = join(ADMIN_DIR, 'static');
 const TYPES = { '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png' };
-const ASSET = String(Math.max(...['admin.css', 'admin.js'].map((f) => statSync(join(STATIC, f)).mtimeMs | 0)));
+const ASSET = String(Math.max(...['admin.css', 'admin.js', 'post.js'].map((f) => statSync(join(STATIC, f)).mtimeMs | 0)));
 const ROUTES = {
   '/': ['today', 'Today', pages.today],
   '/search': ['search', 'Search', pages.search],
@@ -107,6 +107,20 @@ const json = (res, code, obj) => send(res, code, JSON.stringify(obj), { 'Content
 const work = (action, id, flag = '') => spawn(process.execPath, [join(ADMIN_DIR, 'postwork.mjs'), action, String(id), flag].filter(Boolean), { detached: true, stdio: 'ignore' }).unref();
 const MAX_AUDIO = 120 * 1024 * 1024;
 
+/** A still from the reel (360 px wide), made once and kept beside the video until both are deleted. */
+function poster(res, id) {
+  const video = P.mediaPath(id, 'video.mp4'), still = P.mediaPath(id, 'poster.jpg');
+  const out = () => send(res, 200, readFileSync(still), { 'Content-Type': 'image/jpeg', 'Cache-Control': 'private, max-age=300' });
+  let made = 0, at;
+  try { at = statSync(video).mtimeMs; } catch { return send(res, 404, 'Not found'); }
+  try { made = statSync(still).mtimeMs; } catch { /* not made yet */ }
+  if (made >= at) return out();
+  const tmp = P.mediaPath(id, `poster-${process.pid}-${Date.now()}.jpg`);
+  execFile(P.FFMPEG, ['-y', '-loglevel', 'error', '-ss', '3', '-i', video, '-frames:v', '1', '-vf', 'scale=360:-2', '-q:v', '4', tmp], { timeout: 20_000 }, (e) => {
+    try { if (e) throw e; renameSync(tmp, still); out(); } catch { try { unlinkSync(tmp); } catch { /* never written */ } if (!res.headersSent) send(res, 404, 'Not found'); }
+  });
+}
+
 const autoState = () => (fact('autopilot.state', 'on') === 'paused' ? 'paused' : 'on');
 
 const server = createServer(async (req, res) => {
@@ -164,7 +178,7 @@ const server = createServer(async (req, res) => {
         db.prepare('insert into request (ts, action, arg) values (?,?,?)').run(now(), action, arg);
       }
       const back = form.get('back');
-      return redirect(res, back && ROUTES[back] ? back : '/autopilot');
+      return redirect(res, `${back && ROUTES[back] ? back : '/autopilot'}?done=${action}`);
     }
 
     // The owner picks the next reels: "choose" sends a contender to the reel maker (requests.mjs starts it).
@@ -176,14 +190,17 @@ const server = createServer(async (req, res) => {
       if (k && action === 'choose' && ['open', 'failed'].includes(k.status)) PK.setPick(k.id, { status: 'chosen', chosen_at: now(), note: (form.get('note') ?? '').trim().slice(0, 400) || null });
       if (k && action === 'cancel' && k.status === 'chosen') PK.setPick(k.id, { status: 'open', chosen_at: null });
       if (k && action === 'drop' && ['open', 'failed'].includes(k.status)) PK.setPick(k.id, { status: 'dropped' });
-      return redirect(res, '/post#picks');
+      if (k && action === 'restore' && k.status === 'dropped') PK.setPick(k.id, { status: 'open' });
+      const did = { choose: 'chosen', cancel: 'cancelled', drop: 'dropped', restore: 'restored' }[action];
+      return redirect(res, k && did ? `/post?done=${did}&pick=${k.id}&kind=${k.kind}#picks` : '/post#picks');
     }
 
-    const pm = /^\/post\/(\d+)\/(audio|video|ytvideo)$/.exec(path);
+    const pm = /^\/post\/(\d+)\/(audio|video|ytvideo|poster)$/.exec(path);
     if (pm && req.method === 'GET') {
       const p = P.get(pm[1]);
       if (!p) return send(res, 404, 'Not found');
-      if (pm[2] === 'audio' && p.tap) return send(res, 404, 'Not found');
+      if (pm[2] === 'poster') return poster(res, p.id);
+      if (pm[2] === 'audio' && (p.tap || !p.audio)) return send(res, 404, 'Not found');
       return serveFile(req, res, pm[2] === 'audio' ? p.audio : P.mediaPath(p.id, pm[2] === 'ytvideo' ? 'video-yt.mp4' : 'video.mp4'), pm[2] === 'audio' ? (p.audio.endsWith('.m4a') ? 'audio/mp4' : 'audio/mpeg') : 'video/mp4', url.searchParams.get('dl') ? { 'Content-Disposition': `attachment; filename="punjabii-${p.id}.mp4"` } : {});
     }
     if (path === '/post/audio' && req.method === 'POST') {
@@ -238,26 +255,29 @@ const server = createServer(async (req, res) => {
       if (!p || p.status === 'posted') return redirect(res, '/post');
       const action = form.get('action');
       const busy = ['rendering', 'publishing'].includes(p.status) && p.busy_since && Date.now() - Date.parse(p.busy_since) < 15 * 60_000;
-      if (busy) return redirect(res, back);
-      if (action === 'symphony') { P.update(p.id, { status: 'rendering', busy_since: now(), error: null }); work('symphony', p.id); }
-      if (action === 'render' && p.audio) { P.update(p.id, { status: 'rendering', busy_since: now(), error: null }); work('render', p.id); }
+      let did = '';
+      if (busy) return redirect(res, `${back}&done=busy`);
+      if (action === 'symphony') { P.update(p.id, { status: 'rendering', busy_since: now(), error: null }); work('symphony', p.id); did = 'rendering'; }
+      if (action === 'render' && p.audio) { P.update(p.id, { status: 'rendering', busy_since: now(), error: null }); work('render', p.id); did = 'rendering'; }
       if (action === 'handposted' && p.tap && p.video) {
         P.update(p.id, { status: 'posted', posted_at: now(), results: JSON.stringify({ manual: { id: 'by hand', url: null } }), caption: (form.get('caption') ?? p.caption ?? '').trim().slice(0, 2000) });
         P.deleteMedia(p.id);
-        return redirect(res, back);
+        return redirect(res, `${back}&done=posted`);
       }
-      if (action === 'unschedule' && p.status === 'scheduled') { P.update(p.id, { status: 'draft' }); return redirect(res, back); }
+      if (action === 'unschedule' && p.status === 'scheduled') { P.update(p.id, { status: 'draft' }); return redirect(res, `${back}&done=unscheduled`); }
       if (action === 'caption' || action === 'publish' || action === 'schedule') {
         const cap = (form.get('caption') ?? '').replace(/\r/g, '').trim().slice(0, 2000);
         const pf = form.getAll('pf').filter((x) => ['youtube', 'instagram'].includes(x));
         P.update(p.id, { caption: cap, ...(pf.length ? { platforms: JSON.stringify(pf) } : {}) });
-        if (action === 'schedule' && form.get('approve') === '1' && p.video && pf.length) P.update(p.id, { status: 'scheduled', error: null });
-        if (action === 'publish' && form.get('approve') === '1' && p.video && pf.length) {
+        const go = form.get('approve') === '1' && p.video && pf.length;
+        did = action === 'caption' ? 'caption' : !go ? 'notapproved' : action === 'schedule' ? 'scheduled' : 'publishing';
+        if (action === 'schedule' && go) P.update(p.id, { status: 'scheduled', error: null });
+        if (action === 'publish' && go) {
           P.update(p.id, { status: 'publishing', busy_since: now(), error: null });
           work('publish', p.id, form.get('force') === '1' ? 'force' : '');
         }
       }
-      return redirect(res, back);
+      return redirect(res, did ? `${back}&done=${did}` : back);
     }
     const shot = /^\/shot\/(\d+)\/([a-z]+-\d-(?:desktop|phone)\.jpg)$/.exec(path);
     if (shot && req.method === 'GET') {
@@ -268,9 +288,9 @@ const server = createServer(async (req, res) => {
     const route = ROUTES[path];
     if (route && req.method === 'GET') {
       const [active, title, render] = route;
-      return send(res, 200, layout({ title, active, body: render(url.searchParams), asset: ASSET, synced: pages.lastSync(), autopilot: autoState() }));
+      return send(res, 200, layout({ title, active, body: render(url.searchParams), asset: ASSET, synced: pages.lastSync(), autopilot: autoState(), waiting: waiting().length, flash: toast(url.searchParams) }));
     }
-    return send(res, 404, layout({ title: 'Not found', active: '', body: '<div class="head"><h1>Page not found</h1></div>', asset: ASSET, synced: pages.lastSync() }));
+    return send(res, 404, layout({ title: 'Not found', active: '', body: '<div class="head"><h1>Page not found</h1><p>That address does not exist here.</p></div><p><a class="btn primary" href="/">Go to Today</a></p>', asset: ASSET, synced: pages.lastSync(), autopilot: autoState() }));
   } catch (e) {
     console.error(e);
     if (!res.headersSent) send(res, 500, 'Something went wrong.');

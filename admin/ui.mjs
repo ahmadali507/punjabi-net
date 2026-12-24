@@ -8,6 +8,10 @@ const zone = new Intl.DateTimeFormat('en-GB', { timeZone: TZ, timeZoneName: 'sho
 export const ZONE_LABEL = zone === 'GMT+5' ? 'PKT' : zone;
 export const time = (iso) => new Date(iso).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: TZ });
 export const dateTime = (iso) => `${new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: TZ })}, ${time(iso)}`;
+/** A posting time the way it is said: "Fri 25 Dec, 8:25 pm" (always Pakistan time). */
+export const turnDay = (ms) => new Date(ms).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Asia/Karachi' }).replace(',', '');
+export const turnTime = (ms) => new Date(ms).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'Asia/Karachi' }).toLowerCase();
+export const turnAt = (ms) => `${turnDay(ms)}, ${turnTime(ms)}`;
 export const sum = (a) => a.reduce((x, y) => x + (y ?? 0), 0);
 
 const ICON = {
@@ -23,48 +27,93 @@ const TABS = [
   ['changes', '/changes', 'Site changes'], ['autopilot', '/autopilot', 'Autopilot'],
 ];
 
-export function layout({ title, active, body, asset, autopilot = 'not started', synced }) {
+/** Short messages after an action (?done=…), so every button press is answered. */
+const DONE = {
+  scheduled: 'Approved. It is in the queue.', unscheduled: 'Taken out of the queue.', caption: 'Caption saved.',
+  notapproved: 'Not approved: tick “I have watched the video” and choose at least one place to post.',
+  rendering: 'Rendering has started.', publishing: 'Posting now.', posted: 'Marked as posted.', busy: 'Still working on the last request. Try again in a minute.',
+  chosen: 'Picked. The reel maker starts within two minutes.', cancelled: 'Cancelled. It is back in the list.',
+  dropped: 'Set aside.', restored: 'Back in the list.',
+  pause: 'Pausing the autopilot. Takes up to two minutes.', resume: 'Switching the autopilot on. Takes up to two minutes.',
+  run: 'Run requested. It starts within two minutes.', undo: 'Undo requested. The site is rebuilt in a few minutes.',
+};
+export function toast(params) {
+  const key = params?.get('done');
+  if (!Object.hasOwn(DONE, key ?? '')) return '';
+  const pick = key === 'dropped' && /^\d+$/.test(params.get('pick') ?? '') ? params.get('pick') : '';
+  return `<div class="toast${['notapproved', 'busy'].includes(key) ? ' warn' : ''}" role="status"><span>${esc(DONE[key])}</span>${pick
+    ? `<form method="post" action="/post/pick"><input type="hidden" name="id" value="${pick}"><input type="hidden" name="action" value="restore"><button type="submit">Undo</button></form>` : ''}</div>`;
+}
+
+export function layout({ title, active, body, asset, autopilot = 'not started', synced, waiting = 0, flash = '' }) {
   const tabs = TABS.map(([id, href, label]) => `<a href="${href}"${id === active ? ' aria-current="page"' : ''}>
-      <svg viewBox="0 0 24 24" aria-hidden="true">${ICON[id]}</svg><span>${label === 'Site changes' ? '<i>Site </i>changes' : label}</span></a>`).join('');
+      <svg viewBox="0 0 24 24" aria-hidden="true">${ICON[id]}</svg><span>${label === 'Site changes' ? '<i>Site </i>changes' : label}</span>${id === 'post' && waiting ? `<b class="badge">${waiting}<span class="sr"> waiting for your approval</span></b>` : ''}</a>`).join('');
   return `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>${esc(title)} · punjabii.net admin</title>
+<title>${waiting ? `(${waiting}) ` : ''}${esc(title)} · punjabii.net admin</title>
 <link rel="icon" href="/static/favicon.svg">
 <link rel="stylesheet" href="/static/admin.css?v=${asset}">
 <script src="/static/admin.js?v=${asset}" defer></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to the page</a>
 <header class="top">
   <a class="brand" href="/"><img src="/static/favicon.svg" alt="" width="22" height="22">punjabii.net <span>admin</span></a>
   <nav class="tabs" aria-label="Sections">${tabs}</nav>
   <div class="top-right">
-    <span class="pill ${autopilot === 'on' ? 'ok' : 'off'}">autopilot: ${esc(autopilot)}</span>
+    <a class="pill ${autopilot === 'on' ? 'ok' : 'off'}" href="/autopilot">autopilot: ${esc(autopilot)}</a>
     <form method="post" action="/logout"><button class="link" type="submit">Sign out</button></form>
   </div>
 </header>
-<main>
+<main id="main" tabindex="-1">
 ${body}
 <p class="foot">${synced ? `Numbers last pulled ${esc(dateTime(synced))} ${ZONE_LABEL}.` : 'No numbers pulled yet.'} Days run midnight to midnight UTC.</p>
 </main>
+${flash}
 </body>
 </html>`;
 }
 
 export const head = (h1, sub = '') => `<div class="head"><h1>${esc(h1)}</h1>${sub ? `<p>${esc(sub)}</p>` : ''}</div>`;
 
-export function panel(title, body, { note = '', cls = '' } = {}) {
-  return `<section class="panel ${cls}"><div class="panel-head"><h2>${esc(title)}</h2>${note ? `<span class="note">${esc(note)}</span>` : ''}</div>${body}</section>`;
+/** The second row of navigation inside a tab: [[key, label]]. `extra` keeps other query settings (the date range). */
+export const subnav = (base, param, views, current, extra = '') => `<nav class="subnav" aria-label="Views"><div>${views.map(([k, label]) =>
+  `<a href="${base}?${param}=${k}${extra}"${k === current ? ' aria-current="page"' : ''}>${esc(label)}</a>`).join('')}</div></nav>`;
+
+export function panel(title, body, { note = '', cls = '', link = null } = {}) {
+  return `<section class="panel ${cls}"><div class="panel-head"><h2>${esc(title)}</h2>${note ? `<span class="note">${esc(note)}</span>` : ''}</div>${body}${link ? `<p class="more"><a class="btn" href="${link[0]}">${esc(link[1])}</a></p>` : ''}</section>`;
 }
 
+const deltaMark = (delta) => (delta == null ? '' : `<span class="delta ${delta >= 0 ? 'up' : 'down'}">${delta >= 0 ? '▲' : '▼'} ${esc(num(Math.abs(delta)))}%</span> `);
+
 /** A headline number. With `off`, the tile says what is missing instead of showing a made-up value. */
-export function tile({ label, value, sub = '', off = '', delta = null, spark = null }) {
+export function tile({ label, value, sub = '', off = '', delta = null, spark = null, href = '' }) {
   if (off) return `<div class="tile is-off"><div class="label">${esc(label)}</div><div class="value">–</div><div class="sub">${esc(off)}</div></div>`;
-  const d = delta == null ? '' : `<span class="delta ${delta >= 0 ? 'up' : 'down'}">${delta >= 0 ? '▲' : '▼'} ${esc(num(Math.abs(delta)))}%</span> `;
-  return `<div class="tile"><div class="label">${esc(label)}</div><div class="value">${esc(value)}</div><div class="sub">${d}${esc(sub)}</div>${spark ? sparkline(spark) : ''}</div>`;
+  const tag = href ? 'a' : 'div';
+  return `<${tag} class="tile"${href ? ` href="${href}"` : ''}><div class="label">${esc(label)}</div><div class="value">${esc(value)}</div><div class="sub">${deltaMark(delta)}${esc(sub)}</div>${spark ? sparkline(spark) : ''}</${tag}>`;
+}
+
+/**
+ * Headline numbers that share one chart: pressing a number shows its days below. Replaces a wall of
+ * separate charts. metrics: [{ label, value, sub, delta, title, lede?, chart }], chart as in chart().
+ */
+let explorers = 0;
+export function explorer(metrics) {
+  const id = `x${(explorers = (explorers + 1) % 1000)}`;
+  return `<section class="panel explore" data-tabs><div class="metrics" role="tablist" aria-label="Choose what the chart shows">${metrics.map((m, i) =>
+    `<button type="button" role="tab" id="${id}t${i}" aria-controls="${id}p${i}" aria-selected="${i === 0}"${i ? ' tabindex="-1"' : ''}><span class="label">${esc(m.label)}</span><span class="value">${esc(m.value)}</span><span class="sub">${deltaMark(m.delta)}${esc(m.sub ?? '')}</span></button>`).join('')}</div>${
+    metrics.map((m, i) => `<div class="xview" role="tabpanel" id="${id}p${i}" aria-labelledby="${id}t${i}"${i ? ' hidden' : ''}><div class="panel-head"><h2>${esc(m.title)}</h2>${m.chart.days.length ? `<span class="note">${day(m.chart.days[0])} – ${day(m.chart.days.at(-1))}</span>` : ''}</div>${m.lede ? `<p class="lede">${esc(m.lede)}</p>` : ''}${m.chart.days.length ? chart(m.chart) : '<p class="quiet">No numbers yet.</p>'}</div>`).join('')}</section>`;
+}
+
+/** What the numbers say, in sentences: [[tone, html]]. The first few show; the rest open on request. */
+export function insights(lines, show = 4) {
+  const li = ([cls, html]) => `<li class="${cls}">${html}</li>`;
+  const rest = lines.slice(show);
+  return `<div class="insights"><ul class="plain">${lines.slice(0, show).map(li).join('')}</ul>${rest.length ? `<details><summary>${rest.length} more</summary><ul class="plain">${rest.map(li).join('')}</ul></details>` : ''}</div>`;
 }
 
 function sparkline(values) {
@@ -117,9 +166,9 @@ export function stack(parts, { total = null } = {}) {
  * A ranked table with an inline bar in the main number column, so the size of each row reads at a
  * glance and the exact numbers stay in the table. cols: [{ label, get, fmt?, bar? }].
  */
-export function rankTable(rows, cols, { empty = 'No data yet.', limit = 15 } = {}) {
-  if (!rows?.length) return `<p class="quiet">${esc(empty)}</p>`;
-  const list = rows.slice(0, limit);
+export function rankTable(rows, cols, { empty = 'No data yet.', limit = 10 } = {}) {
+  if (!rows?.length) return `<p class="quiet empty">${esc(empty)}</p>`;
+  const list = rows.slice(0, 100);
   const barCol = cols.find((c) => c.bar);
   const max = barCol ? Math.max(...list.map((r) => barCol.get(r) ?? 0), 1) : 1;
   const cellOf = (c, r) => {
@@ -129,9 +178,10 @@ export function rankTable(rows, cols, { empty = 'No data yet.', limit = 15 } = {
     const w = v ? Math.max(1, (v / max) * 100) : 0;
     return `<span class="cellbar"><span class="track">${w ? `<i style="width:${w.toFixed(1)}%"></i>` : ''}</span><span>${text}</span></span>`;
   };
-  return `<div class="scroll"><table class="rank"><thead><tr>${cols.map((c) => `<th scope="col"${c.bar ? ' class="barcol"' : ''}>${esc(c.label)}</th>`).join('')}</tr></thead><tbody>${
-    list.map((r) => `<tr>${cols.map((c, i) => (i === 0 ? `<th scope="row" class="wrap" dir="auto">${cellOf(c, r)}</th>` : `<td${c.bar ? ' class="barcol"' : ''}>${cellOf(c, r)}</td>`)).join('')}</tr>`).join('')
-  }</tbody></table></div>${rows.length > limit ? `<p class="foot">Top ${limit} of ${num(rows.length)}.</p>` : ''}`;
+  const extra = list.length - limit;
+  return `<div class="scroll"><table class="rank${cols.length > 4 ? ' many' : ''}"><thead><tr>${cols.map((c) => `<th scope="col"${c.bar ? ' class="barcol"' : ''}>${esc(c.label)}</th>`).join('')}</tr></thead><tbody>${
+    list.map((r, n) => `<tr${n >= limit ? ' class="extra" hidden' : ''}>${cols.map((c, i) => (i === 0 ? `<th scope="row" class="wrap" dir="auto">${cellOf(c, r)}</th>` : `<td data-label="${esc(c.label)}"${c.bar ? ' class="barcol"' : ''}>${cellOf(c, r)}</td>`)).join('')}</tr>`).join('')
+  }</tbody></table></div>${extra > 0 ? `<p class="more"><button type="button" class="btn" data-more>Show ${extra} more</button>${rows.length > 100 ? `<span class="foot">the top 100 of ${num(rows.length)}</span>` : ''}</p>` : ''}`;
 }
 
 /** A change in percent as a small arrow and number; null when there is nothing fair to compare. */

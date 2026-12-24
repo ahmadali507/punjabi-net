@@ -28,8 +28,9 @@ export function nextKind() {
 }
 
 /** The next posting turns from today: [{ day, kind, at, post? }]. Pinned posts take their own day. */
-export function upcoming(n = 4, t = Date.now()) {
-  const queue = db.prepare("select * from post where status = 'scheduled' order by id").all().filter((p) => p.video && hasVideo(p.id));
+/** `also`: a post not approved yet, counted as if it were, to tell the owner when it would go out. */
+export function upcoming(n = 4, t = Date.now(), also = null) {
+  const queue = db.prepare("select * from post where status = 'scheduled' or id = ? order by id").all(also ?? -1).filter((p) => p.video && hasVideo(p.id));
   const pinned = queue.filter((p) => p.post_at).sort((a, b) => a.post_at.localeCompare(b.post_at));
   const free = queue.filter((p) => !p.post_at);
   const last = lastPosted();
@@ -40,7 +41,7 @@ export function upcoming(n = 4, t = Date.now()) {
     const w = windowFor(t + d * 864e5);
     const pin = pinned.find((p) => pktDay(p.post_at) === w.day);
     if (pin) { out.push({ day: w.day, kind: reelKind(pin), at: Date.parse(pin.post_at), post: pin, pinned: true }); kind = reelKind(pin) === 'story' ? 'song' : 'story'; lastDay = w.day; continue; }
-    if (d === 0 && lastDay === w.day) continue; // already posted today
+    if (d === 0 && (lastDay === w.day || t >= w.to)) continue; // already posted today, or today's window has closed
     if (lastDay && lastDay >= CADENCE_FROM && dayDiff(lastDay, w.day) < EVERY_DAYS) continue;
     if (lastDay && w.day < CADENCE_FROM && dayDiff(lastDay, w.day) < 1) continue;
     const i = free.findIndex((p) => reelKind(p) === kind);

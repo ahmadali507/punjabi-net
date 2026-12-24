@@ -1,6 +1,6 @@
 /** The Instagram part of the Social tab, in plain words. */
 import { db, fact, series, connection, lastDays } from './db.mjs';
-import { esc, num, day, dateTime, sum, panel, tile, chart, rankTable, callout, stack } from './ui.mjs';
+import { esc, num, day, dateTime, sum, panel, chart, explorer, insights, rankTable } from './ui.mjs';
 import { sectionHead } from './searchpage.mjs';
 
 const TYPE = { REEL: 'Reel', IMAGE: 'Photo', CAROUSEL_ALBUM: 'Carousel', VIDEO: 'Video' };
@@ -25,12 +25,13 @@ export function instagramSection() {
     best && (best.views ?? 0) > 0 ? ['good', `The most-seen post is <b>${esc(TYPE[best.type] ?? best.type)}</b> from ${esc(day(best.at.slice(0, 10)))}: ${num(best.views)} views, ${num(best.likes)} likes.`] : null,
     !Object.keys(aud).length ? ['', 'Instagram shows where followers live and their ages only after 100 followers, so that part appears on its own later.'] : null,
   ].filter(Boolean);
-  const tiles = [
-    tile({ label: 'Followers', value: num(acc.followers), sub: 'people following the account', spark: followers.length > 1 ? followers : null }),
-    tile({ label: 'Views · 7 days', value: num(week(views)), sub: 'times posts were seen', spark: views }),
-    tile({ label: 'Accounts reached · 7 days', value: num(week(reach)), sub: 'different people who saw a post', spark: reach }),
-    tile({ label: 'Profile visits · 7 days', value: num(week(visits)), sub: 'people who opened the profile', spark: visits }),
-  ].join('');
+  const one = (name, values) => ({ days, series: [{ name, values }] });
+  const numbers = explorer([
+    { label: 'Views', value: num(week(views)), sub: 'last 7 days', title: 'Views per day', chart: one('Views', views) },
+    { label: 'Accounts reached', value: num(week(reach)), sub: 'different people, 7 days', title: 'Accounts reached per day', chart: one('Reached', reach) },
+    { label: 'Profile visits', value: num(week(visits)), sub: `last 7 days · ${num(week(eng))} interacted`, title: 'Profile visits per day', chart: one('Visits', visits) },
+    { label: 'Followers', value: num(acc.followers), sub: 'following the account', title: 'Followers over time', chart: { days: fdays, series: [{ name: 'Followers', values: followers }] } },
+  ]);
   const cols = [
     { label: 'Post', html: (m) => `<a href="${esc(m.link)}" target="_blank" rel="noopener">${esc(TYPE[m.type] ?? m.type)} · ${esc(day(m.at.slice(0, 10)))}</a><br><small>${esc((m.caption || '(no caption)').slice(0, 70))}</small>`, get: (m) => m.link },
     { label: 'Views', get: (m) => m.views ?? 0, bar: true },
@@ -43,14 +44,12 @@ export function instagramSection() {
   ];
   const audPanels = Object.keys(aud).length
     ? `<div class="grid two-even">${[['country', 'Followers by country'], ['city', 'Followers by city'], ['age', 'Followers by age'], ['gender', 'Followers by gender']].filter(([k]) => aud[k]).map(([k, t]) => panel(t, rankTable(aud[k], [{ label: k, get: (x) => x.key }, { label: 'Followers', get: (x) => x.value, bar: true }]))).join('')}</div>` : '';
-  const cm = comments.length ? `<ul class="plain">${comments.slice(0, 10).map((x) => `<li><b>${esc(x.user)}</b> <small>${esc(dateTime(x.at))}</small><br>${esc(x.text)}</li>`).join('')}</ul>` : '<p class="quiet">No comments yet.</p>';
+  const cm = comments.length ? `<ul class="comments">${comments.slice(0, 10).map((x) => `<li><b>${esc(x.user)}</b> <small>${esc(dateTime(x.at))}</small><br>${esc(x.text)}</li>`).join('')}</ul>` : '<p class="quiet">No comments yet.</p>';
   return [
     sectionHead('Instagram', `@${acc.username}. Read through Instagram's official stats service, refreshed four times a day.`),
-    `<ul class="plain">${lines.map(([cls, html]) => `<li class="${cls}">${html}</li>`).join('')}</ul>`,
-    `<div class="tiles">${tiles}</div>`,
-    `<div class="grid two-even">${panel('Views per day', chart({ days, series: [{ name: 'Views', values: views }] }))}${panel('Accounts reached per day', chart({ days, series: [{ name: 'Reached', values: reach }] }))}${panel('Profile visits per day', chart({ days, series: [{ name: 'Visits', values: visits }] }))}${panel('Accounts that liked, commented, saved or shared', chart({ days, series: [{ name: 'Engaged', values: eng }] }))}</div>`,
-    followers.length > 1 ? panel('Followers over time', chart({ days: fdays, series: [{ name: 'Followers', values: followers }] })) : '',
-    panel('Every post', rankTable(posts, cols, { empty: 'No posts yet.', limit: 30 })),
+    numbers,
+    insights(lines),
+    panel('Every post', rankTable(posts, cols, { empty: 'No posts yet.' })),
     audPanels,
     panel('Latest comments', cm),
     quota ? `<p class="foot">Posting allowance today: ${num(quota.used)} of ${num(quota.total)} used.</p>` : '',

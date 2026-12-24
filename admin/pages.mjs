@@ -1,16 +1,19 @@
 /** The five dashboard pages. Every number comes from the database; anything not connected says so. */
 import { db, series, fact, connections, connection, lastDays } from './db.mjs';
-import { gscPage, RANGES, sectionHead } from './searchpage.mjs';
+import { gscPage, RANGES } from './searchpage.mjs';
 import { bingSection } from './bingpage.mjs';
 import { instagramSection } from './igpage.mjs';
 import { youtubeSection } from './ytpage.mjs';
-import { esc, num, day, time, dateTime, ZONE_LABEL, sum, head, panel, tile, status, chart, bars, callout } from './ui.mjs';
+import { esc, num, day, time, dateTime, ZONE_LABEL, sum, head, panel, tile, status, chart, bars, callout, subnav, turnAt } from './ui.mjs';
+import { waiting, waitingCards, turnsList } from './postpage.mjs';
 
 const ENGINES = [['google', 'Google'], ['bing', 'Bing'], ['yandex', 'Yandex'], ['apple', 'Apple']];
 const pct = (a, b) => (b ? Math.round(((a - b) / b) * 100) : null);
+/** A percentage only when the earlier number is big enough for one to mean something. */
+const fairPct = (a, b) => (b >= 10 ? pct(a, b) : null);
 const linked = (name) => connection(name)?.status === 'ok';
-const button = (action, label, { arg = '', back = '', cls = '' } = {}) =>
-  `<form method="post" action="/request" class="inline"><input type="hidden" name="action" value="${action}"><input type="hidden" name="arg" value="${esc(arg)}">${back ? `<input type="hidden" name="back" value="${esc(back)}">` : ''}<button class="btn ${cls}" type="submit">${esc(label)}</button></form>`;
+const button = (action, label, { arg = '', back = '', cls = '', confirm = '' } = {}) =>
+  `<form method="post" action="/request" class="inline"><input type="hidden" name="action" value="${action}"><input type="hidden" name="arg" value="${esc(arg)}">${back ? `<input type="hidden" name="back" value="${esc(back)}">` : ''}<button class="btn ${cls}" type="submit"${confirm ? ` data-confirm="${esc(confirm)}"` : ''}>${esc(label)}</button></form>`;
 const pendingRequest = (action, arg = '') => db.prepare("select status from request where action = ? and arg = ? and status in ('new','working') order by id desc").get(action, arg);
 
 /** Days that have GSC data, the most recent n of them (Google reports with a 2-3 day delay). */
@@ -42,7 +45,7 @@ function needs() {
 
 const needsList = (items) => (items.length
   ? `<ol class="needs">${items.map((n) => `<li><strong>${esc(n.title)}</strong><span>${esc(n.why)}</span><em>${esc(n.how)}</em></li>`).join('')}</ol>`
-  : '<p class="quiet">Nothing. Everything else I handle myself.</p>');
+  : '');
 
 const crawl = (days) => Object.fromEntries(ENGINES.map(([k]) => [k, series('server', `crawl.${k}`, days)]));
 const serverDays = (n) => {
@@ -53,9 +56,8 @@ const serverDays = (n) => {
 
 export function today() {
   const d30 = lastDays(30), d7 = d30.slice(-7);
-  const days = serverDays(30);
   const site = fact('sitemap'), live = fact('live'), backlog = fact('backlog');
-  const c7 = crawl(d7);
+  const c7 = linked('gsc') ? null : crawl(d7);
   const brief = [];
   const lastRun = db.prepare('select * from autorun where finished_at is not null order by id desc limit 1').get();
   if (lastRun) brief.push([lastRun.status === 'failed' ? 'bad' : 'info', `Autopilot, ${dateTime(lastRun.finished_at)} ${ZONE_LABEL}: ${lastRun.summary}`]);
@@ -72,50 +74,55 @@ export function today() {
   if (backlog?.count) brief.push(['warn', `${backlog.count} changes on this server are not on the live site yet.`]);
   if (fact('autopilot.state', 'on') === 'paused') brief.push(['warn', 'The autopilot is paused.']);
 
-  const vis = linked('visitors') ? series('visitors', 'visits', d30) : null;
+  // Cloudflare leaves out a day nobody came; before the first day it ever counted there is simply no number.
+  const firstVisit = db.prepare("select min(day) a from metric where source = 'visitors'").get().a;
+  const vis = linked('visitors') && firstVisit ? series('visitors', 'visits', d30).map((v, i) => v ?? (d30[i] >= firstVisit ? 0 : null)) : null;
   const v7 = vis && sum(vis.slice(-7)), vPrev = vis && sum(vis.slice(-14, -7));
   let clicksTile = tile({ label: 'Google clicks · 7 days', off: connection('gsc')?.status === 'warn' ? 'Search Console: finish linking' : 'Search Console not linked' });
   if (linked('gsc')) {
     const gd = gscDays(14), cl = series('gsc', 'clicks', gd);
-    clicksTile = tile({ label: 'Google clicks · 7 days', value: num(sum(cl.slice(-7))), delta: pct(sum(cl.slice(-7)), sum(cl.slice(-14, -7))), sub: gd.length ? `to ${day(gd.at(-1))}` : '', spark: cl });
+    clicksTile = tile({ label: 'Google clicks · 7 days', value: num(sum(cl.slice(-7))), delta: fairPct(sum(cl.slice(-7)), sum(cl.slice(-14, -7))), sub: gd.length ? `to ${day(gd.at(-1))} · ${num(sum(cl.slice(-14, -7)))} the week before` : '', spark: cl, href: '/search' });
   }
   const p = site?.parts ?? {};
+  const channels = [['YouTube', linked('youtube') ? fact('yt.channel')?.subscribers : null], ['Instagram', linked('instagram') ? fact('ig.account')?.followers : null]].filter((c) => c[1] != null);
   const tiles = [
-    vis ? tile({ label: 'Visitors · 7 days', value: num(v7), delta: pct(v7, vPrev), sub: 'vs the week before', spark: vis.slice(-14) })
+    vis ? tile({ label: 'Visitors · 7 days', value: num(v7), delta: fairPct(v7, vPrev), sub: `${num(vPrev)} the week before`, spark: vis.slice(-14) })
       : tile({ label: 'Visitors · 7 days', off: 'Needs a token permission' }),
     clicksTile,
-    site ? tile({ label: 'Pages on the site', value: num(site.total), sub: `${num(p.poems)} poems · ${num(p.dictionary)} words` })
+    site ? tile({ label: 'Pages on the site', value: num(site.total), sub: `${num(p.poems)} poems · ${num(p.dictionary)} words`, href: '/search?view=index' })
       : tile({ label: 'Pages on the site', off: 'Not counted yet' }),
-    tile({ label: 'Followers · all channels', off: 'No channel linked' }),
+    channels.length ? tile({ label: 'Followers · all channels', value: num(sum(channels.map((c) => c[1]))), sub: channels.map(([n, v]) => `${n} ${num(v)}`).join(' · '), href: '/social' })
+      : tile({ label: 'Followers · all channels', off: 'No channel linked' }),
   ].join('');
 
-  const all = crawl(days);
-  const machines = days.map((_, i) => ENGINES.reduce((a, [k]) => a + (all[k][i] ?? 0), 0));
-  const events = db.prepare('select ts, text from event order by id desc limit 8').all();
-  const n = needs();
+  // The same thing done several times a day (pulling numbers) is one line with a count.
+  const events = [];
+  for (const e of db.prepare('select ts, text from event order by id desc limit 40').all()) {
+    const same = events.find((x) => x.text === e.text && x.ts.slice(0, 10) === e.ts.slice(0, 10));
+    if (same) same.n++; else events.push({ ...e, n: 1 });
+  }
+  const n = needs(), reels = waiting(), total = n.length + reels.length;
 
   return [
-    head('Here is what changed', new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' })),
-    `<ul class="brief">${brief.map(([k, t]) => `<li class="b-${k}">${esc(t)}</li>`).join('')}</ul>`,
+    head(total ? `${total === 1 ? 'One thing needs' : `${total} things need`} you` : 'Nothing needs you today', new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Karachi' })),
+    reels.length ? waitingCards(reels) : '',
+    n.length ? panel('To set up', needsList(n)) : '',
     `<div class="tiles">${tiles}</div>`,
     '<div class="grid two">',
-    panel(`Needs you (${n.length})`, needsList(n)),
-    panel('What the server saw each day', days.length ? `<p class="lede">Page requests counted by Cloudflare. Nearly all of them are machines, so this is not a visitor count.</p>${chart({
-      days,
-      series: [
-        { name: 'Search engines', values: machines },
-        { name: 'Other machines', values: series('server', 'crawl.other', days) },
-        { name: 'Claims to be a browser', values: series('server', 'browser_named', days) },
-      ],
-    })}` : '<p class="quiet">No numbers yet.</p>'),
-    '</div>',
+    `<div class="col">${panel('How things stand', `<ul class="brief">${brief.map(([k, t]) => `<li class="b-${k}">${esc(t)}</li>`).join('')}</ul>`)}</div>`,
+    `<div class="col">${panel('Next reels', turnsList(3), { note: 'Pakistan time', link: ['/post', 'Plan reels'] })}</div>`,
+    vis ? panel('Visitors, per day', chart({ days: d30, series: [{ name: 'Visitors', values: vis }] }), { note: 'estimated by Cloudflare, last 30 days' }) : '',
     panel('What I did', events.length
-      ? `<ol class="timeline">${events.map((e) => `<li><time>${esc(dateTime(e.ts))}</time><span>${esc(e.text)}</span></li>`).join('')}</ol>`
+      ? `<ol class="timeline">${events.slice(0, 8).map((e) => `<li><time>${esc(dateTime(e.ts))}</time><span>${esc(e.text)}${e.n > 1 ? ` <small class="count">${e.n} times that day</small>` : ''}</span></li>`).join('')}</ol>`
       : '<p class="quiet">Nothing yet.</p>', { note: `times in ${ZONE_LABEL}` }),
+    '</div>',
   ].join('\n');
 }
 
+const SEARCH_VIEWS = [['overview', 'Google'], ['searches', 'Searches'], ['pages', 'Pages'], ['audience', 'Audience'], ['index', "Google's index"], ['bing', 'Bing'], ['crawlers', 'Crawlers']];
+
 export function search(params = new URLSearchParams()) {
+  const view = SEARCH_VIEWS.some(([k]) => k === params.get('view')) ? params.get('view') : 'overview';
   const range = RANGES.some(([k]) => k === params.get('range')) ? params.get('range') : '28';
   const days = serverDays(30);
   const c = crawl(days);
@@ -135,28 +142,43 @@ export function search(params = new URLSearchParams()) {
   const parts = site ? Object.entries(site.parts).sort((a, b) => b[1] - a[1]).map(([k, v]) => [k[0].toUpperCase() + k.slice(1), v]) : [];
   const g = connection('gsc');
 
+  const crawlers = () => {
+    const all = ENGINES.map(([k]) => c[k]);
+    return [
+      panel('Search engines reading the site', days.length ? `<p class="lede">${esc(pace)}</p>${chart({ days, series: ENGINES.map(([k, name]) => ({ name, values: c[k] })) })}` : '<p class="quiet">No numbers yet.</p>', { note: 'pages read per day' }),
+      '<div class="grid two-even">',
+      panel('Last 7 days against the week before', days.length ? table : '<p class="quiet">No numbers yet.</p>'),
+      panel('What the site offers to search engines', site ? `<p class="lede">${num(site.total)} pages in the sitemap, checked ${esc(dateTime(site.at))} ${ZONE_LABEL}.</p>${bars(parts)}` : '<p class="quiet">Not counted yet.</p>'),
+      '</div>',
+      panel('Everything the server saw', days.length ? `<p class="lede">Page requests counted by Cloudflare. Nearly all of them are machines, so this is not a visitor count.</p>${chart({
+        days,
+        series: [
+          { name: 'Search engines', values: days.map((_, i) => sum(all.map((v) => v[i]))) },
+          { name: 'Other machines', values: series('server', 'crawl.other', days) },
+          { name: 'Claims to be a browser', values: series('server', 'browser_named', days) },
+        ],
+      })}` : '<p class="quiet">No numbers yet.</p>', { note: 'requests per day' }),
+    ].join('\n');
+  };
+  const google = () => (linked('gsc') ? gscPage(range, view)
+    : callout(g?.status === 'warn' ? 'Search Console is almost linked' : 'Google Search Console is not linked yet', `<p>${g?.status === 'warn' ? esc(g.detail) : 'Clicks, times shown, click rate, rankings and top searches all come from Search Console. Until it is linked, only Bing and Crawlers have numbers.'}</p>`, 'warn'));
+
   return [
-    head('How people find the site on Google and Bing', linked('gsc') ? 'Everything from Google Search Console and Bing Webmaster Tools, pulled four times a day, so you never need to open them.' : 'Clicks and rankings appear here once Search Console is linked.'),
-    linked('gsc') ? gscPage(range)
-      : callout(g?.status === 'warn' ? 'Search Console is almost linked' : 'Google Search Console is not linked yet', `<p>${g?.status === 'warn' ? esc(g.detail) : 'Clicks, times shown, click rate, rankings and top searches all come from Search Console. Until it is linked, this tab shows only what the server can see: how often each search engine comes to read the site.'}</p>`, 'warn'),
-    bingSection(),
-    sectionHead('Search engines reading the site', 'What the server sees: how often each search engine comes to read pages.'),
-    panel('Search engines reading the site', days.length ? `<p class="lede">${esc(pace)}</p>${chart({ days, series: ENGINES.map(([k, name]) => ({ name, values: c[k] })) })}` : '<p class="quiet">No numbers yet.</p>', { note: 'pages read per day' }),
-    '<div class="grid two">',
-    panel('Last 7 days against the week before', days.length ? table : '<p class="quiet">No numbers yet.</p>'),
-    panel('What the site offers to search engines', site ? `<p class="lede">${num(site.total)} pages in the sitemap, checked ${esc(dateTime(site.at))} ${ZONE_LABEL}.</p>${bars(parts)}` : '<p class="quiet">Not counted yet.</p>'),
-    '</div>',
+    head('How people find the site', 'Google Search Console and Bing Webmaster Tools in one place, pulled four times a day.'),
+    subnav('/search', 'view', SEARCH_VIEWS, view, range === '28' ? '' : `&amp;range=${range}`),
+    view === 'bing' ? bingSection() : view === 'crawlers' ? crawlers() : google(),
   ].join('\n');
 }
 
-export function social() {
-  const ch = ['youtube', 'instagram', 'tiktok'].map(connection).filter(Boolean);
-  const chips = ch.map((c) => `<li class="chip ${c.status === 'ok' ? 'on' : ''}">${status(c.status)} ${esc(c.label)}<small>${esc(c.detail)}</small></li>`).join('');
+export function social(params = new URLSearchParams()) {
+  const views = [['youtube', 'YouTube'], ['instagram', 'Instagram'], ['tiktok', 'TikTok']].filter(([k]) => linked(k));
+  const missing = ['youtube', 'instagram', 'tiktok'].map(connection).filter((c) => c && c.status !== 'ok');
+  const on = views.some(([k]) => k === params.get('on')) ? params.get('on') : views[0]?.[0];
   return [
     head('How the posts are doing', 'Followers, views and every post, straight from each channel.'),
-    `<ul class="chips">${chips}</ul>`,
-    youtubeSection(),
-    instagramSection(),
+    views.length ? subnav('/social', 'on', views, on) : '',
+    on === 'youtube' ? youtubeSection() : on === 'instagram' ? instagramSection() : callout('No channel is linked yet', '<p>Followers, views and posts appear here once YouTube or Instagram is linked.</p>', 'warn'),
+    missing.length ? `<p class="foot">Not shown: ${missing.map((c) => `${esc(c.label)} (${esc(c.detail)})`).join(', ')}.</p>` : '',
   ].join('\n');
 }
 
@@ -172,9 +194,10 @@ function shotsBlock(c) {
   const fig = (x, label) => (x
     ? `<figure><figcaption>${label}</figcaption><a href="/shot/${c.id}/${x.file}" target="_blank" rel="noopener"><img src="/shot/${c.id}/${x.file}" alt="${esc(label)}" loading="lazy"></a></figure>`
     : `<figure class="none"><figcaption>${label}</figcaption><p>no picture${label.startsWith('Before') ? ' (new page)' : ''}</p></figure>`);
-  return `<div class="shots">
-    <div class="pair">${fig(pick(s.before, 'desktop'), 'Before · desktop')}${fig(pick(s.after, 'desktop'), 'After · desktop')}</div>
-    <div class="pair phone">${fig(pick(s.before, 'phone'), 'Before · phone')}${fig(pick(s.after, 'phone'), 'After · phone')}</div>
+  const radio = (v, label, on) => `<label><input type="radio" name="v${c.id}" value="${v}"${on ? ' checked' : ''}><span>${label}</span></label>`;
+  return `<div class="shots"><div class="seg" role="radiogroup" aria-label="Screen size">${radio('desktop', 'Desktop', true)}${radio('phone', 'Phone', false)}</div>
+    <div class="pair desktop">${fig(pick(s.before, 'desktop'), 'Before')}${fig(pick(s.after, 'desktop'), 'After')}</div>
+    <div class="pair phone">${fig(pick(s.before, 'phone'), 'Before')}${fig(pick(s.after, 'phone'), 'After')}</div>
   </div>`;
 }
 
@@ -184,13 +207,13 @@ function card(c, open) {
   const pages = json(c.pages, []);
   const undoing = pendingRequest('undo', String(c.id));
   const actions = c.status === 'shipped'
-    ? (undoing ? '<span class="quiet">Undo requested; it takes a few minutes.</span>' : button('undo', 'Undo this change', { arg: String(c.id), back: '/changes' }))
+    ? (undoing ? '<span class="quiet">Undo requested; it takes a few minutes.</span>' : button('undo', 'Undo this change', { arg: String(c.id), back: '/changes', confirm: `Undo #${c.id}, “${c.title}”? The site is rebuilt without it, which takes a few minutes.` }))
     : '';
   const measure = c.verdict
     ? `<div class="result ${esc(c.verdict)}"><strong>After 7 days: ${esc(VERDICT[c.verdict] ?? c.verdict)}</strong><span>${esc(c.result)}</span></div>`
     : c.status === 'shipped' ? `<p class="quiet">The result is measured 7 days after shipping, on ${esc(day(new Date(Date.parse(c.shipped_at) + 7 * 864e5).toISOString().slice(0, 10)))}.</p>` : '';
-  return `<details class="change"${open ? ' open' : ''}>
-  <summary><span class="cid">#${c.id}</span><span class="ctitle">${esc(c.title)}</span><span class="cmeta">${status(st)} ${esc(word)}${c.shipped_at ? ` ${esc(dateTime(c.shipped_at))}` : ''}${c.size ? ` · ${esc(c.size)}` : ''}</span></summary>
+  return `<details class="change" id="c${c.id}"${open ? ' open' : ''}>
+  <summary><span class="cid">#${c.id}</span><span class="ctitle">${esc(c.title)}</span><span class="cmeta">${status(st)} ${esc(word)}${c.shipped_at ? ` ${esc(dateTime(c.shipped_at))}` : ''}${c.size === 'big' ? ' · big change' : ''}</span>${c.status === 'shipped' ? `<span class="verdict ${c.verdict ? `v-${esc(c.verdict)}` : ''}">${c.verdict ? { keep: 'Kept', undo: 'Hurt', unclear: 'Unclear' }[c.verdict] ?? esc(c.verdict) : 'Measuring'}</span>` : ''}</summary>
   <div class="cbody">
     ${shotsBlock(c)}
     <div class="grid two-even">
@@ -203,14 +226,20 @@ function card(c, open) {
 </details>`;
 }
 
-export function changes() {
+const SHOW = {
+  all: ['All', () => true], measuring: ['Being measured', (c) => c.status === 'shipped' && !c.verdict], measured: ['Measured', (c) => Boolean(c.verdict)],
+  stopped: ['Undone or held back', (c) => ['undone', 'held'].includes(c.status)],
+};
+export function changes(params = new URLSearchParams()) {
   const rows = db.prepare('select * from change order by id desc limit 60').all();
   const b = fact('backlog');
-  const counts = Object.fromEntries(db.prepare('select status, count(*) n from change group by status').all().map((r) => [r.status, r.n]));
   const running = db.prepare("select 1 from autorun where status = 'running'").get();
+  const show = Object.hasOwn(SHOW, params.get('show') ?? '') ? params.get('show') : 'all';
+  const list = rows.filter(SHOW[show][1]);
   return [
     head('Changes I made to the website', 'Every change has before and after pictures, the reason, and an undo.'),
-    rows.length ? `<p class="lede">${rows.length} so far: ${num(counts.shipped ?? 0)} live, ${num(counts.undone ?? 0)} undone, ${num(counts.held ?? 0)} held back.</p>${rows.map((c, i) => card(c, i === 0)).join('\n')}`
+    rows.length ? subnav('/changes', 'show', Object.entries(SHOW).map(([k, [label, f]]) => [k, `${label} ${rows.filter(f).length}`]), show) : '',
+    rows.length ? (list.length ? `<div class="changes">${list.map((c, i) => card(c, i === 0)).join('\n')}</div>` : '<p class="quiet empty">Nothing here.</p>')
       : callout(running ? 'The first run is going on now' : 'No autopilot changes yet', '<p>Each change appears here as a card with the screenshots, why I made it, what I touched, and the result after seven days.</p>'),
     b?.count ? panel(`Not on the live site yet (${b.count})`, `<ol class="log">${b.items.slice(0, 12).map((i) => `<li><time>${day(i.date)}</time><span>${esc(i.subject)}</span></li>`).join('')}</ol>`) : '',
   ].join('\n');
@@ -233,21 +262,22 @@ export function autopilot() {
   const paused = fact('autopilot.state', 'on') === 'paused';
   const running = runs.find((r) => r.status === 'running');
   const pend = ['pause', 'resume', 'run'].map((a) => pendingRequest(a)).find(Boolean);
-  const controls = `<div class="controls">
-    <p><strong>${paused ? 'Paused.' : 'On.'}</strong> ${paused ? 'No changes are made until you switch it back on.' : 'Runs every day at 06:30 PKT (01:30 UTC).'}${running ? ' A run is going on now.' : ''}</p>
-    <div class="actions">${pend ? '<span class="quiet">Request received; it takes effect within 5 minutes.</span>'
-      : `${paused ? button('resume', 'Switch on', { cls: 'primary' }) : button('pause', 'Pause')}${!paused && !running ? button('run', 'Run now') : ''}`}</div>
-  </div>`;
-  const runRow = (r) => `<li><time>${esc(dateTime(r.started_at))}</time><span>${status(r.status === 'ok' ? 'ok' : r.status === 'failed' ? 'error' : 'off')} ${esc(r.status === 'running' ? 'running now…' : r.summary ?? r.status)}</span></li>`;
+  const next = new Date(); next.setUTCHours(1, 30, 0, 0); if (next <= new Date()) next.setUTCDate(next.getUTCDate() + 1);
+  const controls = `<section class="panel controls"><div><h2>${status(running ? 'warn' : paused ? 'off' : 'ok')} ${running ? 'A run is going on now' : paused ? 'Paused' : 'On'}</h2>
+    <p class="quiet">${paused ? 'No changes are made until you switch it back on.' : `Runs once a day. Next run ${esc(turnAt(next.getTime()))}.`}</p></div>
+    <div class="actions">${pend ? '<span class="quiet">Request received; it takes effect within two minutes.</span>'
+      : `${paused ? button('resume', 'Switch on', { cls: 'primary' }) : button('pause', 'Pause')}${!paused && !running ? button('run', 'Run now', { confirm: 'Run the autopilot now? It picks one change, builds it and publishes it to the live site.' }) : ''}`}</div></section>`;
+  const linkIds = (t) => esc(t).replace(/#(\d+)/g, '<a href="/changes#c$1">#$1</a>');
+  const runRow = (r) => `<li><time>${esc(dateTime(r.started_at))}</time><span class="runline">${status(r.status === 'ok' ? 'ok' : r.status === 'failed' ? 'error' : 'off')}<span>${r.status === 'running' ? 'running now…' : linkIds(r.summary ?? r.status)}</span></span></li>`;
   return [
     head('How the site improves itself', 'Once a day, on this server, with nobody at the keyboard.'),
     controls,
-    `<ol class="steps">${STEPS.map(([t, d], i) => `<li><b>${i + 1}</b><h3>${t}</h3><p>${d}</p></li>`).join('')}</ol>`,
-    '<div class="grid three">',
-    panel('Rules I never break', `<ul class="rules">${NEVER.map((r) => `<li class="no"><b aria-hidden="true">✕</b><span><span class="sr">Never: </span>${esc(r)}</span></li>`).join('')}${ALWAYS.map((r) => `<li class="yes"><b aria-hidden="true">✓</b><span>${esc(r)}</span></li>`).join('')}</ul>`),
-    panel('Connections', `<ul class="cons">${cons.map((c) => `<li>${status(c.status)}<span class="name">${esc(c.label)}</span><small>${esc(c.detail)}</small></li>`).join('')}</ul>`),
+    '<div class="grid two-wide">',
     panel('Run log', runs.length ? `<ol class="log">${runs.map(runRow).join('')}</ol>` : '<p class="quiet">No runs yet.</p>', { note: `times in ${ZONE_LABEL}` }),
+    panel('Connections', `<ul class="cons">${cons.map((c) => `<li>${status(c.status)}<span class="name">${esc(c.label)}</span><small>${esc(c.detail)}</small></li>`).join('')}</ul>`, { note: `${cons.filter((c) => c.status === 'ok').length} of ${cons.length} working` }),
     '</div>',
+    panel('What a run does', `<ol class="steps">${STEPS.map(([t, d], i) => `<li><b>${i + 1}</b><h3>${t}</h3><p>${d}</p></li>`).join('')}</ol>`),
+    panel('Rules it follows', `<div class="grid two-even"><div><h3>Never</h3><ul class="rules">${NEVER.map((r) => `<li class="no"><b aria-hidden="true">✕</b><span>${esc(r)}</span></li>`).join('')}</ul></div><div><h3>Always</h3><ul class="rules">${ALWAYS.map((r) => `<li class="yes"><b aria-hidden="true">✓</b><span>${esc(r)}</span></li>`).join('')}</ul></div></div>`),
   ].join('\n');
 }
 
