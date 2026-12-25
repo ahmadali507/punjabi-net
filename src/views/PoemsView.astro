@@ -39,7 +39,7 @@ const listedForms = usedForms.filter((f) => groups.some((g) => g.works.some((w) 
     <header class="list-head">
       <div>
         <h1><T k="nav.poems" /></h1>
-        <p class="muted">{tf(locale, 'poems.summary', { n: poems.length, p: groups.length, f: usedForms.length })} · <a href={localePath(locale, '/works')}>{tf(locale, 'works.count', { n: works.length })}</a></p>
+        <p class="muted">{tf(locale, 'poems.summary', { n: poems.length, p: groups.length, f: usedForms.length })} · <a href={localePath(locale, '/works')}>{tf(locale, 'works.count', { n: works.length })}</a> · <a href={localePath(locale, '/kalams')}>{t(locale, 'engage.famous')}</a></p>
       </div>
       <div data-filter-controls hidden>
         <label class="visually-hidden" for="poet-filter"><T k="poems.poet" /></label>

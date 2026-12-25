@@ -11,6 +11,7 @@ const year = new Date().getFullYear();
     <slot name="couplet" />
     <p class="site-footer__tagline"><T k="site.tagline" /></p>
     <ul class="site-footer__links">
+      <li><a href={localePath(locale, '/kalams')}><T k="engage.famous" /></a></li>
       <li><a href={localePath(locale, '/about')}><T k="nav.about" /></a></li>
       <li><a href={localePath(locale, '/about#contribute')}><T k="nav.contribute" /></a></li>
       <li><a href={localePath(locale, '/forms')}><T k="nav.forms" /></a></li>
