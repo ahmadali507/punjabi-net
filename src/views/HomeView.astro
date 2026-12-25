@@ -104,7 +104,7 @@ if (SITE.footerCouplet) {
     <section class="wrap home-block" aria-labelledby="h-poems">
       <div class="block-head">
         <h2 id="h-poems"><T k="home.selected" /></h2>
-        <a href={localePath(locale, '/kalams')}><T k="engage.famous" /></a>
+        <a href={localePath(locale, '/poems')}><T k="home.allPoems" /></a>
       </div>
       <ul class="poem-rows">
         {selected.map((p) => <PoemRow poem={p} poet={poetById.get(p.data.poet.id)} form={formById.get(p.data.form.id)} />)}

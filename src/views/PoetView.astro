@@ -11,7 +11,7 @@ import { render } from 'astro:content';
 import { asLocale, localePath, num, t } from '~/i18n';
 import { abs, ids, plainYear } from '~/lib/seo';
 import { SITE } from '~/site.config';
-import { cardLine, lifespan, paDigits, poemsByPoet, poemsOfWork, worksByPoet, type Poet } from '~/lib/content';
+import { lifespan, paDigits, poemsByPoet, poemsOfWork, worksByPoet, type Poet } from '~/lib/content';
 import { creditPa, lifespanPa, paNum, STYLE_PA } from '~/lib/pa';
 import type { UIKey } from '~/i18n/ui';
 import '~/styles/reader.css';
@@ -70,7 +70,11 @@ const pageTitle = en ? `${d.name.en} (${d.name.pa})${hasPoetry ? ': Punjabi poet
 // Best known: the poems the editors mark as featured (famous kalams), with their opening lines.
 const famous = inCopyright ? [] : (await poemsByPoet(poet.id)).filter((p) => p.data.featured && p.data.verses.length > 0);
 // The card's second line: the first line of the poem that is not just its title again.
-const firstLineOf = cardLine;
+const firstLineOf = (p: (typeof famous)[number]) => {
+  const lines = p.data.verses.flatMap((v) => v.text.split('\n')).map((l) => l.trim()).filter(Boolean);
+  const norm = (x: string) => x.replace(/[\u064B-\u065F\u0670،,.!؟?\s]/g, '');
+  return lines.find((l) => !norm(l).startsWith(norm(p.data.title)) && !norm(p.data.title).startsWith(norm(l))) ?? lines[1] ?? lines[0];
+};
 // Questions people ask about a poet, answered from the page's own facts (English page; FAQPage JSON-LD for answer engines).
 const allPoems = await poemsByPoet(poet.id);
 const formNames = [...new Set(allPoems.map((p) => p.data.form.id))];

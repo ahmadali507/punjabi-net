@@ -33,7 +33,6 @@ export const GET: APIRoute = async ({ site }) => {
     '',
     `- [Poets](${url('/poets')}): every poet in the archive, with dates and a short life`,
     `- [Poems](${url('/poems')}): all poems, filterable by poet and form`,
-    `- [Best-loved kalams](${url('/kalams')}): the most famous Sufi kalams of every poet on one page, many with Roman lyrics and English meaning`,
     `- [Forms of Punjabi poetry](${url('/forms')}): kafi, doha, bait, siharfi, baran maah, qissa and others`,
     `- [About and sources](${url('/about')}): editorial policy, sources and FAQ`,
     '',

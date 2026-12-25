@@ -227,13 +227,6 @@ export function openingLines(verses: { text: string }[], max = 130): string {
   return s.length > max ? `${s.slice(0, max).replace(/\s+\S*$/, '').replace(/[\s/]+$/, '')} …` : s;
 }
 
-/** A poem card's second line (Best known, Best-loved kalams): its first line that is not just the title again. */
-export function cardLine(p: Poem): string {
-  const lines = p.data.verses.flatMap((v) => v.text.split('\n')).map((l) => l.trim()).filter(Boolean);
-  const norm = (x: string) => x.replace(/[\u064B-\u065F\u0670،,.!؟?\s]/g, '');
-  return lines.find((l) => !norm(l).startsWith(norm(p.data.title)) && !norm(p.data.title).startsWith(norm(l))) ?? lines[1] ?? lines[0];
-}
-
 /* ---------- Word meanings ---------- */
 
 export interface GlossData {
