@@ -175,6 +175,8 @@ html[lang='pnb'] .form-card__pa { text-align: start; }
 .proverb-meta dd { margin: 0; }
 @media (max-width: 30rem) { .proverb-meta div { grid-template-columns: 1fr; } }
 .pager { display: flex; justify-content: space-between; gap: 1rem; padding-block-start: 1rem; border-top: 1px solid var(--rule); }
+/* One quiet line at the end of a page, pointing to a neighbouring site. */
+.see-also { margin-block: 2rem 0; font-size: 0.9rem; line-height: 1.5; color: var(--muted); }
 .empty { padding: 2rem; text-align: center; color: var(--muted); background: var(--wash); border-radius: var(--radius); }
 .empty[hidden] { display: none; }
 

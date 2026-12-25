@@ -10,7 +10,7 @@ import { ADMIN_HOST } from './config.mjs';
 import * as yt from './yt.mjs';
 import * as ig from './ig.mjs';
 import { needsYouTubeCut, renderYouTubeCut } from './postrender.mjs';
-import { get, update, json, mediaPath, deleteMedia, suggestCaption, youtubeTitle, waitHours } from './posts.mjs';
+import { currentName, get, update, json, mediaPath, deleteMedia, suggestCaption, youtubeTitle, waitHours } from './posts.mjs';
 
 const IG_ID = '17841424496735616';
 
@@ -32,7 +32,7 @@ async function toYouTube(p, caption) {
       tags: ['Punjabi folk tale', 'Punjabi qissa', ...(story.tags ?? []), 'Shorts'], categoryId: '24', defaultLanguage: 'ur',
     } : {
       title: youtubeTitle(p),
-      description: `${caption}\n\nRead the full poem: https://punjabii.net/poems/${p.poem}\n\n#Shorts #Punjabi #PunjabiPoetry`,
+      description: `${caption}\n\nRead the full poem: https://punjabii.net/poems/${currentName(p.poem)}\n\n#Shorts #Punjabi #PunjabiPoetry`,
       tags: ['Punjabi poetry', 'Sufi kalam', p.poet_en, 'Shorts'], categoryId: '10', defaultLanguage: 'pa',
     },
     status: { privacyStatus: 'public', selfDeclaredMadeForKids: false, embeddable: true },

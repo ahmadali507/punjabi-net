@@ -13,6 +13,6 @@ A doha is a rhyming couplet. Each of its two lines falls into two halves with a 
 
 ### How it works: an example
 
-[Rukhi sukhi kha ke](/poems/rkhi-skhi-kha-ke) shows the balance: "Eat your bread dry and plain, and drink cool water. / Seeing another's buttered bread, do not make your heart crave it." One line gives the advice and the other gives the temptation. Many verses attributed to [Baba Farid](/poets/baba-farid) are read as dohas or as [shaloks](/forms/shalok).
+[Rukhi sukhi kha ke](/poems/rukhi-sukhi-khaa-ke-thanda-pani-pee) shows the balance: "Eat your bread dry and plain, and drink cool water. / Seeing another's buttered bread, do not make your heart crave it." One line gives the advice and the other gives the temptation. Many verses attributed to [Baba Farid](/poets/baba-farid) are read as dohas or as [shaloks](/forms/shalok).
 
 A doha has no room for explanation. It works by one picture that everybody knows, which is why so many have become proverbs.

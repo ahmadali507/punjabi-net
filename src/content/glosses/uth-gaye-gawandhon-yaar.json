@@ -1,0 +1,201 @@
+{
+  "poem": "uth-gaye-gawandhon-yaar",
+  "status": "draft",
+  "words": {
+    "اٹھ": {
+      "en": "depart (lit. rise)",
+      "pos": "verb",
+      "roman": "uṭh",
+      "base": "اٹھنا",
+      "pa": "اٹھ کے ٹر"
+    },
+    "گئے": {
+      "en": "went",
+      "pos": "verb",
+      "roman": "gae",
+      "base": "جانا",
+      "pa": "گئے"
+    },
+    "گوانڈھوں": {
+      "en": "from the neighbourhood",
+      "pos": "noun",
+      "roman": "gavāṇḍhoṅ",
+      "base": "گوانڈھ",
+      "pa": "گوانڈھ توں"
+    },
+    "یار": {
+      "en": "friend, beloved",
+      "pos": "noun",
+      "roman": "yār",
+      "pa": "یار، محبوب"
+    },
+    "ربا": {
+      "en": "O God",
+      "pos": "noun",
+      "roman": "rabbā",
+      "base": "رب",
+      "pa": "اے رب"
+    },
+    "ہن": {
+      "en": "now",
+      "pos": "adverb",
+      "roman": "hun",
+      "pa": "ہن"
+    },
+    "کیہ": {
+      "en": "what",
+      "pos": "pronoun",
+      "roman": "kih",
+      "pa": "کیہ"
+    },
+    "کریے": {
+      "en": "should we do",
+      "pos": "verb",
+      "roman": "kariye",
+      "base": "کرنا",
+      "pa": "کریے"
+    },
+    "چلے": {
+      "en": "departed",
+      "pos": "verb",
+      "roman": "challe",
+      "base": "چلنا",
+      "pa": "ٹر گئے"
+    },
+    "رہندے": {
+      "en": "stay",
+      "pos": "verb",
+      "roman": "rahinde",
+      "base": "رہنا",
+      "pa": "رہندے"
+    },
+    "ناہیں": {
+      "en": "not",
+      "pos": "particle",
+      "roman": "nāhīṅ",
+      "pa": "نہیں"
+    },
+    "ہویا": {
+      "en": "has become",
+      "pos": "verb",
+      "roman": "hoyā",
+      "base": "ہونا",
+      "pa": "ہو گیا"
+    },
+    "ساتھ": {
+      "en": "caravan, travelling party",
+      "pos": "noun",
+      "roman": "sāth",
+      "pa": "قافلہ، ساتھ"
+    },
+    "تیار": {
+      "en": "ready",
+      "pos": "adjective",
+      "roman": "tiyār",
+      "pa": "تیار"
+    },
+    "ڈاڈھ": {
+      "en": "fierce burning pain",
+      "pos": "noun",
+      "roman": "ḍāḍh",
+      "pa": "ساڑ، تکھی جلن"
+    },
+    "کلیجے": {
+      "en": "heart (lit. liver)",
+      "pos": "noun",
+      "roman": "kaleje",
+      "base": "کلیجہ",
+      "pa": "کلیجا، دل"
+    },
+    "بل": {
+      "en": "burning",
+      "pos": "verb",
+      "roman": "bal",
+      "base": "بلنا",
+      "note": "بل بل: burning and burning",
+      "pa": "بل، سڑ",
+      "note_pa": "بل بل: سڑ سڑ کے"
+    },
+    "اٹھے": {
+      "en": "rises",
+      "pos": "verb",
+      "roman": "uṭṭhe",
+      "base": "اٹھنا",
+      "pa": "اٹھدی اے"
+    },
+    "بھڑکے": {
+      "en": "blazes up",
+      "pos": "verb",
+      "roman": "bhaṛke",
+      "base": "بھڑکنا",
+      "pa": "بھڑکدی اے"
+    },
+    "برہوں": {
+      "en": "of separation",
+      "pos": "noun",
+      "roman": "birhoṅ",
+      "base": "برہا",
+      "pa": "برہوں، وچھوڑے دی"
+    },
+    "نار": {
+      "en": "fire",
+      "pos": "noun",
+      "roman": "nār",
+      "pa": "اگ"
+    },
+    "بلھا": {
+      "en": "Bulleh (the poet names himself)",
+      "pos": "proper noun",
+      "roman": "Bullhā",
+      "pa": "بلھا، شاعر اپنا ناں لیندا اے"
+    },
+    "شوہ": {
+      "en": "the Beloved, the Lord",
+      "pos": "noun",
+      "roman": "shauh",
+      "note": "lit. husband; Bulleh Shah's name for God or his master",
+      "pa": "شوہ، محبوب، رب",
+      "note_pa": "لفظی معنی خاوند؛ بلھے شاہ دا رب یاں اپنے مرشد لئی ناں"
+    },
+    "پیارے": {
+      "en": "beloved",
+      "pos": "adjective",
+      "roman": "piāre",
+      "base": "پیارا",
+      "pa": "پیارے"
+    },
+    "باجھوں": {
+      "en": "without",
+      "pos": "postposition",
+      "roman": "bājhoṅ",
+      "pa": "بِنا، باجھوں"
+    },
+    "رہے": {
+      "en": "remained",
+      "pos": "verb",
+      "roman": "rahe",
+      "base": "رہنا",
+      "pa": "رہے"
+    },
+    "ارار": {
+      "en": "this bank (of the river)",
+      "pos": "noun",
+      "roman": "urār",
+      "pa": "اروار، ایس کنارے"
+    },
+    "نہ": {
+      "en": "neither, not",
+      "pos": "particle",
+      "roman": "na",
+      "pa": "نہ"
+    },
+    "پار": {
+      "en": "the far bank",
+      "pos": "noun",
+      "roman": "pār",
+      "note": "ارار نہ پار: neither here nor there",
+      "pa": "پار، پرلا کنارا",
+      "note_pa": "ارار نہ پار: نہ ایس پاسے نہ اوس پاسے"
+    }
+  }
+}

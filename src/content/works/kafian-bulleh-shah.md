@@ -16,11 +16,11 @@ The kafis of Bulleh Shah in the order of punjabi-kavita.com's Shahmukhi collecti
 
 These kafis are the ones most often sung, and each is given with Roman and a line-by-line English translation:
 
-- [Bulleya ki jaana main kaun](/poems/blha-kih-janan-min-kon): "what do I know of who I am?"
-- [Tere ishq nachaya](/poems/tire-shq-nchaia-kr-ke-thia-thia): the dance that won back his teacher
-- [Ranjha Ranjha kardi](/poems/ranjha-ranjha-krdi-ni-min-ape-ranjha): Heer becomes the one she calls
-- [Ilmon bas karin o yaar](/poems/almon-bs-krin-ao-iar): "enough of learning, friend"
-- [Ik nukte vich gall mukdi ae](/poems/ak-nkte-och-gl-mkdi-ae): it all comes down to one point
+- [Bulleya ki jaana main kaun](/poems/bulleya-ki-jaana-main-kaun): "what do I know of who I am?"
+- [Tere ishq nachaya](/poems/tere-ishq-nachaya): the dance that won back his teacher
+- [Ranjha Ranjha kardi](/poems/ranjha-ranjha-kardi): Heer becomes the one she calls
+- [Ilmon bas karin o yaar](/poems/ilmon-bas-karin-o-yaar): "enough of learning, friend"
+- [Ik nukte vich gall mukdi ae](/poems/ik-nukte-vich-gal-mukdi-ae): it all comes down to one point
 
 ### Three things to know when reading
 

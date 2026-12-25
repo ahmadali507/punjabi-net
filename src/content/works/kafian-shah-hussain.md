@@ -16,9 +16,9 @@ The kafis of Shah Hussain in the order of punjabi-kavita.com's Shahmukhi collect
 
 These kafis are given with Roman and a line-by-line English translation:
 
-- [Maye ni main kihnu aakhan](/poems/main-ni-min-kihnon-akhan): the pain of parting, told to a mother
-- [Rabba mere haal da mehram tu](/poems/rba-mire-hal-da-mhrm-ton): warp, weft and everything
-- [Ghoom charkhariya ghoom](/poems/ghm-chrkhria-tiri-ktn-vali-jioe): the spinning wheel
-- [Main bhi jhok Ranjhan di jana](/poems/min-bhi-jhok-ranjhn-di-jana): the lonely road to Ranjhan
+- [Maye ni main kihnu aakhan](/poems/mai-ni-main-kinnu-aakhan): the pain of parting, told to a mother
+- [Rabba mere haal da mehram tu](/poems/rabba-mere-haal-da-mehram-tu): warp, weft and everything
+- [Ghoom charkhariya ghoom](/poems/ghoom-charkhariya-ghoom): the spinning wheel
+- [Main bhi jhok Ranjhan di jana](/poems/main-bhi-jhok-ranjhan-di-jana): the lonely road to Ranjhan
 
 Shah Hussain came from a family of weavers in Lahore, and thread, loom and spinning wheel run through his poems.

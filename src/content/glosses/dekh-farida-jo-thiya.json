@@ -1,0 +1,92 @@
+{
+  "poem": "dekh-farida-jo-thiya",
+  "status": "draft",
+  "words": {
+    "دیکھ": {
+      "en": "see; look",
+      "pos": "verb",
+      "roman": "dekh",
+      "base": "دیکھنا",
+      "pa": "ویکھ"
+    },
+    "فریدا": {
+      "en": "O Farid (the poet addresses himself)",
+      "pos": "proper noun",
+      "roman": "Farīdā",
+      "base": "فرید",
+      "note": "Baba Farid (Shaikh Farid ud-Din Ganj-i Shakar), 13th-c. Chishti Sufi.",
+      "pa": "اے فرید، شاعر آپ نوں آکھدا اے",
+      "note_pa": "بابا فرید، شیخ فرید الدین گنج شکر، چشتی صوفی"
+    },
+    "جو": {
+      "en": "what",
+      "pos": "pronoun",
+      "roman": "jo",
+      "pa": "جو، جیہڑا"
+    },
+    "تھیا": {
+      "en": "has happened",
+      "pos": "verb",
+      "roman": "thiā",
+      "base": "تھیونا",
+      "pa": "ہویا"
+    },
+    "داڑھی": {
+      "en": "beard",
+      "pos": "noun",
+      "roman": "dāṛhī",
+      "pa": "داڑھی"
+    },
+    "ہوئی": {
+      "en": "has become",
+      "pos": "verb",
+      "roman": "hoī",
+      "base": "ہونا",
+      "pa": "ہو گئی"
+    },
+    "بھور": {
+      "en": "grey",
+      "pos": "adjective",
+      "roman": "bhūr",
+      "pa": "بھوری، چِٹی"
+    },
+    "اگا": {
+      "en": "what lies ahead (death)",
+      "pos": "noun",
+      "roman": "aggā",
+      "pa": "اگا، اگلا ویلا (موت)"
+    },
+    "نیہڑے": {
+      "en": "near",
+      "pos": "adverb",
+      "roman": "neṛe",
+      "pa": "نیڑے"
+    },
+    "آئیا": {
+      "en": "has come",
+      "pos": "verb",
+      "roman": "āiā",
+      "base": "آنا",
+      "pa": "آ گیا"
+    },
+    "پچھا": {
+      "en": "what lies behind (the past)",
+      "pos": "noun",
+      "roman": "pichhā",
+      "pa": "پچھا، لنگھیا ویلا"
+    },
+    "رہئیا": {
+      "en": "has remained; is left",
+      "pos": "verb",
+      "roman": "rahiā",
+      "base": "رہنا",
+      "pa": "رہ گیا"
+    },
+    "دور": {
+      "en": "far",
+      "pos": "adverb",
+      "roman": "dūr",
+      "pa": "دور"
+    }
+  }
+}

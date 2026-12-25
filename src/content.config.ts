@@ -276,6 +276,16 @@ const proverbs = defineCollection({
     usage_pa: pa.optional(),
     /** The source's section heading (Soils, Cattle, Worldly wisdom…). */
     topic: z.string().trim().optional(),
+    /** The same saying in a neighbouring language, on another site: one small line at the end of the English page. */
+    parallel: z.object({
+      /** What comes before the link ("A Pashto parallel:"). */
+      intro: z.string().trim().min(1),
+      /** The saying in Roman letters: the link text. */
+      text: z.string().trim().min(1),
+      lang: z.string().trim().min(2),
+      literal_en: z.string().trim().min(1),
+      url: z.url(),
+    }).optional(),
     source,
   }),
 });

@@ -124,6 +124,10 @@ const crumbs = [
       {prev ? <a href={localePath(locale, `/proverbs/${prev.id}`)} rel="prev"><T k="proverbs.prev" /></a> : <span></span>}
       {next ? <a href={localePath(locale, `/proverbs/${next.id}`)} rel="next"><T k="proverbs.next" /></a> : <span></span>}
     </nav>
+
+    {en && d.parallel && (
+      <p class="see-also" data-pagefind-ignore>{d.parallel.intro} <a href={d.parallel.url} rel="noopener" lang={d.parallel.lang}>{d.parallel.text}</a>, “{d.parallel.literal_en}”</p>
+    )}
   </article>
 </Base>
 

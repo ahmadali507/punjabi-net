@@ -1,0 +1,121 @@
+{
+  "poem": "farida-bure-da-bhala-kar",
+  "status": "draft",
+  "words": {
+    "فریدا": {
+      "en": "O Farid (the poet addresses himself)",
+      "pos": "proper noun",
+      "roman": "Farīdā",
+      "base": "فرید",
+      "note": "Baba Farid (Shaikh Farid ud-Din Ganj-i Shakar), 13th-c. Chishti Sufi.",
+      "pa": "اے فرید (شاعر آپ نوں آکھدا اے)",
+      "note_pa": "بابا فرید (شیخ فرید الدین گنج شکر)، تیرہویں صدی دا چشتی صوفی"
+    },
+    "برے": {
+      "en": "the bad (one); wrongdoer",
+      "pos": "noun",
+      "roman": "bure",
+      "base": "برا",
+      "pa": "بُرا بندہ"
+    },
+    "دا": {
+      "en": "of (masc.); to",
+      "pos": "postposition",
+      "roman": "dā",
+      "pa": "سمبندھ دا نشان؛ نال"
+    },
+    "بھلا": {
+      "en": "good",
+      "pos": "noun",
+      "roman": "bhalā",
+      "pa": "بھلا، چنگا"
+    },
+    "کر": {
+      "en": "do",
+      "pos": "verb",
+      "roman": "kar",
+      "base": "کرنا",
+      "pa": "کر"
+    },
+    "غصہ": {
+      "en": "anger",
+      "pos": "noun",
+      "roman": "ġussā",
+      "pa": "غصہ"
+    },
+    "من": {
+      "en": "mind; heart",
+      "pos": "noun",
+      "roman": "man",
+      "pa": "من، دل"
+    },
+    "نہ": {
+      "en": "not; don't",
+      "pos": "particle",
+      "roman": "na",
+      "pa": "نہ"
+    },
+    "ہنڈھاء": {
+      "en": "harbour; let (it) dwell",
+      "pos": "verb",
+      "roman": "hanḍhāe",
+      "base": "ہنڈھانا",
+      "pa": "ہنڈا، دل وچ رکھ"
+    },
+    "دیہی": {
+      "en": "body",
+      "pos": "noun",
+      "roman": "dehī",
+      "pa": "جسم، دیہہ"
+    },
+    "روگ": {
+      "en": "disease",
+      "pos": "noun",
+      "roman": "rog",
+      "pa": "روگ، بیماری"
+    },
+    "لگ": {
+      "en": "strike; attach",
+      "pos": "verb",
+      "roman": "lag",
+      "base": "لگنا",
+      "pa": "لگ"
+    },
+    "ای": {
+      "en": "(verb ending: will)",
+      "pos": "particle",
+      "roman": "ī",
+      "note": "Uncertain: lag ī corresponds to Gurmukhi lagaī, 'will strike'.",
+      "pa": "فعل دا پچھیتر (لگے گا)",
+      "note_pa": "پکا نہیں: لگ ای گورمکھی لگئی نال رلدا اے، یعنی لگے گا"
+    },
+    "پلے": {
+      "en": "in (your) lap; possession",
+      "pos": "noun",
+      "roman": "palle",
+      "base": "پلا",
+      "pa": "پلے، جھولی وچ"
+    },
+    "سبھ": {
+      "en": "all",
+      "pos": "adjective",
+      "roman": "sabh",
+      "pa": "سبھ"
+    },
+    "کجھ": {
+      "en": "something (everything)",
+      "pos": "pronoun",
+      "roman": "kujh",
+      "note": "sabh kujh: 'everything'.",
+      "pa": "کجھ (سبھ کجھ: سارا کجھ)",
+      "note_pa": "سبھ کجھ: سارا کجھ"
+    },
+    "پاء": {
+      "en": "obtain; receive",
+      "pos": "verb",
+      "roman": "pāe",
+      "base": "پانا",
+      "pa": "پا، لبھ"
+    }
+  }
+}

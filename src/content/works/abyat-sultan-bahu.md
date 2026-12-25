@@ -20,7 +20,7 @@ The Punjabi abyat (baits) of Sultan Bahu, arranged by the letters of the alphabe
 
 These abyat have been given with Roman and a line-by-line English translation:
 
-- [Alif Allah chambe di booti](/poems/alf-alh-chnbe-di-boti): the name of God as a jasmine plant
-- [Dil darya samundron doonghe](/poems/dl-dria-smndron-donghe): hearts deeper than the sea
-- [Je Rabb nhatiyan dhotiyan milda](/poems/je-rb-nhatian-dhotian-mlda): if bathing led to God, frogs would find Him
-- [Parh parh ilam hazar kitaban](/poems/prh-prh-lm-hzar-ktaban): a thousand books, and not the one letter of love
+- [Alif Allah chambe di booti](/poems/alif-allah-chambe-di-booti): the name of God as a jasmine plant
+- [Dil darya samundron doonghe](/poems/dil-darya-samundron-doonghe): hearts deeper than the sea
+- [Je Rabb nhatiyan dhotiyan milda](/poems/je-rabb-nhatiyan-dhotiyan-milda): if bathing led to God, frogs would find Him
+- [Parh parh ilam hazar kitaban](/poems/parh-parh-ilm-hazar-kitaban): a thousand books, and not the one letter of love

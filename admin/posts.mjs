@@ -72,9 +72,17 @@ export const CANDIDATES = [];
 
 const front = (file) => parse(readFileSync(file, 'utf8').split(/^---$/m)[1]);
 
+/** Posts and reel picks keep the name a poem had when they were made; public/_redirects says what it is called now. */
+export function currentName(slug) {
+  if (existsSync(join(REPO, 'src/content/poems', `${slug}.md`))) return slug;
+  const moved = readFileSync(join(REPO, 'public/_redirects'), 'utf8').match(new RegExp(`^/poems/${slug} /poems/([a-z0-9-]+) 301$`, 'm'));
+  return moved ? moved[1] : slug;
+}
+
 /** A poem straight from the archive: lines in order, each remembering its verse and whether it is a refrain. */
-export function poem(slug) {
-  if (!/^[a-z0-9-]+$/.test(slug)) throw new Error('bad poem name');
+export function poem(name) {
+  if (!/^[a-z0-9-]+$/.test(name)) throw new Error('bad poem name');
+  const slug = currentName(name);
   const p = front(join(REPO, 'src/content/poems', `${slug}.md`));
   const poet = front(join(REPO, 'src/content/poets', `${p.poet}.md`));
   const form = front(join(REPO, 'src/content/forms', `${p.form}.md`));

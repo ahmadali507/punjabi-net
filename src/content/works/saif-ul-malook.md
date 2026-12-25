@@ -20,4 +20,4 @@ He sails from Egypt with his friend Sa'id. A storm sinks the ships and parts the
 
 Mian Muhammad Bakhsh called his poem *Safar ul Ishq*, "The Journey of Love", and finished it in 1863. Before the tale begins he describes the valleys a seeker must cross, among them detachment, unity, bewilderment and poverty. The prince's voyage is that road told as an adventure.
 
-Its couplets have a life of their own and are sung without the story. The best known are the "not for ever" verses, such as [Sada na roop gulaban utte](/poems/sda-nh-rop-glaban-ate-sda-nh), given here with an English translation.
+Its couplets have a life of their own and are sung without the story. The best known are the "not for ever" verses, such as [Sada na roop gulaban utte](/poems/sada-na-roop-gulaban-utte), given here with an English translation.

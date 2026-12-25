@@ -13,9 +13,9 @@ A kafi is made to be sung. It opens with a refrain (ṭek), usually one line or 
 
 ### How it works: an example
 
-Shah Hussain's [Rabba mere haal da mehram tu](/poems/rba-mire-hal-da-mhrm-ton) is a whole kafi in four lines. The first line is the refrain, "Lord, You alone are intimate with my state." Two lines follow on "You are the warp, You are the weft", and the last gives his name: "Says Husain, the humble faqir". Each time the refrain comes back, it has the new line behind it.
+Shah Hussain's [Rabba mere haal da mehram tu](/poems/rabba-mere-haal-da-mehram-tu) is a whole kafi in four lines. The first line is the refrain, "Lord, You alone are intimate with my state." Two lines follow on "You are the warp, You are the weft", and the last gives his name: "Says Husain, the humble faqir". Each time the refrain comes back, it has the new line behind it.
 
-In a long kafi the refrain does more. In Bulleh Shah's [Bulleya ki jaana main kaun](/poems/blha-kih-janan-min-kon) every stanza is a list of what he is not, and every return of the refrain asks again who he is.
+In a long kafi the refrain does more. In Bulleh Shah's [Bulleya ki jaana main kaun](/poems/bulleya-ki-jaana-main-kaun) every stanza is a list of what he is not, and every return of the refrain asks again who he is.
 
 ### Who speaks
 

@@ -1,6 +1,7 @@
 /**
  * Links to other sites, shown as "Read more elsewhere". Hand-picked, about
- * what they are listed under, and checked to load (dawn.com refuses automated checks: open those by hand). Ordinary followed links; nobody pays for or asks for a place here.
+ * what they are listed under, and checked to load (dawn.com refuses automated checks: open those by hand). Ordinary followed links; nobody pays for a place here.
+ * pushto.net, our Pashto neighbour, links back to us: one link on each page chosen for it, never in a shared list.
  */
 export interface Link { url: string; site: string; title: string; why: string }
 
@@ -50,11 +51,17 @@ const WORK: [RegExp, Link[]][] = [
   [/^puran-/, [PURAN, TEMPLE]],
 ];
 const FORM: Record<string, Link[]> = {
-  kafi: [wiki('Kafi', 'Kafi', 'The form in Punjabi and Sindhi, and its singers.'), POET['bulleh-shah'][1]],
+  kafi: [wiki('Kafi', 'Kafi', 'The form in Punjabi and Sindhi, and its singers.'), POET['bulleh-shah'][1],
+    { url: 'https://www.pushto.net/themes/irfan', site: 'pushto.net', title: 'Sufi poems in Pashto', why: 'Poems on God and the Sufi path by Khushal Khan Khattak, Rahman Baba and others.' }],
   qissa: [TEMPLE, STEEL, HEER, FOLKLORE],
-  boli: [FOLKLORE, QUOTES],
+  boli: [FOLKLORE, QUOTES, { url: 'https://www.pushto.net/tappay', site: 'pushto.net', title: 'Tappay, the Pashto landay', why: 'Two-line Pashto folk songs, most of them made and sung by women.' }],
+};
+/** Shown on the poet's own page only, not on the poet's poems and works (which share POET). */
+const POET_PAGE: Record<string, Link[]> = {
+  'bulleh-shah': [{ url: 'https://www.pushto.net/poets/rahman-baba', site: 'pushto.net', title: 'Rahman Baba', why: 'The great Sufi poet of Pashto, born a generation before Bulleh Shah.' }],
 };
 
 export const elsewhereForPoet = (id: string): Link[] => POET[id] ?? [];
+export const elsewhereForPoetPage = (id: string): Link[] => [...elsewhereForPoet(id), ...(POET_PAGE[id] ?? [])];
 export const elsewhereForWork = (id: string, poet: string): Link[] => WORK.find(([re]) => re.test(id))?.[1] ?? elsewhereForPoet(poet);
 export const elsewhereForForm = (id: string): Link[] => FORM[id] ?? [];
