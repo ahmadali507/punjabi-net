@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "میں کیوں کر جاواں کعبے نوں"
 featured: true
+reviewed: true
 title_en: "Main Kyun Kar Jawan Kaabe Nu"
 verses:
   - text: "میں کیوں کر جاواں کعبے نوں،\nدل لوچے تخت ہزارے نوں ۔"

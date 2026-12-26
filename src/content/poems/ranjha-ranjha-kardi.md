@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "رانجھا رانجھا کردی نی میں آپے رانجھا ہوئی"
 featured: true
+reviewed: true
 title_en: "Ranjha Ranjha Kardi"
 verses:
   - text: "رانجھا رانجھا کردی نی میں آپے رانجھا ہوئی\nسدّو نی مینُوں دھیدو رانجھا، ہِیر نہ آکھو کوئی"

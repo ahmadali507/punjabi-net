@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "چُپ کرکے کریں گُزارے نُوں"
 featured: true
+reviewed: true
 title_en: "Chup Kar Ke Karin Guzare Nu"
 verses:
   - text: "چُپ کرکے کریں گُزارے نُوں"

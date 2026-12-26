@@ -3,6 +3,7 @@ poet: shah-hussain
 form: kafi
 title: "مندی ہاں کہ چنگی ہاں"
 featured: true
+reviewed: true
 title_en: "Mandi Haan Ke Changi Haan"
 verses:
   - text: "مندی ہاں کہ چنگی ہاں،\nبھی صاحب تیری بندی ہاں ۔رہاؤ۔"

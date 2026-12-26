@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "ب بِسم اللّہ اِسم اللّہ دا"
 featured: true
+reviewed: true
 title_en: "Bismillah Ism Allah Da"
 verses:
   - text: "ب بِسم اللّہ اِسم اللّہ دا ایہہ بھی گہنا بھارا ہُو\nنال شفاعت سرور عالمﷺ چُھٹسی عالم سارا ہُو"

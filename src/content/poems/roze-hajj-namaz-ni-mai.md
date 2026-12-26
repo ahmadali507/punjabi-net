@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "روضے حج نماز نی مائی"
 featured: true
+reviewed: true
 title_en: "Roze Hajj Namaz Ni Mai"
 verses:
   - text: "روضے حج نماز نی مائی،\nمینوں پیا نے آن بھلائے ۔"

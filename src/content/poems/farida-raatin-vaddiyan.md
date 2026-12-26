@@ -3,6 +3,7 @@ poet: baba-farid
 form: shalok
 title: "فریدا راتِیں وڈّیاں"
 featured: true
+reviewed: true
 title_en: "Farida Raatin Vaddiyan"
 verses:
   - text: "فریدا راتِیں وڈّیاں\nدُھکھ دُھکھ اُٹھن پاس"

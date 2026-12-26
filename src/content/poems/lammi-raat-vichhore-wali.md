@@ -3,6 +3,7 @@ poet: mian-muhammad-bakhsh
 form: dohra
 title: "لمی رات وچھوڑے والی عاشق دکھیئے بھانے"
 featured: true
+reviewed: true
 title_en: "Lammi Raat Vichhore Wali"
 verses:
   - text: "لمی رات وچھوڑے والی عاشق دکھیئے بھانے\nقیمت جانن نین اساڈے سکھیا قدر نہ جانے"

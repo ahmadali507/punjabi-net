@@ -3,6 +3,7 @@ poet: sachal-sarmast
 form: kafi
 title: "بات برہا دی ایہی ایہی عجب جیہی"
 featured: true
+reviewed: true
 title_en: "Baat Birha Di"
 verses:
   - text: "کافی"

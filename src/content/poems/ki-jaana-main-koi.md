@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "کی جاناں میں کوئی"
 featured: true
+reviewed: true
 title_en: "Ki Jaana Main Koi"
 verses:
   - text: "کی جاناں میں کوئی،\nوے اڑیا،\nکی جاناں میں کوئی ۔"

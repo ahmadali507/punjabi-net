@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "رہُ رہُ اوئے اشکا ماریا ای"
 featured: true
+reviewed: true
 title_en: "Reh Reh Oye Ishqa Mariya Ee"
 verses:
   - text: "رہُ رہُ اوئے اشکا ماریا ای ۔\nکہُ کس نوں پار اتاریا ای ۔"

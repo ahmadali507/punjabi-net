@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "کدی موڑ مہاراں ڈھولیا"
 featured: true
+reviewed: true
 title_en: "Kadi Mor Muharan Dholiya"
 verses:
   - text: "کدی موڑ مہاراں ڈھولیا ۔\nتیریاں واٹاں توں سر گھولیا ۔"

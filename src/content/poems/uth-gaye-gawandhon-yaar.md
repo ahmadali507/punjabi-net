@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "اُٹھ گئے گوانڈھوں یار"
 featured: true
+reviewed: true
 title_en: "Uth Gaye Gawandhon Yaar"
 verses:
   - text: "اُٹھ گئے گوانڈھوں یار\nرَبّا ہُن کِیہ کریے"

@@ -3,6 +3,7 @@ poet: mian-muhammad-bakhsh
 form: dohra
 title: "سدا نہ روپ گلاباں اتے سدا نہ باغ بہاراں"
 featured: true
+reviewed: true
 title_en: "Sada Na Roop Gulaban Utte"
 verses:
   - text: "سدا نہ روپ گلاباں اتے سدا نہ باغ بہاراں\nسدا نہ بھج بھجِ پھیرے کرسن طوطے بھور ہزاراں"

@@ -3,6 +3,7 @@ poet: shah-hussain
 form: kafi
 title: "نی سیّونی! میں کتدی کتدی ہُٹّی"
 featured: true
+reviewed: true
 title_en: "Ni Saiyo Main Kat Di Kat Di Hutti"
 verses:
   - text: "نی سیّونی! میں کتدی کتدی ہُٹّی"

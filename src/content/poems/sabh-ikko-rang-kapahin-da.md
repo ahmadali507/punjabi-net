@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "سبھ اکو رنگ کپاہیں دا"
 featured: true
+reviewed: true
 title_en: "Sabh Ikko Rang Kapahin Da"
 verses:
   - text: "تانی تانا پیٹا نلیاں، پیٹھ نڑا تے چھباں چھلیاں،\nآپو اپنے نام جتاون، وکھو وکھی جاہی دا ۔\nسبھ اکو رنگ کپاہیں دا ۔"

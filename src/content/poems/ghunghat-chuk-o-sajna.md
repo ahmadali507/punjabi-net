@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "گھنگھٹ چکّ او سجنا، ہن شرماں کاہنوں رکھیاں وے"
 featured: true
+reviewed: true
 title_en: "Ghunghat Chuk O Sajna"
 verses:
   - text: "زلف کنڈل نے گھیرا پایا، بسیئر ہو کے ڈنگ چلایا،\nویکھ اساں ولّ ترس نہ آیا، کر کے خونی اکھیاں وے ۔\nگھنگھٹ چکّ او سجنا، ہن شرماں کاہنوں رکھیاں وے ۔"

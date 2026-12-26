@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "بلھا کی جانے ذات عشقَ دی کون"
 featured: true
+reviewed: true
 title_en: "Bulla Ki Jaane Zaat Ishq Di Kaun"
 verses:
   - text: "بلھا کی جانے ذات عشقَ دی کون ۔\nنہ سوہاں نہ کم بکھیڑے وننجے جاگن سون ۔"

@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: dohra
 title: "جے میں تینوں باہر ڈھونڈاں، تے میرے اندر کون سمانا"
 featured: true
+reviewed: true
 title_en: "Je Main Tainu Bahar Dhoondan"
 verses:
   - text: "جے میں تینوں باہر ڈھونڈاں، تے میرے اندر کون سمانا ۔\nجے میں تینوں اندر ڈھونڈاں، پھیر مکئیئت جانا ۔"

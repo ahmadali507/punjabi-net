@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "میم-مرشد مینوں حج مکے دا"
 featured: true
+reviewed: true
 title_en: "Murshid Mainu Hajj Makke Da"
 verses:
   - text: "میم-مرشد مینوں حج مکے دا،\nرحمت دا دروازہ ہو ۔\nکراں تواپھ دوآلے بلے،\nحج ہووے نت تازہ ہو ۔\nکن پھیکون جدوں دا سنیا،\nڈٹھا اﷲ دا دروازہ ہو ۔\nمرشد سدا حیاتی والا باہو،\nاوہو خضر کھوازا ہو ۔"

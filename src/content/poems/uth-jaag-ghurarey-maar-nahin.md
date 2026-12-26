@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "اُٹھ جاگ گُھراڑے مار نہیں"
 featured: true
+reviewed: true
 title_en: "Uth Jaag Ghurarey Maar Nahin"
 verses:
   - text: "اُٹھ جاگ گُھراڑے مار نہیں\nایہہ سَون تیرے درکار نہیں"

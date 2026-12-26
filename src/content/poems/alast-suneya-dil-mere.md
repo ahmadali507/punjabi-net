@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "الف-الست سنیا دل میرے"
 featured: true
+reviewed: true
 title_en: "Alast Suneya Dil Mere"
 verses:
   - text: "الف-الست سنیا دل میرے،\nجند بلا کوکیندی ہو ۔\nہب وطن دی غالب ہوئی،\nہکّ پل سون ن دیندی ہو ۔\nقہر پوے ایہہ رہزن دنیاں،\nحق دا راہ مریندی ہو ۔\nعاشق مول قبول ن باہو،\nزارو زار روویندی ہو ۔"

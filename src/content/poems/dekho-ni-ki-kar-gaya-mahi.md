@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "ویکھو نی کر گیا ماہی"
 featured: true
+reviewed: true
 title_en: "Dekho Ni Ki Kar Gaya Mahi"
 verses:
   - text: "ویکھو نی کر گیا ماہی ۔\nلے دے کے دل ہو گیا راہی ۔"

@@ -3,6 +3,7 @@ poet: mian-muhammad-bakhsh
 form: dohra
 title: "مان نہ کیجے روپ گھنے دا وارث کون حسن دا"
 featured: true
+reviewed: true
 title_en: "Maan Na Keeje Roop Ghane Da"
 verses:
   - text: "مان نہ کیجے روپ گھنے دا وارث کون حسن دا\nسدا نہ رہسن شاخاں ہریاں سدا نہ پھلّ چمن دا"

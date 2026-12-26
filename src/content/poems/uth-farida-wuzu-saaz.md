@@ -3,6 +3,7 @@ poet: baba-farid
 form: shalok
 title: "اُٹھ فریدا وضو ساز"
 featured: true
+reviewed: true
 title_en: "Uth Farida Wuzu Saaz"
 verses:
   - text: "اُٹھ فریدا وضو ساز\nصبح نماز گُزار"

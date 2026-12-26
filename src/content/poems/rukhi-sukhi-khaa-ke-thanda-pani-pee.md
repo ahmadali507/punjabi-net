@@ -3,6 +3,7 @@ poet: baba-farid
 form: shalok
 title: "رُکھی سُکھی کھا کے"
 featured: true
+reviewed: true
 title_en: "Rukhi Sukhi Khaa Ke Thanda Pani Pee"
 verses:
   - text: "رُکھی سُکھی کھا کے\nٹھنڈا پانی پی"

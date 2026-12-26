@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "میم-مرشد مکہ، طالب حاجی"
 featured: true
+reviewed: true
 title_en: "Murshid Makka Talib Haji"
 verses:
   - text: "میم-مرشد مکہ، طالب حاجی،\nکعبہ عشقَ بنایا ہو ۔\nوچ حضور سدا ہر ویلے،\nکریئے حج سوایا ہو ۔\nہکّ دم میتھوں جدا نہ ہووے،\nدل ملنے تے آیا ہو ۔\nمرشد این حیاتی باہو،\nلوں لوں وچ سمایا ہو ۔"

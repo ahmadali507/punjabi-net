@@ -3,6 +3,7 @@ poet: shah-hussain
 form: kafi
 title: "نی مائیں مینوں کھیڑیاں دی گَل نہ آکھ"
 featured: true
+reviewed: true
 title_en: "Ni Mai Mainu Kheriyan Di Gal Na Aakh"
 verses:
   - text: "نی مائیں مینوں کھیڑیاں دی گَل نہ آکھ"

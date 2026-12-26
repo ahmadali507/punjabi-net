@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "ایہہ تن ربّ سچے دا حُجرہ"
 featured: true
+reviewed: true
 title_en: "Eh Tan Rabb Sache Da Hujra"
 verses:
   - text: "ایہہ تن ربّ سچے دا حُجرہ پا فقیرا جھاتی ہُو\nنہ کر مِنّت خواج خضر دی اندر آب حَیاتی ہُو"

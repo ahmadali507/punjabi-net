@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "اندر ہُو تے باہر ہُو"
 featured: true
+reviewed: true
 title_en: "Andar Hu Te Bahar Hu"
 verses:
   - text: "اندر ہُو تے باہر ہُو وت باہو کِتھ لبھیندا ہُو\nہُو دا داغ محبت والا ہر دم پیا سڑیندا ہُو"

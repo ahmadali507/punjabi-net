@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "مُلاں مینوں ماردا ای"
 featured: true
+reviewed: true
 title_en: "Mullan Mainu Marda Ai"
 verses:
   - text: "مُلاں مینوں ماردا ای"

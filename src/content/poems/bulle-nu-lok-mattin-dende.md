@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: dohra
 title: "بلہے نوں لوک متیں دیندے، بلھیا توں جا بہو مسیتی"
 featured: true
+reviewed: true
 title_en: "Bulle Nu Lok Mattin Dende"
 verses:
   - text: "بلہے نوں لوک متیں دیندے، بلھیا توں جا بہو مسیتی ۔\nوچ مسیتاں کی کجھ ہندا، جو دلوں نماز نہ کیتی ۔"

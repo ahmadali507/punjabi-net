@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "جے ربّ نہاتیاں دھوتیاں مِلدا"
 featured: true
+reviewed: true
 title_en: "Je Rabb Nhatiyan Dhotiyan Milda"
 verses:
   - text: "جے ربّ نہاتیاں دھوتیاں مِلدا، مِلدا ڈڈواں مچِھیاں ہُو\nجے رب مِلدا مون مُنایاں مِلدا بھیڈاں سسّیاں ہُو"

@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "اِک الف پڑھو چُھٹکارا اے"
 featured: true
+reviewed: true
 title_en: "Ik Alif Parho Chhutkara Ae"
 verses:
   - text: "اِک الف پڑھو چُھٹکارا اے"

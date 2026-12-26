@@ -3,6 +3,7 @@ poet: baba-farid
 form: shalok
 title: "میں جانیا دُکھ مُجھی کو"
 featured: true
+reviewed: true
 title_en: "Farida Main Jaaneya Dukh Mujh Ko"
 verses:
   - text: "میں جانیا دُکھ مُجھی کو\nدُکھ سبھائے جگ\nاُچّے چڑھ کے دیکھیا\nتاں گھر گھر ایہا اگ"

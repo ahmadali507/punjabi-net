@@ -3,6 +3,7 @@ poet: mian-muhammad-bakhsh
 form: dohra
 title: "سدا نہیں مرگائیاں بہناں سدا نہیں سر پانی"
 featured: true
+reviewed: true
 title_en: "Sada Nahin Murgaiyan Behna"
 verses:
   - text: "سدا نہیں مرگائیاں بہناں سدا نہیں سر پانی\nسدا نہ سئیاں سیس گنداون سدا نہ سرخی لانی"

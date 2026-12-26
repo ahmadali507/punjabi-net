@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "منہ آئی بات نہ رہندی اے"
 featured: true
+reviewed: true
 title_en: "Munh Aayi Baat Na Rehndi Ae"
 verses:
   - text: "جھوٹھ آکھاں تے کجھ بچدا اے، سچ آکھیاں بھامبڑ مچدا اے،\nجی دوہاں گلاں توں جچدا اے، جچ جچ کے جہوا کہندی اے ۔\nمنہ آئی بات نہ رہندی اے ۔"

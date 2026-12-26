@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "خاکی خاک سیوں رل جانا"
 featured: true
+reviewed: true
 title_en: "Khaki Khak Siyon Ral Jana"
 verses:
   - text: "خاکی خاک سوں (سیوں) رل جانا\nکچھ نہیں زور دھنانا ۔"

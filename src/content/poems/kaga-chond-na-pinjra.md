@@ -3,6 +3,7 @@ poet: baba-farid
 form: shalok
 title: "کاگا چونڈ نہ پنجرہ"
 featured: true
+reviewed: true
 title_en: "Kaga Chond Na Pinjra"
 verses:
   - text: "کاگا چونڈ نہ پنجرہ\nبس اے تاں اُڈ جا\nجِت پنجرے میرا شَوہ\nوسّے ماس نہ تِدوں کھا"

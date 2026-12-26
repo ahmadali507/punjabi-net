@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "میں ویساں جوگی دے نال، متھے تلک لگا کے"
 featured: true
+reviewed: true
 title_en: "Main Vesan Jogi De Naal"
 verses:
   - text: "میں ویساں نہ رہساں ہوڑے، کون کوئی میں جاندی نوں موڑے،\nمینوں مڑنا ہویا محال، سر تے مہنا چا کے،\nمیں ویساں جوگی دے نال، متھے تلک لگا کے ۔"

@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "کر کتن ولّ دھیان کڑے"
 featured: true
+reviewed: true
 title_en: "Kar Kattan Wal Dhiyan Kuray"
 verses:
   - text: "نت متیں دیندی ماں دھیا، کیوں فرنی ایں ایویں آ دھیا،\nنی شرم حیا نہ گوا دھیا، توں کدی تاں سمجھ ندان کڑے ۔\nکر کتن ولّ دھیان کڑے ۔"

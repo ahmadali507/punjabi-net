@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "تیرے عشق نچایا کر کے تھیّا تھیّا"
 featured: true
+reviewed: true
 title_en: "Tere Ishq Nachaya"
 verses:
   - text: "تیرے عشق نچایا کر کے تھیّا تھیّا"

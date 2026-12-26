@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "اُلٹے ہور زمانے آئے"
 featured: true
+reviewed: true
 title_en: "Ulte Hor Zamane Aaye"
 verses:
   - text: "اُلٹے ہور زمانے آئے"

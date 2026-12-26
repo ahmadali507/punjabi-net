@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: dohra
 title: "ربّ ربّ کردے بڈھے ہو گئے ملاں پنڈت سارے"
 featured: true
+reviewed: true
 title_en: "Rabb Rabb Karde Buddhe Ho Gaye"
 verses:
   - text: "ربّ ربّ کردے بڈھے ہو گئے ملاں پنڈت سارے ۔\nربّ دا کھوج کھرا نہ لبھا اتے سجدے کر کر ہارے ۔"

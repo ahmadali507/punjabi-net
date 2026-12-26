@@ -3,6 +3,7 @@ poet: khwaja-ghulam-farid
 form: kafi
 title: "سُن سمجھ ڑے زاہد جاہد توں"
 featured: true
+reviewed: true
 title_en: "Sun Samajh Re Zahid"
 verses:
   - text: "سُن سمجھ ڑے زاہد جاہد توں\nہِن عشق دے ایہہ کلمات عجب\nہے گالھ عجب، ہے حال عجب\nہے چال عجب، ہے گھات عجب"

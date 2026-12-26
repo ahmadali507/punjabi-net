@@ -242,7 +242,7 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
     <div class="column poem__after">
       {en && d.translation && (
         <p class="muted poem__translator">
-          <T k="poem.translation" />: <bdi lang="en">{d.translation.translator}</bdi>{!d.translation.source && <span lang="en"> from the Shahmukhi text above, not yet checked by an editor. See a mistake? <a href="/about#contribute">Tell us</a>.</span>}
+          <T k="poem.translation" />: <bdi lang="en">{d.translation.translator}</bdi>{!d.translation.source && <span lang="en"> from the Shahmukhi text above, {d.reviewed ? 'reviewed' : 'not yet checked by an editor'}. See a mistake? <a href="/about#contribute">Tell us</a>.</span>}
           {d.translation.source && <>, <Source source={d.translation.source} /></>}
         </p>
       )}
@@ -251,7 +251,7 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
         <section class="poem__notes">
           <h2><T k="engage.about" /></h2>
           <div class="prose" lang="en" dir="ltr"><Content /></div>
-          {d.featured && <p class="muted poem__note-by" lang="en" dir="ltr">A reader's note by the punjabii.net editors, not yet reviewed.</p>}
+          {d.featured && <p class="muted poem__note-by" lang="en" dir="ltr">A reader's note by the punjabii.net editors, {d.reviewed ? 'reviewed' : 'not yet reviewed'}.</p>}
         </section>
       )}
 

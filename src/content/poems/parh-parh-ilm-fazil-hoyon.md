@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: dohra
 title: "پڑھ پڑھ عالم فاضل ہوئیوں"
 featured: true
+reviewed: true
 title_en: "Parh Parh Ilm Fazil Hoyon"
 verses:
   - text: "پڑھ پڑھ عالم فاضل ہوئیوں،\nکدے اپنے آپ نوں پڑھیائی نہیں۔"

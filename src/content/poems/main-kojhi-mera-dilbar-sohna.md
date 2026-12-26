@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "میں کوجھی میرا دِلبر سوہنا"
 featured: true
+reviewed: true
 title_en: "Main Kojhi Mera Dilbar Sohna"
 verses:
   - text: "میں کوجھی میرا دِلبر سوہنا، میں کیونکر اُس نوں بھاواں ہُو\nویہڑے ساڈے وڑدا ناہیں، پئی لکھ وسیلے پاواں ہُو"

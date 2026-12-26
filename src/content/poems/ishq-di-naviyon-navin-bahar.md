@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "عشقَ دی نویؤں نویں بہار"
 featured: true
+reviewed: true
 title_en: "Ishq Di Naviyon Navin Bahar"
 verses:
   - text: "جاں میں سبق عشقَ دا پڑھیا، مسجد کولوں جیؤڑا ڈریا،\nڈیرے جا ٹھاکر دے وڑیا، جتھے وجدے ناد ہزار ۔\nعشقَ دی نویؤں نویں بہار ۔"

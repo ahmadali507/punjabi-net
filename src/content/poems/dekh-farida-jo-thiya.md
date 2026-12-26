@@ -3,6 +3,7 @@ poet: baba-farid
 form: shalok
 title: "دیکھ فریدا جو تھیا داڑھی ہوئی بُھور"
 featured: true
+reviewed: true
 title_en: "Dekh Farida Jo Thiya"
 verses:
   - text: "دیکھ فریدا جو تھیا\nداڑھی ہوئی بُھور"

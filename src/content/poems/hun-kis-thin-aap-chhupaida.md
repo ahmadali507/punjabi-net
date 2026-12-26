@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "ہن کس تھیں آپ چھپائیدا"
 featured: true
+reviewed: true
 title_en: "Hun Kis Thin Aap Chhupaida"
 verses:
   - text: "کتے ملاں ہو بلیندے ہو، کتے سنت فرض دسیندے ہو،\nکتے رام دہائی دیندے ہو، کتے متھے تلک لگائیدا ۔\nہن کس تھیں آپ چھپائیدا ۔"

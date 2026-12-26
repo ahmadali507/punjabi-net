@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "دِل دریا سمندروں ڈُونگھے"
 featured: true
+reviewed: true
 title_en: "Dil Darya Samundron Doonghe"
 verses:
   - text: "دِل دریا سمندروں ڈُونگھے کون دِلاں دیاں جانے ہُو\nوِچّے بیڑے وِچّے جھیڑے وِچّے ونجھ مُہانے ہُو"

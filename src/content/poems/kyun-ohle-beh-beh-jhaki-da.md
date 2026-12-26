@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "کیوں اوہلے بہہ بہہ جھاکی دا"
 featured: true
+reviewed: true
 title_en: "Kyun Ohle Beh Beh Jhaki Da"
 verses:
   - text: "کیوں اوہلے بہہ بہہ جھاکی دا ۔\nایہہ پردہ کس توں راکھی دا ۔"

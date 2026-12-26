@@ -3,6 +3,7 @@ poet: khwaja-ghulam-farid
 form: kafi
 title: "آ چنوں رل یار"
 featured: true
+reviewed: true
 title_en: "Peelu Pakkiyan Ni Ve"
 verses:
   - text: "آ چنوں رل یار ۔پیلوں پکیاں نی وے ۔\nکئی بگڑیاں، کئی ساویاں پیلیاں ۔کئی بھوریاں کئی پھکڑیاں نیلیاں ۔\nکئی اودیاں گلنار ۔کٹوئیا رتیاں نی وے ۔"

@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "تانگھ ماہی دی جلیاں"
 featured: true
+reviewed: true
 title_en: "Tangh Mahi Di Jaliyan"
 verses:
   - text: "تانگھ ماہی دی جلیاں،\nنت کاگ اڈاواں کھلیاں ۔"

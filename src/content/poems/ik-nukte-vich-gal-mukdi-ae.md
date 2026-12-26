@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "اک نکتے وچ گلّ مکدی اے"
 featured: true
+reviewed: true
 title_en: "Ik Nukte Vich Gal Mukdi Ae"
 verses:
   - text: "پھڑ نکتا چھوڑ حساباں نوں، کر دور کفر دیاں باباں نوں،\nلاہ دوزخ گور عذاباں نوں، کر صاف دلے دیاں خواباں نوں،\nگلّ ایسے گھر وچ ڈھکدی اے، اک نکتے وچ گلّ مکدی اے ۔"

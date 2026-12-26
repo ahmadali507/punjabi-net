@@ -3,6 +3,7 @@ poet: shah-hussain
 form: kafi
 title: "عاشق ہوویں تاں عِشق کماویں"
 featured: true
+reviewed: true
 title_en: "Aashiq Hoven Taan Ishq Kamaven"
 verses:
   - text: "عاشق ہوویں تاں عِشق کماویں"

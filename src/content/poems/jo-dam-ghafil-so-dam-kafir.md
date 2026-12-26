@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "جیم-جوم دم غافل سو دم کافر"
 featured: true
+reviewed: true
 title_en: "Jo Dam Ghafil So Dam Kafir"
 verses:
   - text: "جیم-جوم دم غافل سو دم کافر،\nمرشد ایہہ پڑھایا ہو ۔\nسنیاں سخن گئیاں کھل اکھیں،\nچت مولٰی ول لایا ہو ۔\nکیتی جان حوالے ربّ دے،\nایسا عشقَ کمایا ہو ۔\nمرن تھیں اگے مر گئے باہو،\nتاں مطلب نوں پایا ہو ۔"

@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "بس کر جی ہُن بس کر جی"
 featured: true
+reviewed: true
 title_en: "Bas Kar Ji Hun Bas Kar Ji"
 verses:
   - text: "بس کر جی ہُن بس کر جی\nاک بات اساں نال ہس کر جی"

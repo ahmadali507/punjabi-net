@@ -3,6 +3,7 @@ poet: mian-muhammad-bakhsh
 form: dohra
 title: "کجھ وساہ نہ ساہ آئے دا مان کیہا پھر کرنا"
 featured: true
+reviewed: true
 title_en: "Kuj Visah Na Saah Aaye Da"
 verses:
   - text: "کجھ وساہ نہ ساہ آئے دا مان کیہا پھر کرنا\nجس جسے نوں چھنڈ چھنڈِ رکھیں خاک اندر وننجِ دھرنا"

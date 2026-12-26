@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "ہندو نہ نہیں مسلمان"
 featured: true
+reviewed: true
 title_en: "Hindu Na Nahin Musalman"
 verses:
   - text: "ہندو نہ نہیں مسلمان ۔\nبہیئے ترنجن تج ابھیمان ۔"

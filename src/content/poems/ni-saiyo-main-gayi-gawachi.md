@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "نی سئیؤ میں گئی گواچی"
 featured: true
+reviewed: true
 title_en: "Ni Saiyo Main Gayi Gawachi"
 verses:
   - text: "نی سئیؤ میں گئی گواچی،\nکھولھ گھنگھٹ مکھ ناچی ۔"

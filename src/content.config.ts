@@ -242,6 +242,8 @@ const poems = defineCollection({
       source,
       verification_note: z.string().trim().min(1),
       featured: z.boolean().default(false),
+      /** The English on the page (reader's note, line-by-line translation) has been reviewed by a person: the owner's teacher, 2026-12-26. */
+      reviewed: z.boolean().default(false),
       /** Part of a work: its place (1, 2, 3…) and the chapter heading it falls under, as the source gives it. */
       work: z
         .object({ id: reference('works'), n: z.number().int().min(1), chapter: z.string().trim().optional() })

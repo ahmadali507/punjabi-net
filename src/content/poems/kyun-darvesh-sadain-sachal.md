@@ -3,6 +3,7 @@ poet: sachal-sarmast
 form: kafi
 title: "کیوں درویش سڈائیں سچل"
 featured: true
+reviewed: true
 title_en: "Kyun Darvesh Sadain Sachal"
 verses:
   - text: "کیوں درویش سڈائیں سچل ؟ توں کیوں درویش سڈائیں ؟\nوچ عبادت نہ وچ تائت، کہیں سو ویل آئیں ؟\nکوجھے تیڈے کم سبھوئی، تاجاں سر وچ پائیں !\nاپنی راہ وی گم کیتوئی، بنہاں نوں واٹ وکھائیں ۔\nہادی مرشد میہر کریسی، پاند تنھیں در پائیں ۔"

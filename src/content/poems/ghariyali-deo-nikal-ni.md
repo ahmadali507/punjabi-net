@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "گھڑیالی دیو نکال نی"
 featured: true
+reviewed: true
 title_en: "Ghariyali Deo Nikal Ni"
 verses:
   - text: "گھڑیالی دیو نکال نی\nاج پی گھر آیا لال نی"

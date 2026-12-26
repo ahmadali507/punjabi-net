@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "جیوندے کِیہ جانَن سار مویاں دی"
 featured: true
+reviewed: true
 title_en: "Jeonde Ki Jaanan Saar Moyan Di"
 verses:
   - text: "جیوندے کِیہ جانَن سار مویاں دی سو جانے جو مَردا ہُو\nقبراں دے وِچ اَن٘ نہ پانی خرچ لوڑیندا گھر دا ہُو"

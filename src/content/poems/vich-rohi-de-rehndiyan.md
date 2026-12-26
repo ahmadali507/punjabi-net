@@ -3,6 +3,7 @@ poet: khwaja-ghulam-farid
 form: kafi
 title: "وچ روہی دے رہندیاں"
 featured: true
+reviewed: true
 title_en: "Vich Rohi De Rehndiyan"
 verses:
   - text: "وچ روہی دے رہندیاں\nنازک نازو جٹیاں\nراتیں کرن شکار دلیں دے\nڈینہاں ولوڑن مٹیاں"

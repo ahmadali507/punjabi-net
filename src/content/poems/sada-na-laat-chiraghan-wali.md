@@ -3,6 +3,7 @@ poet: mian-muhammad-bakhsh
 form: dohra
 title: "سدا نہ لاٹ چراغاں والی سدا نہ سوز پتنگاں"
 featured: true
+reviewed: true
 title_en: "Sada Na Laat Chiraghan Wali"
 verses:
   - text: "سدا نہ لاٹ چراغاں والی سدا نہ سوز پتنگاں\nسدا اڈاراں نال قطاراں رہسن کد کلنگاں"

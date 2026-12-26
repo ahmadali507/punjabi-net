@@ -3,6 +3,7 @@ poet: baba-farid
 form: shalok
 title: "فریدا من میدان کر"
 featured: true
+reviewed: true
 title_en: "Farida Man Maidan Kar"
 verses:
   - text: "فریدا من میدان کر\nٹوئے ٹبّے لاہ"

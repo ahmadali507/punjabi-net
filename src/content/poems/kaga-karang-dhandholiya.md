@@ -3,6 +3,7 @@ poet: baba-farid
 form: shalok
 title: "کاگا کرنگ ڈھنڈولیا"
 featured: true
+reviewed: true
 title_en: "Kaga Karang Dhandholiya"
 verses:
   - text: "کاگا کرنگ ڈھنڈولیا\nسگلا کھایا ماس\nایہہ دو نیناں مت چُھوہیو\nپِر دیکھن کی آس"

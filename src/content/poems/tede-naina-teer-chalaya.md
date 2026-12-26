@@ -3,6 +3,7 @@ poet: khwaja-ghulam-farid
 form: kafi
 title: "تیڈے نیناں تیر چلایا"
 featured: true
+reviewed: true
 title_en: "Tede Naina Teer Chalaya"
 verses:
   - text: "تیڈے نیناں تیر چلایا\nتیڈی رمزاں شور مچایا"

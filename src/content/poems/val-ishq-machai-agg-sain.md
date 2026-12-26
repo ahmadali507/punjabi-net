@@ -3,6 +3,7 @@ poet: khwaja-ghulam-farid
 form: kafi
 title: "ول عشق مچائی اگ سائیں"
 featured: true
+reviewed: true
 title_en: "Val Ishq Machai Agg Sain"
 verses:
   - text: "ول عشق مچائی اگ سائیں\nڈکھ سوز رچا رگ رگ سائیں"

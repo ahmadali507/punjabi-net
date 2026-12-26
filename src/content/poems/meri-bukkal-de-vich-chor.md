@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "میری بُکّل دے وچ چور نی"
 featured: true
+reviewed: true
 title_en: "Meri Bukkal De Vich Chor"
 verses:
   - text: "میری بُکّل دے وچ چور نی، میری بُکّل دے وچ چور"

@@ -3,6 +3,7 @@ poet: khwaja-ghulam-farid
 form: kafi
 title: "الف ہکو ہم بس وے میاں جی"
 featured: true
+reviewed: true
 title_en: "Alif Hikko Ham Bas Ve Mian Ji"
 verses:
   - text: "الف ہکو ہم بس وے میاں جی"

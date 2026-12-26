@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "میں وچ میں نہ رہِ گئی رائی"
 featured: true
+reviewed: true
 title_en: "Main Vich Main Na Reh Gayi Raai"
 verses:
   - text: "میں وچ میں نہ رہِ گئی رائی ۔\nجب کی پیا سنگ پیت لگائی ۔"

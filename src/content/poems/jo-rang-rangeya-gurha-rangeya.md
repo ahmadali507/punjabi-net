@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "جو رنگ رنگیا گوڑہا رنگیا، مرشد والی لالی او یار"
 featured: true
+reviewed: true
 title_en: "Jo Rang Rangeya Gurha Rangeya"
 verses:
   - text: "احد وچوں احمد ہویا، وچوں میم نکالی او یار ۔\nدرموانی دی دھوم مچی ہے، نیناں توں گھنڈ اٹھالی او یار ۔\nجو رنگ رنگیا گوڑہا رنگیا، مرشد والی لالی او یار ۔"

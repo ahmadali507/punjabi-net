@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "دِل کالیوں منہ کالا چَن٘گا"
 featured: true
+reviewed: true
 title_en: "Dil Kaliyon Munh Kala Changa"
 verses:
   - text: "دِل کالیوں منہ کالا چَن٘گا جے کوئی اِس نوں جانے ہُو\nمنہ کالا دل اچھا ہووے تاں دِل یار پچھانے ہُو\nایہہ دِل یار دے پِچھے ہووے متاں یار پُچھ آنے ہُو\nچھوڑ مسیتاں نٹھے باہُو لگے نین ٹکانے ہُو"

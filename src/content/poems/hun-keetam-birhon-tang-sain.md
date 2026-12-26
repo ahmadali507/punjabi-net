@@ -3,6 +3,7 @@ poet: khwaja-ghulam-farid
 form: kafi
 title: "ہُن کیتم برہوں تنگ سائیں"
 featured: true
+reviewed: true
 title_en: "Hun Keetam Birhon Tang Sain"
 verses:
   - text: "ہُن کیتم برہوں تنگ سائیں\nدل نال اساڈی جنگ سائیں"

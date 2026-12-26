@@ -3,6 +3,7 @@ poet: khwaja-ghulam-farid
 form: kafi
 title: "پل پل سُول سوایا ہے"
 featured: true
+reviewed: true
 title_en: "Pal Pal Sool Savaya Hai"
 verses:
   - text: "پل پل سُول سوایا ہے\nجی مفت ڈکھاں وچ آیا ہے"

@@ -3,6 +3,7 @@ poet: baba-farid
 form: shalok
 title: "رتّی رتّ نہ نِکلے"
 featured: true
+reviewed: true
 title_en: "Farida Rati Rat Na Niklai"
 verses:
   - text: "رتّی رتّ نہ نِکلے\nجے تن چِیرے کوءِ\nجو تن رتّے رب سیوں\nتِن تن رت نہ ہوءِ"

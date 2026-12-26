@@ -3,6 +3,7 @@ poet: khwaja-ghulam-farid
 form: kafi
 title: "سبھ صورت وچ وسدا ڈھولا ماہی"
 featured: true
+reviewed: true
 title_en: "Sabh Surat Vich Vasda Dhola Mahi"
 verses:
   - text: "سبھ صورت وچ وسدا ڈھولا ماہی\nدل اساڈی کھسدا ڈھولا ماہی"

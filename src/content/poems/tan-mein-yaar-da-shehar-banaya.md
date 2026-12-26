@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "تَن میں یار دا شہر بنایا"
 featured: true
+reviewed: true
 title_en: "Tan Mein Yaar Da Shehar Banaya"
 verses:
   - text: "تَن میں یار دا شہر بنایا دِل وچ خاص محلہ ہُو\nآن الف دل وَسّوں کیتی ہوئی خُوب تسلّا ہُو\nسب کجھ مینوں پیا سُنیوےجو بولے سو اللّہ ہُو\nدرد مَن٘داں ایہہ رَمز پَچھاتی باہُو بے درداں بھلّا ہُو"

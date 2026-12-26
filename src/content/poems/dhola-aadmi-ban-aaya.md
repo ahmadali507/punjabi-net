@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "ڈھولا آدمی بن آیا"
 featured: true
+reviewed: true
 title_en: "Dhola Aadmi Ban Aaya"
 verses:
   - text: "آپے آہو آپے چیتا، آپے مارن دھایا،\nآپے صاحب آپے بردا، آپے ملّ وکایا،\nڈھولا آدمی بن آیا ۔"

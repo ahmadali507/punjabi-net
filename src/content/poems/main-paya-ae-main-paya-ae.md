@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "میں پایا اے میں پایا اے"
 featured: true
+reviewed: true
 title_en: "Main Paya Ae Main Paya Ae"
 verses:
   - text: "میں پایا اے میں پایا اے ۔\nتیں آپ سروپ وٹایا اے ۔"

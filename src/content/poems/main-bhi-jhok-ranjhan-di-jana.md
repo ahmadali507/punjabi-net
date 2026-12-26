@@ -3,6 +3,7 @@ poet: shah-hussain
 form: kafi
 title: "میں بھی جھوک رانجھن دی جانا"
 featured: true
+reviewed: true
 title_en: "Main Bhi Jhok Ranjhan Di Jana"
 verses:
   - text: "میں بھی جھوک رانجھن دی جانا،\nنالِ میرے کوئی چلے ۔رہاؤ۔"

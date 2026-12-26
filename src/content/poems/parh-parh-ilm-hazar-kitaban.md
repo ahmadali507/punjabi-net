@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "پڑھ پڑھ علم ہزار کتاباں"
 featured: true
+reviewed: true
 title_en: "Parh Parh Ilm Hazar Kitaban"
 verses:
   - text: "پڑھ پڑھ علم ہزار کتاباں عالِم ہووے بھارے ہُو\nحَرف عشق دا پڑھ نہ جانن بھلے پِھرن بچارے ہُو"

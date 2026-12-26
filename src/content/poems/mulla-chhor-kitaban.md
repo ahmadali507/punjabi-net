@@ -3,6 +3,7 @@ poet: sachal-sarmast
 form: kafi
 title: "ملا، چھوڑ کتاباں"
 featured: true
+reviewed: true
 title_en: "Mulla Chhor Kitaban"
 verses:
   - text: "ملا، چھوڑ کتاباں، پیویں مئے دی ہک پیالی ۔\nپلک تہیں وچ قاضی، تھیویں مستان مست موالی ۔\nسچل سبق وسار کراہن، ہوویں محبت والی ۔"

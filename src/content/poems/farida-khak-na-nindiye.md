@@ -3,6 +3,7 @@ poet: baba-farid
 form: shalok
 title: "فریدا خاک نہ نندیے"
 featured: true
+reviewed: true
 title_en: "Farida Khak Na Nindiye"
 verses:
   - text: "فریدا خاک نہ نندیے\nخاکو جیڈ نہ کوءِ"

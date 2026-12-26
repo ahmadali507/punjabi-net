@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "میرے گھر آیا پیا ہمارا"
 featured: true
+reviewed: true
 title_en: "Mere Ghar Aaya Piya Hamara"
 verses:
   - text: "واہ واہ واحدت کینہ شور، انحد بانسری دی گھنگور،\nاساں ہن پایا تخت لاہور، میرے گھر آیا پیا ہمارا ۔"

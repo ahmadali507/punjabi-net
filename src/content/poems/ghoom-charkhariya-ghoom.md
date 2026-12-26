@@ -3,6 +3,7 @@ poet: shah-hussain
 form: kafi
 title: "گُھم چرخڑیا  تیری کتن والی جیوے"
 featured: true
+reviewed: true
 title_en: "Ghoom Charkhariya Ghoom"
 verses:
   - text: "گُھم چرخڑیا ! تیری کتن والی جیوے\nنلیاں وٹن والی جیوے"

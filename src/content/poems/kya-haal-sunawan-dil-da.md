@@ -3,6 +3,7 @@ poet: khwaja-ghulam-farid
 form: kafi
 title: "کیا حال سُناواں دل دا"
 featured: true
+reviewed: true
 title_en: "Kya Haal Sunawan Dil Da"
 verses:
   - text: "کیا حال سُناواں دل دا\nکوئی محرم راز نہ مِلدا"

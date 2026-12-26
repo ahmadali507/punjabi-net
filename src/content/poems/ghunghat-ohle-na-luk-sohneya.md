@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "گھنگھٹ اوہلے نہ لکّ سوہنیاں"
 featured: true
+reviewed: true
 title_en: "Ghunghat Ohle Na Luk Sohneya"
 verses:
   - text: "گھنگھٹ اوہلے نہ لکّ سوہنیاں،\nمیں مشتاق دیدار دی ہاں ۔"

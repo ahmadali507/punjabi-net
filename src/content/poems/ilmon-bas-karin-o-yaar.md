@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "علموں بسّ کریں او یار"
 featured: true
+reviewed: true
 title_en: "Ilmon Bas Karin O Yaar"
 verses:
   - text: "علم نہ آوے وچ شمار، اکو علف تیرے درکار،\nجاندی عمر نہیں اعتبار، علموں بسّ کریں او یار ۔\nعلموں بسّ کریں او یار ۔"

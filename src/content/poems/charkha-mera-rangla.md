@@ -3,6 +3,7 @@ poet: shah-hussain
 form: kafi
 title: "چرکھا میرا رنگلڑا رنگ لال"
 featured: true
+reviewed: true
 title_en: "Charkha Mera Rangla"
 verses:
   - text: "چرکھا میرا رنگلڑا رنگ لالُ ۔رہاؤ۔"

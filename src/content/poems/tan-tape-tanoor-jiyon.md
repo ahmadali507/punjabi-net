@@ -3,6 +3,7 @@ poet: baba-farid
 form: shalok
 title: "تن تپّے تنّور جئیوں"
 featured: true
+reviewed: true
 title_en: "Tan Tape Tanoor Jiyon"
 verses:
   - text: "تن تپّے تنّور جئیوں\nبالن ہڈ بلن"

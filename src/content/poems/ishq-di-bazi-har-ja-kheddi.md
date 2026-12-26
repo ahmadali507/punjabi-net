@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "این-عشقَ دی بازی ہر جا کھیڈی"
 featured: true
+reviewed: true
 title_en: "Ishq Di Bazi Har Ja Kheddi"
 verses:
   - text: "این-عشقَ دی بازی ہر جا کھیڈی،\nشاہ گدا سلطانہ ہو ۔\nعالم فاضل عاقل دانا،\nکردا چا حیرانا ہو ۔\nتنبو ٹھوک بیٹھا وچ دل دے،\nلائیوسُ کھلوت-خانا ہو ۔\nعشقَ فقیر منیندے باہو،\nمانے کون بیگانہ ہو ۔"

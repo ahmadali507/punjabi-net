@@ -3,6 +3,7 @@ poet: shah-hussain
 form: kafi
 title: "دنیاں جیون چار دہاڑے"
 featured: true
+reviewed: true
 title_en: "Duniya Jeevan Char Dihare"
 verses:
   - text: "دنیاں جیون چار دہاڑے،\nکؤن کس نال رسے ۔رہاؤ۔"

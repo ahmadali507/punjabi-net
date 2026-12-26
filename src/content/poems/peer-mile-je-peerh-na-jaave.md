@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "پِیر ملے جے پِیڑ نہ جاوے"
 featured: true
+reviewed: true
 title_en: "Peer Mile Je Peerh Na Jaave"
 verses:
   - text: "پِیر ملے جے پِیڑ نہ جاوے اس نوں پِیر کِیہ٘ دھرنا ہُو\nمرشد ملے اِرشاد نہ مَن نوں اوہ مرشد کِیہ٘ کرنا ہُو\nہادی کُنوں ہدایت ناہیں اوہ ہادی کیہ پھڑنا ہُو\nسِر دتیاں حق حاصل باہُو اس موتوں کیہ ڈرنا ہُو"

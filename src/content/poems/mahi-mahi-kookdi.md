@@ -3,6 +3,7 @@ poet: shah-hussain
 form: kafi
 title: "ماہی ماہی کوکدی"
 featured: true
+reviewed: true
 title_en: "Mahi Mahi Kookdi"
 verses:
   - text: "ماہی ماہی کوکدی،\nمیں آپے رانجھن ہوئی ۔1۔رہاؤ۔"

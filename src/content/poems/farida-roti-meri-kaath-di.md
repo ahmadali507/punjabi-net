@@ -3,6 +3,7 @@ poet: baba-farid
 form: shalok
 title: "روٹی میری کاٹھ دی"
 featured: true
+reviewed: true
 title_en: "Farida Roti Meri Kaath Di"
 verses:
   - text: "روٹی میری کاٹھ دی\nلاون میری بُکھ"

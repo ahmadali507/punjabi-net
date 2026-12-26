@@ -3,6 +3,7 @@ poet: sultan-bahu
 form: bait
 title: "نون-نان میں سنی نہ میں شیعہ"
 featured: true
+reviewed: true
 title_en: "Na Main Sunni Na Main Shia"
 verses:
   - text: "نون-نان میں سنی نہ میں شیعہ،\nدوہاں توں دل سڑیا ہو ۔\nمک گئے سبھ خشکی پینڈے،\nجد دریا رحمت وڑیا ہو ۔\nکئی منتارے تر تر ہارے،\nکوئی کنارے چڑھیا ہو ۔\nصحیح سلامت پار گئے باہو،\nجن مرشد دا لڑ پھڑیا ہو ۔"

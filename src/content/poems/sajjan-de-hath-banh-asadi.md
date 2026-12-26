@@ -3,6 +3,7 @@ poet: shah-hussain
 form: kafi
 title: "سجّن دے ہتھ بانہہ اساڈی"
 featured: true
+reviewed: true
 title_en: "Sajjan De Hath Banh Asadi"
 verses:
   - text: "سجّن دے ہتھ بانہہ اساڈی کیونکر آکھاں چھڈ وے اڑیا"

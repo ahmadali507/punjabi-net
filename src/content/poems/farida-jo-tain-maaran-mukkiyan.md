@@ -3,6 +3,7 @@ poet: baba-farid
 form: shalok
 title: "جو تَیں مارڻ مُکیّاں"
 featured: true
+reviewed: true
 title_en: "Farida Jo Tain Maaran Mukkiyan"
 verses:
   - text: "جو تَیں مارڻ مُکیّاں\nتنھاں نہ ماریں گُھمّ\nآپنے گھر جائیے\nپیر تِنھاں دے چُم"

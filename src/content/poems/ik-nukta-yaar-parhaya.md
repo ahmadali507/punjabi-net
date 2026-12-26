@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "اک نقطہ یار پڑھایا اے"
 featured: true
+reviewed: true
 title_en: "Ik Nukta Yaar Parhaya"
 verses:
   - text: "اک نقطہ یار پڑھایا اے ۔\nاک نقطہ یار پڑھایا اے ۔"

@@ -3,6 +3,7 @@ poet: shah-hussain
 form: kafi
 title: "ربا میرے حال دا محرم توں"
 featured: true
+reviewed: true
 title_en: "Rabba Mere Haal Da Mehram Tu"
 verses:
   - text: "ربا میرے حال دا محرم توں"

@@ -3,6 +3,7 @@ poet: shah-hussain
 form: kafi
 title: "نمانیاں دی ربا ربا ہوئی"
 featured: true
+reviewed: true
 title_en: "Nimaniyan Di Rabba Rabba Hoi"
 verses:
   - text: "نمانیاں دی ربا ربا ہوئی ۔1۔رہاؤ۔"

@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "حاجی لوک مکے نوں جاندے"
 featured: true
+reviewed: true
 title_en: "Haji Lok Makke Nu Jande"
 verses:
   - text: "حاجی لوک مکے نوں جاندے،\nمیرا رانجھا ماہی مکہ،\nنی میں کملی ہاں ۔"

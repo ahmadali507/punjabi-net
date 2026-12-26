@@ -3,6 +3,7 @@ poet: khwaja-ghulam-farid
 form: kafi
 title: "اج کل اکھ پُھرکاندی ہے"
 featured: true
+reviewed: true
 title_en: "Aj Kal Akh Phurkandi Hai"
 verses:
   - text: "اج کل اکھ پُھرکاندی ہے\nکئی خبر وصال دی آندی ہے"

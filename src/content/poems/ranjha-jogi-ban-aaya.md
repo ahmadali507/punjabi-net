@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "رانجھا جوگیڑا بن آیا"
 featured: true
+reviewed: true
 title_en: "Ranjha Jogi Ban Aaya"
 verses:
   - text: "رانجھا جوگیڑا بن آیا ۔\nواہ سانگی سانگ رچایا ۔"

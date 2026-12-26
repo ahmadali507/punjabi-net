@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "ٹکّ بوجھ کون چھپ آیا اے"
 featured: true
+reviewed: true
 title_en: "Tuk Boojh Kaun Chhup Aaya Ae"
 verses:
   - text: "ٹکّ بوجھ کون چھپ آیا اے ۔\nکسے بھیکھی بھیکھ وٹایا اے ۔"

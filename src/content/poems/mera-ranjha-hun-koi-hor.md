@@ -3,6 +3,7 @@ poet: bulleh-shah
 form: kafi
 title: "میرا رانجھا ہُن کوئی ہور"
 featured: true
+reviewed: true
 title_en: "Mera Ranjha Hun Koi Hor"
 verses:
   - text: "میرا رانجھا ہُن کوئی ہور"

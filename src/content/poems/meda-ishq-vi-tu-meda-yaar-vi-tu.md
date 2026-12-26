@@ -3,6 +3,7 @@ poet: khwaja-ghulam-farid
 form: kafi
 title: "میڈا عشق وی توں میڈا یار وی توں"
 featured: true
+reviewed: true
 title_en: "Meda Ishq Vi Tu Meda Yaar Vi Tu"
 verses:
   - text: "میڈا عشق وی توں میڈا یار وی توں\nمیڈا دین وی توں ایمان وی توں"
