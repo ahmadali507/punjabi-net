@@ -61,7 +61,10 @@ const WORDS_SHOWN = 12;
 const words = hasText ? (await entriesInPoem(poem)).slice(0, WORDS_SHOWN) : [];
 
 // English pages carry the Shahmukhi title and both spellings of the poet, so they answer searches in either script.
-const pageTitle = en ? `${d.title_en ? `${d.title_en} (${d.title})` : d.title} · ${poet.data.name.en} (${poet.data.name.pa})` : `${d.title} · ${poet.data.name.pa}`;
+// A best-loved (sung) kalam is searched for as "<Roman title> lyrics" or "… lyrics meaning": its title says so, next
+// to the Roman title, and "English meaning" only when the page has the line-by-line English.
+const lyrics = d.title_en && (d.translation ? ' Lyrics & English Meaning' : d.featured ? ' Lyrics' : '');
+const pageTitle = en ? `${d.title_en ? `${d.title_en}${lyrics} (${d.title})` : d.title} · ${poet.data.name.en} (${poet.data.name.pa})` : `${d.title} · ${poet.data.name.pa}`;
 // SEO audit 2026-12-20. A stanza of a continuous narrative (a qissa, var, jangnama or baran maah) is read on its
 // work's page, which holds the whole text: the stanza page stays for readers but is not indexed. Poems in
 // collections (kafis, shaloks, dohre, baits, nazms) are poems in their own right and are indexed.
