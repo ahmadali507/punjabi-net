@@ -80,7 +80,7 @@ const crumbs = [
   { name: en ? d.title_en : d.title, path: localePath(locale, `/works/${work.id}`) },
 ];
 ---
-<Base title={pageTitle} description={description} type="article" jsonLd={jsonLd} crumbs={crumbs} preloadNastaliq>
+<Base title={pageTitle} description={description} type="article" jsonLd={jsonLd} crumbs={crumbs} noGoogle={!en} noAlternates preloadNastaliq>
   <article class="work" data-pagefind-body={en || undefined} data-pagefind-filter="type:poem" data-pagefind-meta={`title:${d.title}${en ? ` · ${d.title_en}` : ''}`}>
     {en && <meta data-pagefind-meta="pa[content]" content={d.title} />}
     <header class="column work__head">

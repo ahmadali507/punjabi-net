@@ -4,6 +4,7 @@
  * The poem text is the largest thing on the page. Glossed words are wrapped at
  * build time; JavaScript only opens meanings and runs the reading tools.
  */
+import { googleSkips } from '~/lib/google.mjs';
 import Base from '~/layouts/Base.astro';
 import Pa from '~/components/Pa.astro';
 import T from '~/components/T.astro';
@@ -133,7 +134,7 @@ const crumbs: Crumb[] = [
 const stanzaNo = d.verses.map((v, i) => (v.refrain ? 0 : d.verses.slice(0, i + 1).filter((x) => !x.refrain).length));
 const num = (n: number) => (en ? String(n) : paDigits(n));
 ---
-<Base title={pageTitle} description={description} type="article" jsonLd={jsonLd} crumbs={crumbs} noindex={!hasText || narrativePart} canonicalPath={en ? undefined : `/poems/${poem.id}`} noAlternates preloadNastaliq>
+<Base title={pageTitle} description={description} type="article" jsonLd={jsonLd} crumbs={crumbs} noindex={!hasText || narrativePart} noGoogle={googleSkips.has(poem.id)} canonicalPath={en ? undefined : `/poems/${poem.id}`} noAlternates preloadNastaliq>
   <article class="poem" data-pagefind-body={indexed || undefined} data-pagefind-filter="type:poem" data-pagefind-meta={`title:${d.title}${en && d.title_en ? ` · ${d.title_en}` : ''}`}>
     {en && <meta data-pagefind-meta="pa[content]" content={d.title} />}
     {work && d.work && (

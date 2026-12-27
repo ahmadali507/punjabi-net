@@ -1,21 +1,13 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
-import { readFileSync, readdirSync } from 'node:fs';
 import { execSync } from 'node:child_process';
+import { narrativeParts, googleSkips } from './src/lib/google.mjs';
 
 // SEO audit 2026-12-20 (Google crawled ~3,000 pages and indexed under 100). The sitemap lists only pages with
 // content of their own: a /pa poem repeats its English twin's Shahmukhi text (it points there as canonical),
-// and a stanza of a qissa, var, jangnama or baran maah is read on its work's page (it is noindex).
-const front = (/** @type {string} */ f) => readFileSync(f, 'utf8').split(/^---$/m)[1] ?? '';
-const narrativeWorks = new Set(readdirSync('src/content/works').filter((f) => f.endsWith('.md')).filter((f) => {
-  const fm = front(`src/content/works/${f}`);
-  return /^kind: qissa$/m.test(fm) || /^form: (var|jangnama|baran-maah)$/m.test(fm);
-}).map((f) => f.slice(0, -3)));
-const narrativeParts = new Set(readdirSync('src/content/poems').filter((f) => f.endsWith('.md')).filter((f) => {
-  const m = /^work:\s*\n\s+id: ([\w-]+)/m.exec(front(`src/content/poems/${f}`));
-  return m && narrativeWorks.has(m[1]);
-}).map((f) => f.slice(0, -3)));
+// and a stanza of a qissa, var, jangnama or baran maah is read on its work's page (it is noindex). Pages Google is
+// asked to skip for now are left out too: see src/lib/google.mjs.
 
 // When each content file last changed (git), for <lastmod>: Google uses it to decide what to recrawl.
 const lastmod = new Map();
@@ -58,14 +50,14 @@ export default defineConfig({
       // Only pages meant to rank: not search results, the 404 page or the form's thank-you/error pages (all noindex).
       filter: (page) => {
         const p = new URL(page).pathname;
-        if (/\/(search|saved|404|contribute\/(thanks|error))$/.test(p) || p.startsWith('/pa/poems/')) return false;
+        if (/\/(search|saved|404|contribute\/(thanks|error))$/.test(p) || /^\/pa\/(poems|works)\//.test(p)) return false;
         const m = /^\/poems\/([^/]+)$/.exec(p);
-        return !(m && narrativeParts.has(m[1]));
+        return !(m && (narrativeParts.has(m[1]) || googleSkips.has(m[1])));
       },
       serialize: (item) => {
         const p = new URL(item.url).pathname;
-        // Poems have no translated twin in the sitemap (see above): no hreflang pair for them.
-        if (/^\/poems\//.test(p)) delete item.links;
+        // Poems and works have no translated twin in the sitemap (see above): no hreflang pair for them.
+        if (/^\/(poems|works)\//.test(p)) delete item.links;
         const f = fileOf(p);
         if (f) item.lastmod = lastmod.get(f);
         return item;

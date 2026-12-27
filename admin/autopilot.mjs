@@ -119,6 +119,7 @@ Google comes first (owner, 2026-12-26). Google showed the site on 23-25 November
 Hard rules:
 - Never change, add or remove any poem, verse, proverb, dictionary entry or other text under src/content/. Never invent Punjabi text. You may change how existing text is shown.
 - Do not touch: src/content/, held/, package.json, package-lock.json, admin/, social/, tests/, public/_headers. No new dependencies and no new outside services, scripts, trackers or fonts from other sites.
+- Do not change which pages search engines are offered: leave src/lib/google.mjs, src/data/ and the robots and googlebot tags alone.
 - The site is Shahmukhi only (plus English UI). Keep the existing look; match the existing styles.
 - The build must stay under 20,000 files: never add per-page generated files.
 - Do not commit, push or deploy; the runner does that after its own checks. You may run \`npm run check\` to type-check.

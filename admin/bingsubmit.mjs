@@ -23,7 +23,8 @@ const BIG_POETS = ['bulleh-shah', 'sultan-bahu', 'baba-farid', 'shah-hussain', '
 async function sitemap() {
   const index = await (await fetch(`https://${HOST}/sitemap-index.xml`)).text();
   const out = new Map();
-  for (const sm of index.match(/<loc>[^<]+/g).map((s) => s.slice(5))) {
+  // sitemap-bing.xml: the pages Google is asked to skip for now (src/lib/google.mjs); Bing still gets them.
+  for (const sm of [...index.match(/<loc>[^<]+/g).map((s) => s.slice(5)), `https://${HOST}/sitemap-bing.xml`]) {
     const xml = await (await fetch(sm)).text();
     for (const u of xml.match(/<url>[\s\S]*?<\/url>/g) ?? []) {
       const loc = /<loc>([^<]+)/.exec(u)?.[1];
