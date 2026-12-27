@@ -167,6 +167,8 @@
 .poem-list :lang(pnb) { line-height: 2; }
 /* A part's number in its work, before its title (the "Next" list on a poem page). */
 .poem-list__n { display: inline-block; min-width: 2.25rem; font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+/* A best-loved kalam's list of the poet's other best-loved kalams, with the work's "Next" list right under it. */
+.more + .more { margin-block-start: 2rem; }
 
 /* ---------- Poet page ---------- */
 .poet { padding-block: clamp(2rem, 1.5rem + 3vw, 4rem) 0; }

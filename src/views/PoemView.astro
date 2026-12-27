@@ -31,13 +31,8 @@ const en = locale === 'en';
 
 const poet = (await getEntry(d.poet))!;
 const form = (await getEntry(d.form))!;
-// More from this poet: the six poems that come after this one in the poet's list (wrapping round),
-// not the list's first six, so each page suggests different poems and every poem is linked from others.
 const byPoet = await poemsByPoet(poet.id);
 const self = byPoet.findIndex((p) => p.id === poem.id);
-const more = [...byPoet.slice(self + 1), ...byPoet.slice(0, Math.max(self, 0))]
-  .filter((p) => p.id !== poem.id && (!d.work || p.data.work?.id.id !== d.work.id.id))
-  .slice(0, 6);
 // A part of a qissa, book or collection: where it sits, and its neighbours.
 const work = d.work ? (await getEntry(d.work.id))! : undefined;
 const siblings = d.work ? await poemsOfWork(d.work.id.id) : [];
@@ -46,6 +41,20 @@ const prevPart = at > 0 ? siblings[at - 1] : undefined;
 const nextPart = at >= 0 && at < siblings.length - 1 ? siblings[at + 1] : undefined;
 // The parts that follow, by title, at the foot of the page: the bar at the top only gives numbers.
 const nextParts = at >= 0 ? siblings.slice(at + 1, at + 7) : [];
+// A best-loved kalam leads on to the poet's other best-loved kalams: most sit far apart in their collections
+// (kafi 21, kafi 151…), so neither the "Next" parts nor the poet's other works reached them, and a reader who came
+// for one famous kalam usually wants the next. The six after this one in the poet's list, wrapping round, so each
+// is linked from several others; none repeated from the "Next" list just below.
+const lovedAll = d.featured ? byPoet.filter((p) => p.data.featured && p.data.verses.length > 0) : [];
+const lovedAt = lovedAll.findIndex((p) => p.id === poem.id);
+const loved = [...lovedAll.slice(lovedAt + 1), ...lovedAll.slice(0, Math.max(lovedAt, 0))]
+  .filter((p) => p.id !== poem.id && !nextParts.some((n) => n.id === p.id))
+  .slice(0, 6);
+// More from this poet: the six poems that come after this one in the poet's list (wrapping round),
+// not the list's first six, so each page suggests different poems and every poem is linked from others.
+const more = [...byPoet.slice(self + 1), ...byPoet.slice(0, Math.max(self, 0))]
+  .filter((p) => p.id !== poem.id && (!d.work || p.data.work?.id.id !== d.work.id.id) && !loved.some((l) => l.id === p.id))
+  .slice(0, 6);
 const { Content } = await render(poem);
 const hasNotes = Boolean(poem.body?.trim());
 const { items: gloss, lookup } = await wordMeanings(poem, (id) => localePath(locale, `/dictionary/${id}`), locale);
@@ -283,6 +292,20 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
           <div><dt><T k="poem.verification" /></dt><dd>{verificationPa(d.verification_note)}</dd></div>
         )}
       </dl>
+
+      {loved.length > 0 && (
+        <section class="more poem__loved no-print" aria-labelledby="loved-poet" data-pagefind-ignore>
+          <h2 class="eyebrow" id="loved-poet"><T k="engage.famous" /> · {en ? poet.data.name.en : <Pa t={poet.data.name.pa} />}</h2>
+          <ul class="poem-list">
+            {loved.map((p) => (
+              <li>
+                <a href={localePath(locale, `/poems/${p.id}`)}><Pa t={p.data.title} /></a>
+                {en && p.data.title_en && <span class="muted" lang="en"> {p.data.title_en}</span>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {work && nextParts.length > 0 && (
         <section class="more no-print" aria-labelledby="next-parts" data-pagefind-ignore>
