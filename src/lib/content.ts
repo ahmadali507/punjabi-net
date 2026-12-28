@@ -227,6 +227,22 @@ export function openingLines(verses: { text: string }[], max = 130): string {
   return s.length > max ? `${s.slice(0, max).replace(/\s+\S*$/, '').replace(/[\s/]+$/, '')} …` : s;
 }
 
+// The source's own refrain mark, and a stanza number such as ۔1۔ or ۔2۔, at the end of a verse.
+const RAHAO_END = /رہاؤ[\s۔]*$/;
+const NUMBERED_END = /[0-9٠-٩۰-۹]\s*۔?\s*$/;
+/**
+ * Which verses are the refrain: those marked `refrain`, and the opening of a text taken from a Gurmukhi edition
+ * (Shah Hussain's kafis, the Gurus' and Bhagats' hymns, 135 poems), which closes its opening lines with the mark
+ * "رہاؤ" ("pause": the refrain, the tek) and then numbers the stanzas ۔1۔ ۔2۔… Counted as stanza 1, that opening put
+ * every number on the page one ahead of the poet's own. Read only where the mark ends a verse, no verse before it is
+ * numbered and a numbered stanza follows it. The text itself is shown unchanged.
+ */
+export function refrainVerses(verses: { text: string; refrain?: boolean }[]): boolean[] {
+  const r = verses.findIndex((v) => RAHAO_END.test(v.text));
+  const opening = r >= 0 && NUMBERED_END.test(verses[r + 1]?.text ?? '') && !verses.slice(0, r).some((v) => NUMBERED_END.test(v.text)) ? r : -1;
+  return verses.map((v, i) => v.refrain === true || i <= opening);
+}
+
 /* ---------- Word meanings ---------- */
 
 export interface GlossData {

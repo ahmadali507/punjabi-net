@@ -17,7 +17,7 @@ import { getEntry, render } from 'astro:content';
 import { asLocale, localePath, t, PA_LANG } from '~/i18n';
 import type { UIKey } from '~/i18n/ui';
 import { lifespanPa, verificationPa } from '~/lib/pa';
-import { entriesInPoem, lifespan, openingLines, paDigits, poemsByPoet, poemsOfWork, segmentLine, shortGloss, wordMeanings, type Poem } from '~/lib/content';
+import { entriesInPoem, lifespan, openingLines, paDigits, poemsByPoet, poemsOfWork, refrainVerses, segmentLine, shortGloss, wordMeanings, type Poem } from '~/lib/content';
 import { POS } from '~/content.config';
 import { abs, ids, type Crumb } from '~/lib/seo';
 import '~/styles/reader.css';
@@ -130,8 +130,10 @@ const crumbs: Crumb[] = [
   ...(work ? [{ name: en ? work.data.title_en : work.data.title, path: localePath(locale, `/works/${work.id}`) }] : []),
   { name: en ? (d.title_en ?? d.title) : d.title, path: localePath(locale, `/poems/${poem.id}`) },
 ];
-// Stanza numbers skip refrain repeats: a kafi's refrain is labelled, not counted.
-const stanzaNo = d.verses.map((v, i) => (v.refrain ? 0 : d.verses.slice(0, i + 1).filter((x) => !x.refrain).length));
+// Stanza numbers skip refrain repeats: a kafi's refrain is labelled, not counted, so the numbers match the poet's own
+// (۔1۔ ۔2۔…) where the source gives them. A refrain of several verses is labelled once, on its first.
+const refrain = refrainVerses(d.verses);
+const stanzaNo = d.verses.map((_, i) => (refrain[i] ? 0 : refrain.slice(0, i + 1).filter((x) => !x).length));
 const num = (n: number) => (en ? String(n) : paDigits(n));
 ---
 <Base title={pageTitle} description={description} type="article" jsonLd={jsonLd} crumbs={crumbs} noindex={!hasText || narrativePart} noGoogle={googleSkips.has(poem.id)} canonicalPath={en ? undefined : `/poems/${poem.id}`} noAlternates preloadNastaliq>
@@ -196,10 +198,10 @@ const num = (n: number) => (en ? String(n) : paDigits(n));
 
         <ol class:list={['verses', { 'verses--long': d.verses.length > 6, 'verses--parallel': parallel }]} data-verses data-title={d.title} data-poet={en ? poet.data.name.en : poet.data.name.pa}>
           {d.verses.map((v, i) => (
-            <li class:list={['verse', { 'verse--refrain': v.refrain }]}>
+            <li class:list={['verse', { 'verse--refrain': refrain[i] }]}>
               <span class="verse__n">
-                {v.refrain ? (
-                  <span class="verse__refrain"><T k="reader.refrain" /></span>
+                {refrain[i] ? (
+                  !refrain[i - 1] && <span class="verse__refrain"><T k="reader.refrain" /></span>
                 ) : (
                   <><span class="visually-hidden"><T k="reader.verse" /> </span>{num(stanzaNo[i])}</>
                 )}
