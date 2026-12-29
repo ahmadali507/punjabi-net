@@ -32,7 +32,7 @@ const literal = d.literal_en.replace(/\s+/g, ' ').replace(/[\s,;:]+$/, '');
 // translation ("The best occupation is farming…"), which no one types. The first line, then the next lines joined
 // with " / " while the whole stays within `max` letters (results show only a title's start); closing punctuation
 // is dropped, and a first line over `lineMax` letters is cut at a word. English pages use plain Roman letters,
-// without the length and stress marks ("Uttam khetī" → "Uttam kheti"), as searchers type; the page keeps them.
+// without the length and stress marks ("Uttam khētrī" → "Uttam khetri"), as searchers type; the page keeps them.
 const saying = (text: string, lineMax: number, max: number) => {
   const lines = text.split('\n').map((l) => l.trim().replace(/[\s.,;:—–\-۔،؛]+$/u, '')).filter(Boolean);
   let s = lines[0] ?? '';
